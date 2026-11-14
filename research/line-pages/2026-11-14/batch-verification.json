@@ -1,0 +1,49 @@
+{
+  "apiRows": 201,
+  "retainedLabRecords": 204,
+  "counts": {
+    "guides": 15,
+    "fullCatalog": 8,
+    "referenceOnly": 7,
+    "manufacturerDiameterRows": 107,
+    "selectable": 105,
+    "legacyCatalogRowsEnriched": 17,
+    "newCatalogRows": 41,
+    "catalogTotal": 1276,
+    "priorFieldChanges": 0,
+    "directLabTests": 10,
+    "homepageFallback": 1,
+    "peIdentityProvenanceOnly": 22
+  },
+  "tests": {
+    "hosted": 30,
+    "importedFixture": 30,
+    "widths": [
+      390,
+      1280
+    ],
+    "noScriptStandaloneReferenceCases": 7,
+    "affiliateFailureReferenceCases": 28,
+    "globalComponentChecks": 136,
+    "uniqueScopedCssSelectors": 507,
+    "importSelectionSafetyChecks": 14,
+    "offerCases": 1906,
+    "calibration": "All prior braid identities, ratings and diameter inputs unchanged. No shared calculator edit.",
+    "nativeHtml": "Ten exact individual report anchor URLs and one labelled homepage fallback verified in CSV; both native fixture descriptions verified separately."
+  },
+  "csv": {
+    "rows": 15,
+    "columns": 28,
+    "bytes": 103013,
+    "sha256": "be35a9ad8c7c069822fd1d332c57962108b9452a2c74958c409428f10f20f7e2"
+  },
+  "labUnit": "millimeters; lab averages are sample-specific and not substituted into either calculator",
+  "retailLimits": "Length examples, not inventory. Original PowerPro metric values are separate retail corroboration; Sufix gold mm values are arithmetic conversions; Sunline and VARIVAS print both units.",
+  "limits": [
+    "Siege 25/30 lb: 250 vs 330 yd US conflict; chart-only, not selectable.",
+    "10x10 Jigging X8: PE 0.6, 0.8, 10, 12 and standard Casting X8: PE 10, 12 lack US chart diameters.",
+    "Unverified lab links, alternate constructions and differently named successors excluded. No estimated package lengths.",
+    "No hidden native inventory access; no production import, live product page QA, or physical spool testing.",
+    "Published registry remains at 121; local native ledger remains at 120."
+  ]
+}

@@ -58,6 +58,11 @@ let offerCases = 0;
 for (const [id, product] of Object.entries(products)) {
   if (product.role === "leader") continue;
   const html = read(`components/line-pages/${id}.html`);
+  if (product.presentation === "diameter-reference") {
+    assert(html.includes('data-reference-form') && html.includes('does not preselect a line'), id);
+    assert(!html.includes('id="rcSelectedLineOffer"') && !html.includes('reelcalc-wizard?'), id);
+    continue;
+  }
   assert(html.includes("My reel isn&#39;t listed") || html.includes("My reel isn't listed"), id);
   assert(html.includes('id="rcFullSpoolAmount"'), id);
   assert(html.includes('id="rcSelectedLineOffer"'), id);

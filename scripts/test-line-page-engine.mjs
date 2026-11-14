@@ -192,8 +192,14 @@ for (const productId of Object.keys(products)) {
   const html = fs.readFileSync(path.join(root, "examples", "line-pages", `${productId}.html`), "utf8");
   if (products[productId].role === "leader") continue;
   assert(html.includes('data-reelcalc-line-page'), `${productId} page is missing the shared engine mount.`);
-  assert(html.includes("js/line-page-engine.js"), `${productId} page is missing the shared engine.`);
-  assert(html.includes('id="rcBackingModeButton"'), `${productId} page is missing the capacity-only button.`);
+  if (products[productId].presentation === "diameter-reference") {
+    assert(html.includes("js/calculator-core.js") && html.includes("js/line-reference-page.js"));
+    assert(html.includes("data-reference-form") && !html.includes("js/line-page-engine.js"));
+    assert(!html.includes("reelcalc-wizard?") && !products[productId].defaultLineId);
+  } else {
+    assert(html.includes("js/line-page-engine.js"), `${productId} page is missing the shared engine.`);
+    assert(html.includes('id="rcBackingModeButton"'), `${productId} page is missing the capacity-only button.`);
+  }
   assert(html.includes("<noscript>"), `${productId} page is missing progressive fallback.`);
   const blocks = [...html.matchAll(/<script type="application\/ld\+json">([\s\S]*?)<\/script>/g)];
   assert.equal(blocks.length, 1, `${productId} should contain one JSON-LD graph.`);

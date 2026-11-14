@@ -1,0 +1,589 @@
+{
+  "observedAt": "2026-11-14T16:19:33.429Z",
+  "endpoint": "https://linelaboratory.com/api/v1/braid/diameters/",
+  "feedSha256": "2a2095b1d750516aea0887b3f676f90d5abb9f6e69583e71a0f8c1b714444f76",
+  "apiRows": 201,
+  "localLabRows": 204,
+  "globalMatchRows": 0,
+  "registryBefore": 121,
+  "publicSitemapCount": 121,
+  "publicSitemapSha256": "e054f21d0d9c786ab4157d17d318e6552038fb0aba503171a61713e7d67c3421",
+  "importedLedgerCount": 120,
+  "excludedRelationships": "No lab matches added to shared selectors. No PE equivalences, calculated filling tests or affiliate changes.",
+  "products": {
+    "daiwa-j-braid-x8": {
+      "manufacturerChart": "https://fliphtml5.com/hjglc/joqj/25-26-Daiwa-Catalog_(2)/",
+      "productUrl": "https://daiwa.us/products/j-braid-x8-braided-line-dark-green",
+      "metricSource": "https://fliphtml5.com/hjglc/joqj/25-26-Daiwa-Catalog_(2)/",
+      "rows": [
+        {
+          "lineId": "daiwa-j-braid-x8-braid-10",
+          "lb": 10,
+          "labelIn": 0.006,
+          "listedMm": 0.15,
+          "mmBasis": "manufacturer printed",
+          "packs": [
+            {
+              "sku": "JB8U10-150DG",
+              "yd": 165,
+              "meters": 150,
+              "variant": 41080042029193
+            },
+            {
+              "sku": "JB8U10-300DG",
+              "yd": 330,
+              "meters": 300,
+              "variant": 41080042291337
+            }
+          ]
+        },
+        {
+          "lineId": "daiwa-j-braid-x8-braid-20",
+          "lb": 20,
+          "labelIn": 0.009,
+          "listedMm": 0.23,
+          "mmBasis": "manufacturer printed",
+          "packs": [
+            {
+              "sku": "JB8U20-150DG",
+              "yd": 165,
+              "meters": 150,
+              "variant": 41080042094729
+            },
+            {
+              "sku": "JB8U20-300DG",
+              "yd": 330,
+              "meters": 300,
+              "variant": 41080042356873
+            }
+          ]
+        },
+        {
+          "lineId": "daiwa-j-braid-x8-braid-30",
+          "lb": 30,
+          "labelIn": 0.011,
+          "listedMm": 0.28,
+          "mmBasis": "manufacturer printed",
+          "packs": [
+            {
+              "sku": "JB8U30-150DG",
+              "yd": 165,
+              "meters": 150,
+              "variant": 41080042127497
+            },
+            {
+              "sku": "JB8U30-300DG",
+              "yd": 330,
+              "meters": 300,
+              "variant": 41080042389641
+            }
+          ]
+        },
+        {
+          "lineId": "daiwa-j-braid-x8-braid-40",
+          "lb": 40,
+          "labelIn": 0.013,
+          "listedMm": 0.32,
+          "mmBasis": "manufacturer printed",
+          "packs": [
+            {
+              "sku": "JB8U40-150DG",
+              "yd": 165,
+              "meters": 150,
+              "variant": 41080042160265
+            },
+            {
+              "sku": "JB8U40-300DG",
+              "yd": 330,
+              "meters": 300,
+              "variant": 41080042422409
+            }
+          ]
+        },
+        {
+          "lineId": "daiwa-j-braid-x8-braid-50",
+          "lb": 50,
+          "labelIn": 0.014,
+          "listedMm": 0.36,
+          "mmBasis": "manufacturer printed",
+          "packs": [
+            {
+              "sku": "JB8U50-150DG",
+              "yd": 165,
+              "meters": 150,
+              "variant": 41080042193033
+            },
+            {
+              "sku": "JB8U50-300DG",
+              "yd": 330,
+              "meters": 300,
+              "variant": 41080042455177
+            }
+          ]
+        },
+        {
+          "lineId": "daiwa-j-braid-x8-braid-65",
+          "lb": 65,
+          "labelIn": 0.016,
+          "listedMm": 0.41,
+          "mmBasis": "manufacturer printed",
+          "packs": [
+            {
+              "sku": "JB8U65-150DG",
+              "yd": 165,
+              "meters": 150,
+              "variant": 41080042225801
+            },
+            {
+              "sku": "JB8U65-300DG",
+              "yd": 330,
+              "meters": 300,
+              "variant": 41080042487945
+            }
+          ]
+        }
+      ],
+      "held": [
+        "daiwa-j-braid-x8-braid-6",
+        "daiwa-j-braid-x8-braid-8",
+        "daiwa-j-braid-x8-braid-15"
+      ],
+      "rawLab": {
+        "Brand": "Daiwa",
+        "Name": "JBraid x8",
+        "RatedStrength": 30,
+        "QuotedDiameter": 0.28,
+        "AverageDiameter": 0.379
+      },
+      "source_record_id": "rc-api-23abb5e5-4035-45fd-9cf1-e5d13dfd4184",
+      "labUrl": "https://linelaboratory.com/",
+      "linkMode": "homepage",
+      "image": {
+        "url": "https://cdn.shopify.com/s/files/1/0384/6645/3641/products/JB_DG_330_generic_78e6a4dc-2301-49cd-91e3-54550f592c01.jpg?v=1677523629",
+        "sku": "",
+        "sha256": "9baaa926184694a7af6548a92dd28fe5fcb2c908e8df621ad5aa0d1c99f04d10",
+        "target": "assets/line-pages/daiwa-j-braid-x8.jpg"
+      },
+      "labDiscrepancy": "No report URL in inventory. Do not substitute Grand."
+    },
+    "powerpro-maxcuatro": {
+      "manufacturerChart": "https://storage.westernbass.com/brochures/2019_shimano/page243/index.html",
+      "productUrl": "https://fishshop.shimano.com/products/maxcuatro",
+      "metricSource": "https://fishermansheadquarters.com/products/powerpro-maxcuatro-braided-line",
+      "rows": [
+        {
+          "lineId": "powerpro-maxcuatro-braid-30",
+          "lb": 30,
+          "labelIn": 0.009,
+          "listedMm": 0.23,
+          "mmBasis": "retailer table; not manufacturer-labelled mm",
+          "packs": [
+            {
+              "sku": "33400300150Y",
+              "yd": 150,
+              "variant": 62692111843698,
+              "upc": "712649215089"
+            },
+            {
+              "sku": "33400300300Y",
+              "yd": 300,
+              "variant": 62692112269682,
+              "upc": "712649215102"
+            },
+            {
+              "sku": "33400300500Y",
+              "yd": 500,
+              "variant": 62692111384946,
+              "upc": "712649215126"
+            },
+            {
+              "sku": "33400301500Y",
+              "yd": 1500,
+              "variant": 62692111090034,
+              "upc": "712649215140"
+            }
+          ]
+        },
+        {
+          "lineId": "powerpro-maxcuatro-braid-40",
+          "lb": 40,
+          "labelIn": 0.011,
+          "listedMm": 0.28,
+          "mmBasis": "retailer table; not manufacturer-labelled mm",
+          "packs": [
+            {
+              "sku": "33400400150Y",
+              "yd": 150,
+              "variant": 62692111548786,
+              "upc": "712649215164"
+            },
+            {
+              "sku": "33400400300Y",
+              "yd": 300,
+              "variant": 62692112335218,
+              "upc": "712649215188"
+            },
+            {
+              "sku": "33400400500Y",
+              "yd": 500,
+              "variant": 62692111188338,
+              "upc": "712649215201"
+            },
+            {
+              "sku": "33400401500Y",
+              "yd": 1500,
+              "variant": 62692111876466,
+              "upc": "712649215225"
+            }
+          ]
+        },
+        {
+          "lineId": "powerpro-maxcuatro-braid-50",
+          "lb": 50,
+          "labelIn": 0.012,
+          "listedMm": 0.32,
+          "mmBasis": "retailer table; not manufacturer-labelled mm",
+          "packs": [
+            {
+              "sku": "33400500150Y",
+              "yd": 150,
+              "variant": 62692112171378,
+              "upc": "712649214181"
+            },
+            {
+              "sku": "33400500500Y",
+              "yd": 500,
+              "variant": 62692111679858,
+              "upc": "712649214228"
+            },
+            {
+              "sku": "33400501500Y",
+              "yd": 1500,
+              "variant": 62692111778162,
+              "upc": "712649214266"
+            },
+            {
+              "sku": "33400503000Y",
+              "yd": 3000,
+              "variant": 62692111221106,
+              "upc": "712649214303"
+            }
+          ]
+        },
+        {
+          "lineId": "powerpro-maxcuatro-braid-65",
+          "lb": 65,
+          "labelIn": 0.014,
+          "listedMm": 0.36,
+          "mmBasis": "retailer table; not manufacturer-labelled mm",
+          "packs": [
+            {
+              "sku": "33400650150Y",
+              "yd": 150,
+              "variant": 62692112564594,
+              "upc": "712649214341"
+            },
+            {
+              "sku": "33400650500Y",
+              "yd": 500,
+              "variant": 62692110729586,
+              "upc": "712649214389"
+            },
+            {
+              "sku": "33400651500Y",
+              "yd": 1500,
+              "variant": 62692110893426,
+              "upc": "712649214426"
+            },
+            {
+              "sku": "33400653000Y",
+              "yd": 3000,
+              "variant": 62692111712626,
+              "upc": "712649214464"
+            }
+          ]
+        },
+        {
+          "lineId": "powerpro-maxcuatro-braid-80",
+          "lb": 80,
+          "labelIn": 0.016,
+          "listedMm": 0.41,
+          "mmBasis": "retailer table; not manufacturer-labelled mm",
+          "packs": [
+            {
+              "sku": "33400800150Y",
+              "yd": 150,
+              "variant": 62692112433522,
+              "upc": "712649214501"
+            },
+            {
+              "sku": "33400800500Y",
+              "yd": 500,
+              "variant": 62692111057266,
+              "upc": "712649214549"
+            },
+            {
+              "sku": "33400801500Y",
+              "yd": 1500,
+              "variant": 62692111581554,
+              "upc": "712649214587"
+            },
+            {
+              "sku": "33400803000Y",
+              "yd": 3000,
+              "variant": 62692111614322,
+              "upc": "712649214624"
+            }
+          ]
+        }
+      ],
+      "held": [
+        "powerpro-maxcuatro-braid-20",
+        "powerpro-maxcuatro-braid-100"
+      ],
+      "rawLab": {
+        "Brand": "PowerPro",
+        "Name": "Maxcuatro",
+        "RatedStrength": 30,
+        "QuotedDiameter": 0.23,
+        "AverageDiameter": 0.297
+      },
+      "source_record_id": "rc-api-5c8fe86d-6d44-4d91-800c-93a6f2eecb79",
+      "labUrl": "https://linelaboratory.com/portfolio/powerpro-maxcuatro-30lb-braid/",
+      "linkMode": "individual",
+      "image": {
+        "url": "https://cdn.shopify.com/s/files/1/0913/0383/8066/files/rthb5ao5ndrqgil43c0w.png?v=1793482758",
+        "sku": "33400200150Y",
+        "sha256": "46cca722fe13d35e744763018b77240248a78629fd916ed6bfbaec5df2f83533",
+        "target": "assets/line-pages/powerpro-maxcuatro.jpg"
+      },
+      "labDiscrepancy": "Narrative 0.328 mm is maximum; API and detailed average agree on 0.297 mm."
+    },
+    "powerpro-super8slick-v2": {
+      "manufacturerChart": "https://storage.westernbass.com/brochures/2019_shimano/page245/index.html",
+      "productUrl": "https://fishshop.shimano.com/products/powerprosuper8slick-v2",
+      "metricSource": "https://fishandtackle.com/products/powerpro-super-slick-150yd-spools",
+      "rows": [
+        {
+          "lineId": "powerpro-super8slick-v2-braid-8",
+          "lb": 8,
+          "labelIn": 0.005,
+          "listedMm": 0.13,
+          "mmBasis": "retailer table; not manufacturer-labelled mm",
+          "packs": [
+            {
+              "sku": "31500080150X",
+              "yd": 150,
+              "variant": 62692152574322,
+              "upc": "712649217557"
+            },
+            {
+              "sku": "31500080300X",
+              "yd": 300,
+              "variant": 62692148150642,
+              "upc": "712649217595"
+            },
+            {
+              "sku": "31500081500X",
+              "yd": 1500,
+              "variant": 62692150870386,
+              "upc": "712649217632"
+            },
+            {
+              "sku": "31500083000X",
+              "yd": 3000,
+              "variant": 62692153622898,
+              "upc": "712649217670"
+            }
+          ]
+        },
+        {
+          "lineId": "powerpro-super8slick-v2-braid-10",
+          "lb": 10,
+          "labelIn": 0.006,
+          "listedMm": 0.15,
+          "mmBasis": "retailer table; not manufacturer-labelled mm",
+          "packs": [
+            {
+              "sku": "31500100150X",
+              "yd": 150,
+              "variant": 62692151361906,
+              "upc": "712649217717"
+            },
+            {
+              "sku": "31500100300X",
+              "yd": 300,
+              "variant": 62692149592434,
+              "upc": "712649217755"
+            },
+            {
+              "sku": "31500101500X",
+              "yd": 1500,
+              "variant": 62692147331442,
+              "upc": "712649217793"
+            },
+            {
+              "sku": "31500103000X",
+              "yd": 3000,
+              "variant": 62692150116722,
+              "upc": "712649217830"
+            }
+          ]
+        },
+        {
+          "lineId": "powerpro-super8slick-v2-braid-20",
+          "lb": 20,
+          "labelIn": 0.009,
+          "listedMm": 0.23,
+          "mmBasis": "retailer table; not manufacturer-labelled mm",
+          "packs": [
+            {
+              "sku": "31500200150X",
+              "yd": 150,
+              "variant": 62692148674930,
+              "upc": "712649218035"
+            },
+            {
+              "sku": "31500200300X",
+              "yd": 300,
+              "variant": 62692153065842,
+              "upc": "712649218073"
+            },
+            {
+              "sku": "31500201500X",
+              "yd": 1500,
+              "variant": 62692152181106,
+              "upc": "712649218110"
+            },
+            {
+              "sku": "31500203000X",
+              "yd": 3000,
+              "variant": 62692149559666,
+              "upc": "712649218158"
+            }
+          ]
+        },
+        {
+          "lineId": "powerpro-super8slick-v2-braid-30",
+          "lb": 30,
+          "labelIn": 0.011,
+          "listedMm": 0.28,
+          "mmBasis": "retailer table; not manufacturer-labelled mm",
+          "packs": [
+            {
+              "sku": "31500300150X",
+              "yd": 150,
+              "variant": 62692151853426,
+              "upc": "712649218196"
+            },
+            {
+              "sku": "31500300300X",
+              "yd": 300,
+              "variant": 62692147921266,
+              "upc": "712649218233"
+            },
+            {
+              "sku": "31500301500X",
+              "yd": 1500,
+              "variant": 62692152443250,
+              "upc": "712649218271"
+            },
+            {
+              "sku": "31500303000X",
+              "yd": 3000,
+              "variant": 62692149854578,
+              "upc": "712649218318"
+            }
+          ]
+        },
+        {
+          "lineId": "powerpro-super8slick-v2-braid-50",
+          "lb": 50,
+          "labelIn": 0.014,
+          "listedMm": 0.36,
+          "mmBasis": "retailer table; not manufacturer-labelled mm",
+          "packs": [
+            {
+              "sku": "31500500150X",
+              "yd": 150,
+              "variant": 62692152115570,
+              "upc": "712649218516"
+            },
+            {
+              "sku": "31500500300X",
+              "yd": 300,
+              "variant": 62692149199218,
+              "upc": "712649218554"
+            },
+            {
+              "sku": "31500501500X",
+              "yd": 1500,
+              "variant": 62692152017266,
+              "upc": "712649218592"
+            },
+            {
+              "sku": "31500503000X",
+              "yd": 3000,
+              "variant": 62692151263602,
+              "upc": "712649218639"
+            }
+          ]
+        },
+        {
+          "lineId": "powerpro-super8slick-v2-braid-65",
+          "lb": 65,
+          "labelIn": 0.016,
+          "listedMm": 0.41,
+          "mmBasis": "retailer table; not manufacturer-labelled mm",
+          "packs": [
+            {
+              "sku": "31500650150X",
+              "yd": 150,
+              "variant": 62692153590130,
+              "upc": "712649218677"
+            },
+            {
+              "sku": "31500650300X",
+              "yd": 300,
+              "variant": 62692148052338,
+              "upc": "712649218714"
+            },
+            {
+              "sku": "31500651500X",
+              "yd": 1500,
+              "variant": 62692152934770,
+              "upc": "712649218752"
+            },
+            {
+              "sku": "31500653000X",
+              "yd": 3000,
+              "variant": 62692153491826,
+              "upc": "712649218790"
+            }
+          ]
+        }
+      ],
+      "held": [
+        "powerpro-super8slick-v2-braid-15",
+        "powerpro-super8slick-v2-braid-40"
+      ],
+      "rawLab": {
+        "Brand": "Power Pro",
+        "Name": "Super Slick v2",
+        "RatedStrength": 8,
+        "QuotedDiameter": 0.13,
+        "AverageDiameter": 0.312
+      },
+      "source_record_id": "rc-api-2544c17d-ed8d-4532-ae4f-456a2568b9a9",
+      "labUrl": "https://linelaboratory.com/?portfolio=powerpro-super-slick-v2-8lb",
+      "linkMode": "individual",
+      "image": {
+        "url": "https://cdn.shopify.com/s/files/1/0913/0383/8066/files/wmfd3bsinnvk2lrelxcf.png?v=1793482761",
+        "sku": "31500200150X",
+        "sha256": "6221c1ef87c0c23fa8260c50ccf671084fa15021b1de93a96889ee7a42ff3cff",
+        "target": "assets/line-pages/powerpro-super8slick-v2.jpg"
+      },
+      "labDiscrepancy": "Narrative 0.311 mm; API and detailed average both give 0.312 mm."
+    }
+  }
+}

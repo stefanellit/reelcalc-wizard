@@ -16,7 +16,8 @@ const products = JSON.parse(read("data/line-page-products.json")).products;
 const lines = JSON.parse(read("data/lines.json"));
 const release = JSON.parse(read("data/line-page-release.json"));
 const realWorldTests = JSON.parse(read("data/real-world-tests.json")).tests;
-assert.match(release.version, /^[a-zA-Z0-9._-]+$/);
+assert.ok(typeof release.version === "string" || Number.isSafeInteger(release.version));
+assert.match(String(release.version), /^[a-zA-Z0-9._-]+$/);
 assert.equal(new Set(release.products).size, release.products.length);
 for (const id of ["powerpro-spectra", "seaguar-invizx", "berkley-trilene-xl"]) assert.ok(release.products.includes(id), `Original guide missing: ${id}`);
 for (const id of release.publishedProducts) assert.ok(release.products.includes(id), `Published guide missing: ${id}`);
@@ -43,7 +44,8 @@ for (const id of release.products) {
     .flatMap(test => (test.runs || []).filter(run => records.some(line => line.id === run.lineId)).map(() => "https://www.reelcalc.com" + test.canonicalPath));
   const testLinks = all(doc, n => n.tagName === "a" && attr(n, "data-internal-destination") === "real_world_test");
   assert.deepEqual(testLinks.map(link => attr(link, "href")), expectedTests, `${id}: missing or unrelated real-world test link`);
-  assert.equal(all(doc, n => attr(n, "data-chart-line") !== undefined).length, records.length);
+  const reference = product.presentation === "diameter-reference";
+  assert.equal(all(doc, n => attr(n, reference ? "data-reference-size" : "data-chart-line") !== undefined).length, reference ? product.referenceRows.length : records.length);
   for (const link of all(doc, n => n.tagName === "a" && attr(n, "href")?.startsWith("#"))) assert.ok(ids.includes(attr(link, "href").slice(1)));
   for (const image of all(doc, n => n.tagName === "img")) {
     assert.ok(fs.existsSync(path.join(root, attr(image, "data-line-page-image"))));

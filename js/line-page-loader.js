@@ -75,11 +75,12 @@
           await asset(versioned("css/line-page-embed.css"), true);
           host.replaceChildren(root);
           var leader = root.dataset.lineRole === "leader";
+          var reference = root.dataset.lineRole === "diameter-reference";
           if (!leader) await asset(versioned("js/calculator-core.js"), false, "ReelCalcCore");
-          await asset(versioned("js/affiliate-links.js"), false, "ReelCalcAffiliateLinks");
+          if (!reference) await asset(versioned("js/affiliate-links.js"), false, "ReelCalcAffiliateLinks");
           // Analytics is optional. Blocking it must not block the guide or calculator.
           asset(versioned("js/analytics.js"), false, "ReelCalcAnalytics").catch(function() {});
-          var renderer = await asset(versioned(leader ? "js/line-leader-page.js" : "js/line-page-engine.js"), false, leader ? "ReelCalcLeaderPages" : "ReelCalcLinePages");
+          var renderer = await asset(versioned(reference ? "js/line-reference-page.js" : leader ? "js/line-leader-page.js" : "js/line-page-engine.js"), false, reference ? "ReelCalcLineReferences" : leader ? "ReelCalcLeaderPages" : "ReelCalcLinePages");
           var success = await renderer.mount(root);
           host.setAttribute("aria-busy", "false");
           return success;

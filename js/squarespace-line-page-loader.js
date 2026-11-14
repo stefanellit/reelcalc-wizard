@@ -26,7 +26,7 @@
         if (error) { script.remove(); renderer = null; reject(error); }
         else resolve(global.ReelCalcLinePageLoader);
       }
-      script.src = new URL("js/line-page-loader.js?v=3", base).href;
+      script.src = new URL("js/line-page-loader.js?v=4", base).href;
       script.onload = function() { finish(global.ReelCalcLinePageLoader ? null : new Error("Missing line guide loader.")); };
       script.onerror = function() { finish(new Error("Line guide loader unavailable.")); };
       document.head.appendChild(script);

@@ -10,6 +10,14 @@ export function buildGoldLinePage(productId, product, records, helpers) {
   </tr>`).join("\n");
   const notes = product.spoolingGuide.map(item => `<div><h3>${e(item.title)}</h3><p>${e(item.text)}</p>${item.url ? `<a href="${e(item.url)}" data-internal-destination="spooling_guide">${e(item.linkText)}</a>` : ""}</div>`).join("\n");
   const strengthGuide = product.strengthGuide.map(text => `<p>${e(text)}</p>`).join("\n");
+  const sample = product.labSample;
+  const labSection = sample ? `
+  <section class="rc-section" id="lab-diameter" aria-labelledby="lab-diameter-title"><div class="rc-line-inner">
+    <div class="rc-section-heading"><h2 id="lab-diameter-title">Line Laboratory: ${e(sample.lb)} lb sample</h2>
+    <p>The lab lists this sample as "${e(sample.rawName)}". Its quoted diameter is ${e(sample.quotedMm)} mm; its <strong>measured average is ${e(sample.averageMm)} mm</strong>. This is a measurement of the tested sample, not the diameter of every spool or a measurement of yardage on a reel.</p></div>
+    <a class="rc-inline-link" href="${e(sample.url)}">${sample.homepage ? "Line Laboratory homepage" : "Read the " + e(sample.lb) + " lb lab test"}</a>${sample.homepage ? " (no individual report confirmed; diameter feed cited below)." : ""}
+  </div></section>
+` : "";
   const realWorldTests = testLinks.length ? `
   <section class="rc-section" id="real-world-tests" aria-labelledby="real-world-tests-title"><div class="rc-line-inner">
     <div class="rc-section-heading"><h2 id="real-world-tests-title">Real-World Spooling Test</h2></div>
@@ -95,10 +103,10 @@ export function buildGoldLinePage(productId, product, records, helpers) {
 
 ${realWorldTests}  <section class="rc-section" id="diameter-chart" aria-labelledby="diameter-chart-title"><div class="rc-line-inner">
     <div class="rc-section-heading"><span class="rc-eyebrow">The numbers behind the setup</span><h2 id="diameter-chart-title">${e(name)} diameter chart</h2><p>${e(product.chartNote)}</p></div>
-    <div class="rc-table-wrap rc-static-chart"><table class="rc-table rc-diameter-chart"><caption>${e(product.chartCaption || "Listed diameters and offered spool lengths. Retail stock varies.")}</caption><thead><tr><th scope="col">Strength</th><th scope="col">Inches</th><th scope="col">mm</th><th scope="col">${records.some(line => line.retail_packages?.length) ? "Spools (m / yd)" : "Spools (yd)"}</th></tr></thead><tbody>${chart}</tbody></table></div>
+    <div class="rc-table-wrap rc-static-chart"><table class="rc-table rc-diameter-chart"><caption>${e(product.chartCaption || "Listed diameters and offered spool lengths. Retail stock varies.")}</caption><thead><tr><th scope="col">Strength</th><th scope="col">Inches</th><th scope="col">${product.convertedMm ? "mm (converted)" : "mm"}</th><th scope="col">${records.some(line => line.retail_packages?.length) ? "Spools (m / yd)" : "Spools (yd)"}</th></tr></thead><tbody>${chart}${(product.diameterOnlyRows || []).map(r=>`<tr><th scope="row">${e(r.lb)} lb</th><td>${e(r.in.toFixed(3))}</td><td>${e((r.in*25.4).toFixed(4))}</td><td>Not confirmed</td></tr>`).join("")}</tbody></table></div>
   </div></section>
 
-  <section class="rc-section rc-guide-section" id="line-guide" aria-labelledby="guide-title"><div class="rc-line-inner">
+${labSection}  <section class="rc-section rc-guide-section" id="line-guide" aria-labelledby="guide-title"><div class="rc-line-inner">
     <div class="rc-section-heading"><span class="rc-eyebrow">Choosing your setup</span><h2 id="guide-title">Choosing your ${e(shortName)} strength</h2></div>
     <div class="rc-strength-guide"><div class="rc-editorial-copy">${strengthGuide}<p class="rc-editorial-note">${e(product.reviewNote)}</p></div><div class="rc-strength-next"><h3>Want a guided recommendation?</h3><a class="rc-inline-link" id="rcStrengthWizard" href="https://www.reelcalc.com/reelcalc-wizard">Continue in the Setup Wizard</a></div></div>
   </div></section>
@@ -115,7 +123,7 @@ ${realWorldTests}  <section class="rc-section" id="diameter-chart" aria-labelled
 
   <section class="rc-section rc-guide-section" aria-labelledby="faq-title"><div class="rc-line-inner"><div class="rc-section-heading"><h2 id="faq-title">${e(shortName)} questions, answered</h2></div><div class="rc-faq-list">${faqs(product)}</div></div></section>
 
-  <section class="rc-section rc-sources-section" id="sources" aria-labelledby="sources-title"><div class="rc-line-inner"><h2 id="sources-title">Specifications &amp; sources</h2><p>${e(product.sourceNote)}</p><p>Calculations use the catalog's listed inch diameters. Published inch and millimeter values may differ slightly because of rounding.</p><ul class="rc-source-list">${sourceItems(product)}</ul><p class="rc-footer-links"><a href="https://www.reelcalc.com/line-database" data-internal-destination="line_database">Browse all lines</a><a href="https://www.reelcalc.com/reel-comparison" data-internal-destination="reel_comparison">Compare reels</a><a href="#use-this-line">Back to calculator</a></p></div></section>
+  <section class="rc-section rc-sources-section" id="sources" aria-labelledby="sources-title"><div class="rc-line-inner"><h2 id="sources-title">Specifications &amp; sources</h2><p>${e(product.sourceNote)}</p><p>Calculations use the catalog's listed inch diameters. ${product.convertedMm ? "Millimeters here are unit conversions from the published inches, not separate manufacturer or laboratory measurements." : "Published inch and millimeter values may differ slightly because of rounding."}</p><ul class="rc-source-list">${sourceItems(product)}</ul><p class="rc-footer-links"><a href="https://www.reelcalc.com/line-database" data-internal-destination="line_database">Browse all lines</a><a href="https://www.reelcalc.com/reel-comparison" data-internal-destination="reel_comparison">Compare reels</a><a href="#use-this-line">Back to calculator</a></p></div></section>
 </main>
 <script src="../../js/calculator-core.js" defer></script><script src="../../js/affiliate-links.js" defer></script><script src="../../js/analytics.js" defer></script><script src="../../js/line-page-engine.js" defer></script>
 </body>

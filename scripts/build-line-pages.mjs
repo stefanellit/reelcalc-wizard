@@ -2,6 +2,7 @@ import fs from "node:fs";
 import path from "node:path";
 import { fileURLToPath } from "node:url";
 import { buildGoldLinePage } from "./line-page-gold-template.mjs";
+import { buildReferencePage } from "./line-page-reference-template.mjs";
 import { buildLeaderGoldPage } from "./line-leader-gold-template.mjs";
 
 const root = path.resolve(path.dirname(fileURLToPath(import.meta.url)), "..");
@@ -109,6 +110,7 @@ function jsonLd(product) {
 }
 
 function buildPage(productId, product) {
+  if (product.presentation === "diameter-reference") return buildReferencePage(productId, product, { escapeHtml, jsonLd, sourceItems, faqs });
   const records = productLines(product);
   const recordIds = new Set(records.map(line => line.id));
   const testLinks = realWorldTests.filter(test => test.publicationStatus === "published")

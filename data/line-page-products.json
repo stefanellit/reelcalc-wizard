@@ -13788,6 +13788,1829 @@
           "spoolYards": 150
         }
       ]
+    },
+    "daiwa-j-braid-x8": {
+      "presentation": "gold",
+      "brand": "Daiwa",
+      "model": "J-Braid X8",
+      "lineType": "Braid",
+      "role": "mainline",
+      "shortName": "J-Braid X8",
+      "slug": "daiwa-j-braid-x8-diameter-capacity-guide",
+      "h1": "Daiwa J-Braid X8: US Dark Green",
+      "construction": "Eight-carrier PE braid",
+      "quickSummary": "Look for JB8U on the spool. This is standard J-Braid X8, not X4, Grand X8 or Expedition. The US 2025-26 catalog lists the 30 lb Dark Green filler at 0.011 in / 0.28 mm. The two package sizes here are 150 and 300 meters, not yards.",
+      "suitabilityTitle": "Which Dark Green spool do you have?",
+      "suitabilitySummary": "Read the model code next to the barcode. For example, JB8U30-300DG is the 30 lb, 300 m package. If your label says Grand or starts with a different model prefix, use that line's own chart. Similar names do not establish the same diameter.",
+      "strengthGuide": [
+        "For a smaller spool, compare the 10 lb row (0.006 in) with 20 lb (0.009 in) before choosing how much line to buy. Moving to the thicker line leaves less room for a given length.",
+        "At 30 lb the diameter is 0.28 mm; at 40 lb it is 0.32 mm. Choose the strength for your tackle and cover first, then check room for the working line. The pound label alone does not tell you how much fits."
+      ],
+      "spoolingGuide": [
+        {
+          "title": "Read meters on the filler",
+          "text": "Daiwa lists 150 m as 165 yd and 300 m as 330 yd in this catalog. The calculator uses those printed yard figures. Check the unit on your own package before planning the fill."
+        },
+        {
+          "title": "Allow room for the connection",
+          "text": "If you fish a leader, leave enough braid above the backing for your longest cast or drop, a run and several reties. The knot joining braid to backing should stay below that working section."
+        }
+      ],
+      "faqs": [
+        {
+          "question": "Is the 30 lb Grand X8 lab result usable for this spool?",
+          "answer": "No. Line Laboratory lists standard JBraid x8 and JBraid Grand separately at 30 lb. The sample discussed here is standard X8 only."
+        },
+        {
+          "question": "Does the 150 in JB8U30-150DG mean 150 yards?",
+          "answer": "Not in this edition. The Dark Green filler table identifies it as 150 m, listed as 165 yd. A reel rating in yards and a package length in meters cannot be compared as bare numbers."
+        }
+      ],
+      "chartNote": "US 2025-26 catalog, standard Dark Green JB8U filler spools only. These six strengths agree with existing ReelCalc diameters. The catalog and legacy entries differ at 6, 8 and 15 lb; those sizes are not selectable here.",
+      "sourceNote": "The inch/mm pairs and both length labels come from Daiwa's printed US catalog. The current product listing confirms the model codes, not a change in units. Check the printed package if your market or edition differs.",
+      "seoTitle": "Daiwa J-Braid X8 Diameter Chart & Lab Comparison | ReelCalc",
+      "metaDescription": "Compare J-Braid X8 listed diameters and spool lengths with the Line Laboratory 30 lb sample. Estimate reel capacity and plan a working fill or backing.",
+      "defaultLineId": "daiwa-j-braid-x8-braid-30",
+      "defaultSpoolYards": 165,
+      "defaultMode": "capacity",
+      "defaultBackingLineId": "berkley-trilene-big-game-monofilament-10",
+      "excludedLineIds": [
+        "daiwa-j-braid-x8-braid-6",
+        "daiwa-j-braid-x8-braid-8",
+        "daiwa-j-braid-x8-braid-15"
+      ],
+      "localImagePath": "assets/line-pages/daiwa-j-braid-x8.jpg",
+      "imageUrl": "https://cdn.shopify.com/s/files/1/0384/6645/3641/products/JB_DG_330_generic_78e6a4dc-2301-49cd-91e3-54550f592c01.jpg?v=1677523629",
+      "imageAlt": "Daiwa J-Braid X8: US Dark Green fishing line packaging",
+      "reviewNote": "Listed diameters drive the calculator. The independent lab sample is not a reel-fill test or a correction factor for other strengths.",
+      "sources": [
+        {
+          "label": "Daiwa 2025-26 US catalog, Dark Green JB8U filler tables",
+          "url": "https://fliphtml5.com/hjglc/joqj/25-26-Daiwa-Catalog_(2)/",
+          "note": "Printed inch/mm pairs and 165 yd / 150 m and 330 yd / 300 m package labels."
+        },
+        {
+          "label": "Daiwa product and package options",
+          "url": "https://daiwa.us/products/j-braid-x8-braided-line-dark-green",
+          "note": "Family identification and current package codes. Availability can change."
+        },
+        {
+          "label": "Line Laboratory: J-Braid X8 30 lb (lab homepage)",
+          "url": "https://linelaboratory.com/",
+          "note": "Lab homepage. No individual test report was confirmed for plain J-Braid X8 at 30 lb."
+        },
+        {
+          "label": "Line Laboratory braid diameter feed",
+          "url": "https://linelaboratory.com/api/v1/braid/diameters/",
+          "note": "Daiwa / JBraid x8 / 30 lb: 0.280 mm quoted, 0.379 mm measured average. Not the J-Braid Grand sample."
+        }
+      ],
+      "exampleSetups": [
+        {
+          "reelId": "shimano-vanford-fa-2500hga-vf2500hga-691",
+          "lineId": "daiwa-j-braid-x8-braid-30",
+          "workingYards": 75,
+          "spoolYards": 165
+        },
+        {
+          "reelId": "shimano-stradic-fm-c3000xg-stc3000xgfm-686",
+          "lineId": "daiwa-j-braid-x8-braid-30",
+          "workingYards": 75,
+          "spoolYards": 165
+        }
+      ],
+      "labSample": {
+        "lb": 30,
+        "rawName": "Daiwa JBraid x8",
+        "quotedMm": 0.28,
+        "averageMm": 0.379,
+        "url": "https://linelaboratory.com/",
+        "homepage": true
+      }
+    },
+    "powerpro-maxcuatro": {
+      "presentation": "gold",
+      "brand": "PowerPro",
+      "model": "Maxcuatro",
+      "lineType": "Braid",
+      "role": "mainline",
+      "shortName": "Maxcuatro",
+      "slug": "powerpro-maxcuatro-diameter-capacity-guide",
+      "h1": "PowerPro Maxcuatro: Original Hi-Vis Yellow",
+      "construction": "Four-carrier Spectra HT braid",
+      "quickSummary": "Original Maxcuatro is the four-carrier line, not Maxcuatro Metered. In Shimano's US chart, 30 lb is 0.009 in and 40 lb is 0.011 in. That difference matters when buying enough braid for a deep drop or a long run.",
+      "suitabilityTitle": "When spool space is the constraint",
+      "suitabilitySummary": "Start with the depth you fish, add room for current to carry the line away from the boat, then allow for a run and future cutbacks. Compare that working length with the capacity estimate before choosing a filler. PowerPro's thinner-line claim is not a percentage to add to your reel's yardage.",
+      "strengthGuide": [
+        "At 30 lb, use the 0.009 in row. Substituting the 0.011 in value from the 40 lb row would give a smaller capacity estimate even though the reel stayed the same.",
+        "The 65 and 80 lb sizes measure 0.014 and 0.016 in on the manufacturer chart. Both have a 500 yd option in the reviewed Hi-Vis Yellow series; neither has a matched 300 yd package in this set."
+      ],
+      "spoolingGuide": [
+        {
+          "title": "Choose a working length first",
+          "text": "For a deep drop, the length leaving the reel can exceed the water depth. A 150 yd filler is not a 150 yd fishing allowance once you budget for a run and lost line."
+        },
+        {
+          "title": "Do not estimate depth from the color",
+          "text": "Hi-Vis Yellow is a single color. It is not the segmented Maxcuatro Metered product. Use your own marked length or line counter when the distance matters."
+        }
+      ],
+      "faqs": [
+        {
+          "question": "Does 25% thinner mean my reel holds 25% more?",
+          "answer": "No. The product claim compares lines, not a measured fill of your spool. Use the listed diameter for the exact strength and check the actual fill level as you wind."
+        },
+        {
+          "question": "Can I use the 30 lb lab average for 50 lb Maxcuatro?",
+          "answer": "No. It describes one 30 lb sample. The 50 lb row has its own 0.012 in listed diameter; no 50 lb lab measurement is claimed here."
+        }
+      ],
+      "chartNote": "Original US Hi-Vis Yellow, SKU suffix Y. Inches are Shimano's listed physical diameters, not mono-equivalent strengths. The mm values are separately published retail specifications. The 20 and 100 lb sizes are omitted because retail mm charts disagree.",
+      "sourceNote": "Shimano's US catalog page 243 supplies the inch diameters and packages. Only SKU/length pairs also present in Shimano's current shop are shown. Fisherman's Headquarters supplies the separate metric cross-check. This is not a claim of current stock.",
+      "seoTitle": "PowerPro Maxcuatro Diameter Chart & Lab Comparison | ReelCalc",
+      "metaDescription": "Compare Maxcuatro listed diameters and spool lengths with the Line Laboratory 30 lb sample. Estimate reel capacity and plan a working fill or backing.",
+      "defaultLineId": "powerpro-maxcuatro-braid-30",
+      "defaultSpoolYards": 150,
+      "defaultMode": "capacity",
+      "defaultBackingLineId": "berkley-trilene-big-game-monofilament-10",
+      "excludedLineIds": [
+        "powerpro-maxcuatro-braid-20",
+        "powerpro-maxcuatro-braid-100"
+      ],
+      "localImagePath": "assets/line-pages/powerpro-maxcuatro.jpg",
+      "imageUrl": "https://cdn.shopify.com/s/files/1/0913/0383/8066/files/rthb5ao5ndrqgil43c0w.png?v=1793482758",
+      "imageAlt": "PowerPro Maxcuatro: Original Hi-Vis Yellow fishing line packaging",
+      "reviewNote": "Listed diameters drive the calculator. The independent lab sample is not a reel-fill test or a correction factor for other strengths.",
+      "sources": [
+        {
+          "label": "Shimano US product catalog, page 243",
+          "url": "https://storage.westernbass.com/brochures/2019_shimano/page243/index.html",
+          "note": "Physical diameter in inches and exact product codes; not the comparable mono column."
+        },
+        {
+          "label": "PowerPro product and package options",
+          "url": "https://fishshop.shimano.com/products/maxcuatro",
+          "note": "Family identification and current package codes. Availability can change."
+        },
+        {
+          "label": "Fisherman's Headquarters metric chart",
+          "url": "https://fishermansheadquarters.com/products/powerpro-maxcuatro-braided-line",
+          "note": "Separate retail mm cross-check only. Package lengths come from the manufacturer."
+        },
+        {
+          "label": "Line Laboratory: Maxcuatro 30 lb test",
+          "url": "https://linelaboratory.com/portfolio/powerpro-maxcuatro-30lb-braid/",
+          "note": "See Measured Average Diameter in the detailed statistics."
+        }
+      ],
+      "exampleSetups": [
+        {
+          "reelId": "shimano-vanford-fa-2500hga-vf2500hga-691",
+          "lineId": "powerpro-maxcuatro-braid-30",
+          "workingYards": 75,
+          "spoolYards": 150
+        },
+        {
+          "reelId": "shimano-stradic-fm-c3000xg-stc3000xgfm-686",
+          "lineId": "powerpro-maxcuatro-braid-30",
+          "workingYards": 75,
+          "spoolYards": 150
+        }
+      ],
+      "labSample": {
+        "lb": 30,
+        "rawName": "PowerPro Maxcuatro",
+        "quotedMm": 0.23,
+        "averageMm": 0.297,
+        "url": "https://linelaboratory.com/portfolio/powerpro-maxcuatro-30lb-braid/",
+        "homepage": false
+      }
+    },
+    "powerpro-super8slick-v2": {
+      "presentation": "gold",
+      "brand": "PowerPro",
+      "model": "Super8Slick V2",
+      "lineType": "Braid",
+      "role": "mainline",
+      "shortName": "Super8Slick V2",
+      "slug": "powerpro-super8slick-v2-diameter-capacity-guide",
+      "h1": "PowerPro Super8Slick V2: Onyx",
+      "construction": "Eight-carrier braid with EBT coating",
+      "quickSummary": "Super8Slick V2 is the eight-carrier PowerPro with a dense weave and coating. In the Onyx series, 8 lb is listed at 0.005 in, but the lab sample was substantially thicker than its quoted diameter. Use the chart to plan the fill and the spool lip to decide when to stop.",
+      "suitabilityTitle": "How to choose a V2 filler",
+      "suitabilitySummary": "The fine 8 and 10 lb rows may be useful where spool space is tight. They differ by only 0.001 in on the manufacturer chart, so verify the strength on the box before treating a near match as the same line. Match line strength to your rod and cover; the lab sample is not a reason to increase your drag.",
+      "strengthGuide": [
+        "At 20 lb the listed diameter is 0.009 in; at 30 lb it is 0.011 in. If you move up in strength on the same reel, recheck how much of the 150 yd filler will fit above any existing backing.",
+        "The heavy Onyx rows here are 50 and 65 lb. Neither a lab test on the 8 lb sample nor the strand count tells you their measured diameters. Use their own listed rows."
+      ],
+      "spoolingGuide": [
+        {
+          "title": "Check the V2 marking",
+          "text": "Look for Super 8 Slick V2 on the box. The original Super8Slick, standard PowerPro and Maxcuatro have different product records. Black Onyx is a color designation, not a line size."
+        },
+        {
+          "title": "Separate purchase size from fill size",
+          "text": "The same 8 lb Onyx line has 150 and 300 yd fillers as well as bulk spools. Buying 300 yd does not mean putting 300 yd on the reel. Set the working length first and put backing underneath only if needed."
+        }
+      ],
+      "faqs": [
+        {
+          "question": "Why is the 8 lb lab value larger than the listed diameter?",
+          "answer": "The 0.13 mm figure is a quoted nominal size; 0.312 mm is the average measured on the lab's sample. Those numbers describe different things. Neither is a measured fill on your reel."
+        },
+        {
+          "question": "Where are the 15 and 40 lb rows?",
+          "answer": "The available metric specifications do not agree with the existing catalog rows. They are omitted rather than pairing an inch diameter with an uncertain mm value."
+        }
+      ],
+      "chartNote": "US Onyx, SKU suffix X. The inch column is from the manufacturer catalog. The mm column is cross-checked against a separately published retailer table. Only strengths where both agree with existing ReelCalc entries are included.",
+      "sourceNote": "Shimano's US catalog page 245 lists the Onyx SKU, pound test, yardage and physical diameter in inches. Current Shimano listings confirm the package identities; Fish & Tackle provides the separate mm figures. Other colors and editions are outside this chart.",
+      "seoTitle": "PowerPro Super8Slick V2 Diameter Chart & Lab Comparison | ReelCalc",
+      "metaDescription": "Compare Super8Slick V2 listed diameters and spool lengths with the Line Laboratory 8 lb sample. Estimate reel capacity and plan a working fill or backing.",
+      "defaultLineId": "powerpro-super8slick-v2-braid-8",
+      "defaultSpoolYards": 150,
+      "defaultMode": "capacity",
+      "defaultBackingLineId": "berkley-trilene-big-game-monofilament-10",
+      "excludedLineIds": [
+        "powerpro-super8slick-v2-braid-15",
+        "powerpro-super8slick-v2-braid-40"
+      ],
+      "localImagePath": "assets/line-pages/powerpro-super8slick-v2.jpg",
+      "imageUrl": "https://cdn.shopify.com/s/files/1/0913/0383/8066/files/wmfd3bsinnvk2lrelxcf.png?v=1793482761",
+      "imageAlt": "PowerPro Super8Slick V2: Onyx fishing line packaging",
+      "reviewNote": "Listed diameters drive the calculator. The independent lab sample is not a reel-fill test or a correction factor for other strengths.",
+      "sources": [
+        {
+          "label": "Shimano US product catalog, page 245",
+          "url": "https://storage.westernbass.com/brochures/2019_shimano/page245/index.html",
+          "note": "Physical diameter in inches and exact product codes; not the comparable mono column."
+        },
+        {
+          "label": "PowerPro product and package options",
+          "url": "https://fishshop.shimano.com/products/powerprosuper8slick-v2",
+          "note": "Family identification and current package codes. Availability can change."
+        },
+        {
+          "label": "Fish & Tackle metric chart",
+          "url": "https://fishandtackle.com/products/powerpro-super-slick-150yd-spools",
+          "note": "Separate retail mm cross-check only. Package lengths come from the manufacturer."
+        },
+        {
+          "label": "Line Laboratory: Super8Slick V2 8 lb test",
+          "url": "https://linelaboratory.com/?portfolio=powerpro-super-slick-v2-8lb",
+          "note": "See Measured Average Diameter in the detailed statistics."
+        }
+      ],
+      "exampleSetups": [
+        {
+          "reelId": "shimano-vanford-fa-2500hga-vf2500hga-691",
+          "lineId": "powerpro-super8slick-v2-braid-8",
+          "workingYards": 75,
+          "spoolYards": 150
+        },
+        {
+          "reelId": "shimano-stradic-fm-c3000xg-stc3000xgfm-686",
+          "lineId": "powerpro-super8slick-v2-braid-8",
+          "workingYards": 75,
+          "spoolYards": 150
+        }
+      ],
+      "labSample": {
+        "lb": 8,
+        "rawName": "Power Pro Super Slick v2",
+        "quotedMm": 0.13,
+        "averageMm": 0.312,
+        "url": "https://linelaboratory.com/?portfolio=powerpro-super-slick-v2-8lb",
+        "homepage": false
+      }
+    },
+    "sufix-siege": {
+      "presentation": "gold",
+      "brand": "Sufix",
+      "model": "Siege",
+      "shortName": "Siege",
+      "lineType": "Monofilament",
+      "slug": "sufix-siege-diameter-capacity-guide",
+      "h1": "Sufix Siege",
+      "seoTitle": "Sufix Siege Diameter Chart & Capacity | ReelCalc",
+      "metaDescription": "Sufix Siege specifications for 4 to 30 lb: compare published diameters and verified spool lengths and estimate how much line will fit your reel.",
+      "quickSummary": "Sufix Siege is a monofilament mainline for casting around abrasive cover. This guide covers 4 to 30 lb.",
+      "construction": "Monofilament",
+      "strengthBasis": "Test (lb)",
+      "chartNote": "Sufix US publishes the inch specification. The listed packages are verified SKU examples, not every available color or length. No exact independent diameter test was verified for this family.  The mm column converts the inch label (1 in = 25.4 mm). The last two rows are diameter-only: conflicting package lengths prevent selection in the calculator.",
+      "sourceNote": "Sufix US publishes the inch specification. The listed packages are verified SKU examples, not every available color or length. No exact independent diameter test was verified for this family.",
+      "localImagePath": "assets/line-pages/sufix-siege.jpg",
+      "imageAlt": "Representative Sufix Siege package, 20 lb, Neon Tangerine",
+      "imageUrl": "https://www.rapala.eu/img/940/940/resize/catalog/product/7/d/7d360041e395c3_rbg4b8ppgd3l9fa8hij7d07d1f_42f7ebcd.png",
+      "faqs": [
+        {
+          "question": "Why is the length missing at 25 and 30 lb?",
+          "answer": "The US product text says 250 yd, but the variant data says 330 yd. Check the package in hand; the 0.020 and 0.022 in diameter labels do not depend on resolving that discrepancy."
+        },
+        {
+          "question": "How much space does 30 lb take compared with 4 lb?",
+          "answer": "At the same fill level, the 30 lb size takes about 13% of the yardage of the 4 lb size using their listed inch diameters. This comparison assumes equal packing; it is not a measurement of a filled reel."
+        }
+      ],
+      "sources": [
+        {
+          "label": "Sufix Siege US product specifications",
+          "url": "https://www.rapala.com/us_en/siege",
+          "note": "Manufacturer size chart and spool specifications for this family."
+        }
+      ],
+      "convertedMm": true,
+      "defaultLineId": "sufix-siege-monofilament-10",
+      "defaultSpoolYards": 330,
+      "defaultBackingLineId": "berkley-trilene-big-game-monofilament-10",
+      "defaultMode": "capacity",
+      "excludedLineIds": [],
+      "diameterOnlyRows": [
+        {
+          "lb": 25,
+          "in": 0.02,
+          "packages": []
+        },
+        {
+          "lb": 30,
+          "in": 0.022,
+          "packages": []
+        }
+      ],
+      "suitabilityTitle": "Casting mono near abrasive cover",
+      "suitabilitySummary": "Siege is the abrasion-oriented mono in this comparison. Its 12 lb size is labelled 0.014 in; the same strength in ProMix mono is 0.013 in. A reel marked only in pound-test cannot distinguish them.",
+      "strengthGuide": [
+        "At 8 lb the label is 0.011 in. Moving up to 12 lb raises that to 0.014 in, so allow for a shorter fill even on the same reel.",
+        "For 25 or 30 lb, use the diameter chart to identify the line, then verify the yardage on the package itself."
+      ],
+      "spoolingGuide": [
+        {
+          "title": "Check the working length",
+          "text": "For the 10 lb size the verified package contains 330 yd. Compare that with the estimated full fill before cutting line."
+        },
+        {
+          "title": "Full fill or backing?",
+          "text": "A continuous mainline avoids a backing knot. For a shorter working section, allow enough line for your longest cast or drop, a run and retying before adding backing."
+        }
+      ],
+      "reviewNote": "Specification-based estimate, not a physical spooling test.",
+      "exampleSetups": [
+        {
+          "reelId": "shimano-vanford-fa-2500hga-vf2500hga-691",
+          "lineId": "sufix-siege-monofilament-10",
+          "spoolYards": 330,
+          "workingYards": 70
+        }
+      ]
+    },
+    "sufix-revolve": {
+      "presentation": "diameter-reference",
+      "brand": "Sufix",
+      "model": "Revolve",
+      "shortName": "Revolve",
+      "lineType": "Braid",
+      "slug": "sufix-revolve-diameter-capacity-guide",
+      "h1": "Sufix Revolve",
+      "seoTitle": "Sufix Revolve Diameter Chart & Capacity | ReelCalc",
+      "metaDescription": "Sufix Revolve specifications for 4 to 14 lb: compare published diameters and verified spool lengths and estimate how much line will fit your reel.",
+      "quickSummary": "Sufix Revolve is a braided mainline for finesse spinning and bait finesse casting. This guide covers 4 to 14 lb.",
+      "construction": "Braid",
+      "strengthBasis": "Test (lb)",
+      "chartNote": "Sufix US publishes the inch specification. The listed packages are verified SKU examples, not every available color or length. No exact independent diameter test was verified for this family. ",
+      "sourceNote": "Sufix US publishes the inch specification. The listed packages are verified SKU examples, not every available color or length. No exact independent diameter test was verified for this family.",
+      "localImagePath": "assets/line-pages/sufix-revolve.jpg",
+      "imageAlt": "Representative Sufix Revolve package, 4 lb, Coastal Camo",
+      "imageUrl": "https://www.rapala.eu/img/940/940/resize/catalog/product/4/3/43ac9f53ab0b85_o9pjqsb1ah5r32mq6ogknaag38_77f2d6ad.png",
+      "faqs": [
+        {
+          "question": "Will switching from 4 to 8 lb halve the yardage?",
+          "answer": "No. Revolve changes from 0.003 to 0.005 in across those sizes. At equal fill volume the larger size takes about 36% of the smaller size's yardage, before allowing for packing."
+        },
+        {
+          "question": "How much space does 14 lb take compared with 4 lb?",
+          "answer": "At the same fill level, the 14 lb size holds about 14% as many yards as the 4 lb size, based on the published inch diameters of 0.003 and 0.008 in. The comparison assumes equal packing; it is not a measured fill."
+        }
+      ],
+      "sources": [
+        {
+          "label": "Sufix Revolve US product specifications",
+          "url": "https://www.rapala.com/us_en/revolve",
+          "note": "Manufacturer size chart and spool specifications for this family."
+        }
+      ],
+      "role": "diameter-reference",
+      "referenceRows": [
+        {
+          "lb": 4,
+          "in": 0.003,
+          "packages": [
+            {
+              "length": 200,
+              "unit": "yd"
+            }
+          ],
+          "packageSku": "us-691-504CC",
+          "sourceUrl": "https://www.rapala.com/us_en/revolve?childSku=us-691-504CC"
+        },
+        {
+          "lb": 6,
+          "in": 0.004,
+          "packages": [
+            {
+              "length": 200,
+              "unit": "yd"
+            }
+          ],
+          "packageSku": "us-691-506CC",
+          "sourceUrl": "https://www.rapala.com/us_en/revolve?childSku=us-691-506CC"
+        },
+        {
+          "lb": 8,
+          "in": 0.005,
+          "packages": [
+            {
+              "length": 200,
+              "unit": "yd"
+            }
+          ],
+          "packageSku": "us-691-508CC",
+          "sourceUrl": "https://www.rapala.com/us_en/revolve?childSku=us-691-508CC"
+        },
+        {
+          "lb": 10,
+          "in": 0.006,
+          "packages": [
+            {
+              "length": 200,
+              "unit": "yd"
+            }
+          ],
+          "packageSku": "us-691-510CC",
+          "sourceUrl": "https://www.rapala.com/us_en/revolve?childSku=us-691-510CC"
+        },
+        {
+          "lb": 12,
+          "in": 0.007,
+          "packages": [
+            {
+              "length": 200,
+              "unit": "yd"
+            }
+          ],
+          "packageSku": "us-691-512CC",
+          "sourceUrl": "https://www.rapala.com/us_en/revolve?childSku=us-691-512CC"
+        },
+        {
+          "lb": 14,
+          "in": 0.008,
+          "packages": [
+            {
+              "length": 200,
+              "unit": "yd"
+            }
+          ],
+          "packageSku": "us-691-514CC",
+          "sourceUrl": "https://www.rapala.com/us_en/revolve?childSku=us-691-514CC"
+        }
+      ],
+      "chartUnits": [
+        "in"
+      ],
+      "inchDecimals": 3,
+      "diameterUnit": "in",
+      "labSamples": [],
+      "labNote": "Each row describes the exact size tested. Lab quoted diameter and measured average are separate from the maker chart and are not used for the capacity estimate.",
+      "guidanceTitle": "Planning a finesse fill",
+      "guidance": [
+        "The 4 lb Coastal Camo SKU holds 200 yd of line labelled 0.003 in. A shallow spool may need only part of the package. Use the diameter on the reel's rating before deciding how much to put on."
+      ]
+    },
+    "sufix-tritanium-plus": {
+      "presentation": "gold",
+      "brand": "Sufix",
+      "model": "Tritanium Plus",
+      "shortName": "Tritanium Plus",
+      "lineType": "Monofilament",
+      "slug": "sufix-tritanium-plus-diameter-capacity-guide",
+      "h1": "Sufix Tritanium Plus",
+      "seoTitle": "Sufix Tritanium Plus Diameter Chart & Capacity | ReelCalc",
+      "metaDescription": "Sufix Tritanium Plus specifications for 8 to 100 lb: compare published diameters and verified spool lengths and estimate how much line will fit your reel.",
+      "quickSummary": "Sufix Tritanium Plus is a monofilament mainline for long-distance surfcasting. This guide covers 8 to 100 lb.",
+      "construction": "Copolymer monofilament",
+      "strengthBasis": "Test (lb)",
+      "chartNote": "Sufix US publishes the inch specification. The listed packages are verified SKU examples, not every available color or length. No exact independent diameter test was verified for this family.  The mm column converts the inch label (1 in = 25.4 mm).",
+      "sourceNote": "Sufix US publishes the inch specification. The listed packages are verified SKU examples, not every available color or length. No exact independent diameter test was verified for this family.",
+      "localImagePath": "assets/line-pages/sufix-tritanium-plus.jpg",
+      "imageAlt": "Representative Sufix Tritanium Plus package, 50 lb, Chartreuse",
+      "imageUrl": "https://www.rapala.eu/img/940/940/resize/catalog/product/5/d/5d430727f8af14_3a051fjdup1jp8qgiuelqcqt71_33a95bf7.png",
+      "faqs": [
+        {
+          "question": "Is a quarter-pound spool 0.25 lb test?",
+          "answer": "No. That label describes the amount of material in the package. Find the line test and diameter separately, then use the yardage of that specific package."
+        },
+        {
+          "question": "How much space does 100 lb take compared with 8 lb?",
+          "answer": "At the same fill level, the 100 lb size takes about 8% of the yardage of the 8 lb size using their listed inch diameters. This comparison assumes equal packing; it is not a measurement of a filled reel."
+        }
+      ],
+      "sources": [
+        {
+          "label": "Sufix Tritanium Plus US product specifications",
+          "url": "https://www.rapala.com/us_en/tritanium-plus",
+          "note": "Manufacturer size chart and spool specifications for this family."
+        }
+      ],
+      "convertedMm": true,
+      "defaultLineId": "sufix-tritanium-plus-monofilament-10",
+      "defaultSpoolYards": 1495,
+      "defaultBackingLineId": "berkley-trilene-big-game-monofilament-10",
+      "defaultMode": "capacity",
+      "excludedLineIds": [],
+      "diameterOnlyRows": [],
+      "suitabilityTitle": "Reading a bulk surfcasting spool",
+      "suitabilitySummary": "Length and spool weight describe different things. For example, the listed 20 lb clear SKU carries 670 yd and the 30 lb carries 450 yd. A heavier line on a larger bulk package can still come with more total yardage.",
+      "strengthGuide": [
+        "Compare diameter before comparing bulk package size: 40 lb is labelled 0.024 in, whereas 50 lb is 0.025 in. The package length drops from 370 to 315 yd for the two linked clear SKUs.",
+        "A heavier bulk spool can still contain more total yardage. Package weight and pound-test describe different things."
+      ],
+      "spoolingGuide": [
+        {
+          "title": "Check the working length",
+          "text": "For the 10 lb size the verified package contains 1495 yd. Compare that with the estimated full fill before cutting line."
+        },
+        {
+          "title": "Full fill or backing?",
+          "text": "A continuous mainline avoids a backing knot. For a shorter working section, allow enough line for your longest cast or drop, a run and retying before adding backing."
+        }
+      ],
+      "reviewNote": "Specification-based estimate, not a physical spooling test.",
+      "exampleSetups": [
+        {
+          "reelId": "shimano-vanford-fa-2500hga-vf2500hga-691",
+          "lineId": "sufix-tritanium-plus-monofilament-10",
+          "spoolYards": 1495,
+          "workingYards": 70
+        }
+      ]
+    },
+    "sufix-promix-monofilament": {
+      "presentation": "gold",
+      "brand": "Sufix",
+      "model": "ProMix Monofilament",
+      "shortName": "ProMix Monofilament",
+      "lineType": "Monofilament",
+      "slug": "sufix-promix-monofilament-diameter-capacity-guide",
+      "h1": "Sufix ProMix Monofilament",
+      "seoTitle": "Sufix ProMix Monofilament Diameter Chart & Capacity | ReelCalc",
+      "metaDescription": "Sufix ProMix Monofilament specifications for 4 to 20 lb: compare published diameters and verified spool lengths and estimate how much line will fit your reel.",
+      "quickSummary": "Sufix ProMix Monofilament is a monofilament mainline for everyday freshwater casting. This guide covers 4 to 20 lb.",
+      "construction": "Monofilament",
+      "strengthBasis": "Test (lb)",
+      "chartNote": "Sufix US publishes the inch specification. The listed packages are verified SKU examples, not every available color or length. No exact independent diameter test was verified for this family.  The mm column converts the inch label (1 in = 25.4 mm).",
+      "sourceNote": "Sufix US publishes the inch specification. The listed packages are verified SKU examples, not every available color or length. No exact independent diameter test was verified for this family.",
+      "localImagePath": "assets/line-pages/sufix-promix-monofilament.jpg",
+      "imageAlt": "Representative Sufix ProMix Monofilament package, 20 lb, Lo-Vis Green",
+      "imageUrl": "https://www.rapala.eu/img/940/940/resize/catalog/product/0/a/0a66d8f15448cd_7kde7ov7n557parms89b82pj5j_1ebd410a.png",
+      "faqs": [
+        {
+          "question": "Can I use the ProMix Braid chart?",
+          "answer": "No. ProMix is also used on a braided product. Even if both packages carry the same test number, the constructions and diameter charts are separate."
+        },
+        {
+          "question": "How much space does 20 lb take compared with 4 lb?",
+          "answer": "At the same fill level, the 20 lb size takes about 22% of the yardage of the 4 lb size using their listed inch diameters. This comparison assumes equal packing; it is not a measurement of a filled reel."
+        }
+      ],
+      "sources": [
+        {
+          "label": "Sufix ProMix Monofilament US product specifications",
+          "url": "https://www.rapala.com/us_en/promix",
+          "note": "Manufacturer size chart and spool specifications for this family."
+        }
+      ],
+      "convertedMm": true,
+      "defaultLineId": "sufix-promix-monofilament-monofilament-10",
+      "defaultSpoolYards": 330,
+      "defaultBackingLineId": "berkley-trilene-big-game-monofilament-10",
+      "defaultMode": "capacity",
+      "excludedLineIds": [],
+      "diameterOnlyRows": [],
+      "suitabilityTitle": "Planning a freshwater mono refill",
+      "suitabilitySummary": "Use the mono chart for a mono refill: the 10 lb clear SKU is 0.012 in on a 330 yd spool. A reel that holds less than 330 yd does not need to take the entire package.",
+      "strengthGuide": [
+        "The 12 and 14 lb sizes are labelled 0.013 and 0.014 in. The reviewed clear packages are both 330 yd, but the thicker line occupies more of the reel per yard.",
+        "Use the mono label when setting up the reel. The ProMix Braid chart belongs to a separate construction."
+      ],
+      "spoolingGuide": [
+        {
+          "title": "Check the working length",
+          "text": "For the 10 lb size the verified package contains 330 yd. Compare that with the estimated full fill before cutting line."
+        },
+        {
+          "title": "Full fill or backing?",
+          "text": "A continuous mainline avoids a backing knot. For a shorter working section, allow enough line for your longest cast or drop, a run and retying before adding backing."
+        }
+      ],
+      "reviewNote": "Specification-based estimate, not a physical spooling test.",
+      "exampleSetups": [
+        {
+          "reelId": "shimano-vanford-fa-2500hga-vf2500hga-691",
+          "lineId": "sufix-promix-monofilament-monofilament-10",
+          "spoolYards": 330,
+          "workingYards": 70
+        }
+      ]
+    },
+    "sufix-ice-magic": {
+      "presentation": "gold",
+      "brand": "Sufix",
+      "model": "Ice Magic",
+      "shortName": "Ice Magic",
+      "lineType": "Monofilament",
+      "slug": "sufix-ice-magic-diameter-capacity-guide",
+      "h1": "Sufix Ice Magic",
+      "seoTitle": "Sufix Ice Magic Diameter Chart & Capacity | ReelCalc",
+      "metaDescription": "Sufix Ice Magic specifications for 1 to 8 lb: compare published diameters and verified spool lengths and estimate how much line will fit your reel.",
+      "quickSummary": "Sufix Ice Magic is a monofilament mainline for light ice jigging. This guide covers 1 to 8 lb.",
+      "construction": "Monofilament",
+      "strengthBasis": "Test (lb)",
+      "chartNote": "Sufix US publishes the inch specification. The listed packages are verified SKU examples, not every available color or length. No exact independent diameter test was verified for this family.  The mm column converts the inch label (1 in = 25.4 mm).",
+      "sourceNote": "Sufix US publishes the inch specification. The listed packages are verified SKU examples, not every available color or length. No exact independent diameter test was verified for this family.",
+      "localImagePath": "assets/line-pages/sufix-ice-magic.jpg",
+      "imageAlt": "Representative Sufix Ice Magic package, 8 lb, Glacier Blue",
+      "imageUrl": "https://www.rapala.eu/img/940/940/resize/catalog/product/e/7/e7cc15866cbc52_asqcr5b4n5267f8prckjnbpu72_17f18496.png",
+      "faqs": [
+        {
+          "question": "Are the linked 100 yd spools the only option?",
+          "answer": "No. Each link identifies an example package at that strength. The US family page also lists 300 yd packaging; check the color, size and length together before buying."
+        },
+        {
+          "question": "How much space does 8 lb take compared with 1 lb?",
+          "answer": "At the same fill level, the 8 lb size takes about 16% of the yardage of the 1 lb size using their listed inch diameters. This comparison assumes equal packing; it is not a measurement of a filled reel."
+        }
+      ],
+      "sources": [
+        {
+          "label": "Sufix Ice Magic US product specifications",
+          "url": "https://www.rapala.com/us_en/ice-magic",
+          "note": "Manufacturer size chart and spool specifications for this family."
+        }
+      ],
+      "convertedMm": true,
+      "defaultLineId": "sufix-ice-magic-monofilament-4",
+      "defaultSpoolYards": 100,
+      "defaultBackingLineId": "berkley-trilene-big-game-monofilament-10",
+      "defaultMode": "capacity",
+      "excludedLineIds": [],
+      "diameterOnlyRows": [],
+      "suitabilityTitle": "Choosing between light ice sizes",
+      "suitabilitySummary": "The inch chart rounds both 1 and 2 lb to 0.004 in. That makes their diameter-based estimates identical; it does not make the two lines equally strong or prove their unrounded diameters are identical.",
+      "strengthGuide": [
+        "At 3 lb the listed diameter rises to 0.005 in; at 4 lb it reaches 0.007 in. Even that small change matters on a shallow spool.",
+        "Use the package in hand to plan a refill. The verified 100 yd clear options are examples, not an inventory of every spool size."
+      ],
+      "spoolingGuide": [
+        {
+          "title": "Check the working length",
+          "text": "For the 4 lb size the verified package contains 100 yd. Compare that with the estimated full fill before cutting line."
+        },
+        {
+          "title": "Full fill or backing?",
+          "text": "A continuous mainline avoids a backing knot. For a shorter working section, allow enough line for your longest cast or drop, a run and retying before adding backing."
+        }
+      ],
+      "reviewNote": "Specification-based estimate, not a physical spooling test.",
+      "exampleSetups": [
+        {
+          "reelId": "shimano-vanford-fa-2500hga-vf2500hga-691",
+          "lineId": "sufix-ice-magic-monofilament-4",
+          "spoolYards": 100,
+          "workingYards": 70
+        }
+      ]
+    },
+    "sufix-performance-ice-braid": {
+      "presentation": "diameter-reference",
+      "brand": "Sufix",
+      "model": "Performance Ice Braid",
+      "shortName": "Performance Ice Braid",
+      "lineType": "Braid",
+      "slug": "sufix-performance-ice-braid-diameter-capacity-guide",
+      "h1": "Sufix Performance Ice Braid",
+      "seoTitle": "Sufix Performance Ice Braid Diameter Chart & Capacity | ReelCalc",
+      "metaDescription": "Sufix Performance Ice Braid specifications for 4 to 30 lb: compare published diameters and verified spool lengths and estimate how much line will fit your reel.",
+      "quickSummary": "Sufix Performance Ice Braid is a braided mainline for ice jigging with low-stretch braid. This guide covers 4 to 30 lb.",
+      "construction": "Braid",
+      "strengthBasis": "Test (lb)",
+      "chartNote": "Sufix US publishes the inch specification. The listed packages are verified SKU examples, not every available color or length. No exact independent diameter test was verified for this family. ",
+      "sourceNote": "Sufix US publishes the inch specification. The listed packages are verified SKU examples, not every available color or length. No exact independent diameter test was verified for this family.",
+      "localImagePath": "assets/line-pages/sufix-performance-ice-braid.jpg",
+      "imageAlt": "Representative Sufix Performance Ice Braid package, 30 lb, Glacier Blue",
+      "imageUrl": "https://www.rapala.eu/img/940/940/resize/catalog/product/4/6/4608f623aaf398_5il69dqrth26daoj9fsntbl70l_7b64827a.png",
+      "faqs": [
+        {
+          "question": "Can a Performance Braid diameter be substituted?",
+          "answer": "Not from the name alone. This chart is for the ice-specific Y6 braid. The open-water Performance Braid, 832 Advanced Ice Braid and Performance Fuse are different products."
+        },
+        {
+          "question": "How much space does 30 lb take compared with 4 lb?",
+          "answer": "At the same fill level, the 30 lb size holds about 11% as many yards as the 4 lb size, based on the published inch diameters of 0.004 and 0.012 in. The comparison assumes equal packing; it is not a measured fill."
+        }
+      ],
+      "sources": [
+        {
+          "label": "Sufix Performance Ice Braid US product specifications",
+          "url": "https://www.rapala.com/us_en/performance-ice-braid",
+          "note": "Manufacturer size chart and spool specifications for this family."
+        }
+      ],
+      "role": "diameter-reference",
+      "referenceRows": [
+        {
+          "lb": 4,
+          "in": 0.004,
+          "packages": [
+            {
+              "length": 75,
+              "unit": "yd"
+            }
+          ],
+          "packageSku": "us-664-004GB",
+          "sourceUrl": "https://www.rapala.com/us_en/performance-ice-braid?childSku=us-664-004GB"
+        },
+        {
+          "lb": 6,
+          "in": 0.006,
+          "packages": [
+            {
+              "length": 75,
+              "unit": "yd"
+            }
+          ],
+          "packageSku": "us-664-006GB",
+          "sourceUrl": "https://www.rapala.com/us_en/performance-ice-braid?childSku=us-664-006GB"
+        },
+        {
+          "lb": 8,
+          "in": 0.007,
+          "packages": [
+            {
+              "length": 75,
+              "unit": "yd"
+            }
+          ],
+          "packageSku": "us-664-008GB",
+          "sourceUrl": "https://www.rapala.com/us_en/performance-ice-braid?childSku=us-664-008GB"
+        },
+        {
+          "lb": 10,
+          "in": 0.008,
+          "packages": [
+            {
+              "length": 75,
+              "unit": "yd"
+            }
+          ],
+          "packageSku": "us-664-010GB",
+          "sourceUrl": "https://www.rapala.com/us_en/performance-ice-braid?childSku=us-664-010GB"
+        },
+        {
+          "lb": 20,
+          "in": 0.009,
+          "packages": [
+            {
+              "length": 75,
+              "unit": "yd"
+            }
+          ],
+          "packageSku": "us-664-020GB",
+          "sourceUrl": "https://www.rapala.com/us_en/performance-ice-braid?childSku=us-664-020GB"
+        },
+        {
+          "lb": 30,
+          "in": 0.012,
+          "packages": [
+            {
+              "length": 75,
+              "unit": "yd"
+            }
+          ],
+          "packageSku": "us-664-030GB",
+          "sourceUrl": "https://www.rapala.com/us_en/performance-ice-braid?childSku=us-664-030GB"
+        }
+      ],
+      "chartUnits": [
+        "in"
+      ],
+      "inchDecimals": 3,
+      "diameterUnit": "in",
+      "labSamples": [],
+      "labNote": "Each row describes the exact size tested. Lab quoted diameter and measured average are separate from the maker chart and are not used for the capacity estimate.",
+      "guidanceTitle": "Sizing a short ice-braid fill",
+      "guidance": [
+        "The reviewed Glacier Blue packages contain 75 yd. If your reel estimate is above that, a single package is shorter than the projected full fill. Allow for the working length you need before deciding on backing."
+      ]
+    },
+    "sunline-structure-fc": {
+      "presentation": "gold",
+      "brand": "Sunline",
+      "model": "Structure FC",
+      "shortName": "Structure FC",
+      "lineType": "Fluorocarbon",
+      "slug": "sunline-structure-fc-diameter-capacity-guide",
+      "h1": "Sunline Structure FC",
+      "seoTitle": "Sunline Structure FC Diameter Chart & Capacity | ReelCalc",
+      "metaDescription": "Sunline Structure FC specifications for 12 to 25 lb: compare published diameters and verified spool lengths and estimate how much line will fit your reel.",
+      "quickSummary": "Sunline Structure FC is a fluorocarbon mainline for deep-water jig and Alabama rig fishing. This guide covers 12 to 25 lb.",
+      "construction": "Fluorocarbon",
+      "strengthBasis": "Test (lb)",
+      "chartNote": "Sunline prints both inch and millimeter diameters; the 165 yd length is specified on the US family page. No exact independent diameter test was verified for this family. ",
+      "sourceNote": "Sunline prints both inch and millimeter diameters; the 165 yd length is specified on the US family page. No exact independent diameter test was verified for this family.",
+      "localImagePath": "assets/line-pages/sunline-structure-fc.jpg",
+      "imageAlt": "Representative Sunline Structure FC package",
+      "imageUrl": "https://sunlineamerica.com/cdn/shop/products/sunline_structurefc__26898_693x.jpg?v=1615566976",
+      "faqs": [
+        {
+          "question": "Does this chart describe a short leader coil?",
+          "answer": "No. Structure FC is a fluorocarbon mainline intended for applications including deep jig fishing. The seven reviewed sizes refer to the 165 yd family package."
+        },
+        {
+          "question": "How much space does 25 lb take compared with 12 lb?",
+          "answer": "At the same fill level, the 25 lb size takes about 43% of the yardage of the 12 lb size using their listed inch diameters. This comparison assumes equal packing; it is not a measurement of a filled reel."
+        }
+      ],
+      "sources": [
+        {
+          "label": "Sunline Structure FC US product specifications",
+          "url": "https://sunlineamerica.com/products/structure-fc",
+          "note": "Manufacturer size chart and spool specifications for this family."
+        },
+        {
+          "label": "Sunline printed diameter chart",
+          "url": "https://cdn.shopify.com/s/files/1/0532/9777/4771/files/Dia_Structure_FC_d2779565-520a-4504-8c69-9014292d6a37.jpg?v=1744601866",
+          "note": "Both units are printed independently on the seven-size chart."
+        }
+      ],
+      "convertedMm": false,
+      "defaultLineId": "sunline-structure-fc-fluorocarbon-12",
+      "defaultSpoolYards": 165,
+      "defaultBackingLineId": "berkley-trilene-big-game-monofilament-10",
+      "defaultMode": "capacity",
+      "excludedLineIds": [],
+      "diameterOnlyRows": [],
+      "suitabilityTitle": "Planning a deep-water fluorocarbon fill",
+      "suitabilitySummary": "A 165 yd package is the starting quantity, not a promise of reel capacity. At 20 lb the Sunline chart prints 0.0146 in and 0.370 mm. Match the units on your reel before comparing a full fill with that package.",
+      "strengthGuide": [
+        "The 18 lb and 20 lb rows are printed as 0.350 and 0.370 mm. Compare either both metric labels or both inch labels; rounding across units can slightly change the estimate.",
+        "Keep enough working line above any backing knot for the depth fished, an angled presentation and a run. Water depth alone is not the length of line paid out."
+      ],
+      "spoolingGuide": [
+        {
+          "title": "Check the working length",
+          "text": "For the 12 lb size the verified package contains 165 yd. Compare that with the estimated full fill before cutting line."
+        },
+        {
+          "title": "Full fill or backing?",
+          "text": "A continuous mainline avoids a backing knot. For a shorter working section, allow enough line for your longest cast or drop, a run and retying before adding backing."
+        }
+      ],
+      "reviewNote": "Specification-based estimate, not a physical spooling test.",
+      "exampleSetups": [
+        {
+          "reelId": "shimano-vanford-fa-2500hga-vf2500hga-691",
+          "lineId": "sunline-structure-fc-fluorocarbon-12",
+          "spoolYards": 165,
+          "workingYards": 70
+        }
+      ]
+    },
+    "varivas-avani-saltwater-finesse-pe-x8": {
+      "presentation": "diameter-reference",
+      "brand": "VARIVAS",
+      "model": "Avani Saltwater Finesse PE X8",
+      "shortName": "Avani Saltwater Finesse PE X8",
+      "lineType": "Braid",
+      "slug": "varivas-avani-saltwater-finesse-pe-x8-diameter-capacity-guide",
+      "h1": "VARIVAS Avani Saltwater Finesse PE X8",
+      "seoTitle": "VARIVAS Avani Saltwater Finesse PE X8 Diameter Chart & Capacity | ReelCalc",
+      "metaDescription": "VARIVAS Avani Saltwater Finesse PE X8 specifications for 5.6 to 9.2 lb: compare published diameters and verified spool lengths with separate sample-specific lab results.",
+      "quickSummary": "VARIVAS Avani Saltwater Finesse PE X8 is an eight-strand PE braid for light saltwater lure fishing. This guide covers 5.6 to 9.2 lb.",
+      "construction": "8-strand PE braid",
+      "strengthBasis": "lb class",
+      "chartNote": "Manufacturer approximate diameters; PE size is not a measured diameter. Independent measurements are limited to the samples identified here. ",
+      "sourceNote": "Manufacturer approximate diameters; PE size is not a measured diameter. Independent measurements are limited to the samples identified here.",
+      "localImagePath": "assets/line-pages/varivas-avani-saltwater-finesse-pe-x8.jpg",
+      "imageAlt": "VARIVAS Avani Saltwater Finesse PE X8 manufacturer package",
+      "imageUrl": "https://www.varivas.fishing/wp-content/uploads/2020/06/Avani-Saltwater-Finesse-PE-X8.jpg",
+      "faqs": [
+        {
+          "question": "Is 5.6 lb a measured breaking strength?",
+          "answer": "No. It is the rating on the PE 0.2 manufacturer row. The chart does not establish a tested breaking load or call this rating a maximum."
+        },
+        {
+          "question": "How much space does 9.2 lb take compared with 5.6 lb?",
+          "answer": "At the same fill level, the 9.2 lb size holds about 51% as many yards as the 5.6 lb size, based on the published millimeter diameters of 0.074 and 0.104 mm. The comparison assumes equal packing; it is not a measured fill."
+        }
+      ],
+      "sources": [
+        {
+          "label": "VARIVAS Avani Saltwater Finesse PE X8 US product specifications",
+          "url": "https://www.varivas.fishing/product/avani-saltwater-finesse-pe-x8/",
+          "note": "Manufacturer size chart and spool specifications for this family."
+        },
+        {
+          "label": "VARIVAS Japan: Avani Saltwater Finesse PE X8",
+          "url": "https://www.varivas.co.jp/en/lineup/products/id-4604/",
+          "note": "Manufacturer rating terminology and family identity; diameters above use the US chart."
+        }
+      ],
+      "role": "diameter-reference",
+      "referenceRows": [
+        {
+          "lb": 5.6,
+          "pe": 0.2,
+          "in": 0.0029,
+          "mm": 0.074,
+          "packages": [
+            {
+              "length": 150,
+              "unit": "m"
+            }
+          ]
+        },
+        {
+          "lb": 7.5,
+          "pe": 0.3,
+          "in": 0.0035,
+          "mm": 0.09,
+          "packages": [
+            {
+              "length": 150,
+              "unit": "m"
+            }
+          ]
+        },
+        {
+          "lb": 9.2,
+          "pe": 0.4,
+          "in": 0.0041,
+          "mm": 0.104,
+          "packages": [
+            {
+              "length": 150,
+              "unit": "m"
+            }
+          ]
+        }
+      ],
+      "chartUnits": [
+        "in",
+        "mm"
+      ],
+      "inchDecimals": 4,
+      "diameterUnit": "mm",
+      "labSamples": [
+        {
+          "pe": 0.3,
+          "lb": 7.5,
+          "quoted": 0.09,
+          "measured": 0.153,
+          "url": "https://linelaboratory.com/individual-line-summary/?wdt_var1=67"
+        },
+        {
+          "pe": 0.4,
+          "lb": 9.2,
+          "quoted": 0.104,
+          "measured": 0.136,
+          "url": "https://linelaboratory.com/portfolio/varivas-avani-saltwater-finesse-pe0-4-braid/"
+        }
+      ],
+      "labNote": "Each row describes the exact size tested. Lab quoted diameter and measured average are separate from the maker chart and are not used for the capacity estimate.",
+      "guidanceTitle": "Reading light PE labels",
+      "guidance": [
+        "The 150 m white spool can be identified by the PE and lb class together. The two tested samples did not sort by diameter in the same order as the label chart: PE 0.3 measured 0.153 mm and PE 0.4 measured 0.136 mm. Neither result predicts the untested PE 0.2."
+      ]
+    },
+    "varivas-avani-jigging-10x10-max-power-pe-x8": {
+      "presentation": "diameter-reference",
+      "brand": "VARIVAS",
+      "model": "Avani Jigging 10x10 Max Power PE X8",
+      "shortName": "Avani Jigging 10x10 Max Power PE X8",
+      "lineType": "Braid",
+      "slug": "varivas-avani-jigging-10x10-max-power-pe-x8-diameter-capacity-guide",
+      "h1": "VARIVAS Avani Jigging 10x10 Max Power PE X8",
+      "seoTitle": "VARIVAS Avani Jigging 10x10 Max Power PE X8 Diameter Chart & Capacity | ReelCalc",
+      "metaDescription": "VARIVAS Avani Jigging 10x10 Max Power PE X8 specifications for 20.2 to 112 lb: compare published diameters and verified spool lengths with separate sample-specific lab results.",
+      "quickSummary": "VARIVAS Avani Jigging 10x10 Max Power PE X8 is an eight-strand PE braid for tracking jig depth offshore. This guide covers 20.2 to 112 lb.",
+      "construction": "8-strand PE braid",
+      "strengthBasis": "Maximum lb",
+      "chartNote": "Manufacturer approximate diameters; PE size is not a measured diameter. Independent measurements are limited to the samples identified here. PE 0.6, 0.8, 10 and 12 have no published US chart diameter and are omitted.",
+      "sourceNote": "Manufacturer approximate diameters; PE size is not a measured diameter. Independent measurements are limited to the samples identified here.",
+      "localImagePath": "assets/line-pages/varivas-avani-jigging-10x10-max-power-pe-x8.jpg",
+      "imageAlt": "VARIVAS Avani Jigging 10x10 Max Power PE X8 manufacturer package",
+      "imageUrl": "https://www.varivas.fishing/wp-content/uploads/2020/06/jigging10x10-max-power-pe-x8.jpg",
+      "faqs": [
+        {
+          "question": "Is the medium spool 300 or 330 m?",
+          "answer": "The introduction mentions 330 m, but the manufacturer's size table and selector identify 300 m. The 48 lb test also used a 300 m spool. The chart follows the size-specific table."
+        },
+        {
+          "question": "How much space does 112 lb take compared with 20.2 lb?",
+          "answer": "At the same fill level, the 112 lb size holds about 12% as many yards as the 20.2 lb size, based on the published millimeter diameters of 0.165 and 0.47 mm. The comparison assumes equal packing; it is not a measured fill."
+        }
+      ],
+      "sources": [
+        {
+          "label": "VARIVAS Avani Jigging 10x10 Max Power PE X8 US product specifications",
+          "url": "https://www.varivas.fishing/product/avani-jigging-10x10-max-power-pe-x8/",
+          "note": "Manufacturer size chart and spool specifications for this family."
+        },
+        {
+          "label": "VARIVAS Japan: Avani Jigging 10x10 Max Power PE X8",
+          "url": "https://www.varivas.co.jp/en/lineup/products/id-4632/",
+          "note": "Manufacturer rating terminology and family identity; diameters above use the US chart."
+        }
+      ],
+      "role": "diameter-reference",
+      "referenceRows": [
+        {
+          "lb": 20.2,
+          "pe": 1,
+          "in": 0.0065,
+          "mm": 0.165,
+          "packages": [
+            {
+              "length": 200,
+              "unit": "m"
+            },
+            {
+              "length": 300,
+              "unit": "m"
+            }
+          ]
+        },
+        {
+          "lb": 24.1,
+          "pe": 1.2,
+          "in": 0.0073,
+          "mm": 0.185,
+          "packages": [
+            {
+              "length": 200,
+              "unit": "m"
+            },
+            {
+              "length": 300,
+              "unit": "m"
+            }
+          ]
+        },
+        {
+          "lb": 28.6,
+          "pe": 1.5,
+          "in": 0.0081,
+          "mm": 0.205,
+          "packages": [
+            {
+              "length": 200,
+              "unit": "m"
+            },
+            {
+              "length": 300,
+              "unit": "m"
+            },
+            {
+              "length": 600,
+              "unit": "m"
+            }
+          ]
+        },
+        {
+          "lb": 33,
+          "pe": 2,
+          "in": 0.0093,
+          "mm": 0.235,
+          "packages": [
+            {
+              "length": 200,
+              "unit": "m"
+            },
+            {
+              "length": 300,
+              "unit": "m"
+            },
+            {
+              "length": 600,
+              "unit": "m"
+            }
+          ]
+        },
+        {
+          "lb": 40,
+          "pe": 2.5,
+          "in": 0.0102,
+          "mm": 0.26,
+          "packages": [
+            {
+              "length": 200,
+              "unit": "m"
+            },
+            {
+              "length": 300,
+              "unit": "m"
+            },
+            {
+              "length": 600,
+              "unit": "m"
+            }
+          ]
+        },
+        {
+          "lb": 48,
+          "pe": 3,
+          "in": 0.0112,
+          "mm": 0.285,
+          "packages": [
+            {
+              "length": 200,
+              "unit": "m"
+            },
+            {
+              "length": 300,
+              "unit": "m"
+            },
+            {
+              "length": 400,
+              "unit": "m"
+            },
+            {
+              "length": 600,
+              "unit": "m"
+            },
+            {
+              "length": 1200,
+              "unit": "m"
+            }
+          ]
+        },
+        {
+          "lb": 64,
+          "pe": 4,
+          "in": 0.013,
+          "mm": 0.33,
+          "packages": [
+            {
+              "length": 300,
+              "unit": "m"
+            },
+            {
+              "length": 400,
+              "unit": "m"
+            },
+            {
+              "length": 500,
+              "unit": "m"
+            },
+            {
+              "length": 600,
+              "unit": "m"
+            },
+            {
+              "length": 1200,
+              "unit": "m"
+            }
+          ]
+        },
+        {
+          "lb": 78,
+          "pe": 5,
+          "in": 0.0146,
+          "mm": 0.37,
+          "packages": [
+            {
+              "length": 300,
+              "unit": "m"
+            },
+            {
+              "length": 400,
+              "unit": "m"
+            },
+            {
+              "length": 500,
+              "unit": "m"
+            },
+            {
+              "length": 600,
+              "unit": "m"
+            },
+            {
+              "length": 1200,
+              "unit": "m"
+            }
+          ]
+        },
+        {
+          "lb": 85,
+          "pe": 6,
+          "in": 0.0159,
+          "mm": 0.405,
+          "packages": [
+            {
+              "length": 300,
+              "unit": "m"
+            },
+            {
+              "length": 400,
+              "unit": "m"
+            },
+            {
+              "length": 500,
+              "unit": "m"
+            },
+            {
+              "length": 600,
+              "unit": "m"
+            },
+            {
+              "length": 1200,
+              "unit": "m"
+            }
+          ]
+        },
+        {
+          "lb": 112,
+          "pe": 8,
+          "in": 0.0185,
+          "mm": 0.47,
+          "packages": [
+            {
+              "length": 300,
+              "unit": "m"
+            },
+            {
+              "length": 600,
+              "unit": "m"
+            },
+            {
+              "length": 1200,
+              "unit": "m"
+            }
+          ]
+        }
+      ],
+      "chartUnits": [
+        "in",
+        "mm"
+      ],
+      "inchDecimals": 4,
+      "diameterUnit": "mm",
+      "labSamples": [
+        {
+          "pe": 3,
+          "lb": 48,
+          "quoted": 0.285,
+          "measured": 0.363,
+          "url": "https://linelaboratory.com/individual-line-summary/?wdt_var1=56"
+        }
+      ],
+      "labNote": "Each row describes the exact size tested. Lab quoted diameter and measured average are separate from the maker chart and are not used for the capacity estimate.",
+      "guidanceTitle": "Planning a color-marked jigging fill",
+      "guidance": [
+        "The ten-color sequence changes every 10 m. Count marks to track line paid out, not vertical depth: drift and line angle separate the two. Package choices also change by PE size."
+      ]
+    },
+    "varivas-avani-casting-pe-max-power-x8": {
+      "presentation": "diameter-reference",
+      "brand": "VARIVAS",
+      "model": "Avani Casting PE Max Power X8",
+      "shortName": "Avani Casting PE Max Power X8",
+      "lineType": "Braid",
+      "slug": "varivas-avani-casting-pe-max-power-x8-diameter-capacity-guide",
+      "h1": "VARIVAS Avani Casting PE Max Power X8",
+      "seoTitle": "VARIVAS Avani Casting PE Max Power X8 Diameter Chart & Capacity | ReelCalc",
+      "metaDescription": "VARIVAS Avani Casting PE Max Power X8 specifications for 20.2 to 112 lb: compare published diameters and verified spool lengths with separate sample-specific lab results.",
+      "quickSummary": "VARIVAS Avani Casting PE Max Power X8 is an eight-strand PE braid for offshore lure casting. This guide covers 20.2 to 112 lb.",
+      "construction": "8-strand PE braid",
+      "strengthBasis": "Maximum lb",
+      "chartNote": "Manufacturer approximate diameters; PE size is not a measured diameter. Independent measurements are limited to the samples identified here. PE 10 and 12 have no published US diameter and are omitted.",
+      "sourceNote": "Manufacturer approximate diameters; PE size is not a measured diameter. Independent measurements are limited to the samples identified here.",
+      "localImagePath": "assets/line-pages/varivas-avani-casting-pe-max-power-x8.jpg",
+      "imageAlt": "VARIVAS Avani Casting PE Max Power X8 manufacturer package",
+      "imageUrl": "https://www.varivas.fishing/wp-content/uploads/2020/04/casting-pe-max-power-x8.jpg",
+      "faqs": [
+        {
+          "question": "Which diameter should I enter for PE 6?",
+          "answer": "The US chart prints 0.405 mm. For its 85 lb sample the lab cites 0.418 mm as quoted and 0.499 mm as measured. Those are three distinct values; the estimator uses 0.405 mm."
+        },
+        {
+          "question": "How much space does 112 lb take compared with 20.2 lb?",
+          "answer": "At the same fill level, the 112 lb size holds about 12% as many yards as the 20.2 lb size, based on the published millimeter diameters of 0.165 and 0.47 mm. The comparison assumes equal packing; it is not a measured fill."
+        }
+      ],
+      "sources": [
+        {
+          "label": "VARIVAS Avani Casting PE Max Power X8 US product specifications",
+          "url": "https://www.varivas.fishing/product/avani-casting-pe-max-power-x8/",
+          "note": "Manufacturer size chart and spool specifications for this family."
+        },
+        {
+          "label": "VARIVAS Japan: Avani Casting PE Max Power X8",
+          "url": "https://www.varivas.co.jp/en/lineup/products/id-4693/",
+          "note": "Manufacturer rating terminology and family identity; diameters above use the US chart."
+        }
+      ],
+      "role": "diameter-reference",
+      "referenceRows": [
+        {
+          "lb": 20.2,
+          "pe": 1,
+          "in": 0.0065,
+          "mm": 0.165,
+          "packages": [
+            {
+              "length": 300,
+              "unit": "m"
+            }
+          ]
+        },
+        {
+          "lb": 24.1,
+          "pe": 1.2,
+          "in": 0.0073,
+          "mm": 0.185,
+          "packages": [
+            {
+              "length": 300,
+              "unit": "m"
+            }
+          ]
+        },
+        {
+          "lb": 28.6,
+          "pe": 1.5,
+          "in": 0.0081,
+          "mm": 0.205,
+          "packages": [
+            {
+              "length": 300,
+              "unit": "m"
+            }
+          ]
+        },
+        {
+          "lb": 33,
+          "pe": 2,
+          "in": 0.0093,
+          "mm": 0.235,
+          "packages": [
+            {
+              "length": 200,
+              "unit": "m"
+            },
+            {
+              "length": 300,
+              "unit": "m"
+            }
+          ]
+        },
+        {
+          "lb": 40,
+          "pe": 2.5,
+          "in": 0.0102,
+          "mm": 0.26,
+          "packages": [
+            {
+              "length": 200,
+              "unit": "m"
+            },
+            {
+              "length": 300,
+              "unit": "m"
+            }
+          ]
+        },
+        {
+          "lb": 48,
+          "pe": 3,
+          "in": 0.0112,
+          "mm": 0.285,
+          "packages": [
+            {
+              "length": 200,
+              "unit": "m"
+            },
+            {
+              "length": 300,
+              "unit": "m"
+            }
+          ]
+        },
+        {
+          "lb": 64,
+          "pe": 4,
+          "in": 0.013,
+          "mm": 0.33,
+          "packages": [
+            {
+              "length": 200,
+              "unit": "m"
+            },
+            {
+              "length": 300,
+              "unit": "m"
+            },
+            {
+              "length": 400,
+              "unit": "m"
+            }
+          ]
+        },
+        {
+          "lb": 78,
+          "pe": 5,
+          "in": 0.0146,
+          "mm": 0.37,
+          "packages": [
+            {
+              "length": 200,
+              "unit": "m"
+            },
+            {
+              "length": 300,
+              "unit": "m"
+            },
+            {
+              "length": 400,
+              "unit": "m"
+            }
+          ]
+        },
+        {
+          "lb": 85,
+          "pe": 6,
+          "in": 0.0159,
+          "mm": 0.405,
+          "packages": [
+            {
+              "length": 200,
+              "unit": "m"
+            },
+            {
+              "length": 300,
+              "unit": "m"
+            },
+            {
+              "length": 400,
+              "unit": "m"
+            }
+          ]
+        },
+        {
+          "lb": 112,
+          "pe": 8,
+          "in": 0.0185,
+          "mm": 0.47,
+          "packages": [
+            {
+              "length": 200,
+              "unit": "m"
+            },
+            {
+              "length": 300,
+              "unit": "m"
+            },
+            {
+              "length": 400,
+              "unit": "m"
+            }
+          ]
+        }
+      ],
+      "chartUnits": [
+        "in",
+        "mm"
+      ],
+      "inchDecimals": 4,
+      "diameterUnit": "mm",
+      "labSamples": [
+        {
+          "pe": 6,
+          "lb": 85,
+          "quoted": 0.418,
+          "measured": 0.499,
+          "url": "https://linelaboratory.com/individual-line-summary/?wdt_var1=306"
+        },
+        {
+          "pe": 8,
+          "lb": 112,
+          "quoted": 0.47,
+          "measured": 0.623,
+          "url": "https://linelaboratory.com/individual-line-summary/?wdt_var1=174"
+        }
+      ],
+      "labNote": "Each row describes the exact size tested. Lab quoted diameter and measured average are separate from the maker chart and are not used for the capacity estimate.",
+      "guidanceTitle": "Distinguishing standard Casting X8",
+      "guidance": [
+        "Look for the white offshore casting line with sight marks every 25 m. At PE 1 its US chart says 0.165 mm, while Shore Master at the same 20.2 lb rating says 0.171 mm. Choose the family before choosing the size."
+      ]
+    },
+    "varivas-avani-casting-shore-master-max-power-pe-x8": {
+      "presentation": "diameter-reference",
+      "brand": "VARIVAS",
+      "model": "Avani Casting Shore Master Max Power PE X8",
+      "shortName": "Avani Casting Shore Master Max Power PE X8",
+      "lineType": "Braid",
+      "slug": "varivas-avani-casting-shore-master-max-power-pe-x8-diameter-capacity-guide",
+      "h1": "VARIVAS Avani Casting Shore Master Max Power PE X8",
+      "seoTitle": "VARIVAS Avani Casting Shore Master Max Power PE X8 Diameter Chart & Capacity | ReelCalc",
+      "metaDescription": "VARIVAS Avani Casting Shore Master Max Power PE X8 specifications for 14.5 to 33 lb: compare published diameters and verified spool lengths with separate sample-specific lab results.",
+      "quickSummary": "VARIVAS Avani Casting Shore Master Max Power PE X8 is an eight-strand PE braid for casting from shore. This guide covers 14.5 to 33 lb.",
+      "construction": "8-strand PE braid",
+      "strengthBasis": "Maximum lb",
+      "chartNote": "Manufacturer approximate diameters; PE size is not a measured diameter. Independent measurements are limited to the samples identified here. ",
+      "sourceNote": "Manufacturer approximate diameters; PE size is not a measured diameter. Independent measurements are limited to the samples identified here.",
+      "localImagePath": "assets/line-pages/varivas-avani-casting-shore-master-max-power-pe-x8.jpg",
+      "imageAlt": "VARIVAS Avani Casting Shore Master Max Power PE X8 manufacturer package",
+      "imageUrl": "https://www.varivas.fishing/wp-content/uploads/2020/06/casting-pe-shore-master-x8_compress.jpg",
+      "faqs": [
+        {
+          "question": "Does the abbreviated lab title refer to standard Casting PE?",
+          "answer": "The report identifies Shore Master within the test and links to that family. The PE 6 and PE 8 standard Casting X8 results do not belong on this chart."
+        },
+        {
+          "question": "How much space does 33 lb take compared with 14.5 lb?",
+          "answer": "At the same fill level, the 33 lb size holds about 30% as many yards as the 14.5 lb size, based on the published millimeter diameters of 0.132 and 0.242 mm. The comparison assumes equal packing; it is not a measured fill."
+        }
+      ],
+      "sources": [
+        {
+          "label": "VARIVAS Avani Casting Shore Master Max Power PE X8 US product specifications",
+          "url": "https://www.varivas.fishing/products/avani-casting-pe-shore-master-x8/",
+          "note": "Manufacturer size chart and spool specifications for this family."
+        },
+        {
+          "label": "VARIVAS Japan: Avani Casting Shore Master Max Power PE X8",
+          "url": "https://www.varivas.co.jp/en/lineup/products/id-4633/",
+          "note": "Manufacturer rating terminology and family identity; diameters above use the US chart."
+        }
+      ],
+      "role": "diameter-reference",
+      "referenceRows": [
+        {
+          "lb": 14.5,
+          "pe": 0.6,
+          "in": 0.0052,
+          "mm": 0.132,
+          "packages": [
+            {
+              "length": 200,
+              "unit": "m"
+            }
+          ]
+        },
+        {
+          "lb": 16.7,
+          "pe": 0.8,
+          "in": 0.006,
+          "mm": 0.153,
+          "packages": [
+            {
+              "length": 200,
+              "unit": "m"
+            }
+          ]
+        },
+        {
+          "lb": 20.2,
+          "pe": 1,
+          "in": 0.0067,
+          "mm": 0.171,
+          "packages": [
+            {
+              "length": 200,
+              "unit": "m"
+            }
+          ]
+        },
+        {
+          "lb": 24.1,
+          "pe": 1.2,
+          "in": 0.0075,
+          "mm": 0.191,
+          "packages": [
+            {
+              "length": 200,
+              "unit": "m"
+            }
+          ]
+        },
+        {
+          "lb": 28.6,
+          "pe": 1.5,
+          "in": 0.0082,
+          "mm": 0.209,
+          "packages": [
+            {
+              "length": 200,
+              "unit": "m"
+            }
+          ]
+        },
+        {
+          "lb": 33,
+          "pe": 2,
+          "in": 0.0095,
+          "mm": 0.242,
+          "packages": [
+            {
+              "length": 200,
+              "unit": "m"
+            }
+          ]
+        }
+      ],
+      "chartUnits": [
+        "in",
+        "mm"
+      ],
+      "inchDecimals": 4,
+      "diameterUnit": "mm",
+      "labSamples": [
+        {
+          "pe": 0.8,
+          "lb": 16.7,
+          "quoted": 0.153,
+          "measured": 0.199,
+          "url": "https://linelaboratory.com/portfolio/varivas-avani-casting-pe-0-8-braid/"
+        }
+      ],
+      "labNote": "Each row describes the exact size tested. Lab quoted diameter and measured average are separate from the maker chart and are not used for the capacity estimate.",
+      "guidanceTitle": "Identifying the shore-casting edition",
+      "guidance": [
+        "This is the white 200 m Shore Master edition. The PE 0.8 row is rated 16.7 lb and labelled 0.153 mm. Its report measured 0.199 mm on that particular sample, not on every spool in the range."
+      ]
+    },
+    "varivas-high-grade-pe-marking-type-ii-x8": {
+      "presentation": "diameter-reference",
+      "brand": "VARIVAS",
+      "model": "High Grade PE Marking Type II X8",
+      "shortName": "High Grade PE Marking Type II X8",
+      "lineType": "Braid",
+      "slug": "varivas-high-grade-pe-marking-type-ii-x8-diameter-capacity-guide",
+      "h1": "VARIVAS High Grade PE Marking Type II X8 (discontinued)",
+      "seoTitle": "VARIVAS High Grade PE Marking Type II X8 Diameter Chart & Capacity | ReelCalc",
+      "metaDescription": "VARIVAS High Grade PE Marking Type II X8 specifications for 13 to 37 lb: compare published diameters and verified spool lengths with separate sample-specific lab results.",
+      "quickSummary": "Discontinued line. VARIVAS High Grade PE Marking Type II X8 is an eight-strand PE braid for tracking casting distance in fresh or salt water. This guide covers 13 to 37 lb.",
+      "construction": "8-strand PE braid",
+      "strengthBasis": "Class/max lb",
+      "chartNote": "Manufacturer approximate diameters; PE size is not a measured diameter. Independent measurements are limited to the samples identified here. ",
+      "sourceNote": "Manufacturer approximate diameters; PE size is not a measured diameter. Independent measurements are limited to the samples identified here.",
+      "localImagePath": "assets/line-pages/varivas-high-grade-pe-marking-type-ii-x8.jpg",
+      "imageAlt": "VARIVAS High Grade PE Marking Type II X8 manufacturer package",
+      "imageUrl": "https://www.varivas.fishing/wp-content/uploads/2020/07/HighGrade-Marking-Type2-X8.jpg",
+      "faqs": [
+        {
+          "question": "Why does the PE 0.8 result say 0.162 mm?",
+          "answer": "The lab's detailed average and the diameter feed both give 0.162 mm. The narrative says 0.163 mm. This guide uses the detailed result and leaves the manufacturer's 0.153 mm label unchanged."
+        },
+        {
+          "question": "How much space does 37 lb take compared with 13 lb?",
+          "answer": "At the same fill level, the 37 lb size holds about 30% as many yards as the 13 lb size, based on the published millimeter diameters of 0.132 and 0.242 mm. The comparison assumes equal packing; it is not a measured fill."
+        }
+      ],
+      "sources": [
+        {
+          "label": "Archived VARIVAS US size and package chart",
+          "url": "https://web.archive.org/web/20231210105105/https://www.varivas.fishing/product/highgrade-pe-marking-type-ii-x8/",
+          "note": "December 2023 manufacturer capture, including discontinuation notice."
+        }
+      ],
+      "role": "diameter-reference",
+      "referenceRows": [
+        {
+          "lb": 13,
+          "pe": 0.6,
+          "in": 0.0052,
+          "mm": 0.132,
+          "packages": [
+            {
+              "length": 150,
+              "unit": "m"
+            },
+            {
+              "length": 200,
+              "unit": "m"
+            }
+          ]
+        },
+        {
+          "lb": 16,
+          "pe": 0.8,
+          "in": 0.006,
+          "mm": 0.153,
+          "packages": [
+            {
+              "length": 150,
+              "unit": "m"
+            },
+            {
+              "length": 200,
+              "unit": "m"
+            }
+          ]
+        },
+        {
+          "lb": 20,
+          "pe": 1,
+          "in": 0.0067,
+          "mm": 0.171,
+          "packages": [
+            {
+              "length": 150,
+              "unit": "m"
+            },
+            {
+              "length": 200,
+              "unit": "m"
+            }
+          ]
+        },
+        {
+          "lb": 23,
+          "pe": 1.2,
+          "in": 0.0075,
+          "mm": 0.191,
+          "packages": [
+            {
+              "length": 150,
+              "unit": "m"
+            },
+            {
+              "length": 200,
+              "unit": "m"
+            }
+          ]
+        },
+        {
+          "lb": 31,
+          "pe": 1.5,
+          "in": 0.0082,
+          "mm": 0.209,
+          "packages": [
+            {
+              "length": 150,
+              "unit": "m"
+            },
+            {
+              "length": 200,
+              "unit": "m"
+            }
+          ]
+        },
+        {
+          "lb": 37,
+          "pe": 2,
+          "in": 0.0095,
+          "mm": 0.242,
+          "packages": [
+            {
+              "length": 150,
+              "unit": "m"
+            },
+            {
+              "length": 200,
+              "unit": "m"
+            }
+          ]
+        }
+      ],
+      "chartUnits": [
+        "in",
+        "mm"
+      ],
+      "inchDecimals": 4,
+      "diameterUnit": "mm",
+      "labSamples": [
+        {
+          "pe": 0.6,
+          "lb": 13,
+          "quoted": 0.132,
+          "measured": 0.143,
+          "url": "https://linelaboratory.com/individual-line-summary/?wdt_var1=19"
+        },
+        {
+          "pe": 0.8,
+          "lb": 16,
+          "quoted": 0.153,
+          "measured": 0.162,
+          "url": "https://linelaboratory.com/portfolio/varivas-high-grade-pe-pe-0-8-braid/"
+        }
+      ],
+      "labNote": "Each row describes the exact size tested. Lab quoted diameter and measured average are separate from the maker chart and are not used for the capacity estimate.",
+      "guidanceTitle": "Identifying a discontinued spool",
+      "guidance": [
+        "Use this chart for existing stock marked High Grade PE Marking Type II X8. Its five-color sequence changes every 10 m. VARIVAS identifies 8 Multicolor as the replacement, not a new name for the same specification."
+      ]
     }
   }
 }

@@ -19,6 +19,8 @@ export function buildLineGuideLinks() {
     const url = new URL(page.url);
     if (url.origin !== "https://www.reelcalc.com" || !url.pathname.startsWith("/lines/p/")) throw new Error(`Invalid guide URL: ${id}`);
     guides[id] = { url: url.href, title: product.h1 };
+    // Page-local reference sizes are not standard catalog identities.
+    if (product.presentation === "diameter-reference") continue;
     const excluded = new Set(product.excludedLineIds || []);
     const choices = catalog.filter(line => line.brand === product.brand && line.model === product.model &&
       line.type === product.lineType && !excluded.has(line.id) && line.lb > 0 && line.dia_in > 0 &&

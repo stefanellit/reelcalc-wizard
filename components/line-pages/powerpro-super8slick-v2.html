@@ -1,0 +1,147 @@
+<article class="rc-line-page rc-line-gold" data-reelcalc-line-page="" data-product-id="powerpro-super8slick-v2" data-asset-base="https://stefanellit.github.io/reelcalc-wizard/">
+  <header class="rc-product-header">
+    <div class="rc-line-inner">
+      <nav class="rc-breadcrumbs" aria-label="Breadcrumb"><a href="https://www.reelcalc.com/">ReelCalc</a><span>/</span><a href="https://www.reelcalc.com/line-database">Line guides</a><span>/</span>PowerPro Super8Slick V2</nav>
+      <h2 class="rc-product-title">PowerPro Super8Slick V2: Onyx</h2>
+      <p class="rc-product-subtitle">Diameter chart, reel capacity &amp; backing guide</p>
+      <div class="rc-product-overview">
+        <figure class="rc-product-figure"><img src="https://stefanellit.github.io/reelcalc-wizard/assets/line-pages/powerpro-super8slick-v2.jpg" alt="PowerPro Super8Slick V2: Onyx fishing line packaging" width="160" height="160" loading="eager" data-line-page-image="assets/line-pages/powerpro-super8slick-v2.jpg"></figure>
+        <div><p class="rc-product-summary">Super8Slick V2 is the eight-carrier PowerPro with a dense weave and coating. In the Onyx series, 8 lb is listed at 0.005 in, but the lab sample was substantially thicker than its quoted diameter. Use the chart to plan the fill and the spool lip to decide when to stop.</p><dl class="rc-product-specs"><div><dt>Construction</dt><dd>Eight-carrier braid with EBT coating</dd></div><div><dt>Listed strengths</dt><dd>8-65 lb</dd></div><div><dt>Line type</dt><dd>Braid main line</dd></div></dl></div>
+      </div>
+      <section class="rc-product-fit" aria-labelledby="product-fit-title"><h2 id="product-fit-title">How to choose a V2 filler</h2><p>The fine 8 and 10 lb rows may be useful where spool space is tight. They differ by only 0.001 in on the manufacturer chart, so verify the strength on the box before treating a near match as the same line. Match line strength to your rod and cover; the lab sample is not a reason to increase your drag.</p></section>
+      <nav class="rc-page-nav" aria-label="On this page"><a href="#use-this-line">Calculator</a><a href="#diameter-chart">Diameter chart</a><a href="#line-guide">Choosing your setup</a><a href="#compare-lines">Compare lines</a></nav>
+    </div>
+  </header>
+
+  <section class="rc-section rc-calculator-section" id="use-this-line" aria-labelledby="line-tool-title">
+    <div class="rc-line-inner">
+      <div class="rc-section-heading rc-tool-heading"><div><span class="rc-eyebrow">Your line. Your reel.</span><h2 id="line-tool-title">How much Super8Slick V2 will fit?</h2></div><span class="rc-tool-status" id="rcToolStatus" role="status">Loading line data</span></div>
+      <div class="rc-tool-shell">
+        <div class="rc-loading" id="rcLoading" role="status">Loading reel and line data...</div>
+        <div id="rcInteractive" hidden="">
+          <div class="rc-control-grid">
+            <fieldset class="rc-control-step"><legend><span class="rc-step-number">1</span>Your line</legend>
+              <label class="rc-field"><span>PowerPro Super8Slick V2 strength</span><select id="rcStrength"></select></label>
+              <div class="rc-selected-line" id="rcSelectedLine" aria-live="polite"></div>
+              <label class="rc-field"><span>Retail spool length</span><select id="rcSpool"></select></label>
+              <div class="rc-selected-line-offer" id="rcSelectedLineOffer" hidden=""></div>
+              <a class="rc-inline-link" href="#diameter-chart">Full diameter chart</a>
+            </fieldset>
+            <fieldset class="rc-control-step"><legend><span class="rc-step-number">2</span>Your reel</legend>
+              <div class="rc-segmented" id="rcReelSource" role="group" aria-label="Reel details"><button type="button" data-reel-source="database" aria-pressed="true">Find my reel</button><button type="button" data-reel-source="manual" aria-pressed="false" aria-controls="rcManualReel">My reel isn't listed</button></div>
+              <div id="rcCatalogReel">
+              <div class="rc-segmented" id="rcReelType" role="group" aria-label="Reel type"><button type="button" data-reel-type="spinning" aria-pressed="true">Spinning</button><button type="button" data-reel-type="baitcasting" aria-pressed="false">Baitcasting</button></div>
+              <label class="rc-field"><span>Brand</span><select id="rcReelBrand"></select></label>
+              <label class="rc-field"><span>Series</span><select id="rcReelModel" disabled=""></select></label>
+              <label class="rc-field"><span>Exact model / size</span><select id="rcReelSize" disabled=""></select></label>
+              </div>
+              <div id="rcManualReel" hidden="">
+                <p class="rc-manual-guide">Enter the capacity printed on your reel. Use its braid rating if available. Otherwise, use its mono rating.</p>
+                <label class="rc-field"><span>Rating on the reel</span><select id="rcManualType"><option value="braid">Braid rating</option><option value="mono">Mono rating</option></select></label>
+                <label class="rc-field"><span>Rated strength (lb)</span><input id="rcManualStrength" type="number" min="0.1" max="1000" step="any" inputmode="decimal" placeholder="15" aria-describedby="rcManualHelp rcManualError"></label>
+                <div class="rc-unit-fields"><label class="rc-field"><span>Rated capacity</span><input id="rcManualCapacity" type="number" min="0.1" max="100000" step="any" inputmode="decimal" placeholder="200" aria-describedby="rcManualError"></label><label class="rc-field"><span>Unit</span><select id="rcManualCapacityUnit" aria-label="Rated capacity unit"><option value="yd">Yards</option><option value="m">Meters</option></select></label></div>
+                <div class="rc-unit-fields"><label class="rc-field"><span>Printed diameter (optional)</span><input id="rcManualDiameter" type="number" min="0" step="any" inputmode="decimal" aria-describedby="rcManualHelp rcManualError"></label><label class="rc-field"><span>Unit</span><select id="rcManualDiameterUnit" aria-label="Printed diameter unit"><option value="mm">mm</option><option value="in">in</option></select></label></div>
+                <p class="rc-manual-guide" id="rcManualHelp">Use one matching capacity entry from the reel. If it lists a diameter for that entry, enter it instead of, or alongside, the lb test.</p>
+                <p class="rc-manual-guide" id="rcManualError" role="status"></p>
+              </div>
+            </fieldset>
+            <fieldset class="rc-control-step"><legend><span class="rc-step-number">3</span>Your spool plan</legend>
+              <label class="rc-field" id="rcWorkingYardsField"><span id="rcWorkingYardsLabel">Main line to put on the reel (yards)</span><input id="rcWorkingYards" type="number" min="0.1" max="10000" step="any" inputmode="decimal"></label>
+              <div class="rc-full-spool-result" id="rcFullSpoolResult" hidden=""><span id="rcFullSpoolLabel">Estimated full-spool capacity</span><output id="rcFullSpoolAmount" aria-labelledby="rcFullSpoolLabel" aria-describedby="rcFullSpoolHelp">Choose a reel</output></div>
+              <p id="rcFullSpoolHelp" class="rc-manual-guide" hidden=""></p>
+              <div class="rc-backing-mode-row"><button type="button" class="rc-button rc-button-secondary rc-backing-mode-button" id="rcBackingModeButton" aria-pressed="false" aria-controls="rcBackingControls">I don't want to use backing</button><span id="rcBackingModeStatus" class="rc-backing-mode-status" hidden="">Full-spool capacity</span></div>
+              <div id="rcBackingControls"><label class="rc-field"><span>Backing brand</span><select id="rcBackingBrand"></select></label><div class="rc-inline-fields"><label class="rc-field"><span>Backing model</span><select id="rcBackingModel" disabled=""></select></label><label class="rc-field"><span>Backing strength</span><select id="rcBackingLb" disabled=""></select></label></div></div>
+            </fieldset>
+          </div>
+          <div class="rc-tool-action"><button type="button" class="rc-button rc-button-primary" id="rcCalculate">Calculate my setup</button><span id="rcCalculationHelp" role="status">Choose an exact reel to continue.</span></div>
+          <div class="rc-results" id="rcResults" aria-live="polite" hidden=""></div>
+        </div>
+        <noscript><p class="rc-error">The calculator needs JavaScript. The diameter chart and line guide below are still available.</p></noscript>
+      </div>
+      <p class="rc-tool-footnote">Calculated estimates, not measured fills. Stop at the reel manufacturer's fill level even if some line remains.</p>
+    </div>
+  </section>
+
+  <section class="rc-section" id="diameter-chart" aria-labelledby="diameter-chart-title"><div class="rc-line-inner">
+    <div class="rc-section-heading"><span class="rc-eyebrow">The numbers behind the setup</span><h2 id="diameter-chart-title">PowerPro Super8Slick V2 diameter chart</h2><p>US Onyx, SKU suffix X. The inch column is from the manufacturer catalog. The mm column is cross-checked against a separately published retailer table. Only strengths where both agree with existing ReelCalc entries are included.</p></div>
+    <div class="rc-table-wrap rc-static-chart"><table class="rc-table rc-diameter-chart"><caption>Listed diameters and offered spool lengths. Retail stock varies.</caption><thead><tr><th scope="col">Strength</th><th scope="col">Inches</th><th scope="col">mm</th><th scope="col">Spools (yd)</th></tr></thead><tbody><tr data-chart-line="powerpro-super8slick-v2-braid-8">
+    <th scope="row"><button type="button" class="rc-chart-pick" data-select-line="powerpro-super8slick-v2-braid-8" aria-label="Use PowerPro Super8Slick V2 8 lb" aria-pressed="false" disabled="">8 lb</button></th>
+    <td>0.005</td><td>0.130</td>
+    <td>150, 300, 1500, 3000</td>
+  </tr>
+<tr data-chart-line="powerpro-super8slick-v2-braid-10">
+    <th scope="row"><button type="button" class="rc-chart-pick" data-select-line="powerpro-super8slick-v2-braid-10" aria-label="Use PowerPro Super8Slick V2 10 lb" aria-pressed="false" disabled="">10 lb</button></th>
+    <td>0.006</td><td>0.150</td>
+    <td>150, 300, 1500, 3000</td>
+  </tr>
+<tr data-chart-line="powerpro-super8slick-v2-braid-20">
+    <th scope="row"><button type="button" class="rc-chart-pick" data-select-line="powerpro-super8slick-v2-braid-20" aria-label="Use PowerPro Super8Slick V2 20 lb" aria-pressed="false" disabled="">20 lb</button></th>
+    <td>0.009</td><td>0.230</td>
+    <td>150, 300, 1500, 3000</td>
+  </tr>
+<tr data-chart-line="powerpro-super8slick-v2-braid-30">
+    <th scope="row"><button type="button" class="rc-chart-pick" data-select-line="powerpro-super8slick-v2-braid-30" aria-label="Use PowerPro Super8Slick V2 30 lb" aria-pressed="false" disabled="">30 lb</button></th>
+    <td>0.011</td><td>0.280</td>
+    <td>150, 300, 1500, 3000</td>
+  </tr>
+<tr data-chart-line="powerpro-super8slick-v2-braid-50">
+    <th scope="row"><button type="button" class="rc-chart-pick" data-select-line="powerpro-super8slick-v2-braid-50" aria-label="Use PowerPro Super8Slick V2 50 lb" aria-pressed="false" disabled="">50 lb</button></th>
+    <td>0.014</td><td>0.360</td>
+    <td>150, 300, 1500, 3000</td>
+  </tr>
+<tr data-chart-line="powerpro-super8slick-v2-braid-65">
+    <th scope="row"><button type="button" class="rc-chart-pick" data-select-line="powerpro-super8slick-v2-braid-65" aria-label="Use PowerPro Super8Slick V2 65 lb" aria-pressed="false" disabled="">65 lb</button></th>
+    <td>0.016</td><td>0.410</td>
+    <td>150, 300, 1500, 3000</td>
+  </tr></tbody></table></div>
+  </div></section>
+
+
+  <section class="rc-section" id="lab-diameter" aria-labelledby="lab-diameter-title"><div class="rc-line-inner">
+    <div class="rc-section-heading"><h2 id="lab-diameter-title">Line Laboratory: 8 lb sample</h2>
+    <p>The lab lists this sample as "Power Pro Super Slick v2". Its quoted diameter is 0.13 mm; its <strong>measured average is 0.312 mm</strong>. This is a measurement of the tested sample, not the diameter of every spool or a measurement of yardage on a reel.</p></div>
+    <a class="rc-inline-link" href="https://linelaboratory.com/?portfolio=powerpro-super-slick-v2-8lb">Read the 8 lb lab test</a>
+  </div></section>
+  <section class="rc-section rc-guide-section" id="line-guide" aria-labelledby="guide-title"><div class="rc-line-inner">
+    <div class="rc-section-heading"><span class="rc-eyebrow">Choosing your setup</span><h2 id="guide-title">Choosing your Super8Slick V2 strength</h2></div>
+    <div class="rc-strength-guide"><div class="rc-editorial-copy"><p>At 20 lb the listed diameter is 0.009 in; at 30 lb it is 0.011 in. If you move up in strength on the same reel, recheck how much of the 150 yd filler will fit above any existing backing.</p>
+<p>The heavy Onyx rows here are 50 and 65 lb. Neither a lab test on the 8 lb sample nor the strand count tells you their measured diameters. Use their own listed rows.</p><p class="rc-editorial-note">Listed diameters drive the calculator. The independent lab sample is not a reel-fill test or a correction factor for other strengths.</p></div><div class="rc-strength-next"><h3>Want a guided recommendation?</h3><a class="rc-inline-link" id="rcStrengthWizard" href="https://www.reelcalc.com/reelcalc-wizard">Continue in the Setup Wizard</a></div></div>
+  </div></section>
+
+  <section class="rc-section" id="compare-lines" aria-labelledby="diameter-intelligence-title"><div class="rc-line-inner">
+    <div class="rc-section-heading"><span class="rc-eyebrow">Compare actual diameters</span><h2 id="diameter-intelligence-title">Same pound test, different diameters</h2></div>
+    <div class="rc-intelligence-grid"><div id="rcDiameterSummary" class="rc-intelligence-summary" aria-live="polite"><h3>At your selected strength</h3><p>Loading diameter comparisons...</p></div><div class="rc-switch-tool"><h3>What changes with another line?</h3><label class="rc-field"><span>Compare with</span><select id="rcReplacement"></select></label><div class="rc-switch-result" id="rcSwitchResult" aria-live="polite">Select a replacement line to compare.</div><a class="rc-inline-link" id="rcReplacementWizard" href="https://www.reelcalc.com/reelcalc-wizard" hidden="">Use this alternative in the Wizard</a></div></div>
+    <h3 class="rc-alternatives-title">Nearby diameters in the line database</h3><div class="rc-table-wrap"><table class="rc-table rc-alternatives-table"><thead><tr><th scope="col">Line</th><th scope="col">Strength</th><th scope="col">Inches</th><th scope="col">Difference</th></tr></thead><tbody id="rcAlternatives"><tr><td colspan="4">Loading line database...</td></tr></tbody></table></div>
+  </div></section>
+
+  <section class="rc-section rc-guide-section" aria-labelledby="spooling-title"><div class="rc-line-inner"><div class="rc-section-heading"><span class="rc-eyebrow">At the spooling bench</span><h2 id="spooling-title">Backing, working line &amp; leaders</h2></div><div class="rc-spooling-grid"><div><h3>Check the V2 marking</h3><p>Look for Super 8 Slick V2 on the box. The original Super8Slick, standard PowerPro and Maxcuatro have different product records. Black Onyx is a color designation, not a line size.</p></div>
+<div><h3>Separate purchase size from fill size</h3><p>The same 8 lb Onyx line has 150 and 300 yd fillers as well as bulk spools. Buying 300 yd does not mean putting 300 yd on the reel. Set the working length first and put backing underneath only if needed.</p></div></div></div></section>
+
+  <section class="rc-section" aria-labelledby="examples-title"><div class="rc-line-inner"><div class="rc-section-heading"><span class="rc-eyebrow">Calculated examples</span><h2 id="examples-title">How Much Fits on These Reels?</h2><p>Estimated full-spool capacity for the Super8Slick V2 strength selected above, with no backing. These are calculated examples, not physical tests or recommendations for every pairing.</p></div><div id="rcExamples" class="rc-example-grid" data-example-mode="capacity" aria-live="polite"><p>Loading capacity estimates...</p></div></div></section>
+
+  <section class="rc-section rc-guide-section" aria-labelledby="faq-title"><div class="rc-line-inner"><div class="rc-section-heading"><h2 id="faq-title">Super8Slick V2 questions, answered</h2></div><div class="rc-faq-list"><details>
+    <summary>Why is the 8 lb lab value larger than the listed diameter?</summary>
+    <p>The 0.13 mm figure is a quoted nominal size; 0.312 mm is the average measured on the lab's sample. Those numbers describe different things. Neither is a measured fill on your reel.</p>
+  </details>
+<details>
+    <summary>Where are the 15 and 40 lb rows?</summary>
+    <p>The available metric specifications do not agree with the existing catalog rows. They are omitted rather than pairing an inch diameter with an uncertain mm value.</p>
+  </details></div></div></section>
+
+  <section class="rc-section rc-sources-section" id="sources" aria-labelledby="sources-title"><div class="rc-line-inner"><h2 id="sources-title">Specifications &amp; sources</h2><p>Shimano's US catalog page 245 lists the Onyx SKU, pound test, yardage and physical diameter in inches. Current Shimano listings confirm the package identities; Fish &amp; Tackle provides the separate mm figures. Other colors and editions are outside this chart.</p><p>Calculations use the catalog's listed inch diameters. Published inch and millimeter values may differ slightly because of rounding.</p><ul class="rc-source-list"><li>
+    <a href="https://storage.westernbass.com/brochures/2019_shimano/page245/index.html" target="_blank" rel="noopener">Shimano US product catalog, page 245</a>
+    <small>Physical diameter in inches and exact product codes; not the comparable mono column.</small>
+  </li>
+<li>
+    <a href="https://fishshop.shimano.com/products/powerprosuper8slick-v2" target="_blank" rel="noopener">PowerPro product and package options</a>
+    <small>Family identification and current package codes. Availability can change.</small>
+  </li>
+<li>
+    <a href="https://fishandtackle.com/products/powerpro-super-slick-150yd-spools" target="_blank" rel="noopener">Fish &amp; Tackle metric chart</a>
+    <small>Separate retail mm cross-check only. Package lengths come from the manufacturer.</small>
+  </li>
+<li>
+    <a href="https://linelaboratory.com/?portfolio=powerpro-super-slick-v2-8lb" target="_blank" rel="noopener">Line Laboratory: Super8Slick V2 8 lb test</a>
+    <small>See Measured Average Diameter in the detailed statistics.</small>
+  </li></ul><p class="rc-footer-links"><a href="https://www.reelcalc.com/line-database" data-internal-destination="line_database">Browse all lines</a><a href="https://www.reelcalc.com/reel-comparison" data-internal-destination="reel_comparison">Compare reels</a><a href="#use-this-line">Back to calculator</a></p></div></section>
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"WebPage","@id":"https://www.reelcalc.com/lines/p/powerpro-super8slick-v2-diameter-capacity-guide#webpage","url":"https://www.reelcalc.com/lines/p/powerpro-super8slick-v2-diameter-capacity-guide","name":"PowerPro Super8Slick V2 Diameter Chart & Lab Comparison | ReelCalc","description":"Compare Super8Slick V2 listed diameters and spool lengths with the Line Laboratory 8 lb sample. Estimate reel capacity and plan a working fill or backing.","isPartOf":{"@id":"https://www.reelcalc.com/#website"}},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://www.reelcalc.com/"},{"@type":"ListItem","position":2,"name":"Fishing Line Database","item":"https://www.reelcalc.com/line-database"},{"@type":"ListItem","position":3,"name":"PowerPro Super8Slick V2","item":"https://www.reelcalc.com/lines/p/powerpro-super8slick-v2-diameter-capacity-guide"}]},{"@type":"FAQPage","mainEntity":[{"@type":"Question","name":"Why is the 8 lb lab value larger than the listed diameter?","acceptedAnswer":{"@type":"Answer","text":"The 0.13 mm figure is a quoted nominal size; 0.312 mm is the average measured on the lab's sample. Those numbers describe different things. Neither is a measured fill on your reel."}},{"@type":"Question","name":"Where are the 15 and 40 lb rows?","acceptedAnswer":{"@type":"Answer","text":"The available metric specifications do not agree with the existing catalog rows. They are omitted rather than pairing an inch diameter with an uncertain mm value."}}]}]}</script></article>

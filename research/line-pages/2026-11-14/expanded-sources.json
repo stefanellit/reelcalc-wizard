@@ -1,0 +1,2364 @@
+{
+  "checkedAt": "2026-11-14T16:55:17.865Z",
+  "api": {
+    "url": "https://linelaboratory.com/api/v1/braid/diameters/",
+    "count": 201,
+    "sha256": "2a2095b1d750516aea0887b3f676f90d5abb9f6e69583e71a0f8c1b714444f76"
+  },
+  "sourceChecks": [
+    {
+      "checkedAt": "2026-11-14",
+      "catalogCheck": {
+        "checkout": "tmp/reel-expansion-2026-11-14",
+        "cleanCommit": "c2177cdc2af43084ee637965581b222fc1656fab",
+        "registries": [
+          "data/line-page-products.json",
+          "data/line-guide-links.json",
+          "data/line-page-imports.json",
+          "generated/line-pages/launch-settings.json",
+          "generated/line-pages/imported-products.json",
+          "data/lines.json",
+          "data/pe-lines.json"
+        ],
+        "publicSitemap": "https://www.reelcalc.com/sitemap.xml",
+        "publicLineProductPathsChecked": 121,
+        "squarespaceExport": "products_Oct-18_08-56-39PM.csv",
+        "exportLineProductsChecked": 121,
+        "finding": "No exact family guide or standard/PE line ID was found. All proposed URLs returned 404 on the check date. Older export checked for unlisted products; unseen private drafts created since that export cannot be ruled out."
+      },
+      "evidence": {
+        "diameters": "Manufacturer nominal diameters, not independent measurements. Sufix publishes inches for these rows; no millimetres were inferred. Sunline prints inch and mm separately.",
+        "packages": "US retail sizes in yards. Sufix rows give one verified example per strength, not all colors or spool lengths. The childSku URL identifies the exact shop SKU. An empty length list means verified diameter only. Sunline's product page supplies the common pack length.",
+        "images": "Official US family product photos; the gallery links returned HTTP 200 and image/png or image/jpeg. They do not identify every row's color or strength.",
+        "labIdentity": "No exact family test verified in the checkout's lab records, current Line Laboratory braid diameter feed, line inventory, mono summary or public test-page search. A null URL means unverified, not proof the line was never tested.",
+        "labSources": [
+          "https://linelaboratory.com/api/v1/braid/diameters/",
+          "https://linelaboratory.com/line-inventory/",
+          "https://linelaboratory.com/monofilament-summary/"
+        ]
+      }
+    },
+    {
+      "checkedAt": "2026-11-14",
+      "catalogCheck": {
+        "checkout": "tmp/reel-expansion-2026-11-14",
+        "registries": [
+          "data/line-page-products.json",
+          "data/line-guide-links.json",
+          "data/line-page-imports.json",
+          "generated/line-pages/launch-settings.json",
+          "generated/line-pages/imported-products.json"
+        ],
+        "publicSitemap": "https://www.reelcalc.com/sitemap.xml",
+        "publicLineProductPathsChecked": 121,
+        "finding": "None of the five families appeared under VARIVAS, Avani or the alternate HighGrade/High Grade and Shore Master names. No standard data/lines.json row exists for these families. A peLineId refers only to an exact data/pe-lines.json row; do not pass one off as a standard wizard line ID."
+      },
+      "evidence": {
+        "labApi": "https://linelaboratory.com/api/v1/braid/diameters/",
+        "apiRowCount": 201,
+        "labInventory": "https://linelaboratory.com/line-inventory/",
+        "testLinkIndex": "https://linelaboratory.com/braid-summary-old/",
+        "labSummary": "https://linelaboratory.com/braid-summary/",
+        "manufacturerRegion": "VARIVAS US (varivas.fishing)",
+        "chartBasis": "Manufacturer-published approximate diameters, not physical measurements by ReelCalc. PE/gou is a size designation, not a diameter. Inch and metric values are transcribed separately. Lengths are metres. Rows without a published diameter are excluded.",
+        "labBasis": "Test rows match family, PE and rated lb. QuotedDiameter and AverageDiameter are separate API fields, both in mm. Test reports identify the manufacturer product. A test applies only to its named strength and sample, not to adjacent rows or all spool lengths.",
+        "catalogJoin": "All families have standardLineId null. A null peLineId means there is no exact PE-catalog row. Matching IDs are evidence, not authorization to create or edit calculator rows.",
+        "imageBasis": "Official family product photos, not strength-specific photos. Image URLs returned HTTP 200 with image/jpeg; links only, no assets copied."
+      }
+    }
+  ],
+  "families": [
+    {
+      "brand": "Sufix",
+      "model": "Siege",
+      "slug": "sufix-siege",
+      "material": "Monofilament",
+      "standardLineId": null,
+      "peLineId": null,
+      "source": "https://www.rapala.com/us_en/siege",
+      "chartUrl": "https://www.rapala.com/us_en/siege",
+      "imageUrl": "https://www.rapala.eu/img/940/940/resize/catalog/product/7/d/7d360041e395c3_rbg4b8ppgd3l9fa8hij7d07d1f_42f7ebcd.png",
+      "imageSource": "https://www.rapala.com/us_en/siege",
+      "imageAlt": "Representative Sufix Siege package, 20 lb, Neon Tangerine",
+      "strengthBasis": "Manufacturer-rated lb test",
+      "useCase": "Casting around abrasive cover",
+      "notes": "US strength range, not the Canadian 40 lb entry. US copy says 25 and 30 lb come only in 250 yd; the US SKU records say 330 yd. Both strengths have verified diameters but neither pack length is offered here.",
+      "labelRows": [
+        {
+          "strengthLb": 4,
+          "labelDiameterIn": 0.008,
+          "labelDiameterMm": null,
+          "spoolLengthsYd": [
+            330
+          ],
+          "packageSku": "us-662-104",
+          "color": "Clear",
+          "sourceUrl": "https://www.rapala.com/us_en/siege?childSku=us-662-104"
+        },
+        {
+          "strengthLb": 6,
+          "labelDiameterIn": 0.01,
+          "labelDiameterMm": null,
+          "spoolLengthsYd": [
+            330
+          ],
+          "packageSku": "us-662-106",
+          "color": "Clear",
+          "sourceUrl": "https://www.rapala.com/us_en/siege?childSku=us-662-106"
+        },
+        {
+          "strengthLb": 8,
+          "labelDiameterIn": 0.011,
+          "labelDiameterMm": null,
+          "spoolLengthsYd": [
+            330
+          ],
+          "packageSku": "us-662-108",
+          "color": "Clear",
+          "sourceUrl": "https://www.rapala.com/us_en/siege?childSku=us-662-108"
+        },
+        {
+          "strengthLb": 10,
+          "labelDiameterIn": 0.012,
+          "labelDiameterMm": null,
+          "spoolLengthsYd": [
+            330
+          ],
+          "packageSku": "us-662-110",
+          "color": "Clear",
+          "sourceUrl": "https://www.rapala.com/us_en/siege?childSku=us-662-110"
+        },
+        {
+          "strengthLb": 12,
+          "labelDiameterIn": 0.014,
+          "labelDiameterMm": null,
+          "spoolLengthsYd": [
+            330
+          ],
+          "packageSku": "us-662-112",
+          "color": "Clear",
+          "sourceUrl": "https://www.rapala.com/us_en/siege?childSku=us-662-112"
+        },
+        {
+          "strengthLb": 14,
+          "labelDiameterIn": 0.015,
+          "labelDiameterMm": null,
+          "spoolLengthsYd": [
+            330
+          ],
+          "packageSku": "us-662-114",
+          "color": "Clear",
+          "sourceUrl": "https://www.rapala.com/us_en/siege?childSku=us-662-114"
+        },
+        {
+          "strengthLb": 17,
+          "labelDiameterIn": 0.016,
+          "labelDiameterMm": null,
+          "spoolLengthsYd": [
+            330
+          ],
+          "packageSku": "us-662-117",
+          "color": "Clear",
+          "sourceUrl": "https://www.rapala.com/us_en/siege?childSku=us-662-117"
+        },
+        {
+          "strengthLb": 20,
+          "labelDiameterIn": 0.018,
+          "labelDiameterMm": null,
+          "spoolLengthsYd": [
+            330
+          ],
+          "packageSku": "us-662-120",
+          "color": "Clear",
+          "sourceUrl": "https://www.rapala.com/us_en/siege?childSku=us-662-120"
+        },
+        {
+          "strengthLb": 25,
+          "labelDiameterIn": 0.02,
+          "labelDiameterMm": null,
+          "spoolLengthsYd": [],
+          "packageSku": null,
+          "color": null,
+          "sourceUrl": "https://www.rapala.com/us_en/siege?childSku=us-662-125"
+        },
+        {
+          "strengthLb": 30,
+          "labelDiameterIn": 0.022,
+          "labelDiameterMm": null,
+          "spoolLengthsYd": [],
+          "packageSku": null,
+          "color": null,
+          "sourceUrl": "https://www.rapala.com/us_en/siege?childSku=us-662-130"
+        }
+      ],
+      "labMatches": [],
+      "testUrl": null,
+      "duplicateCheck": {
+        "proposedUrl": "https://www.reelcalc.com/lines/p/sufix-siege-diameter-capacity-guide",
+        "httpStatus": 404
+      },
+      "presentation": "gold",
+      "verifiedChartRows": [
+        [
+          "4",
+          "0.008\""
+        ],
+        [
+          "6",
+          "0.01\""
+        ],
+        [
+          "8",
+          "0.011\""
+        ],
+        [
+          "10",
+          "0.012\""
+        ],
+        [
+          "12",
+          "0.014\""
+        ],
+        [
+          "14",
+          "0.015\""
+        ],
+        [
+          "17",
+          "0.016\""
+        ],
+        [
+          "20",
+          "0.018\""
+        ],
+        [
+          "25",
+          "0.02\""
+        ],
+        [
+          "30",
+          "0.022\""
+        ]
+      ],
+      "receipts": [
+        {
+          "id": "sufix-siege",
+          "type": "maker",
+          "url": "https://www.rapala.com/us_en/siege",
+          "finalUrl": "https://www.rapala.com/us_en/siege",
+          "contentType": "text/html",
+          "bytes": 844001,
+          "sha256": "19b5fc9e98d8c003f3d5e5a16b74b7a0ed3f86a3907f06854097b18742d6fc70"
+        },
+        {
+          "id": "sufix-siege",
+          "type": "picture",
+          "url": "https://www.rapala.eu/img/940/940/resize/catalog/product/7/d/7d360041e395c3_rbg4b8ppgd3l9fa8hij7d07d1f_42f7ebcd.png",
+          "finalUrl": "https://www.rapala.eu/img/940/940/resize/catalog/product/7/d/7d360041e395c3_rbg4b8ppgd3l9fa8hij7d07d1f_42f7ebcd.png",
+          "contentType": "image/png",
+          "bytes": 898736,
+          "sha256": "ca119dd9291e8862f199552d894698baea579adf56770b3f711a496977824d40"
+        }
+      ],
+      "imageSha256": "deaf78fa9f1d2e1cc5d1e9f9ea1024d94600c65343ced9e7203743554ed8735b"
+    },
+    {
+      "brand": "Sufix",
+      "model": "Revolve",
+      "slug": "sufix-revolve",
+      "material": "Braid",
+      "standardLineId": null,
+      "peLineId": null,
+      "source": "https://www.rapala.com/us_en/revolve",
+      "chartUrl": "https://www.rapala.com/us_en/revolve",
+      "imageUrl": "https://www.rapala.eu/img/940/940/resize/catalog/product/4/3/43ac9f53ab0b85_o9pjqsb1ah5r32mq6ogknaag38_77f2d6ad.png",
+      "imageSource": "https://www.rapala.com/us_en/revolve",
+      "imageAlt": "Representative Sufix Revolve package, 4 lb, Coastal Camo",
+      "strengthBasis": "Manufacturer-rated lb test",
+      "useCase": "Finesse spinning and bait finesse casting",
+      "notes": "US finesse braid; not Sufix 832 or NanoBraid.",
+      "labelRows": [
+        {
+          "strengthLb": 4,
+          "labelDiameterIn": 0.003,
+          "labelDiameterMm": null,
+          "spoolLengthsYd": [
+            200
+          ],
+          "packageSku": "us-691-504CC",
+          "color": "Coastal Camo",
+          "sourceUrl": "https://www.rapala.com/us_en/revolve?childSku=us-691-504CC"
+        },
+        {
+          "strengthLb": 6,
+          "labelDiameterIn": 0.004,
+          "labelDiameterMm": null,
+          "spoolLengthsYd": [
+            200
+          ],
+          "packageSku": "us-691-506CC",
+          "color": "Coastal Camo",
+          "sourceUrl": "https://www.rapala.com/us_en/revolve?childSku=us-691-506CC"
+        },
+        {
+          "strengthLb": 8,
+          "labelDiameterIn": 0.005,
+          "labelDiameterMm": null,
+          "spoolLengthsYd": [
+            200
+          ],
+          "packageSku": "us-691-508CC",
+          "color": "Coastal Camo",
+          "sourceUrl": "https://www.rapala.com/us_en/revolve?childSku=us-691-508CC"
+        },
+        {
+          "strengthLb": 10,
+          "labelDiameterIn": 0.006,
+          "labelDiameterMm": null,
+          "spoolLengthsYd": [
+            200
+          ],
+          "packageSku": "us-691-510CC",
+          "color": "Coastal Camo",
+          "sourceUrl": "https://www.rapala.com/us_en/revolve?childSku=us-691-510CC"
+        },
+        {
+          "strengthLb": 12,
+          "labelDiameterIn": 0.007,
+          "labelDiameterMm": null,
+          "spoolLengthsYd": [
+            200
+          ],
+          "packageSku": "us-691-512CC",
+          "color": "Coastal Camo",
+          "sourceUrl": "https://www.rapala.com/us_en/revolve?childSku=us-691-512CC"
+        },
+        {
+          "strengthLb": 14,
+          "labelDiameterIn": 0.008,
+          "labelDiameterMm": null,
+          "spoolLengthsYd": [
+            200
+          ],
+          "packageSku": "us-691-514CC",
+          "color": "Coastal Camo",
+          "sourceUrl": "https://www.rapala.com/us_en/revolve?childSku=us-691-514CC"
+        }
+      ],
+      "labMatches": [],
+      "testUrl": null,
+      "duplicateCheck": {
+        "proposedUrl": "https://www.reelcalc.com/lines/p/sufix-revolve-diameter-capacity-guide",
+        "httpStatus": 404
+      },
+      "presentation": "diameter-reference",
+      "verifiedChartRows": [
+        [
+          "4",
+          "0.003"
+        ],
+        [
+          "6",
+          "0.004"
+        ],
+        [
+          "8",
+          "0.005"
+        ],
+        [
+          "10",
+          "0.006"
+        ],
+        [
+          "12",
+          "0.007"
+        ],
+        [
+          "14",
+          "0.008"
+        ]
+      ],
+      "receipts": [
+        {
+          "id": "sufix-revolve",
+          "type": "maker",
+          "url": "https://www.rapala.com/us_en/revolve",
+          "finalUrl": "https://www.rapala.com/us_en/revolve",
+          "contentType": "text/html",
+          "bytes": 719549,
+          "sha256": "f4d982fbf84212d693ec5c3d07fbd68aadaddc53efa7357c5684774255d66a58"
+        },
+        {
+          "id": "sufix-revolve",
+          "type": "picture",
+          "url": "https://www.rapala.eu/img/940/940/resize/catalog/product/4/3/43ac9f53ab0b85_o9pjqsb1ah5r32mq6ogknaag38_77f2d6ad.png",
+          "finalUrl": "https://www.rapala.eu/img/940/940/resize/catalog/product/4/3/43ac9f53ab0b85_o9pjqsb1ah5r32mq6ogknaag38_77f2d6ad.png",
+          "contentType": "image/png",
+          "bytes": 722467,
+          "sha256": "51c86b04cb1e66940aa261ed27cadd09ba2cc602fffd7846b51a56934f28ab65"
+        }
+      ],
+      "imageSha256": "ccf28073d01edd33b4228452a61a27d23c75a72fe3f5b2a7544ed913037ad507"
+    },
+    {
+      "brand": "Sufix",
+      "model": "Tritanium Plus",
+      "slug": "sufix-tritanium-plus",
+      "material": "Copolymer monofilament",
+      "standardLineId": null,
+      "peLineId": null,
+      "source": "https://www.rapala.com/us_en/tritanium-plus",
+      "chartUrl": "https://www.rapala.com/us_en/tritanium-plus",
+      "imageUrl": "https://www.rapala.eu/img/940/940/resize/catalog/product/5/d/5d430727f8af14_3a051fjdup1jp8qgiuelqcqt71_33a95bf7.png",
+      "imageSource": "https://www.rapala.com/us_en/tritanium-plus",
+      "imageAlt": "Representative Sufix Tritanium Plus package, 50 lb, Chartreuse",
+      "strengthBasis": "Manufacturer-rated lb test",
+      "useCase": "Long-distance surfcasting",
+      "notes": "Surfcasting copolymer. Select the spool by its SKU: lengths change with strength. Spool-mass labels such as 1/4 lb are not line strengths.",
+      "labelRows": [
+        {
+          "strengthLb": 8,
+          "labelDiameterIn": 0.011,
+          "labelDiameterMm": null,
+          "spoolLengthsYd": [
+            1720
+          ],
+          "packageSku": "us-696-108",
+          "color": "Clear",
+          "sourceUrl": "https://www.rapala.com/us_en/tritanium-plus?childSku=us-696-108"
+        },
+        {
+          "strengthLb": 10,
+          "labelDiameterIn": 0.012,
+          "labelDiameterMm": null,
+          "spoolLengthsYd": [
+            1495
+          ],
+          "packageSku": "us-696-110",
+          "color": "Clear",
+          "sourceUrl": "https://www.rapala.com/us_en/tritanium-plus?childSku=us-696-110"
+        },
+        {
+          "strengthLb": 12,
+          "labelDiameterIn": 0.013,
+          "labelDiameterMm": null,
+          "spoolLengthsYd": [
+            1200
+          ],
+          "packageSku": "us-696-112",
+          "color": "Clear",
+          "sourceUrl": "https://www.rapala.com/us_en/tritanium-plus?childSku=us-696-112"
+        },
+        {
+          "strengthLb": 14,
+          "labelDiameterIn": 0.014,
+          "labelDiameterMm": null,
+          "spoolLengthsYd": [
+            1100
+          ],
+          "packageSku": "us-696-114",
+          "color": "Clear",
+          "sourceUrl": "https://www.rapala.com/us_en/tritanium-plus?childSku=us-696-114"
+        },
+        {
+          "strengthLb": 17,
+          "labelDiameterIn": 0.016,
+          "labelDiameterMm": null,
+          "spoolLengthsYd": [
+            840
+          ],
+          "packageSku": "us-696-117",
+          "color": "Clear",
+          "sourceUrl": "https://www.rapala.com/us_en/tritanium-plus?childSku=us-696-117"
+        },
+        {
+          "strengthLb": 20,
+          "labelDiameterIn": 0.018,
+          "labelDiameterMm": null,
+          "spoolLengthsYd": [
+            670
+          ],
+          "packageSku": "us-696-120",
+          "color": "Clear",
+          "sourceUrl": "https://www.rapala.com/us_en/tritanium-plus?childSku=us-696-120"
+        },
+        {
+          "strengthLb": 25,
+          "labelDiameterIn": 0.02,
+          "labelDiameterMm": null,
+          "spoolLengthsYd": [
+            535
+          ],
+          "packageSku": "us-696-125",
+          "color": "Clear",
+          "sourceUrl": "https://www.rapala.com/us_en/tritanium-plus?childSku=us-696-125"
+        },
+        {
+          "strengthLb": 30,
+          "labelDiameterIn": 0.022,
+          "labelDiameterMm": null,
+          "spoolLengthsYd": [
+            450
+          ],
+          "packageSku": "us-696-130",
+          "color": "Clear",
+          "sourceUrl": "https://www.rapala.com/us_en/tritanium-plus?childSku=us-696-130"
+        },
+        {
+          "strengthLb": 40,
+          "labelDiameterIn": 0.024,
+          "labelDiameterMm": null,
+          "spoolLengthsYd": [
+            370
+          ],
+          "packageSku": "us-696-140",
+          "color": "Clear",
+          "sourceUrl": "https://www.rapala.com/us_en/tritanium-plus?childSku=us-696-140"
+        },
+        {
+          "strengthLb": 50,
+          "labelDiameterIn": 0.025,
+          "labelDiameterMm": null,
+          "spoolLengthsYd": [
+            315
+          ],
+          "packageSku": "us-696-150",
+          "color": "Clear",
+          "sourceUrl": "https://www.rapala.com/us_en/tritanium-plus?childSku=us-696-150"
+        },
+        {
+          "strengthLb": 80,
+          "labelDiameterIn": 0.031,
+          "labelDiameterMm": null,
+          "spoolLengthsYd": [
+            3655
+          ],
+          "packageSku": "us-696-580",
+          "color": "Clear",
+          "sourceUrl": "https://www.rapala.com/us_en/tritanium-plus?childSku=us-696-580"
+        },
+        {
+          "strengthLb": 100,
+          "labelDiameterIn": 0.039,
+          "labelDiameterMm": null,
+          "spoolLengthsYd": [
+            2405
+          ],
+          "packageSku": "us-696-590",
+          "color": "Clear",
+          "sourceUrl": "https://www.rapala.com/us_en/tritanium-plus?childSku=us-696-590"
+        }
+      ],
+      "labMatches": [],
+      "testUrl": null,
+      "duplicateCheck": {
+        "proposedUrl": "https://www.reelcalc.com/lines/p/sufix-tritanium-plus-diameter-capacity-guide",
+        "httpStatus": 404
+      },
+      "presentation": "gold",
+      "verifiedChartRows": [
+        [
+          "8",
+          "0.011"
+        ],
+        [
+          "10",
+          "0.012"
+        ],
+        [
+          "12",
+          "0.013"
+        ],
+        [
+          "14",
+          "0.014"
+        ],
+        [
+          "17",
+          "0.016"
+        ],
+        [
+          "20",
+          "0.018"
+        ],
+        [
+          "25",
+          "0.02"
+        ],
+        [
+          "30",
+          "0.022"
+        ],
+        [
+          "40",
+          "0.024"
+        ],
+        [
+          "50",
+          "0.025"
+        ],
+        [
+          "80",
+          "0.031"
+        ],
+        [
+          "100",
+          "0.039"
+        ]
+      ],
+      "receipts": [
+        {
+          "id": "sufix-tritanium-plus",
+          "type": "maker",
+          "url": "https://www.rapala.com/us_en/tritanium-plus",
+          "finalUrl": "https://www.rapala.com/us_en/tritanium-plus",
+          "contentType": "text/html",
+          "bytes": 896791,
+          "sha256": "2b88190cc89e690b086bff7c5bf91035730a498ac39b30cb2c50ee2a47481536"
+        },
+        {
+          "id": "sufix-tritanium-plus",
+          "type": "picture",
+          "url": "https://www.rapala.eu/img/940/940/resize/catalog/product/5/d/5d430727f8af14_3a051fjdup1jp8qgiuelqcqt71_33a95bf7.png",
+          "finalUrl": "https://www.rapala.eu/img/940/940/resize/catalog/product/5/d/5d430727f8af14_3a051fjdup1jp8qgiuelqcqt71_33a95bf7.png",
+          "contentType": "image/png",
+          "bytes": 994469,
+          "sha256": "84b57d7acf5da31210d539a3ffe41dbe69de9b5cc4a1d9110bebc6a3e4982721"
+        }
+      ],
+      "imageSha256": "fd9e216e67f74a546fb593a1560d0f78f9de1860b6123543294e9033f98ab6c9"
+    },
+    {
+      "brand": "Sufix",
+      "model": "ProMix Monofilament",
+      "slug": "sufix-promix-monofilament",
+      "material": "Monofilament",
+      "standardLineId": null,
+      "peLineId": null,
+      "source": "https://www.rapala.com/us_en/promix",
+      "chartUrl": "https://www.rapala.com/us_en/promix",
+      "imageUrl": "https://www.rapala.eu/img/940/940/resize/catalog/product/0/a/0a66d8f15448cd_7kde7ov7n557parms89b82pj5j_1ebd410a.png",
+      "imageSource": "https://www.rapala.com/us_en/promix",
+      "imageAlt": "Representative Sufix ProMix Monofilament package, 20 lb, Lo-Vis Green",
+      "strengthBasis": "Manufacturer-rated lb test",
+      "useCase": "Everyday freshwater casting",
+      "notes": "Regular ProMix mono, not ProMix Braid. The existing braid guide mentions the mono expressly to distinguish them.",
+      "labelRows": [
+        {
+          "strengthLb": 4,
+          "labelDiameterIn": 0.008,
+          "labelDiameterMm": null,
+          "spoolLengthsYd": [
+            330
+          ],
+          "packageSku": "us-602-004C",
+          "color": "Clear",
+          "sourceUrl": "https://www.rapala.com/us_en/promix?childSku=us-602-004C"
+        },
+        {
+          "strengthLb": 6,
+          "labelDiameterIn": 0.01,
+          "labelDiameterMm": null,
+          "spoolLengthsYd": [
+            330
+          ],
+          "packageSku": "us-602-006C",
+          "color": "Clear",
+          "sourceUrl": "https://www.rapala.com/us_en/promix?childSku=us-602-006C"
+        },
+        {
+          "strengthLb": 8,
+          "labelDiameterIn": 0.011,
+          "labelDiameterMm": null,
+          "spoolLengthsYd": [
+            330
+          ],
+          "packageSku": "us-602-008C",
+          "color": "Clear",
+          "sourceUrl": "https://www.rapala.com/us_en/promix?childSku=us-602-008C"
+        },
+        {
+          "strengthLb": 10,
+          "labelDiameterIn": 0.012,
+          "labelDiameterMm": null,
+          "spoolLengthsYd": [
+            330
+          ],
+          "packageSku": "us-602-010C",
+          "color": "Clear",
+          "sourceUrl": "https://www.rapala.com/us_en/promix?childSku=us-602-010C"
+        },
+        {
+          "strengthLb": 12,
+          "labelDiameterIn": 0.013,
+          "labelDiameterMm": null,
+          "spoolLengthsYd": [
+            330
+          ],
+          "packageSku": "us-602-012C",
+          "color": "Clear",
+          "sourceUrl": "https://www.rapala.com/us_en/promix?childSku=us-602-012C"
+        },
+        {
+          "strengthLb": 14,
+          "labelDiameterIn": 0.014,
+          "labelDiameterMm": null,
+          "spoolLengthsYd": [
+            330
+          ],
+          "packageSku": "us-602-014C",
+          "color": "Clear",
+          "sourceUrl": "https://www.rapala.com/us_en/promix?childSku=us-602-014C"
+        },
+        {
+          "strengthLb": 17,
+          "labelDiameterIn": 0.016,
+          "labelDiameterMm": null,
+          "spoolLengthsYd": [
+            330
+          ],
+          "packageSku": "us-602-017C",
+          "color": "Clear",
+          "sourceUrl": "https://www.rapala.com/us_en/promix?childSku=us-602-017C"
+        },
+        {
+          "strengthLb": 20,
+          "labelDiameterIn": 0.017,
+          "labelDiameterMm": null,
+          "spoolLengthsYd": [
+            330
+          ],
+          "packageSku": "us-602-020C",
+          "color": "Clear",
+          "sourceUrl": "https://www.rapala.com/us_en/promix?childSku=us-602-020C"
+        }
+      ],
+      "labMatches": [],
+      "testUrl": null,
+      "duplicateCheck": {
+        "proposedUrl": "https://www.reelcalc.com/lines/p/sufix-promix-monofilament-diameter-capacity-guide",
+        "httpStatus": 404
+      },
+      "presentation": "gold",
+      "verifiedChartRows": [
+        [
+          "4",
+          "0.008",
+          ""
+        ],
+        [
+          "6",
+          "0.01",
+          ""
+        ],
+        [
+          "8",
+          "0.011",
+          ""
+        ],
+        [
+          "10",
+          "0.012",
+          ""
+        ],
+        [
+          "12",
+          "0.013",
+          ""
+        ],
+        [
+          "14",
+          "0.014",
+          ""
+        ],
+        [
+          "17",
+          "0.016",
+          ""
+        ],
+        [
+          "20",
+          "0.017",
+          ""
+        ]
+      ],
+      "receipts": [
+        {
+          "id": "sufix-promix-monofilament",
+          "type": "maker",
+          "url": "https://www.rapala.com/us_en/promix",
+          "finalUrl": "https://www.rapala.com/us_en/promix",
+          "contentType": "text/html",
+          "bytes": 709866,
+          "sha256": "99319a2da13f8241026283e899da754ced89e9eadd1d4ebfe2562d180c3cc35f"
+        },
+        {
+          "id": "sufix-promix-monofilament",
+          "type": "picture",
+          "url": "https://www.rapala.eu/img/940/940/resize/catalog/product/0/a/0a66d8f15448cd_7kde7ov7n557parms89b82pj5j_1ebd410a.png",
+          "finalUrl": "https://www.rapala.eu/img/940/940/resize/catalog/product/0/a/0a66d8f15448cd_7kde7ov7n557parms89b82pj5j_1ebd410a.png",
+          "contentType": "image/png",
+          "bytes": 648356,
+          "sha256": "e65cc14646bae778d0cf2e254ce835fdfa8119cde0d440e4c6118b6af18b9950"
+        }
+      ],
+      "imageSha256": "9dbce09a160c812c73337c76bd8df24ade6c38327bd0373e9179a9a406722ef3"
+    },
+    {
+      "brand": "Sufix",
+      "model": "Ice Magic",
+      "slug": "sufix-ice-magic",
+      "material": "Monofilament",
+      "standardLineId": null,
+      "peLineId": null,
+      "source": "https://www.rapala.com/us_en/ice-magic",
+      "chartUrl": "https://www.rapala.com/us_en/ice-magic",
+      "imageUrl": "https://www.rapala.eu/img/940/940/resize/catalog/product/e/7/e7cc15866cbc52_asqcr5b4n5267f8prckjnbpu72_17f18496.png",
+      "imageSource": "https://www.rapala.com/us_en/ice-magic",
+      "imageAlt": "Representative Sufix Ice Magic package, 8 lb, Glacier Blue",
+      "strengthBasis": "Manufacturer-rated lb test",
+      "useCase": "Light ice jigging",
+      "notes": "Ice monofilament. The manufacturer lists both 1 and 2 lb at the same rounded inch diameter.",
+      "labelRows": [
+        {
+          "strengthLb": 1,
+          "labelDiameterIn": 0.004,
+          "labelDiameterMm": null,
+          "spoolLengthsYd": [
+            100
+          ],
+          "packageSku": "us-603-001",
+          "color": "Clear",
+          "sourceUrl": "https://www.rapala.com/us_en/ice-magic?childSku=us-603-001"
+        },
+        {
+          "strengthLb": 2,
+          "labelDiameterIn": 0.004,
+          "labelDiameterMm": null,
+          "spoolLengthsYd": [
+            100
+          ],
+          "packageSku": "us-603-002",
+          "color": "Clear",
+          "sourceUrl": "https://www.rapala.com/us_en/ice-magic?childSku=us-603-002"
+        },
+        {
+          "strengthLb": 3,
+          "labelDiameterIn": 0.005,
+          "labelDiameterMm": null,
+          "spoolLengthsYd": [
+            100
+          ],
+          "packageSku": "us-603-003",
+          "color": "Clear",
+          "sourceUrl": "https://www.rapala.com/us_en/ice-magic?childSku=us-603-003"
+        },
+        {
+          "strengthLb": 4,
+          "labelDiameterIn": 0.007,
+          "labelDiameterMm": null,
+          "spoolLengthsYd": [
+            100
+          ],
+          "packageSku": "us-603-004",
+          "color": "Clear",
+          "sourceUrl": "https://www.rapala.com/us_en/ice-magic?childSku=us-603-004"
+        },
+        {
+          "strengthLb": 6,
+          "labelDiameterIn": 0.008,
+          "labelDiameterMm": null,
+          "spoolLengthsYd": [
+            100
+          ],
+          "packageSku": "us-603-006",
+          "color": "Clear",
+          "sourceUrl": "https://www.rapala.com/us_en/ice-magic?childSku=us-603-006"
+        },
+        {
+          "strengthLb": 8,
+          "labelDiameterIn": 0.01,
+          "labelDiameterMm": null,
+          "spoolLengthsYd": [
+            100
+          ],
+          "packageSku": "us-603-008",
+          "color": "Clear",
+          "sourceUrl": "https://www.rapala.com/us_en/ice-magic?childSku=us-603-008"
+        }
+      ],
+      "labMatches": [],
+      "testUrl": null,
+      "duplicateCheck": {
+        "proposedUrl": "https://www.reelcalc.com/lines/p/sufix-ice-magic-diameter-capacity-guide",
+        "httpStatus": 404
+      },
+      "presentation": "gold",
+      "verifiedChartRows": [
+        [
+          "1",
+          "0.004\""
+        ],
+        [
+          "2",
+          "0.004\""
+        ],
+        [
+          "3",
+          "0.005\""
+        ],
+        [
+          "4",
+          "0.007\""
+        ],
+        [
+          "6",
+          "0.008\""
+        ],
+        [
+          "8",
+          "0.01\""
+        ]
+      ],
+      "receipts": [
+        {
+          "id": "sufix-ice-magic",
+          "type": "maker",
+          "url": "https://www.rapala.com/us_en/ice-magic",
+          "finalUrl": "https://www.rapala.com/us_en/ice-magic",
+          "contentType": "text/html",
+          "bytes": 789608,
+          "sha256": "8d26e59dd49f953e0cc0e549138e0ecbe86574a60a05b866a64cdcab737b3eef"
+        },
+        {
+          "id": "sufix-ice-magic",
+          "type": "picture",
+          "url": "https://www.rapala.eu/img/940/940/resize/catalog/product/e/7/e7cc15866cbc52_asqcr5b4n5267f8prckjnbpu72_17f18496.png",
+          "finalUrl": "https://www.rapala.eu/img/940/940/resize/catalog/product/e/7/e7cc15866cbc52_asqcr5b4n5267f8prckjnbpu72_17f18496.png",
+          "contentType": "image/png",
+          "bytes": 682663,
+          "sha256": "9270b0ede37fc35e9764b95e02ebfa4996831c07ecc7acb8010386c4345a3dc3"
+        }
+      ],
+      "imageSha256": "00ca5cac7a12007d4fc7dd4af1913d1ef38d97142bcca0e0a52a811f34452a04"
+    },
+    {
+      "brand": "Sufix",
+      "model": "Performance Ice Braid",
+      "slug": "sufix-performance-ice-braid",
+      "material": "Braid",
+      "standardLineId": null,
+      "peLineId": null,
+      "source": "https://www.rapala.com/us_en/performance-ice-braid",
+      "chartUrl": "https://www.rapala.com/us_en/performance-ice-braid",
+      "imageUrl": "https://www.rapala.eu/img/940/940/resize/catalog/product/4/6/4608f623aaf398_5il69dqrth26daoj9fsntbl70l_7b64827a.png",
+      "imageSource": "https://www.rapala.com/us_en/performance-ice-braid",
+      "imageAlt": "Representative Sufix Performance Ice Braid package, 30 lb, Glacier Blue",
+      "strengthBasis": "Manufacturer-rated lb test",
+      "useCase": "Ice jigging with low-stretch braid",
+      "notes": "Ice-specific Y6 braid, not the open-water Performance Braid, 832 Advanced Ice Braid, or Performance Fuse.",
+      "labelRows": [
+        {
+          "strengthLb": 4,
+          "labelDiameterIn": 0.004,
+          "labelDiameterMm": null,
+          "spoolLengthsYd": [
+            75
+          ],
+          "packageSku": "us-664-004GB",
+          "color": "Glacier Blue",
+          "sourceUrl": "https://www.rapala.com/us_en/performance-ice-braid?childSku=us-664-004GB"
+        },
+        {
+          "strengthLb": 6,
+          "labelDiameterIn": 0.006,
+          "labelDiameterMm": null,
+          "spoolLengthsYd": [
+            75
+          ],
+          "packageSku": "us-664-006GB",
+          "color": "Glacier Blue",
+          "sourceUrl": "https://www.rapala.com/us_en/performance-ice-braid?childSku=us-664-006GB"
+        },
+        {
+          "strengthLb": 8,
+          "labelDiameterIn": 0.007,
+          "labelDiameterMm": null,
+          "spoolLengthsYd": [
+            75
+          ],
+          "packageSku": "us-664-008GB",
+          "color": "Glacier Blue",
+          "sourceUrl": "https://www.rapala.com/us_en/performance-ice-braid?childSku=us-664-008GB"
+        },
+        {
+          "strengthLb": 10,
+          "labelDiameterIn": 0.008,
+          "labelDiameterMm": null,
+          "spoolLengthsYd": [
+            75
+          ],
+          "packageSku": "us-664-010GB",
+          "color": "Glacier Blue",
+          "sourceUrl": "https://www.rapala.com/us_en/performance-ice-braid?childSku=us-664-010GB"
+        },
+        {
+          "strengthLb": 20,
+          "labelDiameterIn": 0.009,
+          "labelDiameterMm": null,
+          "spoolLengthsYd": [
+            75
+          ],
+          "packageSku": "us-664-020GB",
+          "color": "Glacier Blue",
+          "sourceUrl": "https://www.rapala.com/us_en/performance-ice-braid?childSku=us-664-020GB"
+        },
+        {
+          "strengthLb": 30,
+          "labelDiameterIn": 0.012,
+          "labelDiameterMm": null,
+          "spoolLengthsYd": [
+            75
+          ],
+          "packageSku": "us-664-030GB",
+          "color": "Glacier Blue",
+          "sourceUrl": "https://www.rapala.com/us_en/performance-ice-braid?childSku=us-664-030GB"
+        }
+      ],
+      "labMatches": [],
+      "testUrl": null,
+      "duplicateCheck": {
+        "proposedUrl": "https://www.reelcalc.com/lines/p/sufix-performance-ice-braid-diameter-capacity-guide",
+        "httpStatus": 404
+      },
+      "presentation": "diameter-reference",
+      "verifiedChartRows": [
+        [
+          "4",
+          "0.004",
+          ""
+        ],
+        [
+          "6",
+          "0.006",
+          ""
+        ],
+        [
+          "8",
+          "0.007",
+          ""
+        ],
+        [
+          "10",
+          "0.008",
+          ""
+        ],
+        [
+          "20",
+          "0.009",
+          ""
+        ],
+        [
+          "30",
+          "0.012",
+          ""
+        ]
+      ],
+      "receipts": [
+        {
+          "id": "sufix-performance-ice-braid",
+          "type": "maker",
+          "url": "https://www.rapala.com/us_en/performance-ice-braid",
+          "finalUrl": "https://www.rapala.com/us_en/performance-ice-braid",
+          "contentType": "text/html",
+          "bytes": 671391,
+          "sha256": "f372efd151bbf4bc3bf2dda98cb8b9e0f89f95dfaf65bad0a3da9ff6ba8c89c3"
+        },
+        {
+          "id": "sufix-performance-ice-braid",
+          "type": "picture",
+          "url": "https://www.rapala.eu/img/940/940/resize/catalog/product/4/6/4608f623aaf398_5il69dqrth26daoj9fsntbl70l_7b64827a.png",
+          "finalUrl": "https://www.rapala.eu/img/940/940/resize/catalog/product/4/6/4608f623aaf398_5il69dqrth26daoj9fsntbl70l_7b64827a.png",
+          "contentType": "image/png",
+          "bytes": 747510,
+          "sha256": "d82b684aa5b837884221b2294a7bf8889708824c8c43c8d87c4267a4be8a1324"
+        }
+      ],
+      "imageSha256": "7c19caafffd8e6bf84642255334c8d5f479cc84336200d6dd63b562560360118"
+    },
+    {
+      "brand": "Sunline",
+      "model": "Structure FC",
+      "slug": "sunline-structure-fc",
+      "material": "Fluorocarbon",
+      "standardLineId": null,
+      "peLineId": null,
+      "source": "https://sunlineamerica.com/products/structure-fc",
+      "chartUrl": "https://cdn.shopify.com/s/files/1/0532/9777/4771/files/Dia_Structure_FC_d2779565-520a-4504-8c69-9014292d6a37.jpg?v=1744601866",
+      "imageUrl": "https://sunlineamerica.com/cdn/shop/products/sunline_structurefc__26898_693x.jpg?v=1615566976",
+      "imageSource": "https://sunlineamerica.com/products/structure-fc",
+      "imageAlt": "Representative Sunline Structure FC package",
+      "strengthBasis": "Manufacturer-rated lb test",
+      "useCase": "Deep-water jig and Alabama rig fishing",
+      "notes": "The linked Sunline chart independently prints both units. The product page explicitly lists 165 yd for the seven strengths; no per-strength SKU is inferred.",
+      "labelRows": [
+        {
+          "strengthLb": 12,
+          "labelDiameterIn": 0.0112,
+          "labelDiameterMm": 0.285,
+          "spoolLengthsYd": [
+            165
+          ],
+          "packageSku": null,
+          "sourceUrl": "https://sunlineamerica.com/products/structure-fc"
+        },
+        {
+          "strengthLb": 14,
+          "labelDiameterIn": 0.0122,
+          "labelDiameterMm": 0.31,
+          "spoolLengthsYd": [
+            165
+          ],
+          "packageSku": null,
+          "sourceUrl": "https://sunlineamerica.com/products/structure-fc"
+        },
+        {
+          "strengthLb": 16,
+          "labelDiameterIn": 0.013,
+          "labelDiameterMm": 0.33,
+          "spoolLengthsYd": [
+            165
+          ],
+          "packageSku": null,
+          "sourceUrl": "https://sunlineamerica.com/products/structure-fc"
+        },
+        {
+          "strengthLb": 18,
+          "labelDiameterIn": 0.0138,
+          "labelDiameterMm": 0.35,
+          "spoolLengthsYd": [
+            165
+          ],
+          "packageSku": null,
+          "sourceUrl": "https://sunlineamerica.com/products/structure-fc"
+        },
+        {
+          "strengthLb": 20,
+          "labelDiameterIn": 0.0146,
+          "labelDiameterMm": 0.37,
+          "spoolLengthsYd": [
+            165
+          ],
+          "packageSku": null,
+          "sourceUrl": "https://sunlineamerica.com/products/structure-fc"
+        },
+        {
+          "strengthLb": 22,
+          "labelDiameterIn": 0.0159,
+          "labelDiameterMm": 0.405,
+          "spoolLengthsYd": [
+            165
+          ],
+          "packageSku": null,
+          "sourceUrl": "https://sunlineamerica.com/products/structure-fc"
+        },
+        {
+          "strengthLb": 25,
+          "labelDiameterIn": 0.0171,
+          "labelDiameterMm": 0.435,
+          "spoolLengthsYd": [
+            165
+          ],
+          "packageSku": null,
+          "sourceUrl": "https://sunlineamerica.com/products/structure-fc"
+        }
+      ],
+      "labMatches": [],
+      "testUrl": null,
+      "duplicateCheck": {
+        "proposedUrl": "https://www.reelcalc.com/lines/p/sunline-structure-fc-diameter-capacity-guide",
+        "httpStatus": 404
+      },
+      "presentation": "gold",
+      "verifiedChartRows": [
+        [
+          12,
+          0.0112,
+          0.285
+        ],
+        [
+          14,
+          0.0122,
+          0.31
+        ],
+        [
+          16,
+          0.013,
+          0.33
+        ],
+        [
+          18,
+          0.0138,
+          0.35
+        ],
+        [
+          20,
+          0.0146,
+          0.37
+        ],
+        [
+          22,
+          0.0159,
+          0.405
+        ],
+        [
+          25,
+          0.0171,
+          0.435
+        ]
+      ],
+      "receipts": [
+        {
+          "id": "sunline-structure-fc",
+          "type": "maker",
+          "url": "https://sunlineamerica.com/products/structure-fc",
+          "finalUrl": "https://sunlineamerica.com/products/structure-fc",
+          "contentType": "text/html; charset=utf-8",
+          "bytes": 369195,
+          "sha256": "42555e8e7bfddbadc57c05fac566279dd741991d94b1f6f8d597724fbd51b3dd"
+        },
+        {
+          "id": "sunline-structure-fc",
+          "type": "picture",
+          "url": "https://sunlineamerica.com/cdn/shop/products/sunline_structurefc__26898_693x.jpg?v=1615566976",
+          "finalUrl": "https://sunlineamerica.com/cdn/shop/products/sunline_structurefc__26898_693x.jpg?v=1615566976",
+          "contentType": "image/jpeg",
+          "bytes": 43817,
+          "sha256": "956f0ad7bc6772a95ca7e6fcd565ab24e0dc6126f590f2d0fcc6a145a8d991b9"
+        }
+      ],
+      "imageSha256": "775208dd57eff655b80f9c8274cf43932e32cbdb8f386f2da8da10023d715261",
+      "chartImageSha256": "ea439ba55b15adab6ea8a31409f4a08380ed0aeb5687fddc91cfafd2a238b4fb"
+    },
+    {
+      "brand": "VARIVAS",
+      "model": "Avani Saltwater Finesse PE X8",
+      "slug": "varivas-avani-saltwater-finesse-pe-x8",
+      "material": "8-strand PE braid",
+      "standardLineId": null,
+      "source": "https://www.varivas.fishing/product/avani-saltwater-finesse-pe-x8/",
+      "japanSource": "https://www.varivas.co.jp/en/lineup/products/id-4604/",
+      "imageUrl": "https://www.varivas.fishing/wp-content/uploads/2020/06/Avani-Saltwater-Finesse-PE-X8.jpg",
+      "strengthBasis": "US: lb class; Japan: lb and strength (kg). Neither table specifies maximum or average.",
+      "useCase": "Light saltwater lure fishing",
+      "notes": "Crystal-white, fluororesin-coated finesse braid. The two tests are separate samples; the 5.6 lb entry has a published spec but no matching test in the checked feed.",
+      "labelRows": [
+        {
+          "pe": 0.2,
+          "strengthLb": 5.6,
+          "labelDiameterMm": 0.074,
+          "labelDiameterIn": 0.0029,
+          "spoolLengthsM": [
+            150
+          ],
+          "peLineId": "varivas-avani-saltwater-finesse-pe-x8-pe-0-2-5-6-8"
+        },
+        {
+          "pe": 0.3,
+          "strengthLb": 7.5,
+          "labelDiameterMm": 0.09,
+          "labelDiameterIn": 0.0035,
+          "spoolLengthsM": [
+            150
+          ],
+          "peLineId": "varivas-avani-saltwater-finesse-pe-x8-pe-0-3-7-5-8"
+        },
+        {
+          "pe": 0.4,
+          "strengthLb": 9.2,
+          "labelDiameterMm": 0.104,
+          "labelDiameterIn": 0.0041,
+          "spoolLengthsM": [
+            150
+          ],
+          "peLineId": "varivas-avani-saltwater-finesse-pe-x8-pe-0-4-9-2-8"
+        }
+      ],
+      "labMatches": [
+        {
+          "apiName": "Avani Saltwater Finesse x8 PE 0.3",
+          "pe": 0.3,
+          "ratedStrengthLb": 7.5,
+          "quotedDiameterMm": 0.09,
+          "measuredAverageDiameterMm": 0.153,
+          "testSpoolM": 150,
+          "localLabRecordId": "rc-api-ff4c985a-955e-4a58-bec1-3bd3c98e6ccf",
+          "testUrl": "https://linelaboratory.com/individual-line-summary/?wdt_var1=67"
+        },
+        {
+          "apiName": "Avani Saltwater Finesse x8 PE0.4",
+          "pe": 0.4,
+          "ratedStrengthLb": 9.2,
+          "quotedDiameterMm": 0.104,
+          "measuredAverageDiameterMm": 0.136,
+          "testSpoolM": 150,
+          "localLabRecordId": "rc-api-275a1439-457b-47b3-b2d2-490ba10d07f1",
+          "testUrl": "https://linelaboratory.com/portfolio/varivas-avani-saltwater-finesse-pe0-4-braid/"
+        }
+      ],
+      "presentation": "diameter-reference",
+      "verifiedChartRows": [
+        [
+          "0.2",
+          "5.6 lb.",
+          "2.54 kg",
+          "0.0029 in",
+          "0.074 mm",
+          "150m",
+          "8"
+        ],
+        [
+          "0.3",
+          "7.5 lb.",
+          "3.4 kg",
+          "0.0035 in",
+          "0.090 mm",
+          "150m",
+          "8"
+        ],
+        [
+          "0.4",
+          "9.2 lb.",
+          "4.17 kg",
+          "0.0041 in",
+          "0.104 mm",
+          "150m",
+          "8"
+        ]
+      ],
+      "receipts": [
+        {
+          "id": "varivas-avani-saltwater-finesse-pe-x8",
+          "type": "maker",
+          "url": "https://www.varivas.fishing/product/avani-saltwater-finesse-pe-x8/",
+          "finalUrl": "https://www.varivas.fishing/product/avani-saltwater-finesse-pe-x8/",
+          "contentType": "text/html; charset=UTF-8",
+          "bytes": 342968,
+          "sha256": "f2b1d30c69cffa1c68fe80f1d9c15e71e9b5c3a3dc80296d03d0e371579c76bb"
+        },
+        {
+          "id": "varivas-avani-saltwater-finesse-pe-x8",
+          "type": "picture",
+          "url": "https://www.varivas.fishing/wp-content/uploads/2020/06/Avani-Saltwater-Finesse-PE-X8.jpg",
+          "finalUrl": "https://www.varivas.fishing/wp-content/uploads/2020/06/Avani-Saltwater-Finesse-PE-X8.jpg",
+          "contentType": "image/jpeg",
+          "bytes": 281257,
+          "sha256": "65bc21d583fb6309120c2a236e2550ca5f3c6e1d3c615b81c9d21e5e8a2edcda"
+        },
+        {
+          "id": "varivas-avani-saltwater-finesse-pe-x8",
+          "type": "lab0",
+          "url": "https://linelaboratory.com/individual-line-summary/?wdt_var1=67",
+          "finalUrl": "https://linelaboratory.com/individual-line-summary/?wdt_var1=67",
+          "contentType": "text/html; charset=UTF-8",
+          "bytes": 310733,
+          "sha256": "b5e3c83e86e7c0ab7d7f2923f5030ba91b63e48461071b163121fc2b4031cce4"
+        },
+        {
+          "id": "varivas-avani-saltwater-finesse-pe-x8",
+          "type": "lab1",
+          "url": "https://linelaboratory.com/portfolio/varivas-avani-saltwater-finesse-pe0-4-braid/",
+          "finalUrl": "https://linelaboratory.com/portfolio/varivas-avani-saltwater-finesse-pe0-4-braid/",
+          "contentType": "text/html; charset=UTF-8",
+          "bytes": 387551,
+          "sha256": "481b548060013681610118c7c66ea74a1c0c2394f6001634d534686d89d9a051"
+        }
+      ],
+      "imageSha256": "1fc609a4eb3158e32eea519212ec355ef06ce8deb7a24a41426d3c9393678c86"
+    },
+    {
+      "brand": "VARIVAS",
+      "model": "Avani Jigging 10x10 Max Power PE X8",
+      "slug": "varivas-avani-jigging-10x10-max-power-pe-x8",
+      "material": "8-strand PE braid",
+      "standardLineId": null,
+      "source": "https://www.varivas.fishing/product/avani-jigging-10x10-max-power-pe-x8/",
+      "additionalSource": "https://www.varivas.fishing/products/avani-jigging10x10-max-power-pe-x8/",
+      "japanSource": "https://www.varivas.co.jp/en/lineup/products/id-4632/",
+      "imageUrl": "https://www.varivas.fishing/wp-content/uploads/2020/06/jigging10x10-max-power-pe-x8.jpg",
+      "strengthBasis": "Max lb",
+      "useCase": "Tracking jig depth offshore",
+      "notes": "The line changes color every 10 m through a ten-color sequence. Use the product's size-specific spool table: its introductory text says 330 m, but the table, selector and tested spool say 300 m. Do not attach the 10x10 X9 or SLJ X8 tests. The US table has blank diameter cells at PE 0.6, 0.8, 10 and 12.",
+      "labelRows": [
+        {
+          "pe": 1,
+          "strengthLb": 20.2,
+          "labelDiameterMm": 0.165,
+          "labelDiameterIn": 0.0065,
+          "spoolLengthsM": [
+            200,
+            300
+          ],
+          "peLineId": "varivas-avani-jigging-10x10-max-power-pe-x8-pe-1-20-2-8"
+        },
+        {
+          "pe": 1.2,
+          "strengthLb": 24.1,
+          "labelDiameterMm": 0.185,
+          "labelDiameterIn": 0.0073,
+          "spoolLengthsM": [
+            200,
+            300
+          ],
+          "peLineId": "varivas-avani-jigging-10x10-max-power-pe-x8-pe-1-2-24-1-8"
+        },
+        {
+          "pe": 1.5,
+          "strengthLb": 28.6,
+          "labelDiameterMm": 0.205,
+          "labelDiameterIn": 0.0081,
+          "spoolLengthsM": [
+            200,
+            300,
+            600
+          ],
+          "peLineId": "varivas-avani-jigging-10x10-max-power-pe-x8-pe-1-5-28-6-8"
+        },
+        {
+          "pe": 2,
+          "strengthLb": 33,
+          "labelDiameterMm": 0.235,
+          "labelDiameterIn": 0.0093,
+          "spoolLengthsM": [
+            200,
+            300,
+            600
+          ],
+          "peLineId": "varivas-avani-jigging-10x10-max-power-pe-x8-pe-2-33-8"
+        },
+        {
+          "pe": 2.5,
+          "strengthLb": 40,
+          "labelDiameterMm": 0.26,
+          "labelDiameterIn": 0.0102,
+          "spoolLengthsM": [
+            200,
+            300,
+            600
+          ],
+          "peLineId": "varivas-avani-jigging-10x10-max-power-pe-x8-pe-2-5-40-8"
+        },
+        {
+          "pe": 3,
+          "strengthLb": 48,
+          "labelDiameterMm": 0.285,
+          "labelDiameterIn": 0.0112,
+          "spoolLengthsM": [
+            200,
+            300,
+            400,
+            600,
+            1200
+          ],
+          "peLineId": "varivas-avani-jigging-10x10-max-power-pe-x8-pe-3-48-8"
+        },
+        {
+          "pe": 4,
+          "strengthLb": 64,
+          "labelDiameterMm": 0.33,
+          "labelDiameterIn": 0.013,
+          "spoolLengthsM": [
+            300,
+            400,
+            500,
+            600,
+            1200
+          ],
+          "peLineId": "varivas-avani-jigging-10x10-max-power-pe-x8-pe-4-64-8"
+        },
+        {
+          "pe": 5,
+          "strengthLb": 78,
+          "labelDiameterMm": 0.37,
+          "labelDiameterIn": 0.0146,
+          "spoolLengthsM": [
+            300,
+            400,
+            500,
+            600,
+            1200
+          ],
+          "peLineId": "varivas-avani-jigging-10x10-max-power-pe-x8-pe-5-78-8"
+        },
+        {
+          "pe": 6,
+          "strengthLb": 85,
+          "labelDiameterMm": 0.405,
+          "labelDiameterIn": 0.0159,
+          "spoolLengthsM": [
+            300,
+            400,
+            500,
+            600,
+            1200
+          ],
+          "peLineId": "varivas-avani-jigging-10x10-max-power-pe-x8-pe-6-85-8"
+        },
+        {
+          "pe": 8,
+          "strengthLb": 112,
+          "labelDiameterMm": 0.47,
+          "labelDiameterIn": 0.0185,
+          "spoolLengthsM": [
+            300,
+            600,
+            1200
+          ],
+          "peLineId": null
+        }
+      ],
+      "labMatches": [
+        {
+          "apiName": "Avani Jigging 10x10 PE 3",
+          "pe": 3,
+          "ratedStrengthLb": 48,
+          "quotedDiameterMm": 0.285,
+          "measuredAverageDiameterMm": 0.363,
+          "testSpoolM": 300,
+          "localLabRecordId": "rc-api-fb0f9a1e-937a-449d-b51e-4b5173904e70",
+          "testUrl": "https://linelaboratory.com/individual-line-summary/?wdt_var1=56"
+        }
+      ],
+      "presentation": "diameter-reference",
+      "verifiedChartRows": [
+        [
+          "1",
+          "20.2 lb.",
+          "0.0065 in",
+          "0.165 mm",
+          "200m",
+          "300m",
+          "N/A",
+          "N/A",
+          "N/A",
+          "N/A"
+        ],
+        [
+          "1.2",
+          "24.1 lb.",
+          "0.0073 in",
+          "0.185 mm",
+          "200m",
+          "300m",
+          "N/A",
+          "N/A",
+          "N/A",
+          "N/A"
+        ],
+        [
+          "1.5",
+          "28.6 lb.",
+          "0.0081 in",
+          "0.205 mm",
+          "200m",
+          "300m",
+          "N/A",
+          "N/A",
+          "600m",
+          "N/A"
+        ],
+        [
+          "2",
+          "33 lb.",
+          "0.0093 in",
+          "0.235 mm",
+          "200m",
+          "300m",
+          "N/A",
+          "N/A",
+          "600m",
+          "N/A"
+        ],
+        [
+          "2.5",
+          "40 lb.",
+          "0.0102 in",
+          "0.260 mm",
+          "200m",
+          "300m",
+          "N/A",
+          "N/A",
+          "600m",
+          "N/A"
+        ],
+        [
+          "3",
+          "48 lb.",
+          "0.0112 in",
+          "0.285 mm",
+          "200m",
+          "300m",
+          "400m",
+          "N/A",
+          "600m",
+          "1200m"
+        ],
+        [
+          "4",
+          "64 lb.",
+          "0.0130 in",
+          "0.330 mm",
+          "N/A",
+          "300m",
+          "400m",
+          "500m",
+          "600m",
+          "1200m"
+        ],
+        [
+          "5",
+          "78 lb.",
+          "0.0146 in",
+          "0.370 mm",
+          "N/A",
+          "300m",
+          "400m",
+          "500m",
+          "600m",
+          "1200m"
+        ],
+        [
+          "6",
+          "85 lb.",
+          "0.0159 in",
+          "0.405 mm",
+          "N/A",
+          "300m",
+          "400m",
+          "500m",
+          "600m",
+          "1200m"
+        ],
+        [
+          "8",
+          "112 lb.",
+          "0.0185 in",
+          "0.470 mm",
+          "N/A",
+          "300m",
+          "N/A",
+          "N/A",
+          "600m",
+          "1200m"
+        ]
+      ],
+      "receipts": [
+        {
+          "id": "varivas-avani-jigging-10x10-max-power-pe-x8",
+          "type": "maker",
+          "url": "https://www.varivas.fishing/product/avani-jigging-10x10-max-power-pe-x8/",
+          "finalUrl": "https://www.varivas.fishing/product/avani-jigging-10x10-max-power-pe-x8/",
+          "contentType": "text/html; charset=UTF-8",
+          "bytes": 374697,
+          "sha256": "3d5f05a96af5c0b029fa9517b859c796ae150ae24d3891acb8c922d92337a866"
+        },
+        {
+          "id": "varivas-avani-jigging-10x10-max-power-pe-x8",
+          "type": "picture",
+          "url": "https://www.varivas.fishing/wp-content/uploads/2020/06/jigging10x10-max-power-pe-x8.jpg",
+          "finalUrl": "https://www.varivas.fishing/wp-content/uploads/2020/06/jigging10x10-max-power-pe-x8.jpg",
+          "contentType": "image/jpeg",
+          "bytes": 1001075,
+          "sha256": "49838625f33f5f6611d3626ca38793322ccf3ed093a8d261551678927365ffde"
+        },
+        {
+          "id": "varivas-avani-jigging-10x10-max-power-pe-x8",
+          "type": "secondary",
+          "url": "https://www.varivas.fishing/products/avani-jigging10x10-max-power-pe-x8/",
+          "finalUrl": "https://www.varivas.fishing/products/avani-jigging10x10-max-power-pe-x8/",
+          "contentType": "text/html; charset=UTF-8",
+          "bytes": 231411,
+          "sha256": "f46e0ac936c8f6bebc1ffbe87bf90709138bd5f94d08a5bbcae2e02c721c2c23"
+        },
+        {
+          "id": "varivas-avani-jigging-10x10-max-power-pe-x8",
+          "type": "lab0",
+          "url": "https://linelaboratory.com/individual-line-summary/?wdt_var1=56",
+          "finalUrl": "https://linelaboratory.com/individual-line-summary/?wdt_var1=56",
+          "contentType": "text/html; charset=UTF-8",
+          "bytes": 317805,
+          "sha256": "30c6e272faea096f3e82bfabb4f49a93b7c9a67ed385443ec787656e8e1c2306"
+        }
+      ],
+      "imageSha256": "fa8eb950d13807ceccab99c5843e7466c16cf3140398055a9fff9ef8ce44c019"
+    },
+    {
+      "brand": "VARIVAS",
+      "model": "Avani Casting PE Max Power X8",
+      "slug": "varivas-avani-casting-pe-max-power-x8",
+      "material": "8-strand PE braid",
+      "standardLineId": null,
+      "source": "https://www.varivas.fishing/product/avani-casting-pe-max-power-x8/",
+      "japanSource": "https://www.varivas.co.jp/en/lineup/products/id-4693/",
+      "imageUrl": "https://www.varivas.fishing/wp-content/uploads/2020/04/casting-pe-max-power-x8.jpg",
+      "strengthBasis": "US: lb class; Japan: Max. lb.",
+      "useCase": "Offshore lure casting",
+      "notes": "White casting braid with sight marks every 25 m. Both abbreviated lab names link to this exact manufacturer page. At PE 6 / 85 lb the US chart says 0.405 mm, while the lab quotes 0.418 mm and measures 0.499 mm. Do not substitute either lab figure for the chart or merge this line with Shore Master, SMP or Si-X. US chart omits diameters for PE 10 and 12.",
+      "labelRows": [
+        {
+          "pe": 1,
+          "strengthLb": 20.2,
+          "labelDiameterMm": 0.165,
+          "labelDiameterIn": 0.0065,
+          "spoolLengthsM": [
+            300
+          ],
+          "peLineId": "varivas-avani-casting-pe-max-power-x8-pe-1-20-2-8"
+        },
+        {
+          "pe": 1.2,
+          "strengthLb": 24.1,
+          "labelDiameterMm": 0.185,
+          "labelDiameterIn": 0.0073,
+          "spoolLengthsM": [
+            300
+          ],
+          "peLineId": "varivas-avani-casting-pe-max-power-x8-pe-1-2-24-1-8"
+        },
+        {
+          "pe": 1.5,
+          "strengthLb": 28.6,
+          "labelDiameterMm": 0.205,
+          "labelDiameterIn": 0.0081,
+          "spoolLengthsM": [
+            300
+          ],
+          "peLineId": "varivas-avani-casting-pe-max-power-x8-pe-1-5-28-6-8"
+        },
+        {
+          "pe": 2,
+          "strengthLb": 33,
+          "labelDiameterMm": 0.235,
+          "labelDiameterIn": 0.0093,
+          "spoolLengthsM": [
+            200,
+            300
+          ],
+          "peLineId": "varivas-avani-casting-pe-max-power-x8-pe-2-33-8"
+        },
+        {
+          "pe": 2.5,
+          "strengthLb": 40,
+          "labelDiameterMm": 0.26,
+          "labelDiameterIn": 0.0102,
+          "spoolLengthsM": [
+            200,
+            300
+          ],
+          "peLineId": "varivas-avani-casting-pe-max-power-x8-pe-2-5-40-8"
+        },
+        {
+          "pe": 3,
+          "strengthLb": 48,
+          "labelDiameterMm": 0.285,
+          "labelDiameterIn": 0.0112,
+          "spoolLengthsM": [
+            200,
+            300
+          ],
+          "peLineId": "varivas-avani-casting-pe-max-power-x8-pe-3-48-8"
+        },
+        {
+          "pe": 4,
+          "strengthLb": 64,
+          "labelDiameterMm": 0.33,
+          "labelDiameterIn": 0.013,
+          "spoolLengthsM": [
+            200,
+            300,
+            400
+          ],
+          "peLineId": "varivas-avani-casting-pe-max-power-x8-pe-4-64-8"
+        },
+        {
+          "pe": 5,
+          "strengthLb": 78,
+          "labelDiameterMm": 0.37,
+          "labelDiameterIn": 0.0146,
+          "spoolLengthsM": [
+            200,
+            300,
+            400
+          ],
+          "peLineId": "varivas-avani-casting-pe-max-power-x8-pe-5-78-8"
+        },
+        {
+          "pe": 6,
+          "strengthLb": 85,
+          "labelDiameterMm": 0.405,
+          "labelDiameterIn": 0.0159,
+          "spoolLengthsM": [
+            200,
+            300,
+            400
+          ],
+          "peLineId": "varivas-avani-casting-pe-max-power-x8-pe-6-85-8"
+        },
+        {
+          "pe": 8,
+          "strengthLb": 112,
+          "labelDiameterMm": 0.47,
+          "labelDiameterIn": 0.0185,
+          "spoolLengthsM": [
+            200,
+            300,
+            400
+          ],
+          "peLineId": "varivas-avani-casting-pe-max-power-x8-pe-8-112-8"
+        }
+      ],
+      "labMatches": [
+        {
+          "apiName": "Casting PE x8 PE6",
+          "pe": 6,
+          "ratedStrengthLb": 85,
+          "quotedDiameterMm": 0.418,
+          "measuredAverageDiameterMm": 0.499,
+          "testSpoolM": 400,
+          "localLabRecordId": "rc-api-40042f73-86a3-4b2a-aa49-bf22974adb72",
+          "testUrl": "https://linelaboratory.com/individual-line-summary/?wdt_var1=306"
+        },
+        {
+          "apiName": "Casting PEx8 PE8",
+          "pe": 8,
+          "ratedStrengthLb": 112,
+          "quotedDiameterMm": 0.47,
+          "measuredAverageDiameterMm": 0.623,
+          "testSpoolM": 300,
+          "localLabRecordId": "rc-api-d50003e7-2b4b-41a6-83ef-f9a2b7f68967",
+          "testUrl": "https://linelaboratory.com/individual-line-summary/?wdt_var1=174"
+        }
+      ],
+      "presentation": "diameter-reference",
+      "verifiedChartRows": [
+        [
+          "1",
+          "20.2 lb.",
+          "0.0065 in",
+          "0.165 mm",
+          "N/A",
+          "300m",
+          "N/A"
+        ],
+        [
+          "1.2",
+          "24.1 lb.",
+          "0.0073 in",
+          "0.185 mm",
+          "N/A",
+          "300m",
+          "N/A"
+        ],
+        [
+          "1.5",
+          "28.6 lb.",
+          "0.0081 in",
+          "0.205 mm",
+          "N/A",
+          "300m",
+          "N/A"
+        ],
+        [
+          "2",
+          "33 lb.",
+          "0.0093 in",
+          "0.235 mm",
+          "200m",
+          "300m",
+          "N/A"
+        ],
+        [
+          "2.5",
+          "40 lb.",
+          "0.0102 in",
+          "0.260 mm",
+          "200m",
+          "300m",
+          "N/A"
+        ],
+        [
+          "3",
+          "48 lb.",
+          "0.0112 in",
+          "0.285 mm",
+          "200m",
+          "300m",
+          "N/A"
+        ],
+        [
+          "4",
+          "64 lb.",
+          "0.0130 in",
+          "0.330 mm",
+          "200m",
+          "300m",
+          "400m"
+        ],
+        [
+          "5",
+          "78 lb.",
+          "0.0146 in",
+          "0.370 mm",
+          "200m",
+          "300m",
+          "400m"
+        ],
+        [
+          "6",
+          "85 lb.",
+          "0.0159 in",
+          "0.405 mm",
+          "200m",
+          "300m",
+          "400m"
+        ],
+        [
+          "8",
+          "112 lb.",
+          "0.0185 in",
+          "0.470 mm",
+          "200m",
+          "300m",
+          "400m"
+        ]
+      ],
+      "receipts": [
+        {
+          "id": "varivas-avani-casting-pe-max-power-x8",
+          "type": "maker",
+          "url": "https://www.varivas.fishing/product/avani-casting-pe-max-power-x8/",
+          "finalUrl": "https://www.varivas.fishing/product/avani-casting-pe-max-power-x8/",
+          "contentType": "text/html; charset=UTF-8",
+          "bytes": 501388,
+          "sha256": "8f7efe310593f81e8423939c16093645768c351a9da0cf4036f875c18a5405cd"
+        },
+        {
+          "id": "varivas-avani-casting-pe-max-power-x8",
+          "type": "picture",
+          "url": "https://www.varivas.fishing/wp-content/uploads/2020/04/casting-pe-max-power-x8.jpg",
+          "finalUrl": "https://www.varivas.fishing/wp-content/uploads/2020/04/casting-pe-max-power-x8.jpg",
+          "contentType": "image/jpeg",
+          "bytes": 562808,
+          "sha256": "52ead7d79bd2c74d02d4da063b228a9ed65be40bd09f6fc96d73ff0f80688a32"
+        },
+        {
+          "id": "varivas-avani-casting-pe-max-power-x8",
+          "type": "lab0",
+          "url": "https://linelaboratory.com/individual-line-summary/?wdt_var1=306",
+          "finalUrl": "https://linelaboratory.com/individual-line-summary/?wdt_var1=306",
+          "contentType": "text/html; charset=UTF-8",
+          "bytes": 309691,
+          "sha256": "0128de98906bf57e2584fd4383c5c55a935076adbc1d34dbb9452d1eb5a76e29"
+        },
+        {
+          "id": "varivas-avani-casting-pe-max-power-x8",
+          "type": "lab1",
+          "url": "https://linelaboratory.com/individual-line-summary/?wdt_var1=174",
+          "finalUrl": "https://linelaboratory.com/individual-line-summary/?wdt_var1=174",
+          "contentType": "text/html; charset=UTF-8",
+          "bytes": 315417,
+          "sha256": "e6d581d524ab6baf940903be1256a7838eb9e698882a3c4642063863bab75fe2"
+        }
+      ],
+      "imageSha256": "de89fda45a9dd27598f335d6fa38a5be86ad57e2807a98e7752050ae25a1a872"
+    },
+    {
+      "brand": "VARIVAS",
+      "model": "Avani Casting Shore Master Max Power PE X8",
+      "slug": "varivas-avani-casting-shore-master-max-power-pe-x8",
+      "material": "8-strand PE braid",
+      "standardLineId": null,
+      "source": "https://www.varivas.fishing/products/avani-casting-pe-shore-master-x8/",
+      "japanSource": "https://www.varivas.co.jp/en/lineup/products/id-4633/",
+      "imageSourcePage": "https://www.varivas.fishing/product/avani-casting-pe-shore-master-x8/",
+      "imageUrl": "https://www.varivas.fishing/wp-content/uploads/2020/06/casting-pe-shore-master-x8_compress.jpg",
+      "strengthBasis": "Max lb",
+      "useCase": "Casting from shore",
+      "notes": "White, 200 m shore-casting edition. The lab report's title is abbreviated, but the report identifies Shore Master and links to that exact family. Do not reuse the standard Avani Casting PE catalog IDs: several lb classes overlap and the diameter charts differ.",
+      "labelRows": [
+        {
+          "pe": 0.6,
+          "strengthLb": 14.5,
+          "labelDiameterMm": 0.132,
+          "labelDiameterIn": 0.0052,
+          "spoolLengthsM": [
+            200
+          ],
+          "peLineId": null
+        },
+        {
+          "pe": 0.8,
+          "strengthLb": 16.7,
+          "labelDiameterMm": 0.153,
+          "labelDiameterIn": 0.006,
+          "spoolLengthsM": [
+            200
+          ],
+          "peLineId": null
+        },
+        {
+          "pe": 1,
+          "strengthLb": 20.2,
+          "labelDiameterMm": 0.171,
+          "labelDiameterIn": 0.0067,
+          "spoolLengthsM": [
+            200
+          ],
+          "peLineId": null
+        },
+        {
+          "pe": 1.2,
+          "strengthLb": 24.1,
+          "labelDiameterMm": 0.191,
+          "labelDiameterIn": 0.0075,
+          "spoolLengthsM": [
+            200
+          ],
+          "peLineId": null
+        },
+        {
+          "pe": 1.5,
+          "strengthLb": 28.6,
+          "labelDiameterMm": 0.209,
+          "labelDiameterIn": 0.0082,
+          "spoolLengthsM": [
+            200
+          ],
+          "peLineId": null
+        },
+        {
+          "pe": 2,
+          "strengthLb": 33,
+          "labelDiameterMm": 0.242,
+          "labelDiameterIn": 0.0095,
+          "spoolLengthsM": [
+            200
+          ],
+          "peLineId": null
+        }
+      ],
+      "labMatches": [
+        {
+          "apiName": "Avani Casting Shore Master - Max Power x8  PE0.8",
+          "pe": 0.8,
+          "ratedStrengthLb": 16.7,
+          "quotedDiameterMm": 0.153,
+          "measuredAverageDiameterMm": 0.199,
+          "testSpoolM": 200,
+          "localLabRecordId": "rc-api-10b3f196-30cf-4800-b066-30e8a969afec",
+          "testUrl": "https://linelaboratory.com/portfolio/varivas-avani-casting-pe-0-8-braid/"
+        }
+      ],
+      "presentation": "diameter-reference",
+      "verifiedChartRows": [
+        [
+          "0.6",
+          "14.5 lb.",
+          "0.0052 in",
+          "0.132 mm",
+          "200m",
+          "8"
+        ],
+        [
+          "0.8",
+          "16.7 lb.",
+          "0.0060 in",
+          "0.153 mm",
+          "200m",
+          "8"
+        ],
+        [
+          "1",
+          "20.2 lb.",
+          "0.0067 in",
+          "0.171 mm",
+          "200m",
+          "8"
+        ],
+        [
+          "1.2",
+          "24.1 lb.",
+          "0.0075 in",
+          "0.191 mm",
+          "200m",
+          "8"
+        ],
+        [
+          "1.5",
+          "28.6 lb.",
+          "0.0082 in",
+          "0.209 mm",
+          "200m",
+          "8"
+        ],
+        [
+          "2",
+          "33.0 lb.",
+          "0.0095 in",
+          "0.242 mm",
+          "200m",
+          "8"
+        ]
+      ],
+      "receipts": [
+        {
+          "id": "varivas-avani-casting-shore-master-max-power-pe-x8",
+          "type": "maker",
+          "url": "https://www.varivas.fishing/products/avani-casting-pe-shore-master-x8/",
+          "finalUrl": "https://www.varivas.fishing/products/avani-casting-pe-shore-master-x8/",
+          "contentType": "text/html; charset=UTF-8",
+          "bytes": 243182,
+          "sha256": "796d98e6daed1a25e97d85e0be881c04bb305176d60c9ae25769ed06ae52bc99"
+        },
+        {
+          "id": "varivas-avani-casting-shore-master-max-power-pe-x8",
+          "type": "picture",
+          "url": "https://www.varivas.fishing/wp-content/uploads/2020/06/casting-pe-shore-master-x8_compress.jpg",
+          "finalUrl": "https://www.varivas.fishing/wp-content/uploads/2020/06/casting-pe-shore-master-x8_compress.jpg",
+          "contentType": "image/jpeg",
+          "bytes": 76391,
+          "sha256": "8a10e0709f3890d62bdd654a2328f042d106e52cd1ea05b9346dd626a43e72a1"
+        },
+        {
+          "id": "varivas-avani-casting-shore-master-max-power-pe-x8",
+          "type": "lab0",
+          "url": "https://linelaboratory.com/portfolio/varivas-avani-casting-pe-0-8-braid/",
+          "finalUrl": "https://linelaboratory.com/portfolio/varivas-avani-casting-pe-0-8-braid/",
+          "contentType": "text/html; charset=UTF-8",
+          "bytes": 271076,
+          "sha256": "3bc7bd36e9b1bf2cddb5bbb5f4033da1afae22c237b4e9339e7a84445e4fe456"
+        }
+      ],
+      "imageSha256": "6652dc6be62e36532cea83c3c6d062a4cba187bdeffa9ed99be1cc1c11c62029"
+    },
+    {
+      "brand": "VARIVAS",
+      "model": "High Grade PE Marking Type II X8",
+      "slug": "varivas-high-grade-pe-marking-type-ii-x8",
+      "material": "8-strand PE braid",
+      "standardLineId": null,
+      "source": "https://web.archive.org/web/20231210105105/https://www.varivas.fishing/product/highgrade-pe-marking-type-ii-x8/",
+      "additionalSource": "https://web.archive.org/web/20260611230150/https://www.varivas.fishing/products/highgrade-pe-marking-type-ii-x8/",
+      "imageUrl": "https://www.varivas.fishing/wp-content/uploads/2020/07/HighGrade-Marking-Type2-X8.jpg",
+      "strengthBasis": "Class/max lb",
+      "useCase": "Tracking casting distance in fresh or salt water",
+      "notes": "Discontinued. VARIVAS identifies VARIVAS 8 Multicolor as the replacement, not the same line. Colors change every 10 m in a five-color cycle. The tests name High Grade x8 Type-II. At PE 0.8 the lab's prose says 0.163 mm; the API and detailed measured-average table both say 0.162 mm. Both US product URLs now return 404. The dated captures preserve the manufacturer's original size and package tables; the 2023 capture also documents discontinuation.",
+      "labelRows": [
+        {
+          "pe": 0.6,
+          "strengthLb": 13,
+          "labelDiameterMm": 0.132,
+          "labelDiameterIn": 0.0052,
+          "spoolLengthsM": [
+            150,
+            200
+          ],
+          "peLineId": null
+        },
+        {
+          "pe": 0.8,
+          "strengthLb": 16,
+          "labelDiameterMm": 0.153,
+          "labelDiameterIn": 0.006,
+          "spoolLengthsM": [
+            150,
+            200
+          ],
+          "peLineId": null
+        },
+        {
+          "pe": 1,
+          "strengthLb": 20,
+          "labelDiameterMm": 0.171,
+          "labelDiameterIn": 0.0067,
+          "spoolLengthsM": [
+            150,
+            200
+          ],
+          "peLineId": null
+        },
+        {
+          "pe": 1.2,
+          "strengthLb": 23,
+          "labelDiameterMm": 0.191,
+          "labelDiameterIn": 0.0075,
+          "spoolLengthsM": [
+            150,
+            200
+          ],
+          "peLineId": null
+        },
+        {
+          "pe": 1.5,
+          "strengthLb": 31,
+          "labelDiameterMm": 0.209,
+          "labelDiameterIn": 0.0082,
+          "spoolLengthsM": [
+            150,
+            200
+          ],
+          "peLineId": null
+        },
+        {
+          "pe": 2,
+          "strengthLb": 37,
+          "labelDiameterMm": 0.242,
+          "labelDiameterIn": 0.0095,
+          "spoolLengthsM": [
+            150,
+            200
+          ],
+          "peLineId": null
+        }
+      ],
+      "labMatches": [
+        {
+          "apiName": "High Grade x8 Type-II PE 0.6",
+          "pe": 0.6,
+          "ratedStrengthLb": 13,
+          "quotedDiameterMm": 0.132,
+          "measuredAverageDiameterMm": 0.143,
+          "testSpoolM": 200,
+          "localLabRecordId": "rc-api-c007cfc3-4c92-4565-9653-6eb6583ce64d",
+          "testUrl": "https://linelaboratory.com/individual-line-summary/?wdt_var1=19"
+        },
+        {
+          "apiName": "High Grade x8 Type-II PE 0.8",
+          "pe": 0.8,
+          "ratedStrengthLb": 16,
+          "quotedDiameterMm": 0.153,
+          "measuredAverageDiameterMm": 0.162,
+          "testSpoolM": 150,
+          "localLabRecordId": "rc-api-63345393-b6ba-4587-a8a1-9ef28ad30b53",
+          "testUrl": "https://linelaboratory.com/portfolio/varivas-high-grade-pe-pe-0-8-braid/"
+        }
+      ],
+      "presentation": "diameter-reference",
+      "verifiedChartRows": [
+        [
+          "0.6",
+          "13",
+          "120",
+          "0.132 mm",
+          "0.0052 in",
+          "150m",
+          "200m",
+          "8"
+        ],
+        [
+          "0.8",
+          "16",
+          "160",
+          "0.153 mm",
+          "0.0060 in",
+          "150m",
+          "200m",
+          "8"
+        ],
+        [
+          "1",
+          "20",
+          "200",
+          "0.171 mm",
+          "0.0067 in",
+          "150m",
+          "200m",
+          "8"
+        ],
+        [
+          "1.2",
+          "23",
+          "240",
+          "0.191 mm",
+          "0.0075 in",
+          "150m",
+          "200m",
+          "8"
+        ],
+        [
+          "1.5",
+          "31",
+          "300",
+          "0.209 mm",
+          "0.0082 in",
+          "150m",
+          "200m",
+          "8"
+        ],
+        [
+          "2",
+          "37",
+          "400",
+          "0.242 mm",
+          "0.0095 in",
+          "150m",
+          "200m",
+          "8"
+        ]
+      ],
+      "receipts": [
+        {
+          "id": "varivas-high-grade-pe-marking-type-ii-x8",
+          "type": "maker",
+          "url": "https://web.archive.org/web/20231210105105/https://www.varivas.fishing/product/highgrade-pe-marking-type-ii-x8/",
+          "finalUrl": "https://web.archive.org/web/20231210105105/https://www.varivas.fishing/product/highgrade-pe-marking-type-ii-x8/",
+          "contentType": "text/html; charset=UTF-8",
+          "bytes": 357216,
+          "sha256": "9ade5bb4c91d58ae1d9f705fcdeffbb21a0ae39a240ddc033f787b42ec731c71"
+        },
+        {
+          "id": "varivas-high-grade-pe-marking-type-ii-x8",
+          "type": "picture",
+          "url": "https://www.varivas.fishing/wp-content/uploads/2020/07/HighGrade-Marking-Type2-X8.jpg",
+          "finalUrl": "https://www.varivas.fishing/wp-content/uploads/2020/07/HighGrade-Marking-Type2-X8.jpg",
+          "contentType": "image/jpeg",
+          "bytes": 530958,
+          "sha256": "8673d42494ad48e2158d8b58eeddda854e3993b5e4b7aa7e472576dac02f8948"
+        },
+        {
+          "id": "varivas-high-grade-pe-marking-type-ii-x8",
+          "type": "secondary",
+          "url": "https://web.archive.org/web/20260611230150/https://www.varivas.fishing/products/highgrade-pe-marking-type-ii-x8/",
+          "finalUrl": "https://web.archive.org/web/20260611230150/https://www.varivas.fishing/products/highgrade-pe-marking-type-ii-x8/",
+          "contentType": "text/html; charset=UTF-8",
+          "bytes": 274820,
+          "sha256": "637aa47e07841831c5df0bc711aa12a8b455e45c2c63bbe2330276c013ab7040"
+        },
+        {
+          "id": "varivas-high-grade-pe-marking-type-ii-x8",
+          "type": "lab0",
+          "url": "https://linelaboratory.com/individual-line-summary/?wdt_var1=19",
+          "finalUrl": "https://linelaboratory.com/individual-line-summary/?wdt_var1=19",
+          "contentType": "text/html; charset=UTF-8",
+          "bytes": 311279,
+          "sha256": "98d3dae9d08de6bd18a78f1cb937f6ff0f82410a500e7278f34814e227e88daa"
+        },
+        {
+          "id": "varivas-high-grade-pe-marking-type-ii-x8",
+          "type": "lab1",
+          "url": "https://linelaboratory.com/portfolio/varivas-high-grade-pe-pe-0-8-braid/",
+          "finalUrl": "https://linelaboratory.com/portfolio/varivas-high-grade-pe-pe-0-8-braid/",
+          "contentType": "text/html; charset=UTF-8",
+          "bytes": 288133,
+          "sha256": "c2b1987517b60ed8e48c7f6ec912aefb2e240953b7e0559a8ef5ba4ef73b4ac9"
+        }
+      ],
+      "imageSha256": "204bd9dc9b03a6a5da5d605f95920089a8310ba7fd997b847afcc7caa109cbaf"
+    }
+  ],
+  "held": [
+    "Siege 25/30 lb: 250 vs 330 yd US conflict; chart-only, not selectable.",
+    "10x10 Jigging X8: PE 0.6, 0.8, 10, 12 and standard Casting X8: PE 10, 12 lack US chart diameters.",
+    "Unverified lab links, alternate constructions and differently named successors excluded. No estimated package lengths."
+  ]
+}
