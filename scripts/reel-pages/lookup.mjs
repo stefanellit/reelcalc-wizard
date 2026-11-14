@@ -136,9 +136,9 @@ export function requiredDataProblems(reel, unavailableSpecs = {}) {
     ["size_label", reel.sizeLabel],
     ["sku", reel.sku],
     ["capacity_yards", reel.capacityYards > 0],
-    ["rated_line_lb", reel.ratedLineLb > 0],
+    ["rated_line_lb", reel.ratedLineLb > 0 || hasPrintedDiameterBasis(reel)],
     ["rated_line_diameter_in", reel.ratedLineDiameterIn > 0],
-    ["published capacity rows", reel.monoCapacities.length > 0 || reel.braidCapacities.length > 0],
+    ["published capacity rows", reel.monoCapacities.length > 0 || reel.braidCapacities.length > 0 || hasPrintedDiameterBasis(reel)],
     ["gear_ratio", reel.gearRatio],
     ["line_retrieve_in", reel.retrieveIn > 0],
     ["weight_oz", reel.weightOz > 0],
@@ -160,4 +160,10 @@ export function requiredDataProblems(reel, unavailableSpecs = {}) {
   if (reel.capacityStatus !== "ready") problems.push("capacity_status");
   if (reel.warnings.length) problems.push("data_warnings: " + reel.warnings.join("; "));
   return problems;
+}
+
+export function hasPrintedDiameterBasis(reel) {
+  return reel.raw?.reference_from_printed_diameter === true && reel.raw.manufacturer_capacity_ratings?.some(
+    row => row.reel_id === reel.id && row.calculation_eligible === true && row.normalized?.diameter_mm > 0 && row.normalized?.capacity_meters > 0
+  );
 }

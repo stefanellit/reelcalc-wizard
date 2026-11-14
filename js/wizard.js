@@ -1,5 +1,5 @@
 const DATA_PATHS = {
-  reels: "data/reels.json?v=10",
+  reels: "data/reels.json?v=11",
   lines: "data/lines.json",
   quality: "data/data-quality-report.json?v=2",
   reelAffiliates: "data/reel-affiliates.json?v=2"
@@ -1193,7 +1193,8 @@ function renderReelSummary() {
   html += "</div>";
   html += "<div class=\"selected-card-grid\">";
   if (window.ReelCalcCapacityPages?.enabled() && state.backingMode === 'none' && !state.useManualReel) {
-    html += '<div><span>Published mono capacity</span><strong>' + escapeHtml(reel.capacity_note || 'Not listed') + '</strong></div>';
+    var monoNote = reel.capacity_reference_type === 'braid' ? '' : reel.capacity_note;
+    html += '<div><span>Published mono capacity</span><strong>' + escapeHtml(monoNote || 'Not listed') + '</strong></div>';
     if (reel.braid_capacity_note) html += '<div><span>Published braid capacity</span><strong>' + escapeHtml(formatPublishedBraidNote(reel)) + '</strong></div>';
   } else if (ready) {
     var manufacturerBasis = typeof window.ReelCalcCore.manufacturerDiameterBasis === "function"
@@ -2003,7 +2004,7 @@ function metricTile(label, value) {
 }
 
 function formatReelRating(reel) {
-  if (reel && reel.id === "manual-reel" && reel.manual_reel_entry_mode === "metric-diameter") {
+  if (reel && ((reel.id === "manual-reel" && reel.manual_reel_entry_mode === "metric-diameter") || reel.reference_from_printed_diameter === true)) {
     return formatLength(reel.capacity_yards, 0) + " / " + formatDiameterWithUnit(reel.rated_line_diameter_in);
   }
   var material = reel && reel.capacity_reference_type === "braid" ? " braid" : "";

@@ -1,0 +1,75 @@
+[
+  {
+    "id": "daiwa-saltiga-ld-80-2spd-sagld80-2spd",
+    "brand": "Daiwa",
+    "model": "Saltiga LD",
+    "sku": "SAGLD80-2SPD",
+    "size_label": "80-2SPD",
+    "size_class": "80",
+    "recommendation_size_class": 80,
+    "reel_type": "saltwater_conventional",
+    "retrieve_hand": "Right",
+    "capacity_yards": 350,
+    "rated_line_lb": 80,
+    "rated_line_diameter_in": 0.035,
+    "spool_space": 0.42875,
+    "capacity_options": [
+      {
+        "lb": 80,
+        "yards": 350,
+        "diameter_in": 0.035,
+        "spool_space": 0.42875,
+        "raw": "80-350"
+      }
+    ],
+    "capacity_note": "80-350",
+    "braid_capacity_note": "120-700, 150-550",
+    "capacity_status": "ready",
+    "capacity_data_source": "Exact-model manufacturer specifications",
+    "source_url": "https://daiwa.us/collections/saltwater-conventional-reels/products/saltiga-lever-drag-copy",
+    "source_file": "research/reel-expansion-2026-11-14/requested.json",
+    "data_warnings": [],
+    "gear_ratio": "3.9:1 high / 1.7:1 low",
+    "max_drag_lb": 59.5,
+    "weight_oz": 60,
+    "line_retrieve_in": null,
+    "bearings": "6 CRBB (US product table)",
+    "reelcalc_recommended_braid": "80-130 lb braid",
+    "reelcalc_recommended_mono_fluoro": "60-80 lb mono",
+    "reelcalc_use_case": "Offshore trolling for large tuna and marlin",
+    "notes": "An 80-class conventional overhead reel with lever drag, not a Saltiga SW spinning reel, low-profile baitcaster or star-drag model. High gear retrieves 48.6 in/turn; low gear trades speed for leverage at 21.6 in/turn. A one-piece aluminum frame supports the stainless steel gears under load. The US table labels the braid as J-Braid. It lists 60 oz and 6 CRBB, while Daiwa's US launch release lists 58.4 oz and 5 CRBB. The Australian table lists 1650 g and 6+1 (6 CRBB). No exact-model line diameter was verified.",
+    "search_text": "daiwa saltiga ld 80-2spd sagld80-2spd sagld80-2spd offshore trolling for large tuna and marlin",
+    "spec_date_checked": "2026-11-14",
+    "manufacturer_sku": "SAGLD80-2SPD",
+    "retrieve_by_gear": {
+      "high": 48.6,
+      "low": 21.6
+    },
+    "published_capacity_ratings": [
+      {
+        "material": "mono",
+        "strengthLb": 80,
+        "length": 350,
+        "unit": "yd",
+        "sourceUrl": "https://daiwa.us/collections/saltwater-conventional-reels/products/saltiga-lever-drag-copy"
+      },
+      {
+        "material": "braid",
+        "strengthLb": 120,
+        "length": 700,
+        "unit": "yd",
+        "sourceUrl": "https://daiwa.us/collections/saltwater-conventional-reels/products/saltiga-lever-drag-copy"
+      },
+      {
+        "material": "braid",
+        "strengthLb": 150,
+        "length": 550,
+        "unit": "yd",
+        "sourceUrl": "https://daiwa.us/collections/saltwater-conventional-reels/products/saltiga-lever-drag-copy"
+      }
+    ],
+    "spec_verification_sources": [
+      "https://daiwa.us/collections/saltwater-conventional-reels/products/saltiga-lever-drag-copy"
+    ]
+  }
+]

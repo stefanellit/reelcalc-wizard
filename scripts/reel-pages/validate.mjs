@@ -136,7 +136,10 @@ export function validateGeneratedPage({ html, reel, model, registry, projectFile
       "Specification fallback remains model-specific",
       model.introDetailMode !== "verified-specifications" ||
         [reel.retrieveIn, reel.weightOz, reel.maxDragLb, reel.capacityYards]
-          .some((value) => model.intro.includes(String(value))),
+          .some((value) => value > 0 && model.intro.includes(String(value))) ||
+        (reel.raw?.published_capacity_ratings || []).some(row => row.length > 0 && model.intro.includes(row.length + " " + (row.unit === "m" ? "m" : "yards"))) ||
+        (reel.raw?.reference_from_printed_diameter === true && reel.raw.manufacturer_capacity_ratings?.some(row =>
+          row.calculation_eligible && row.reel_id === reel.id && model.intro.includes(row.normalized.diameter_mm + " mm"))),
       "Specification-only introduction lacks an exact published reel detail."
     ),
     check("No placeholder variables remain", !/\b(TODO|REPLACE_ME|SHARED_REELCALC|YOUR_URL)\b/i.test(html), "Placeholder text remains."),

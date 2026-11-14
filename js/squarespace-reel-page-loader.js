@@ -373,6 +373,10 @@
         if (calculator) {
           calculator.dataset.reelcalcCalculator = "true";
           calculator.dataset.reelId = entry.reelId;
+          // Conventional guides use the same calculator, outside the two Wizard categories.
+          if (entry.calculator.catalog === "conventional") {
+            calculator.dataset.reelsUrl = assetUrl("data/conventional-guide-reels.json");
+          }
           calculator.dataset.mainLineLb = entry.calculator.mainLineLb;
           calculator.dataset.mainLineYards = entry.calculator.mainLineYards;
           calculator.dataset.mainLineDiameterIn = entry.calculator.mainLineDiameterIn;
@@ -665,7 +669,7 @@
 
     var slug = loaderScript.dataset.pageSlug ||
       decodeURIComponent(location.pathname.split("/").filter(Boolean).pop() || "");
-    fetch(assetUrl("data/reel-page-embeds.json?v=15"), { credentials: "omit" })
+    fetch(assetUrl("data/reel-page-embeds.json?v=16"), { credentials: "omit" })
       .then(function(response) {
         if (!response.ok) throw new Error("Reel page mapping returned HTTP " + response.status + ".");
         return response.json();

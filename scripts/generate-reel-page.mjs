@@ -4,6 +4,7 @@ import vm from "node:vm";
 import { fileURLToPath } from "node:url";
 import {
   normalizeReel,
+  hasPrintedDiameterBasis,
   reelDisplayName,
   requiredDataProblems,
   resolveReel
@@ -125,6 +126,11 @@ export function generateReelPage(query, options = {}) {
   if (!affiliateOffer) problems.push("verified direct or clearly labeled retailer search offer");
 
   const capacityRows = buildCapacityRows(reel);
+  if (!capacityRows.length && hasPrintedDiameterBasis(reel)) {
+    for (const row of reel.raw.manufacturer_capacity_ratings.filter(r => r.calculation_eligible && r.reel_id === reel.id)) {
+      capacityRows.push({type:row.material === "braid" ? "Braid" : "Monofilament",ratingLabel:row.normalized.diameter_mm+" mm",capacityLabel:row.original.capacity.value+" "+row.original.capacity.unit});
+    }
+  }
   if (!capacityRows.length) problems.push("published capacity rows");
   if (problems.length) {
     return { status: "needs-data", reel, problems };
