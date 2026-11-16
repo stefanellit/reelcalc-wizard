@@ -107,7 +107,7 @@
     var groups = groupBrands(entries);
     var brand = control(form, "Brand", "rc-hub-" + kind + "-brand", [["", "All brands"]].concat(groups.map(function(group) { return [group[0], group[0]]; })));
     var type = control(form, reels ? "Reel type" : "Material", "rc-hub-" + kind + "-type", reels
-      ? [["", "All reel types"], ["spinning", "Spinning"], ["baitcasting", "Baitcasting"]]
+      ? [["", "All reel types"], ["spinning", "Spinning"], ["baitcasting", "Baitcasting"]].concat(entries.some(function (entry) { return entry.category === "conventional"; }) ? [["conventional", "Conventional"]] : [])
       : [["", "All materials"], ["braid", "Braid"], ["mono", "Monofilament"], ["fluoro", "Fluorocarbon"], ["copolymer", "Copolymer"]]);
     var role = reels ? null : control(form, "Line use", "rc-hub-lines-role", [["", "Main line & leaders"], ["mainline", "Main line"], ["leader", "Leader"]]);
     section.appendChild(form);
@@ -130,7 +130,7 @@
         var block = element("div", "rc-hub-family");
         if (reels) {
           var title = element("h3", "", family.model);
-          title.appendChild(element("span", "rc-hub-kind", family.category === "baitcasting" ? "Baitcasting" : "Spinning"));
+          title.appendChild(element("span", "rc-hub-kind", { baitcasting: "Baitcasting", conventional: "Conventional", spinning: "Spinning" }[family.category] || family.category));
           block.appendChild(title);
         }
         var ul = element("ul", reels ? "rc-hub-variants" : "rc-hub-lines");

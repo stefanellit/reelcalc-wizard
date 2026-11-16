@@ -56,6 +56,7 @@
   }
 
   function reelCategory(reel) {
+    if (/conventional/.test(String(reel && reel.reel_type || "").toLowerCase())) return "conventional";
     return /baitcast|casting/.test(String(reel && reel.reel_type || "").toLowerCase())
       ? "baitcasting"
       : "spinning";
@@ -89,7 +90,7 @@
     }));
 
     var entries = (Array.isArray(registry && registry.pages) ? registry.pages : []).map(function (page) {
-      var reel = reelsById.get(page.reelId);
+      var reel = reelsById.get(page.reelId) || page.directoryReel;
       var path = normalizePath(page.path);
       if (!reel || !path) return null;
       return {
@@ -205,7 +206,8 @@
 
     [
       { key: "spinning", label: "Spinning Reel Guides" },
-      { key: "baitcasting", label: "Baitcaster Reel Guides" }
+      { key: "baitcasting", label: "Baitcaster Reel Guides" },
+      { key: "conventional", label: "Conventional Reel Guides" }
     ].forEach(function (category) {
       var categoryEntries = entries.filter(function (entry) {
         return (entry.category || "spinning") === category.key;
