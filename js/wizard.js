@@ -50,6 +50,8 @@ const state = {
   useManualReel: false,
   useManualLine: false,
   manualReel: null,
+  manualReelRatingMode: "strength",
+  manualReelRatingModeChosen: false,
   manualLine: null,
   path: "recommend",
   previousPath: "recommend",
@@ -69,6 +71,7 @@ const state = {
 };
 
 const el = {};
+const unitInputValues = new WeakMap();
 
 function byId(id) {
   return document.getElementById(id);
@@ -111,7 +114,7 @@ async function init() {
 function cacheElements() {
   [
     "dataStatus", "reelBrand", "reelModel", "reelSize",
-    "manualReelToggle", "manualReelPanel", "manualReelYards", "manualReelLb", "reelSummary",
+    "manualReelToggle", "manualReelPanel", "manualReelYards", "manualReelLb", "manualReelRatingMode", "reelSummary",
     "pathPanel", "recommendPanel", "exactPanel", "fishingType", "priority", "recommendations",
     "lineBrand", "lineModel", "lineLb",
     "manualLineToggle", "manualLinePanel", "manualLineType", "manualLineLb", "manualLineDiameter", "lineSummary",
@@ -231,6 +234,7 @@ function bindEvents() {
   });
   [el.manualReelYards, el.manualReelLb].forEach(function(input) {
     input.addEventListener("input", function() {
+      unitInputValues.delete(input);
       state.useManualReel = true;
       el.manualReelPanel.classList.remove("hidden");
       updateManualReel();
@@ -240,6 +244,17 @@ function bindEvents() {
     input.addEventListener("change", function() {
       if (state.manualReel) trackSelectedReel("manual_entry");
     });
+  });
+
+  if (el.manualReelRatingMode) el.manualReelRatingMode.addEventListener("change", function() {
+    state.manualReelRatingMode = el.manualReelRatingMode.value;
+    state.manualReelRatingModeChosen = true;
+    // A different rating type needs a new value, not a guessed conversion.
+    el.manualReelLb.value = "";
+    unitInputValues.delete(el.manualReelLb);
+    updateManualReel();
+    resetDesiredMainLine();
+    renderAll();
   });
 
   document.querySelectorAll("[data-path]").forEach(function(button) {
@@ -339,6 +354,7 @@ function bindEvents() {
   });
   [el.manualLineType, el.manualLineLb, el.manualLineDiameter].forEach(function(input) {
     input.addEventListener("input", function() {
+      unitInputValues.delete(input);
       state.useManualLine = true;
       state.selectedLine = null;
       el.manualLinePanel.classList.remove("hidden");
@@ -416,6 +432,7 @@ function bindEvents() {
   });
   [el.manualBackingType, el.manualBackingLb, el.manualBackingDiameter].forEach(function(input) {
     input.addEventListener("input", function() {
+      unitInputValues.delete(input);
       state.useManualBacking = true;
       state.backingLine = null;
       el.manualBackingPanel.classList.remove("hidden");
@@ -623,6 +640,9 @@ function setControlsDisabled(controls, disabled) {
 function switchUnitSystem(nextUnit) {
   if (!nextUnit || nextUnit === state.unitSystem) return;
   var previousUnit = state.unitSystem;
+  if (!el.manualReelLb.value && !state.manualReelRatingModeChosen) {
+    state.manualReelRatingMode = nextUnit === "metric" ? "diameter" : "strength";
+  }
   convertDisplayedUnitInputs(previousUnit, nextUnit);
   state.unitSystem = nextUnit;
   updateManualReel();
@@ -638,34 +658,46 @@ function switchUnitSystem(nextUnit) {
 }
 
 function convertDisplayedUnitInputs(fromUnit, toUnit) {
-  convertInputValue(el.manualReelYards, function(value) {
-    return convertLengthDisplay(value, fromUnit, toUnit);
-  }, 0);
-  convertInputValue(el.manualReelLb, function(value) {
-    return convertManualReelSecondDisplay(value, fromUnit, toUnit);
-  }, toUnit === "metric" ? 3 : 0);
-  convertInputValue(el.manualLineLb, function(value) {
-    return convertStrengthDisplay(value, fromUnit, toUnit);
-  }, toUnit === "metric" ? 1 : 0);
-  convertInputValue(el.manualLineDiameter, function(value) {
-    return convertDiameterDisplay(value, fromUnit, toUnit);
-  }, toUnit === "metric" ? 3 : 4);
-  convertInputValue(el.manualBackingLb, function(value) {
-    return convertStrengthDisplay(value, fromUnit, toUnit);
-  }, toUnit === "metric" ? 1 : 0);
-  convertInputValue(el.manualBackingDiameter, function(value) {
-    return convertDiameterDisplay(value, fromUnit, toUnit);
-  }, toUnit === "metric" ? 3 : 4);
-  convertInputValue(el.mainLineYards, function(value) {
-    return convertLengthDisplay(value, fromUnit, toUnit);
-  }, 0);
+  convertInputValue(el.manualReelYards, "length", toUnit, 0);
+  convertInputValue(el.manualReelLb, state.manualReelRatingMode, toUnit,
+    state.manualReelRatingMode === "diameter" ? (toUnit === "metric" ? 3 : 6) : (toUnit === "metric" ? 1 : 0));
+  convertInputValue(el.manualLineLb, "strength", toUnit, toUnit === "metric" ? 1 : 0);
+  convertInputValue(el.manualLineDiameter, "diameter", toUnit, toUnit === "metric" ? 3 : 4);
+  convertInputValue(el.manualBackingLb, "strength", toUnit, toUnit === "metric" ? 1 : 0);
+  convertInputValue(el.manualBackingDiameter, "diameter", toUnit, toUnit === "metric" ? 3 : 4);
+  // The desired length already has its own full-precision value in state.
+  convertInputValue(el.mainLineYards, "length", toUnit, 0);
 }
 
-function convertInputValue(input, converter, digits) {
-  if (!input || input.value === "") return;
+function readUnitInput(input, quantity) {
+  if (!input || input.value === "") {
+    if (input) unitInputValues.delete(input);
+    return 0;
+  }
+  var saved = unitInputValues.get(input);
+  if (saved && saved.quantity === quantity && saved.unit === state.unitSystem && saved.display === input.value) {
+    return saved.canonical;
+  }
   var value = Number(input.value);
+  var canonical = quantity === "diameter" ? displayDiameterToInches(value) :
+    quantity === "strength" ? displayStrengthToLb(value) : displayLengthToYards(value);
+  unitInputValues.set(input, { quantity: quantity, canonical: canonical,
+    unit: state.unitSystem, display: input.value, originalUnit: state.unitSystem, originalDisplay: input.value });
+  return canonical;
+}
+
+function convertInputValue(input, quantity, toUnit, digits) {
+  if (!input || input.value === "") return;
+  // Display rounding must never become the next calculation's input.
+  var value = readUnitInput(input, quantity);
   if (!Number.isFinite(value)) return;
-  input.value = formatInputNumber(converter(value), digits);
+  var saved = unitInputValues.get(input);
+  var displayed = toUnit === "standard" ? value : quantity === "diameter" ? value * MM_PER_INCH :
+    quantity === "strength" ? value / LB_PER_KG : value / YARDS_PER_METER;
+  input.value = saved.originalUnit === toUnit ? saved.originalDisplay : formatInputNumber(displayed, digits);
+  if (displayed > 0 && Number(input.value) === 0) input.value = formatInputNumber(displayed, 8);
+  saved.unit = toUnit;
+  saved.display = input.value;
 }
 
 function convertLengthDisplay(value, fromUnit, toUnit) {
@@ -683,18 +715,12 @@ function convertDiameterDisplay(value, fromUnit, toUnit) {
   return toUnit === "metric" ? value * MM_PER_INCH : value / MM_PER_INCH;
 }
 
-function convertManualReelSecondDisplay(value, fromUnit, toUnit) {
-  if (fromUnit === toUnit) return value;
-  if (toUnit === "metric") {
-    return monoDiameter(Number(value)) * MM_PER_INCH;
-  }
-  return estimateMonoLbFromDiameter(Number(value) / MM_PER_INCH);
-}
-
 function updateUnitLabels() {
   var metric = isMetric();
+  var reelDiameter = state.manualReelRatingMode === "diameter";
+  if (el.manualReelRatingMode) el.manualReelRatingMode.value = state.manualReelRatingMode;
   el.manualReelCapacityLabel.textContent = metric ? "Rated capacity meters" : "Rated capacity yards";
-  el.manualReelStrengthLabel.textContent = metric ? "Rated line diameter mm" : "Rated line lb test";
+  el.manualReelStrengthLabel.textContent = reelDiameter ? (metric ? "Rated line diameter mm" : "Rated line diameter in") : (metric ? "Rated line kg test" : "Rated line lb test");
   el.lineLbLabel.textContent = metric ? "Kg test" : "Lb test";
   el.manualLineStrengthLabel.textContent = metric ? "Line kg test" : "Line lb test";
   el.manualLineDiameterLabel.textContent = metric ? "Diameter mm" : "Diameter in";
@@ -704,12 +730,12 @@ function updateUnitLabels() {
   el.mainLineYardsLabel.textContent = metric ? "Desired main line meters" : "Desired main line yards";
   el.mainLineSlider.setAttribute("aria-label", metric ? "Desired main line meters" : "Desired main line yards");
   el.manualReelYards.placeholder = metric ? "150" : "165";
-  el.manualReelLb.placeholder = metric ? "0.305" : "10";
+  el.manualReelLb.placeholder = reelDiameter ? (metric ? "0.305" : "0.012") : (metric ? "4.5" : "10");
   el.manualLineLb.placeholder = metric ? "6.8" : "15";
   el.manualLineDiameter.placeholder = metric ? "0.229" : "0.009";
   el.manualBackingDiameter.placeholder = metric ? "0.305" : "0.012";
-  el.manualReelLb.min = metric ? "0.001" : "1";
-  el.manualReelLb.step = metric ? "0.001" : "1";
+  el.manualReelLb.min = reelDiameter ? (metric ? "0.001" : "0.000001") : (metric ? "0.1" : "1");
+  el.manualReelLb.step = reelDiameter ? (metric ? "0.001" : "0.000001") : (metric ? "0.1" : "1");
   el.manualLineLb.step = metric ? "0.1" : "1";
   el.manualBackingLb.step = metric ? "0.1" : "1";
   el.manualLineDiameter.step = metric ? "0.001" : "0.0001";
@@ -1149,15 +1175,15 @@ function selectBackingLine(line) {
 }
 
 function updateManualReel() {
-  var yards = displayLengthToYards(Number(el.manualReelYards.value));
+  var yards = readUnitInput(el.manualReelYards, "length");
   var lb;
   var diameter;
-  var entryMode = isMetric() ? "metric-diameter" : "standard-strength";
+  var entryMode = state.manualReelRatingMode === "diameter" ? "metric-diameter" : "standard-strength";
   if (entryMode === "metric-diameter") {
-    diameter = displayDiameterToInches(Number(el.manualReelLb.value));
+    diameter = readUnitInput(el.manualReelLb, "diameter");
     lb = estimateMonoLbFromDiameter(diameter);
   } else {
-    lb = displayStrengthToLb(Number(el.manualReelLb.value));
+    lb = readUnitInput(el.manualReelLb, "strength");
     diameter = monoDiameter(lb);
   }
   if (yards > 0 && lb > 0 && diameter > 0) {
@@ -1186,8 +1212,8 @@ function updateManualReel() {
 
 function updateManualLine() {
   var type = el.manualLineType.value;
-  var lb = displayStrengthToLb(Number(el.manualLineLb.value));
-  var diameter = displayDiameterToInches(Number(el.manualLineDiameter.value));
+  var lb = readUnitInput(el.manualLineLb, "strength");
+  var diameter = readUnitInput(el.manualLineDiameter, "diameter");
   if (type && lb > 0 && diameter > 0) {
     state.manualLine = {
       id: "manual-line",
@@ -1206,8 +1232,8 @@ function updateManualLine() {
 
 function updateManualBacking() {
   var type = el.manualBackingType.value;
-  var lb = displayStrengthToLb(Number(el.manualBackingLb.value));
-  var diameter = displayDiameterToInches(Number(el.manualBackingDiameter.value));
+  var lb = readUnitInput(el.manualBackingLb, "strength");
+  var diameter = readUnitInput(el.manualBackingDiameter, "diameter");
   if (type && lb > 0 && diameter > 0) {
     state.manualBacking = {
       id: "manual-backing",

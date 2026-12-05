@@ -12,7 +12,7 @@
   <script defer src="js/analytics.js?v=2"></script>
   <script defer src="js/line-guide-links.js?v=1"></script>
   <script defer src="js/line-sources.js?v=2"></script>
-  <script defer src="js/wizard.js?v=conventional-20261205"></script>
+  <script defer src="js/wizard.js?v=manual-units-20261205"></script>
 </head>
 <body>
   <header class="site-header">
@@ -71,6 +71,13 @@
       </div>
 
       <div class="manual-panel hidden" id="manualReelPanel">
+        <label class="field">
+          <span>Reel capacity rating uses</span>
+          <select id="manualReelRatingMode">
+            <option value="strength">Line strength</option>
+            <option value="diameter">Line diameter</option>
+          </select>
+        </label>
         <div class="form-grid two">
           <label class="field">
             <span id="manualReelCapacityLabel">Rated capacity yards</span>
