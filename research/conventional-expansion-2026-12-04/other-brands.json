@@ -1,0 +1,3803 @@
+{
+  "reels": [
+    {
+      "id": "shimano-tld-15-tld15",
+      "brand": "Shimano",
+      "model": "TLD",
+      "sku": "TLD15",
+      "manufacturer_sku": "TLD15",
+      "size_label": "15",
+      "size_class": "15",
+      "recommendation_size_class": 15,
+      "reel_type": "saltwater_conventional",
+      "generation": "TLD single-speed; not TLD II / IIA",
+      "retrieve_hand": "Right",
+      "drag_system": "Lever drag",
+      "speed_count": 1,
+      "levelwind": null,
+      "levelwind_verification": "Not independently verified in the retrieved manufacturer text; do not infer true or false.",
+      "gear_ratio": "4:1",
+      "gear_ratios": {
+        "single": 4
+      },
+      "max_drag_lb": 22,
+      "max_drag_source_label": "MAX DRAG (LB)",
+      "weight_oz": 18.6,
+      "bearings": "4/0",
+      "line_retrieve_in": 30,
+      "capacity_yards": 350,
+      "rated_line_lb": 25,
+      "capacity_reference_type": "mono",
+      "capacity_options": [
+        {
+          "lb": 20,
+          "yards": 450,
+          "raw": "20-450"
+        },
+        {
+          "lb": 25,
+          "yards": 350,
+          "raw": "25-350"
+        },
+        {
+          "lb": 30,
+          "yards": 300,
+          "raw": "30-300"
+        }
+      ],
+      "capacity_note": "20-450, 25-350, 30-300",
+      "braid_capacity_note": "50-700, 65-530, 80-405",
+      "capacity_status": "published_specs_only",
+      "capacity_data_source": "Exact-SKU manufacturer pound-test capacities; reference-diameter normalization pending.",
+      "reference_diameter_provenance": "not_supplied",
+      "published_capacity_ratings": [
+        {
+          "material": "mono",
+          "strengthLb": 20,
+          "length": 450,
+          "unit": "yd",
+          "sourceUrl": "https://fish.shimano.com/en-US/product/reels/conventional/leverdrag/a071000001jrbhdaaq.html",
+          "checkedDate": "2026-12-04"
+        },
+        {
+          "material": "mono",
+          "strengthLb": 25,
+          "length": 350,
+          "unit": "yd",
+          "sourceUrl": "https://fish.shimano.com/en-US/product/reels/conventional/leverdrag/a071000001jrbhdaaq.html",
+          "checkedDate": "2026-12-04"
+        },
+        {
+          "material": "mono",
+          "strengthLb": 30,
+          "length": 300,
+          "unit": "yd",
+          "sourceUrl": "https://fish.shimano.com/en-US/product/reels/conventional/leverdrag/a071000001jrbhdaaq.html",
+          "checkedDate": "2026-12-04"
+        },
+        {
+          "material": "braid",
+          "strengthLb": 50,
+          "length": 700,
+          "unit": "yd",
+          "sourceUrl": "https://fish.shimano.com/en-US/product/reels/conventional/leverdrag/a071000001jrbhdaaq.html",
+          "checkedDate": "2026-12-04",
+          "lineBrand": "PowerPro"
+        },
+        {
+          "material": "braid",
+          "strengthLb": 65,
+          "length": 530,
+          "unit": "yd",
+          "sourceUrl": "https://fish.shimano.com/en-US/product/reels/conventional/leverdrag/a071000001jrbhdaaq.html",
+          "checkedDate": "2026-12-04",
+          "lineBrand": "PowerPro"
+        },
+        {
+          "material": "braid",
+          "strengthLb": 80,
+          "length": 405,
+          "unit": "yd",
+          "sourceUrl": "https://fish.shimano.com/en-US/product/reels/conventional/leverdrag/a071000001jrbhdaaq.html",
+          "checkedDate": "2026-12-04",
+          "lineBrand": "PowerPro"
+        }
+      ],
+      "source_url": "https://fish.shimano.com/en-US/product/reels/conventional/leverdrag/a071000001jrbhdaaq.html",
+      "source_file": "research/conventional-expansion-2026-12-04/other-brand-sources/shimano-tld.json",
+      "spec_date_checked": "2026-12-04",
+      "spec_verification_sources": [
+        "https://fish.shimano.com/en-US/product/reels/conventional/leverdrag/a071000001jrbhdaaq.html",
+        "https://fishshop.shimano.com/products/tld"
+      ],
+      "data_warnings": [
+        "Pound-test ratings do not verify line diameter. No estimated diameter or spool_space has been populated; parent must use the existing normalization and clearly identify estimates."
+      ],
+      "intended_applications": [
+        "Offshore saltwater fishing"
+      ],
+      "application_source_urls": [
+        "https://fish.shimano.com/en-US/product/reels/conventional/leverdrag/a071000001jrbhdaaq.html"
+      ],
+      "reelcalc_use_case": "Offshore saltwater fishing",
+      "introduction": "The TLD15 keeps an offshore lever-drag setup at 18.6 oz, with a published 30 lb mono capacity of 300 yards. This is the single-speed TLD15, not a two-speed TLD IIA.",
+      "editorial_guidance": "Start with the exact mono or braid diameter you intend to spool. The 30 lb / 300-yard rating is a reference, not a promise that every 30 lb line fits at that length.",
+      "editorial_provenance": {
+        "classification": "ReelCalc editorial interpretation, not automated recommendations",
+        "basis": "Manufacturer exact-model specifications and explicitly identified family applications.",
+        "source_urls": [
+          "https://fish.shimano.com/en-US/product/reels/conventional/leverdrag/a071000001jrbhdaaq.html",
+          "https://fishshop.shimano.com/products/tld"
+        ]
+      },
+      "market_segment": "affordable",
+      "msrp_usd_at_check": 199.99,
+      "msrp_note": "Manufacturer listed price at research check; not a current offer or affiliate mapping.",
+      "image_url": "https://cdn.shopify.com/s/files/1/0913/0383/8066/files/uylpzmwwttatvnmcmgxq.png?v=1770666518",
+      "image_source_url": "https://fishshop.shimano.com/products/tld",
+      "image_scope": "representative_family",
+      "image_note": "Representative TLD family image showing TLD20; not an exact-size image claim for TLD15. Downloaded and decoded successfully.",
+      "image_checked_date": "2026-12-04",
+      "image_source_json_url": "https://fishshop.shimano.com/products/tld.js",
+      "image_local_file": "C:/Users/Tyler/Documents/reelcalc WIZARD/tmp/conventional-expansion-2026-12-04/research/conventional-expansion-2026-12-04/other-brand-sources/images/tld20-cd34ac0ec5bf.png",
+      "image_evidence_file": "research/conventional-expansion-2026-12-04/other-brand-sources/image-downloads.json",
+      "image_pictured_sku": "TLD20",
+      "image_download_verified": true,
+      "image_http_status": 200,
+      "image_content_type": "image/png",
+      "image_byte_length": 542837,
+      "image_sha256": "cd34ac0ec5bf1183516f408f9466f013686dfbd3494fd2603965bc3662406ff4",
+      "image_dimensions": {"width":2000,"height":2000},
+      "image_download_checked_at": "2026-12-05T01:52:40.789Z",
+      "notes": "US specifications used. Retrieve hand is Right in the official US shop table. No diameter is published in these selected sources. Single-speed TLD20 is not the heavier two-speed TLD20IIA even though some capacities match.",
+      "search_text": "shimano tld 15 tld15 offshore saltwater fishing",
+      "ipt_verified": true,
+      "ipt_status": "verified_exact_sku_manufacturer",
+      "ipt_source_url": "https://fish.shimano.com/en-US/product/reels/conventional/leverdrag/a071000001jrbhdaaq.html",
+      "retrieve_evidence": {
+        "sku": "TLD15",
+        "checked_date": "2026-12-04",
+        "source_url": "https://fish.shimano.com/en-US/product/reels/conventional/leverdrag/a071000001jrbhdaaq.html",
+        "source_file": "research/conventional-expansion-2026-12-04/other-brand-sources/shimano-tld.json",
+        "status": "verified_exact_sku_manufacturer",
+        "retrieval_method": "Official manufacturer specification chart.",
+        "manufacturer_column_labels": [
+          "GEAR RATIO",
+          "LINE RETRIEVE PER CRANK (IN)"
+        ],
+        "published_values": {
+          "ratio": 4,
+          "in_per_turn": 30
+        },
+        "gear_mapping_basis": "Single-speed exact-SKU row; no low gear.",
+        "derived_from_gear_ratio": false,
+        "limitation": "Published pickup is not a constant for every spool fill level; handle-turn outputs remain estimates."
+      },
+      "image_download_status": "downloaded_verified",
+      "image_verification_status": "official_source_http200_signature_and_decode_verified"
+    },
+    {
+      "id": "shimano-tld-20-tld20",
+      "brand": "Shimano",
+      "model": "TLD",
+      "sku": "TLD20",
+      "manufacturer_sku": "TLD20",
+      "size_label": "20",
+      "size_class": "20",
+      "recommendation_size_class": 20,
+      "reel_type": "saltwater_conventional",
+      "generation": "TLD single-speed; not TLD II / IIA",
+      "retrieve_hand": "Right",
+      "drag_system": "Lever drag",
+      "speed_count": 1,
+      "levelwind": null,
+      "levelwind_verification": "Not independently verified in the retrieved manufacturer text; do not infer true or false.",
+      "gear_ratio": "3.6:1",
+      "gear_ratios": {
+        "single": 3.6
+      },
+      "max_drag_lb": 23,
+      "max_drag_source_label": "MAX DRAG (LB)",
+      "weight_oz": 23.6,
+      "bearings": "4/0",
+      "line_retrieve_in": 32,
+      "capacity_yards": 450,
+      "rated_line_lb": 30,
+      "capacity_reference_type": "mono",
+      "capacity_options": [
+        {
+          "lb": 20,
+          "yards": 700,
+          "raw": "20-700"
+        },
+        {
+          "lb": 30,
+          "yards": 450,
+          "raw": "30-450"
+        },
+        {
+          "lb": 50,
+          "yards": 250,
+          "raw": "50-250"
+        }
+      ],
+      "capacity_note": "20-700, 30-450, 50-250",
+      "braid_capacity_note": "50-820, 65-745, 80-660",
+      "capacity_status": "published_specs_only",
+      "capacity_data_source": "Exact-SKU manufacturer pound-test capacities; reference-diameter normalization pending.",
+      "reference_diameter_provenance": "not_supplied",
+      "published_capacity_ratings": [
+        {
+          "material": "mono",
+          "strengthLb": 20,
+          "length": 700,
+          "unit": "yd",
+          "sourceUrl": "https://fish.shimano.com/en-US/product/reels/conventional/leverdrag/a071000001jrbhdaaq.html",
+          "checkedDate": "2026-12-04"
+        },
+        {
+          "material": "mono",
+          "strengthLb": 30,
+          "length": 450,
+          "unit": "yd",
+          "sourceUrl": "https://fish.shimano.com/en-US/product/reels/conventional/leverdrag/a071000001jrbhdaaq.html",
+          "checkedDate": "2026-12-04"
+        },
+        {
+          "material": "mono",
+          "strengthLb": 50,
+          "length": 250,
+          "unit": "yd",
+          "sourceUrl": "https://fish.shimano.com/en-US/product/reels/conventional/leverdrag/a071000001jrbhdaaq.html",
+          "checkedDate": "2026-12-04"
+        },
+        {
+          "material": "braid",
+          "strengthLb": 50,
+          "length": 820,
+          "unit": "yd",
+          "sourceUrl": "https://fish.shimano.com/en-US/product/reels/conventional/leverdrag/a071000001jrbhdaaq.html",
+          "checkedDate": "2026-12-04",
+          "lineBrand": "PowerPro"
+        },
+        {
+          "material": "braid",
+          "strengthLb": 65,
+          "length": 745,
+          "unit": "yd",
+          "sourceUrl": "https://fish.shimano.com/en-US/product/reels/conventional/leverdrag/a071000001jrbhdaaq.html",
+          "checkedDate": "2026-12-04",
+          "lineBrand": "PowerPro"
+        },
+        {
+          "material": "braid",
+          "strengthLb": 80,
+          "length": 660,
+          "unit": "yd",
+          "sourceUrl": "https://fish.shimano.com/en-US/product/reels/conventional/leverdrag/a071000001jrbhdaaq.html",
+          "checkedDate": "2026-12-04",
+          "lineBrand": "PowerPro"
+        }
+      ],
+      "source_url": "https://fish.shimano.com/en-US/product/reels/conventional/leverdrag/a071000001jrbhdaaq.html",
+      "source_file": "research/conventional-expansion-2026-12-04/other-brand-sources/shimano-tld.json",
+      "spec_date_checked": "2026-12-04",
+      "spec_verification_sources": [
+        "https://fish.shimano.com/en-US/product/reels/conventional/leverdrag/a071000001jrbhdaaq.html",
+        "https://fishshop.shimano.com/products/tld"
+      ],
+      "data_warnings": [
+        "Pound-test ratings do not verify line diameter. No estimated diameter or spool_space has been populated; parent must use the existing normalization and clearly identify estimates."
+      ],
+      "intended_applications": [
+        "Offshore saltwater fishing"
+      ],
+      "application_source_urls": [
+        "https://fish.shimano.com/en-US/product/reels/conventional/leverdrag/a071000001jrbhdaaq.html"
+      ],
+      "reelcalc_use_case": "Offshore saltwater fishing",
+      "introduction": "For more line reserve than the TLD15, the single-speed TLD20 is rated for 450 yards of 30 lb mono. Its 3.6:1 gearing retrieves 32 inches per turn at the manufacturer's stated spool condition.",
+      "editorial_guidance": "Plan mono topshot length before buying braid backing. A published 50 lb / 820-yard PowerPro fill describes braid alone, not braid plus a topshot.",
+      "editorial_provenance": {
+        "classification": "ReelCalc editorial interpretation, not automated recommendations",
+        "basis": "Manufacturer exact-model specifications and explicitly identified family applications.",
+        "source_urls": [
+          "https://fish.shimano.com/en-US/product/reels/conventional/leverdrag/a071000001jrbhdaaq.html",
+          "https://fishshop.shimano.com/products/tld"
+        ]
+      },
+      "market_segment": "affordable",
+      "msrp_usd_at_check": 219.99,
+      "msrp_note": "Manufacturer listed price at research check; not a current offer or affiliate mapping.",
+      "image_url": "https://cdn.shopify.com/s/files/1/0913/0383/8066/files/uylpzmwwttatvnmcmgxq.png?v=1770666518",
+      "image_source_url": "https://fishshop.shimano.com/products/tld",
+      "image_scope": "exact_sku",
+      "image_note": "Official shop product JSON maps this primary image to TLD20. Downloaded and decoded successfully.",
+      "image_checked_date": "2026-12-04",
+      "image_source_json_url": "https://fishshop.shimano.com/products/tld.js",
+      "image_local_file": "C:/Users/Tyler/Documents/reelcalc WIZARD/tmp/conventional-expansion-2026-12-04/research/conventional-expansion-2026-12-04/other-brand-sources/images/tld20-cd34ac0ec5bf.png",
+      "image_evidence_file": "research/conventional-expansion-2026-12-04/other-brand-sources/image-downloads.json",
+      "image_pictured_sku": "TLD20",
+      "image_download_verified": true,
+      "image_http_status": 200,
+      "image_content_type": "image/png",
+      "image_byte_length": 542837,
+      "image_sha256": "cd34ac0ec5bf1183516f408f9466f013686dfbd3494fd2603965bc3662406ff4",
+      "image_dimensions": {"width":2000,"height":2000},
+      "image_download_checked_at": "2026-12-05T01:52:40.789Z",
+      "notes": "US specifications used. Retrieve hand is Right in the official US shop table. No diameter is published in these selected sources. Single-speed TLD20 is not the heavier two-speed TLD20IIA even though some capacities match.",
+      "search_text": "shimano tld 20 tld20 offshore saltwater fishing",
+      "ipt_verified": true,
+      "ipt_status": "verified_exact_sku_manufacturer",
+      "ipt_source_url": "https://fish.shimano.com/en-US/product/reels/conventional/leverdrag/a071000001jrbhdaaq.html",
+      "retrieve_evidence": {
+        "sku": "TLD20",
+        "checked_date": "2026-12-04",
+        "source_url": "https://fish.shimano.com/en-US/product/reels/conventional/leverdrag/a071000001jrbhdaaq.html",
+        "source_file": "research/conventional-expansion-2026-12-04/other-brand-sources/shimano-tld.json",
+        "status": "verified_exact_sku_manufacturer",
+        "retrieval_method": "Official manufacturer specification chart.",
+        "manufacturer_column_labels": [
+          "GEAR RATIO",
+          "LINE RETRIEVE PER CRANK (IN)"
+        ],
+        "published_values": {
+          "ratio": 3.6,
+          "in_per_turn": 32
+        },
+        "gear_mapping_basis": "Single-speed exact-SKU row; no low gear.",
+        "derived_from_gear_ratio": false,
+        "limitation": "Published pickup is not a constant for every spool fill level; handle-turn outputs remain estimates."
+      },
+      "image_download_status": "downloaded_verified",
+      "image_verification_status": "official_source_http200_signature_and_decode_verified"
+    },
+    {
+      "id": "shimano-tld-25-tld25",
+      "brand": "Shimano",
+      "model": "TLD",
+      "sku": "TLD25",
+      "manufacturer_sku": "TLD25",
+      "size_label": "25",
+      "size_class": "25",
+      "recommendation_size_class": 25,
+      "reel_type": "saltwater_conventional",
+      "generation": "TLD single-speed; not TLD II / IIA",
+      "retrieve_hand": "Right",
+      "drag_system": "Lever drag",
+      "speed_count": 1,
+      "levelwind": null,
+      "levelwind_verification": "Not independently verified in the retrieved manufacturer text; do not infer true or false.",
+      "gear_ratio": "3.6:1",
+      "gear_ratios": {
+        "single": 3.6
+      },
+      "max_drag_lb": 22,
+      "max_drag_source_label": "MAX DRAG (LB)",
+      "weight_oz": 24.5,
+      "bearings": "4/0",
+      "line_retrieve_in": 32,
+      "capacity_yards": 450,
+      "rated_line_lb": 40,
+      "capacity_reference_type": "mono",
+      "capacity_options": [
+        {
+          "lb": 30,
+          "yards": 600,
+          "raw": "30-600"
+        },
+        {
+          "lb": 40,
+          "yards": 450,
+          "raw": "40-450"
+        },
+        {
+          "lb": 50,
+          "yards": 350,
+          "raw": "50-350"
+        }
+      ],
+      "capacity_note": "30-600, 40-450, 50-350",
+      "braid_capacity_note": "50-1015, 65-980, 80-845",
+      "capacity_status": "published_specs_only",
+      "capacity_data_source": "Exact-SKU manufacturer pound-test capacities; reference-diameter normalization pending.",
+      "reference_diameter_provenance": "not_supplied",
+      "published_capacity_ratings": [
+        {
+          "material": "mono",
+          "strengthLb": 30,
+          "length": 600,
+          "unit": "yd",
+          "sourceUrl": "https://fish.shimano.com/en-US/product/reels/conventional/leverdrag/a071000001jrbhdaaq.html",
+          "checkedDate": "2026-12-04"
+        },
+        {
+          "material": "mono",
+          "strengthLb": 40,
+          "length": 450,
+          "unit": "yd",
+          "sourceUrl": "https://fish.shimano.com/en-US/product/reels/conventional/leverdrag/a071000001jrbhdaaq.html",
+          "checkedDate": "2026-12-04"
+        },
+        {
+          "material": "mono",
+          "strengthLb": 50,
+          "length": 350,
+          "unit": "yd",
+          "sourceUrl": "https://fish.shimano.com/en-US/product/reels/conventional/leverdrag/a071000001jrbhdaaq.html",
+          "checkedDate": "2026-12-04"
+        },
+        {
+          "material": "braid",
+          "strengthLb": 50,
+          "length": 1015,
+          "unit": "yd",
+          "sourceUrl": "https://fish.shimano.com/en-US/product/reels/conventional/leverdrag/a071000001jrbhdaaq.html",
+          "checkedDate": "2026-12-04",
+          "lineBrand": "PowerPro"
+        },
+        {
+          "material": "braid",
+          "strengthLb": 65,
+          "length": 980,
+          "unit": "yd",
+          "sourceUrl": "https://fish.shimano.com/en-US/product/reels/conventional/leverdrag/a071000001jrbhdaaq.html",
+          "checkedDate": "2026-12-04",
+          "lineBrand": "PowerPro"
+        },
+        {
+          "material": "braid",
+          "strengthLb": 80,
+          "length": 845,
+          "unit": "yd",
+          "sourceUrl": "https://fish.shimano.com/en-US/product/reels/conventional/leverdrag/a071000001jrbhdaaq.html",
+          "checkedDate": "2026-12-04",
+          "lineBrand": "PowerPro"
+        }
+      ],
+      "source_url": "https://fish.shimano.com/en-US/product/reels/conventional/leverdrag/a071000001jrbhdaaq.html",
+      "source_file": "research/conventional-expansion-2026-12-04/other-brand-sources/shimano-tld.json",
+      "spec_date_checked": "2026-12-04",
+      "spec_verification_sources": [
+        "https://fish.shimano.com/en-US/product/reels/conventional/leverdrag/a071000001jrbhdaaq.html",
+        "https://fishshop.shimano.com/products/tld"
+      ],
+      "data_warnings": [
+        "Pound-test ratings do not verify line diameter. No estimated diameter or spool_space has been populated; parent must use the existing normalization and clearly identify estimates."
+      ],
+      "intended_applications": [
+        "Offshore saltwater fishing"
+      ],
+      "application_source_urls": [
+        "https://fish.shimano.com/en-US/product/reels/conventional/leverdrag/a071000001jrbhdaaq.html"
+      ],
+      "reelcalc_use_case": "Offshore saltwater fishing",
+      "introduction": "The TLD25 adds capacity while staying in Shimano's single-speed graphite-bodied TLD family. Shimano lists 600 yards of 30 lb mono, or 845 yards of 80 lb PowerPro.",
+      "editorial_guidance": "Treat the larger line reserve as spool space you must share between layers. Choose the topshot you need first, then calculate how much braid fits beneath it.",
+      "editorial_provenance": {
+        "classification": "ReelCalc editorial interpretation, not automated recommendations",
+        "basis": "Manufacturer exact-model specifications and explicitly identified family applications.",
+        "source_urls": [
+          "https://fish.shimano.com/en-US/product/reels/conventional/leverdrag/a071000001jrbhdaaq.html",
+          "https://fishshop.shimano.com/products/tld"
+        ]
+      },
+      "market_segment": "affordable",
+      "msrp_usd_at_check": 239.99,
+      "msrp_note": "Manufacturer listed price at research check; not a current offer or affiliate mapping.",
+      "image_url": "https://cdn.shopify.com/s/files/1/0913/0383/8066/files/fskb4vyinsrvoevqyh2i.png?v=1770666518",
+      "image_source_url": "https://fishshop.shimano.com/products/tld",
+      "image_scope": "exact_sku",
+      "image_note": "Official shop product JSON maps this primary image to TLD25. Downloaded and decoded successfully.",
+      "image_checked_date": "2026-12-04",
+      "image_source_json_url": "https://fishshop.shimano.com/products/tld.js",
+      "image_local_file": "C:/Users/Tyler/Documents/reelcalc WIZARD/tmp/conventional-expansion-2026-12-04/research/conventional-expansion-2026-12-04/other-brand-sources/images/tld25-8242623ca588.png",
+      "image_evidence_file": "research/conventional-expansion-2026-12-04/other-brand-sources/image-downloads.json",
+      "image_pictured_sku": "TLD25",
+      "image_download_verified": true,
+      "image_http_status": 200,
+      "image_content_type": "image/png",
+      "image_byte_length": 541557,
+      "image_sha256": "8242623ca5883a2556de543b4e06d58a1989405a99a30e7458d7b57c71da255d",
+      "image_dimensions": {"width":2000,"height":2000},
+      "image_download_checked_at": "2026-12-05T01:52:40.789Z",
+      "notes": "US specifications used. Retrieve hand is Right in the official US shop table. No diameter is published in these selected sources. Single-speed TLD20 is not the heavier two-speed TLD20IIA even though some capacities match.",
+      "search_text": "shimano tld 25 tld25 offshore saltwater fishing",
+      "ipt_verified": true,
+      "ipt_status": "verified_exact_sku_manufacturer",
+      "ipt_source_url": "https://fish.shimano.com/en-US/product/reels/conventional/leverdrag/a071000001jrbhdaaq.html",
+      "retrieve_evidence": {
+        "sku": "TLD25",
+        "checked_date": "2026-12-04",
+        "source_url": "https://fish.shimano.com/en-US/product/reels/conventional/leverdrag/a071000001jrbhdaaq.html",
+        "source_file": "research/conventional-expansion-2026-12-04/other-brand-sources/shimano-tld.json",
+        "status": "verified_exact_sku_manufacturer",
+        "retrieval_method": "Official manufacturer specification chart.",
+        "manufacturer_column_labels": [
+          "GEAR RATIO",
+          "LINE RETRIEVE PER CRANK (IN)"
+        ],
+        "published_values": {
+          "ratio": 3.6,
+          "in_per_turn": 32
+        },
+        "gear_mapping_basis": "Single-speed exact-SKU row; no low gear.",
+        "derived_from_gear_ratio": false,
+        "limitation": "Published pickup is not a constant for every spool fill level; handle-turn outputs remain estimates."
+      },
+      "image_download_status": "downloaded_verified",
+      "image_verification_status": "official_source_http200_signature_and_decode_verified"
+    },
+    {
+      "id": "shimano-speedmaster-ii-8ii-spm8ii",
+      "brand": "Shimano",
+      "model": "Speedmaster II",
+      "sku": "SPM8II",
+      "manufacturer_sku": "SPM8II",
+      "size_label": "8II",
+      "size_class": "8",
+      "recommendation_size_class": 8,
+      "reel_type": "saltwater_conventional",
+      "generation": "Speedmaster II / SPM...II; not earlier Speedmaster star-drag reels; size introduced in 2023",
+      "retrieve_hand": "Right",
+      "drag_system": "Lever drag; Cross Carbon Drag",
+      "speed_count": 2,
+      "levelwind": null,
+      "levelwind_verification": "Not independently verified in the retrieved manufacturer text; do not infer true or false.",
+      "gear_ratio": "6.2:1 high / 4.1:1 low",
+      "gear_ratios": {
+        "high": 6.2,
+        "low": 4.1
+      },
+      "max_drag_lb": 18,
+      "max_drag_source_label": "MAX DRAG (LB)",
+      "weight_oz": 18.5,
+      "bearings": "4/0",
+      "line_retrieve_in": null,
+      "retrieve_by_gear": {
+        "high": 38,
+        "low": 25
+      },
+      "capacity_yards": 200,
+      "rated_line_lb": 20,
+      "capacity_reference_type": "mono",
+      "capacity_options": [
+        {
+          "lb": 15,
+          "yards": 280,
+          "raw": "15-280"
+        },
+        {
+          "lb": 20,
+          "yards": 200,
+          "raw": "20-200"
+        },
+        {
+          "lb": 25,
+          "yards": 165,
+          "raw": "25-165"
+        }
+      ],
+      "capacity_note": "15-280, 20-200, 25-165",
+      "braid_capacity_note": "30-560, 40-440, 50-370",
+      "capacity_status": "published_specs_only",
+      "capacity_data_source": "Exact-SKU manufacturer pound-test capacities; reference-diameter normalization pending.",
+      "reference_diameter_provenance": "not_supplied",
+      "published_capacity_ratings": [
+        {
+          "material": "mono",
+          "strengthLb": 15,
+          "length": 280,
+          "unit": "yd",
+          "sourceUrl": "https://fish.shimano.com/en-US/product/reels/conventional/leverdrag/a071000001mvko6aap.html",
+          "checkedDate": "2026-12-04"
+        },
+        {
+          "material": "mono",
+          "strengthLb": 20,
+          "length": 200,
+          "unit": "yd",
+          "sourceUrl": "https://fish.shimano.com/en-US/product/reels/conventional/leverdrag/a071000001mvko6aap.html",
+          "checkedDate": "2026-12-04"
+        },
+        {
+          "material": "mono",
+          "strengthLb": 25,
+          "length": 165,
+          "unit": "yd",
+          "sourceUrl": "https://fish.shimano.com/en-US/product/reels/conventional/leverdrag/a071000001mvko6aap.html",
+          "checkedDate": "2026-12-04"
+        },
+        {
+          "material": "braid",
+          "strengthLb": 30,
+          "length": 560,
+          "unit": "yd",
+          "sourceUrl": "https://fish.shimano.com/en-US/product/reels/conventional/leverdrag/a071000001mvko6aap.html",
+          "checkedDate": "2026-12-04",
+          "lineBrand": "PowerPro"
+        },
+        {
+          "material": "braid",
+          "strengthLb": 40,
+          "length": 440,
+          "unit": "yd",
+          "sourceUrl": "https://fish.shimano.com/en-US/product/reels/conventional/leverdrag/a071000001mvko6aap.html",
+          "checkedDate": "2026-12-04",
+          "lineBrand": "PowerPro"
+        },
+        {
+          "material": "braid",
+          "strengthLb": 50,
+          "length": 370,
+          "unit": "yd",
+          "sourceUrl": "https://fish.shimano.com/en-US/product/reels/conventional/leverdrag/a071000001mvko6aap.html",
+          "checkedDate": "2026-12-04",
+          "lineBrand": "PowerPro"
+        }
+      ],
+      "source_url": "https://fish.shimano.com/en-US/product/reels/conventional/leverdrag/a071000001mvko6aap.html",
+      "source_file": "research/conventional-expansion-2026-12-04/other-brand-sources/shimano-speedmaster-ii.json",
+      "spec_date_checked": "2026-12-04",
+      "spec_verification_sources": [
+        "https://fish.shimano.com/en-US/product/reels/conventional/leverdrag/a071000001mvko6aap.html",
+        "https://fishshop.shimano.com/products/speedmaster-ii-1",
+        "https://fish.shimano.com/en-GB/product/reels/multiplier/leverdrag/a071000001mvko6aap.html"
+      ],
+      "data_warnings": [
+        "Pound-test ratings do not verify line diameter. No estimated diameter or spool_space has been populated; parent must use the existing normalization and clearly identify estimates."
+      ],
+      "intended_applications": [
+        "Nearshore fishing",
+        "Bottom fishing"
+      ],
+      "application_source_urls": [
+        "https://fish.shimano.com/en-US/product/reels/conventional/leverdrag/a071000001mvko6aap.html",
+        "https://fish.shimano.com/en-GB/product/reels/multiplier/leverdrag/a071000001mvko6aap.html"
+      ],
+      "reelcalc_use_case": "Nearshore and bottom fishing",
+      "introduction": "Introduced to the range in 2023, the Speedmaster 8II is one of Shimano's compact two-speed options for nearshore and bottom fishing. The SPM8II weighs 18.5 oz and holds a published 370 yards of 50 lb PowerPro.",
+      "editorial_guidance": "For bottom fishing, account for depth, current and remaining reserve before settling on a working length. Its verified 38-inch high and 25-inch low pickups belong to different gears, not one averaged retrieve.",
+      "editorial_provenance": {
+        "classification": "ReelCalc editorial interpretation, not automated recommendations",
+        "basis": "Manufacturer exact-model specifications and explicitly identified family applications.",
+        "source_urls": [
+          "https://fish.shimano.com/en-US/product/reels/conventional/leverdrag/a071000001mvko6aap.html",
+          "https://fishshop.shimano.com/products/speedmaster-ii-1",
+          "https://fish.shimano.com/en-GB/product/reels/multiplier/leverdrag/a071000001mvko6aap.html"
+        ]
+      },
+      "market_segment": "affordable",
+      "msrp_usd_at_check": 264.99,
+      "msrp_note": "Manufacturer listed price at research check; not a current offer or affiliate mapping.",
+      "image_url": "https://cdn.shopify.com/s/files/1/0913/0383/8066/files/zyvf5sk5e0xmsctz3bme.png?v=1770666592",
+      "image_source_url": "https://fishshop.shimano.com/products/speedmaster-ii-1",
+      "image_scope": "exact_sku",
+      "image_note": "Official shop product JSON maps this primary image to SPM8II. Downloaded and decoded successfully.",
+      "image_checked_date": "2026-12-04",
+      "image_source_json_url": "https://fishshop.shimano.com/products/speedmaster-ii-1.js",
+      "image_local_file": "C:/Users/Tyler/Documents/reelcalc WIZARD/tmp/conventional-expansion-2026-12-04/research/conventional-expansion-2026-12-04/other-brand-sources/images/spm8ii-1f349a145446.png",
+      "image_evidence_file": "research/conventional-expansion-2026-12-04/other-brand-sources/image-downloads.json",
+      "image_pictured_sku": "SPM8II",
+      "image_download_verified": true,
+      "image_http_status": 200,
+      "image_content_type": "image/png",
+      "image_byte_length": 808387,
+      "image_sha256": "1f349a145446506078386b6822159118f0c606825613ba7cd084752cd8527c5e",
+      "image_dimensions": {"width":2000,"height":2000},
+      "image_download_checked_at": "2026-12-05T01:52:40.789Z",
+      "notes": "Retrieve hand is Right in US shop table. SPM20II and SPM25II excluded: main US site and US shop disagree on braid capacities. SPM20II 100 lb is 490 vs 435 yd; SPM25II 65 lb is 900 vs 1010 yd, and 100 lb is 620 vs 470 yd. Do not transfer the 20II/25II spare-mono-drag-cam claim to the included 8II/10II/12II/16II. US description explicitly dates the 8II and 10II additions to 2023 and calls them bottom-fishing/nearshore models.",
+      "search_text": "shimano speedmaster ii 8ii spm8ii bottom fishing jigging trolling",
+      "retrieve_by_gear_verified": true,
+      "retrieve_by_gear_status": "verified_exact_sku_manufacturer",
+      "retrieve_by_gear_source_url": "https://fish.shimano.com/en-US/product/reels/conventional/leverdrag/a071000001mvko6aap.html",
+      "retrieve_evidence": {
+        "sku": "SPM8II",
+        "checked_date": "2026-12-04",
+        "source_url": "https://fish.shimano.com/en-US/product/reels/conventional/leverdrag/a071000001mvko6aap.html",
+        "source_file": "research/conventional-expansion-2026-12-04/other-brand-sources/shimano-speedmaster-ii.json",
+        "status": "verified_exact_sku_manufacturer",
+        "retrieval_method": "Official manufacturer specification chart.",
+        "manufacturer_column_labels": [
+          "GEAR RATIO",
+          "GEAR RATIO/LOW",
+          "LINE RETRIEVE PER CRANK (IN)",
+          "LINE RETRIEVE PER CRANK/LOW (IN)"
+        ],
+        "published_values": {
+          "high_ratio": 6.2,
+          "low_ratio": 4.1,
+          "high_in_per_turn": 38,
+          "low_in_per_turn": 25
+        },
+        "gear_mapping_basis": "Separate named high/default and LOW columns in the same exact-SKU row.",
+        "derived_from_gear_ratio": false,
+        "limitation": "Published pickup is not a constant for every spool fill level; handle-turn outputs remain estimates."
+      },
+      "image_download_status": "downloaded_verified",
+      "image_verification_status": "official_source_http200_signature_and_decode_verified"
+    },
+    {
+      "id": "shimano-speedmaster-ii-10ii-spm10ii",
+      "brand": "Shimano",
+      "model": "Speedmaster II",
+      "sku": "SPM10II",
+      "manufacturer_sku": "SPM10II",
+      "size_label": "10II",
+      "size_class": "10",
+      "recommendation_size_class": 10,
+      "reel_type": "saltwater_conventional",
+      "generation": "Speedmaster II / SPM...II; not earlier Speedmaster star-drag reels; size introduced in 2023",
+      "retrieve_hand": "Right",
+      "drag_system": "Lever drag; Cross Carbon Drag",
+      "speed_count": 2,
+      "levelwind": null,
+      "levelwind_verification": "Not independently verified in the retrieved manufacturer text; do not infer true or false.",
+      "gear_ratio": "6.2:1 high / 4.1:1 low",
+      "gear_ratios": {
+        "high": 6.2,
+        "low": 4.1
+      },
+      "max_drag_lb": 18,
+      "max_drag_source_label": "MAX DRAG (LB)",
+      "weight_oz": 19,
+      "bearings": "4/0",
+      "line_retrieve_in": null,
+      "retrieve_by_gear": {
+        "high": 38,
+        "low": 25
+      },
+      "capacity_yards": 215,
+      "rated_line_lb": 25,
+      "capacity_reference_type": "mono",
+      "capacity_options": [
+        {
+          "lb": 20,
+          "yards": 270,
+          "raw": "20-270"
+        },
+        {
+          "lb": 25,
+          "yards": 215,
+          "raw": "25-215"
+        },
+        {
+          "lb": 30,
+          "yards": 180,
+          "raw": "30-180"
+        }
+      ],
+      "capacity_note": "20-270, 25-215, 30-180",
+      "braid_capacity_note": "40-520, 50-440, 65-320",
+      "capacity_status": "published_specs_only",
+      "capacity_data_source": "Exact-SKU manufacturer pound-test capacities; reference-diameter normalization pending.",
+      "reference_diameter_provenance": "not_supplied",
+      "published_capacity_ratings": [
+        {
+          "material": "mono",
+          "strengthLb": 20,
+          "length": 270,
+          "unit": "yd",
+          "sourceUrl": "https://fish.shimano.com/en-US/product/reels/conventional/leverdrag/a071000001mvko6aap.html",
+          "checkedDate": "2026-12-04"
+        },
+        {
+          "material": "mono",
+          "strengthLb": 25,
+          "length": 215,
+          "unit": "yd",
+          "sourceUrl": "https://fish.shimano.com/en-US/product/reels/conventional/leverdrag/a071000001mvko6aap.html",
+          "checkedDate": "2026-12-04"
+        },
+        {
+          "material": "mono",
+          "strengthLb": 30,
+          "length": 180,
+          "unit": "yd",
+          "sourceUrl": "https://fish.shimano.com/en-US/product/reels/conventional/leverdrag/a071000001mvko6aap.html",
+          "checkedDate": "2026-12-04"
+        },
+        {
+          "material": "braid",
+          "strengthLb": 40,
+          "length": 520,
+          "unit": "yd",
+          "sourceUrl": "https://fish.shimano.com/en-US/product/reels/conventional/leverdrag/a071000001mvko6aap.html",
+          "checkedDate": "2026-12-04",
+          "lineBrand": "PowerPro"
+        },
+        {
+          "material": "braid",
+          "strengthLb": 50,
+          "length": 440,
+          "unit": "yd",
+          "sourceUrl": "https://fish.shimano.com/en-US/product/reels/conventional/leverdrag/a071000001mvko6aap.html",
+          "checkedDate": "2026-12-04",
+          "lineBrand": "PowerPro"
+        },
+        {
+          "material": "braid",
+          "strengthLb": 65,
+          "length": 320,
+          "unit": "yd",
+          "sourceUrl": "https://fish.shimano.com/en-US/product/reels/conventional/leverdrag/a071000001mvko6aap.html",
+          "checkedDate": "2026-12-04",
+          "lineBrand": "PowerPro"
+        }
+      ],
+      "source_url": "https://fish.shimano.com/en-US/product/reels/conventional/leverdrag/a071000001mvko6aap.html",
+      "source_file": "research/conventional-expansion-2026-12-04/other-brand-sources/shimano-speedmaster-ii.json",
+      "spec_date_checked": "2026-12-04",
+      "spec_verification_sources": [
+        "https://fish.shimano.com/en-US/product/reels/conventional/leverdrag/a071000001mvko6aap.html",
+        "https://fishshop.shimano.com/products/speedmaster-ii-1",
+        "https://fish.shimano.com/en-GB/product/reels/multiplier/leverdrag/a071000001mvko6aap.html"
+      ],
+      "data_warnings": [
+        "Pound-test ratings do not verify line diameter. No estimated diameter or spool_space has been populated; parent must use the existing normalization and clearly identify estimates."
+      ],
+      "intended_applications": [
+        "Nearshore fishing",
+        "Bottom fishing"
+      ],
+      "application_source_urls": [
+        "https://fish.shimano.com/en-US/product/reels/conventional/leverdrag/a071000001mvko6aap.html",
+        "https://fish.shimano.com/en-GB/product/reels/multiplier/leverdrag/a071000001mvko6aap.html"
+      ],
+      "reelcalc_use_case": "Nearshore and bottom fishing",
+      "introduction": "The Speedmaster 10II shares the 8II's 6.2:1 and 4.1:1 gearing but carries more line: Shimano rates SPM10II for 440 yards of 50 lb PowerPro. The 2023 size addition is aimed at nearshore and bottom-fishing work.",
+      "editorial_guidance": "Compare actual braid diameter as well as pound test when planning a deeper drop. Do not borrow the 12II's larger drag rating or its 42/23-inch retrieve figures.",
+      "editorial_provenance": {
+        "classification": "ReelCalc editorial interpretation, not automated recommendations",
+        "basis": "Manufacturer exact-model specifications and explicitly identified family applications.",
+        "source_urls": [
+          "https://fish.shimano.com/en-US/product/reels/conventional/leverdrag/a071000001mvko6aap.html",
+          "https://fishshop.shimano.com/products/speedmaster-ii-1",
+          "https://fish.shimano.com/en-GB/product/reels/multiplier/leverdrag/a071000001mvko6aap.html"
+        ]
+      },
+      "market_segment": "affordable",
+      "msrp_usd_at_check": 274.99,
+      "msrp_note": "Manufacturer listed price at research check; not a current offer or affiliate mapping.",
+      "image_url": "https://cdn.shopify.com/s/files/1/0913/0383/8066/files/hpne9poniu8vq6y6afcv.png?v=1770666587",
+      "image_source_url": "https://fishshop.shimano.com/products/speedmaster-ii-1",
+      "image_scope": "exact_sku",
+      "image_note": "Official shop product JSON maps this primary image to SPM10II. Downloaded and decoded successfully.",
+      "image_checked_date": "2026-12-04",
+      "image_source_json_url": "https://fishshop.shimano.com/products/speedmaster-ii-1.js",
+      "image_local_file": "C:/Users/Tyler/Documents/reelcalc WIZARD/tmp/conventional-expansion-2026-12-04/research/conventional-expansion-2026-12-04/other-brand-sources/images/spm10ii-02bdb998c49d.png",
+      "image_evidence_file": "research/conventional-expansion-2026-12-04/other-brand-sources/image-downloads.json",
+      "image_pictured_sku": "SPM10II",
+      "image_download_verified": true,
+      "image_http_status": 200,
+      "image_content_type": "image/png",
+      "image_byte_length": 788781,
+      "image_sha256": "02bdb998c49dded90dc608b58c82a8a78bed8fd5f175d150398ba5c842018c1c",
+      "image_dimensions": {"width":2000,"height":2000},
+      "image_download_checked_at": "2026-12-05T01:52:40.789Z",
+      "notes": "Retrieve hand is Right in US shop table. SPM20II and SPM25II excluded: main US site and US shop disagree on braid capacities. SPM20II 100 lb is 490 vs 435 yd; SPM25II 65 lb is 900 vs 1010 yd, and 100 lb is 620 vs 470 yd. Do not transfer the 20II/25II spare-mono-drag-cam claim to the included 8II/10II/12II/16II. US description explicitly dates the 8II and 10II additions to 2023 and calls them bottom-fishing/nearshore models.",
+      "search_text": "shimano speedmaster ii 10ii spm10ii bottom fishing jigging trolling",
+      "retrieve_by_gear_verified": true,
+      "retrieve_by_gear_status": "verified_exact_sku_manufacturer",
+      "retrieve_by_gear_source_url": "https://fish.shimano.com/en-US/product/reels/conventional/leverdrag/a071000001mvko6aap.html",
+      "retrieve_evidence": {
+        "sku": "SPM10II",
+        "checked_date": "2026-12-04",
+        "source_url": "https://fish.shimano.com/en-US/product/reels/conventional/leverdrag/a071000001mvko6aap.html",
+        "source_file": "research/conventional-expansion-2026-12-04/other-brand-sources/shimano-speedmaster-ii.json",
+        "status": "verified_exact_sku_manufacturer",
+        "retrieval_method": "Official manufacturer specification chart.",
+        "manufacturer_column_labels": [
+          "GEAR RATIO",
+          "GEAR RATIO/LOW",
+          "LINE RETRIEVE PER CRANK (IN)",
+          "LINE RETRIEVE PER CRANK/LOW (IN)"
+        ],
+        "published_values": {
+          "high_ratio": 6.2,
+          "low_ratio": 4.1,
+          "high_in_per_turn": 38,
+          "low_in_per_turn": 25
+        },
+        "gear_mapping_basis": "Separate named high/default and LOW columns in the same exact-SKU row.",
+        "derived_from_gear_ratio": false,
+        "limitation": "Published pickup is not a constant for every spool fill level; handle-turn outputs remain estimates."
+      },
+      "image_download_status": "downloaded_verified",
+      "image_verification_status": "official_source_http200_signature_and_decode_verified"
+    },
+    {
+      "id": "shimano-speedmaster-ii-12ii-spm12ii",
+      "brand": "Shimano",
+      "model": "Speedmaster II",
+      "sku": "SPM12II",
+      "manufacturer_sku": "SPM12II",
+      "size_label": "12II",
+      "size_class": "12",
+      "recommendation_size_class": 12,
+      "reel_type": "saltwater_conventional",
+      "generation": "Speedmaster II / SPM...II; not earlier Speedmaster star-drag reels",
+      "retrieve_hand": "Right",
+      "drag_system": "Lever drag; Cross Carbon Drag",
+      "speed_count": 2,
+      "levelwind": null,
+      "levelwind_verification": "Not independently verified in the retrieved manufacturer text; do not infer true or false.",
+      "gear_ratio": "5.7:1 high / 3.1:1 low",
+      "gear_ratios": {
+        "high": 5.7,
+        "low": 3.1
+      },
+      "max_drag_lb": 40,
+      "max_drag_source_label": "MAX DRAG (LB)",
+      "weight_oz": 25.7,
+      "bearings": "4/0",
+      "line_retrieve_in": null,
+      "retrieve_by_gear": {
+        "high": 42,
+        "low": 23
+      },
+      "capacity_yards": 280,
+      "rated_line_lb": 25,
+      "capacity_reference_type": "mono",
+      "capacity_options": [
+        {
+          "lb": 20,
+          "yards": 350,
+          "raw": "20-350"
+        },
+        {
+          "lb": 25,
+          "yards": 280,
+          "raw": "25-280"
+        },
+        {
+          "lb": 30,
+          "yards": 230,
+          "raw": "30-230"
+        }
+      ],
+      "capacity_note": "20-350, 25-280, 30-230",
+      "braid_capacity_note": "50-580, 65-400, 80-355",
+      "capacity_status": "published_specs_only",
+      "capacity_data_source": "Exact-SKU manufacturer pound-test capacities; reference-diameter normalization pending.",
+      "reference_diameter_provenance": "not_supplied",
+      "published_capacity_ratings": [
+        {
+          "material": "mono",
+          "strengthLb": 20,
+          "length": 350,
+          "unit": "yd",
+          "sourceUrl": "https://fish.shimano.com/en-US/product/reels/conventional/leverdrag/a071000001mvko6aap.html",
+          "checkedDate": "2026-12-04"
+        },
+        {
+          "material": "mono",
+          "strengthLb": 25,
+          "length": 280,
+          "unit": "yd",
+          "sourceUrl": "https://fish.shimano.com/en-US/product/reels/conventional/leverdrag/a071000001mvko6aap.html",
+          "checkedDate": "2026-12-04"
+        },
+        {
+          "material": "mono",
+          "strengthLb": 30,
+          "length": 230,
+          "unit": "yd",
+          "sourceUrl": "https://fish.shimano.com/en-US/product/reels/conventional/leverdrag/a071000001mvko6aap.html",
+          "checkedDate": "2026-12-04"
+        },
+        {
+          "material": "braid",
+          "strengthLb": 50,
+          "length": 580,
+          "unit": "yd",
+          "sourceUrl": "https://fish.shimano.com/en-US/product/reels/conventional/leverdrag/a071000001mvko6aap.html",
+          "checkedDate": "2026-12-04",
+          "lineBrand": "PowerPro"
+        },
+        {
+          "material": "braid",
+          "strengthLb": 65,
+          "length": 400,
+          "unit": "yd",
+          "sourceUrl": "https://fish.shimano.com/en-US/product/reels/conventional/leverdrag/a071000001mvko6aap.html",
+          "checkedDate": "2026-12-04",
+          "lineBrand": "PowerPro"
+        },
+        {
+          "material": "braid",
+          "strengthLb": 80,
+          "length": 355,
+          "unit": "yd",
+          "sourceUrl": "https://fish.shimano.com/en-US/product/reels/conventional/leverdrag/a071000001mvko6aap.html",
+          "checkedDate": "2026-12-04",
+          "lineBrand": "PowerPro"
+        }
+      ],
+      "source_url": "https://fish.shimano.com/en-US/product/reels/conventional/leverdrag/a071000001mvko6aap.html",
+      "source_file": "research/conventional-expansion-2026-12-04/other-brand-sources/shimano-speedmaster-ii.json",
+      "spec_date_checked": "2026-12-04",
+      "spec_verification_sources": [
+        "https://fish.shimano.com/en-US/product/reels/conventional/leverdrag/a071000001mvko6aap.html",
+        "https://fishshop.shimano.com/products/speedmaster-ii-1",
+        "https://fish.shimano.com/en-GB/product/reels/multiplier/leverdrag/a071000001mvko6aap.html"
+      ],
+      "data_warnings": [
+        "Pound-test ratings do not verify line diameter. No estimated diameter or spool_space has been populated; parent must use the existing normalization and clearly identify estimates."
+      ],
+      "intended_applications": [
+        "Bottom fishing",
+        "Jigging",
+        "Trolling"
+      ],
+      "application_source_urls": [
+        "https://fish.shimano.com/en-US/product/reels/conventional/leverdrag/a071000001mvko6aap.html",
+        "https://fish.shimano.com/en-GB/product/reels/multiplier/leverdrag/a071000001mvko6aap.html"
+      ],
+      "reelcalc_use_case": "Bottom fishing; Jigging; Trolling",
+      "introduction": "At 25.7 oz, the Speedmaster 12II moves into a 40 lb published maximum-drag specification. Its exact SPM12II spool ratings include 230 yards of 30 lb mono and 355 yards of 80 lb PowerPro.",
+      "editorial_guidance": "For a braid-and-mono arrangement, calculate only those two layers and reserve space for the chosen topshot. Maximum drag is a hardware limit, not a recommended fishing setting.",
+      "editorial_provenance": {
+        "classification": "ReelCalc editorial interpretation, not automated recommendations",
+        "basis": "Manufacturer exact-model specifications and explicitly identified family applications.",
+        "source_urls": [
+          "https://fish.shimano.com/en-US/product/reels/conventional/leverdrag/a071000001mvko6aap.html",
+          "https://fishshop.shimano.com/products/speedmaster-ii-1",
+          "https://fish.shimano.com/en-GB/product/reels/multiplier/leverdrag/a071000001mvko6aap.html"
+        ]
+      },
+      "market_segment": "affordable",
+      "msrp_usd_at_check": 314.99,
+      "msrp_note": "Manufacturer listed price at research check; not a current offer or affiliate mapping.",
+      "image_url": "https://cdn.shopify.com/s/files/1/0913/0383/8066/files/zte88kwtlsk5aa5gyebg.png?v=1770666587",
+      "image_source_url": "https://fishshop.shimano.com/products/speedmaster-ii-1",
+      "image_scope": "exact_sku",
+      "image_note": "Official shop product JSON maps this primary image to SPM12II. Downloaded and decoded successfully.",
+      "image_checked_date": "2026-12-04",
+      "image_source_json_url": "https://fishshop.shimano.com/products/speedmaster-ii-1.js",
+      "image_local_file": "C:/Users/Tyler/Documents/reelcalc WIZARD/tmp/conventional-expansion-2026-12-04/research/conventional-expansion-2026-12-04/other-brand-sources/images/spm12ii-38bfec9c532f.png",
+      "image_evidence_file": "research/conventional-expansion-2026-12-04/other-brand-sources/image-downloads.json",
+      "image_pictured_sku": "SPM12II",
+      "image_download_verified": true,
+      "image_http_status": 200,
+      "image_content_type": "image/png",
+      "image_byte_length": 811444,
+      "image_sha256": "38bfec9c532f2c31e95c1c5c3404a781a75730b6ec99e2e9805d23cc4e65fd54",
+      "image_dimensions": {"width":2000,"height":2000},
+      "image_download_checked_at": "2026-12-05T01:52:40.789Z",
+      "notes": "Retrieve hand is Right in US shop table. SPM20II and SPM25II excluded: main US site and US shop disagree on braid capacities. SPM20II 100 lb is 490 vs 435 yd; SPM25II 65 lb is 900 vs 1010 yd, and 100 lb is 620 vs 470 yd. Do not transfer the 20II/25II spare-mono-drag-cam claim to the included 8II/10II/12II/16II. US description explicitly dates the 8II and 10II additions to 2023 and calls them bottom-fishing/nearshore models.",
+      "search_text": "shimano speedmaster ii 12ii spm12ii bottom fishing jigging trolling",
+      "retrieve_by_gear_verified": true,
+      "retrieve_by_gear_status": "verified_exact_sku_manufacturer",
+      "retrieve_by_gear_source_url": "https://fish.shimano.com/en-US/product/reels/conventional/leverdrag/a071000001mvko6aap.html",
+      "retrieve_evidence": {
+        "sku": "SPM12II",
+        "checked_date": "2026-12-04",
+        "source_url": "https://fish.shimano.com/en-US/product/reels/conventional/leverdrag/a071000001mvko6aap.html",
+        "source_file": "research/conventional-expansion-2026-12-04/other-brand-sources/shimano-speedmaster-ii.json",
+        "status": "verified_exact_sku_manufacturer",
+        "retrieval_method": "Official manufacturer specification chart.",
+        "manufacturer_column_labels": [
+          "GEAR RATIO",
+          "GEAR RATIO/LOW",
+          "LINE RETRIEVE PER CRANK (IN)",
+          "LINE RETRIEVE PER CRANK/LOW (IN)"
+        ],
+        "published_values": {
+          "high_ratio": 5.7,
+          "low_ratio": 3.1,
+          "high_in_per_turn": 42,
+          "low_in_per_turn": 23
+        },
+        "gear_mapping_basis": "Separate named high/default and LOW columns in the same exact-SKU row.",
+        "derived_from_gear_ratio": false,
+        "limitation": "Published pickup is not a constant for every spool fill level; handle-turn outputs remain estimates."
+      },
+      "image_download_status": "downloaded_verified",
+      "image_verification_status": "official_source_http200_signature_and_decode_verified"
+    },
+    {
+      "id": "shimano-speedmaster-ii-16ii-spm16ii",
+      "brand": "Shimano",
+      "model": "Speedmaster II",
+      "sku": "SPM16II",
+      "manufacturer_sku": "SPM16II",
+      "size_label": "16II",
+      "size_class": "16",
+      "recommendation_size_class": 16,
+      "reel_type": "saltwater_conventional",
+      "generation": "Speedmaster II / SPM...II; not earlier Speedmaster star-drag reels",
+      "retrieve_hand": "Right",
+      "drag_system": "Lever drag; Cross Carbon Drag",
+      "speed_count": 2,
+      "levelwind": null,
+      "levelwind_verification": "Not independently verified in the retrieved manufacturer text; do not infer true or false.",
+      "gear_ratio": "5.7:1 high / 3.1:1 low",
+      "gear_ratios": {
+        "high": 5.7,
+        "low": 3.1
+      },
+      "max_drag_lb": 40,
+      "max_drag_source_label": "MAX DRAG (LB)",
+      "weight_oz": 26.5,
+      "bearings": "4/0",
+      "line_retrieve_in": null,
+      "retrieve_by_gear": {
+        "high": 42,
+        "low": 23
+      },
+      "capacity_yards": 350,
+      "rated_line_lb": 25,
+      "capacity_reference_type": "mono",
+      "capacity_options": [
+        {
+          "lb": 20,
+          "yards": 440,
+          "raw": "20-440"
+        },
+        {
+          "lb": 25,
+          "yards": 350,
+          "raw": "25-350"
+        },
+        {
+          "lb": 30,
+          "yards": 300,
+          "raw": "30-300"
+        }
+      ],
+      "capacity_note": "20-440, 25-350, 30-300",
+      "braid_capacity_note": "50-750, 65-550, 80-450",
+      "capacity_status": "published_specs_only",
+      "capacity_data_source": "Exact-SKU manufacturer pound-test capacities; reference-diameter normalization pending.",
+      "reference_diameter_provenance": "not_supplied",
+      "published_capacity_ratings": [
+        {
+          "material": "mono",
+          "strengthLb": 20,
+          "length": 440,
+          "unit": "yd",
+          "sourceUrl": "https://fish.shimano.com/en-US/product/reels/conventional/leverdrag/a071000001mvko6aap.html",
+          "checkedDate": "2026-12-04"
+        },
+        {
+          "material": "mono",
+          "strengthLb": 25,
+          "length": 350,
+          "unit": "yd",
+          "sourceUrl": "https://fish.shimano.com/en-US/product/reels/conventional/leverdrag/a071000001mvko6aap.html",
+          "checkedDate": "2026-12-04"
+        },
+        {
+          "material": "mono",
+          "strengthLb": 30,
+          "length": 300,
+          "unit": "yd",
+          "sourceUrl": "https://fish.shimano.com/en-US/product/reels/conventional/leverdrag/a071000001mvko6aap.html",
+          "checkedDate": "2026-12-04"
+        },
+        {
+          "material": "braid",
+          "strengthLb": 50,
+          "length": 750,
+          "unit": "yd",
+          "sourceUrl": "https://fish.shimano.com/en-US/product/reels/conventional/leverdrag/a071000001mvko6aap.html",
+          "checkedDate": "2026-12-04",
+          "lineBrand": "PowerPro"
+        },
+        {
+          "material": "braid",
+          "strengthLb": 65,
+          "length": 550,
+          "unit": "yd",
+          "sourceUrl": "https://fish.shimano.com/en-US/product/reels/conventional/leverdrag/a071000001mvko6aap.html",
+          "checkedDate": "2026-12-04",
+          "lineBrand": "PowerPro"
+        },
+        {
+          "material": "braid",
+          "strengthLb": 80,
+          "length": 450,
+          "unit": "yd",
+          "sourceUrl": "https://fish.shimano.com/en-US/product/reels/conventional/leverdrag/a071000001mvko6aap.html",
+          "checkedDate": "2026-12-04",
+          "lineBrand": "PowerPro"
+        }
+      ],
+      "source_url": "https://fish.shimano.com/en-US/product/reels/conventional/leverdrag/a071000001mvko6aap.html",
+      "source_file": "research/conventional-expansion-2026-12-04/other-brand-sources/shimano-speedmaster-ii.json",
+      "spec_date_checked": "2026-12-04",
+      "spec_verification_sources": [
+        "https://fish.shimano.com/en-US/product/reels/conventional/leverdrag/a071000001mvko6aap.html",
+        "https://fishshop.shimano.com/products/speedmaster-ii-1",
+        "https://fish.shimano.com/en-GB/product/reels/multiplier/leverdrag/a071000001mvko6aap.html"
+      ],
+      "data_warnings": [
+        "Pound-test ratings do not verify line diameter. No estimated diameter or spool_space has been populated; parent must use the existing normalization and clearly identify estimates."
+      ],
+      "intended_applications": [
+        "Bottom fishing",
+        "Jigging",
+        "Trolling"
+      ],
+      "application_source_urls": [
+        "https://fish.shimano.com/en-US/product/reels/conventional/leverdrag/a071000001mvko6aap.html",
+        "https://fish.shimano.com/en-GB/product/reels/multiplier/leverdrag/a071000001mvko6aap.html"
+      ],
+      "reelcalc_use_case": "Bottom fishing; Jigging; Trolling",
+      "introduction": "The Speedmaster 16II offers more reserve than the 12II without changing the published 5.7:1 high and 3.1:1 low gearing. Shimano lists 550 yards of 65 lb PowerPro for SPM16II.",
+      "editorial_guidance": "Use the 16II's own capacity row when planning a full fill or topshot. The shared gearing does not make its spool interchangeable with the smaller 12II.",
+      "editorial_provenance": {
+        "classification": "ReelCalc editorial interpretation, not automated recommendations",
+        "basis": "Manufacturer exact-model specifications and explicitly identified family applications.",
+        "source_urls": [
+          "https://fish.shimano.com/en-US/product/reels/conventional/leverdrag/a071000001mvko6aap.html",
+          "https://fishshop.shimano.com/products/speedmaster-ii-1",
+          "https://fish.shimano.com/en-GB/product/reels/multiplier/leverdrag/a071000001mvko6aap.html"
+        ]
+      },
+      "market_segment": "affordable",
+      "msrp_usd_at_check": 324.99,
+      "msrp_note": "Manufacturer listed price at research check; not a current offer or affiliate mapping.",
+      "image_url": "https://cdn.shopify.com/s/files/1/0913/0383/8066/files/nqn9ba7jpvnxlcz9rcda.png?v=1770666592",
+      "image_source_url": "https://fishshop.shimano.com/products/speedmaster-ii-1",
+      "image_scope": "exact_sku",
+      "image_note": "Official shop product JSON maps this primary image to SPM16II. Downloaded and decoded successfully.",
+      "image_checked_date": "2026-12-04",
+      "image_source_json_url": "https://fishshop.shimano.com/products/speedmaster-ii-1.js",
+      "image_local_file": "C:/Users/Tyler/Documents/reelcalc WIZARD/tmp/conventional-expansion-2026-12-04/research/conventional-expansion-2026-12-04/other-brand-sources/images/spm16ii-992aa17ec593.png",
+      "image_evidence_file": "research/conventional-expansion-2026-12-04/other-brand-sources/image-downloads.json",
+      "image_pictured_sku": "SPM16II",
+      "image_download_verified": true,
+      "image_http_status": 200,
+      "image_content_type": "image/png",
+      "image_byte_length": 745112,
+      "image_sha256": "992aa17ec593f5374a38672b1774c470201c950c9764169449eb5d839024e44f",
+      "image_dimensions": {"width":2000,"height":2000},
+      "image_download_checked_at": "2026-12-05T01:52:40.789Z",
+      "notes": "Retrieve hand is Right in US shop table. SPM20II and SPM25II excluded: main US site and US shop disagree on braid capacities. SPM20II 100 lb is 490 vs 435 yd; SPM25II 65 lb is 900 vs 1010 yd, and 100 lb is 620 vs 470 yd. Do not transfer the 20II/25II spare-mono-drag-cam claim to the included 8II/10II/12II/16II. US description explicitly dates the 8II and 10II additions to 2023 and calls them bottom-fishing/nearshore models.",
+      "search_text": "shimano speedmaster ii 16ii spm16ii bottom fishing jigging trolling",
+      "retrieve_by_gear_verified": true,
+      "retrieve_by_gear_status": "verified_exact_sku_manufacturer",
+      "retrieve_by_gear_source_url": "https://fish.shimano.com/en-US/product/reels/conventional/leverdrag/a071000001mvko6aap.html",
+      "retrieve_evidence": {
+        "sku": "SPM16II",
+        "checked_date": "2026-12-04",
+        "source_url": "https://fish.shimano.com/en-US/product/reels/conventional/leverdrag/a071000001mvko6aap.html",
+        "source_file": "research/conventional-expansion-2026-12-04/other-brand-sources/shimano-speedmaster-ii.json",
+        "status": "verified_exact_sku_manufacturer",
+        "retrieval_method": "Official manufacturer specification chart.",
+        "manufacturer_column_labels": [
+          "GEAR RATIO",
+          "GEAR RATIO/LOW",
+          "LINE RETRIEVE PER CRANK (IN)",
+          "LINE RETRIEVE PER CRANK/LOW (IN)"
+        ],
+        "published_values": {
+          "high_ratio": 5.7,
+          "low_ratio": 3.1,
+          "high_in_per_turn": 42,
+          "low_in_per_turn": 23
+        },
+        "gear_mapping_basis": "Separate named high/default and LOW columns in the same exact-SKU row.",
+        "derived_from_gear_ratio": false,
+        "limitation": "Published pickup is not a constant for every spool fill level; handle-turn outputs remain estimates."
+      },
+      "image_download_status": "downloaded_verified",
+      "image_verification_status": "official_source_http200_signature_and_decode_verified"
+    },
+    {
+      "id": "shimano-torium-hg-a-14hg-a-tor14hga",
+      "brand": "Shimano",
+      "model": "Torium HG A",
+      "sku": "TOR14HGA",
+      "manufacturer_sku": "TOR14HGA",
+      "size_label": "14HG A",
+      "size_class": "14",
+      "recommendation_size_class": 14,
+      "reel_type": "saltwater_conventional",
+      "generation": "Torium A, HG right-hand variants; not PG, HG AL or Jigging Special",
+      "retrieve_hand": "Right",
+      "drag_system": "Star drag; Cross Carbon Drag",
+      "speed_count": 1,
+      "levelwind": null,
+      "levelwind_verification": "Not independently verified in the retrieved manufacturer text; do not infer true or false.",
+      "gear_ratio": "6.3:1",
+      "gear_ratios": {
+        "single": 6.3
+      },
+      "max_drag_lb": 17,
+      "max_drag_source_label": "MAX DRAG (LB)",
+      "weight_oz": 15,
+      "bearings": "3/1",
+      "line_retrieve_in": 38,
+      "capacity_yards": 270,
+      "rated_line_lb": 16,
+      "capacity_reference_type": "mono",
+      "capacity_options": [
+        {
+          "lb": 14,
+          "yards": 300,
+          "raw": "14-300"
+        },
+        {
+          "lb": 16,
+          "yards": 270,
+          "raw": "16-270"
+        },
+        {
+          "lb": 20,
+          "yards": 200,
+          "raw": "20-200"
+        }
+      ],
+      "capacity_note": "14-300, 16-270, 20-200",
+      "braid_capacity_note": "40-375, 50-370, 65-240",
+      "capacity_status": "published_specs_only",
+      "capacity_data_source": "Exact-SKU manufacturer pound-test capacities; reference-diameter normalization pending.",
+      "reference_diameter_provenance": "not_supplied",
+      "published_capacity_ratings": [
+        {
+          "material": "mono",
+          "strengthLb": 14,
+          "length": 300,
+          "unit": "yd",
+          "sourceUrl": "https://fish.shimano.com/en-US/product/reels/conventional/stardrag/a075f00002k1r1aqaa.html",
+          "checkedDate": "2026-12-04"
+        },
+        {
+          "material": "mono",
+          "strengthLb": 16,
+          "length": 270,
+          "unit": "yd",
+          "sourceUrl": "https://fish.shimano.com/en-US/product/reels/conventional/stardrag/a075f00002k1r1aqaa.html",
+          "checkedDate": "2026-12-04"
+        },
+        {
+          "material": "mono",
+          "strengthLb": 20,
+          "length": 200,
+          "unit": "yd",
+          "sourceUrl": "https://fish.shimano.com/en-US/product/reels/conventional/stardrag/a075f00002k1r1aqaa.html",
+          "checkedDate": "2026-12-04"
+        },
+        {
+          "material": "braid",
+          "strengthLb": 40,
+          "length": 375,
+          "unit": "yd",
+          "sourceUrl": "https://fish.shimano.com/en-US/product/reels/conventional/stardrag/a075f00002k1r1aqaa.html",
+          "checkedDate": "2026-12-04",
+          "lineBrand": "PowerPro"
+        },
+        {
+          "material": "braid",
+          "strengthLb": 50,
+          "length": 370,
+          "unit": "yd",
+          "sourceUrl": "https://fish.shimano.com/en-US/product/reels/conventional/stardrag/a075f00002k1r1aqaa.html",
+          "checkedDate": "2026-12-04",
+          "lineBrand": "PowerPro"
+        },
+        {
+          "material": "braid",
+          "strengthLb": 65,
+          "length": 240,
+          "unit": "yd",
+          "sourceUrl": "https://fish.shimano.com/en-US/product/reels/conventional/stardrag/a075f00002k1r1aqaa.html",
+          "checkedDate": "2026-12-04",
+          "lineBrand": "PowerPro"
+        }
+      ],
+      "source_url": "https://fish.shimano.com/en-US/product/reels/conventional/stardrag/a075f00002k1r1aqaa.html",
+      "source_file": "research/conventional-expansion-2026-12-04/other-brand-sources/shimano-torium.json",
+      "spec_date_checked": "2026-12-04",
+      "spec_verification_sources": [
+        "https://fish.shimano.com/en-US/product/reels/conventional/stardrag/a075f00002k1r1aqaa.html",
+        "https://fishshop.shimano.com/products/torium"
+      ],
+      "data_warnings": [
+        "Pound-test ratings do not verify line diameter. No estimated diameter or spool_space has been populated; parent must use the existing normalization and clearly identify estimates."
+      ],
+      "intended_applications": [
+        "Live bait fishing",
+        "Bottom fishing"
+      ],
+      "application_source_urls": [
+        "https://fish.shimano.com/en-US/product/reels/conventional/stardrag/a075f00002k1r1aqaa.html"
+      ],
+      "reelcalc_use_case": "Live bait fishing; Bottom fishing",
+      "introduction": "The Torium 14HG A is a 15 oz star-drag conventional reel in Shimano's live-bait and bottom-fishing family. Its 6.3:1 gearing and 38-inch pickup distinguish TOR14HGA from the larger 16HG and 20HG.",
+      "editorial_guidance": "Keep the 14HG's own 17 lb maximum-drag specification with this record. Choose working line around the fishing conditions and its actual diameter, not the larger Torium's capacity or drag figures.",
+      "editorial_provenance": {
+        "classification": "ReelCalc editorial interpretation, not automated recommendations",
+        "basis": "Manufacturer exact-model specifications and explicitly identified family applications.",
+        "source_urls": [
+          "https://fish.shimano.com/en-US/product/reels/conventional/stardrag/a075f00002k1r1aqaa.html",
+          "https://fishshop.shimano.com/products/torium"
+        ]
+      },
+      "market_segment": "affordable",
+      "msrp_usd_at_check": 279.99,
+      "msrp_note": "Manufacturer listed price at research check; not a current offer or affiliate mapping.",
+      "image_url": "https://cdn.shopify.com/s/files/1/0913/0383/8066/files/stvpmwf8ww3xt2snunxi.png?v=1770666536",
+      "image_source_url": "https://fishshop.shimano.com/products/torium",
+      "image_scope": "representative_family",
+      "image_note": "Representative Torium HG A family image showing TOR20HGA; not an exact-size image claim for TOR14HGA. Downloaded and decoded successfully.",
+      "image_checked_date": "2026-12-04",
+      "image_source_json_url": "https://fishshop.shimano.com/products/torium.js",
+      "image_local_file": "C:/Users/Tyler/Documents/reelcalc WIZARD/tmp/conventional-expansion-2026-12-04/research/conventional-expansion-2026-12-04/other-brand-sources/images/tor20hga-24773c19d31d.png",
+      "image_evidence_file": "research/conventional-expansion-2026-12-04/other-brand-sources/image-downloads.json",
+      "image_pictured_sku": "TOR20HGA",
+      "image_download_verified": true,
+      "image_http_status": 200,
+      "image_content_type": "image/png",
+      "image_byte_length": 665231,
+      "image_sha256": "24773c19d31d5a56a3e5335e7022b9d7f0743533ac13adfac6188b367d6224d1",
+      "image_dimensions": {"width":2000,"height":2000},
+      "image_download_checked_at": "2026-12-05T01:52:40.789Z",
+      "notes": "Right-hand HG rows verified separately from left-hand HGAL and lower-ratio PGA models. Official shop has inconsistent PG rows; no PG model is included. Manufacturer names 20HG for California surface irons; 40PG grouper/snapper and 50HG Ulua examples are not transferred to the smaller included reels.",
+      "search_text": "shimano torium hg a 14hg a tor14hga live bait fishing bottom fishing",
+      "ipt_verified": true,
+      "ipt_status": "verified_exact_sku_manufacturer",
+      "ipt_source_url": "https://fish.shimano.com/en-US/product/reels/conventional/stardrag/a075f00002k1r1aqaa.html",
+      "retrieve_evidence": {
+        "sku": "TOR14HGA",
+        "checked_date": "2026-12-04",
+        "source_url": "https://fish.shimano.com/en-US/product/reels/conventional/stardrag/a075f00002k1r1aqaa.html",
+        "source_file": "research/conventional-expansion-2026-12-04/other-brand-sources/shimano-torium.json",
+        "status": "verified_exact_sku_manufacturer",
+        "retrieval_method": "Official manufacturer specification chart.",
+        "manufacturer_column_labels": [
+          "GEAR RATIO",
+          "LINE RETRIEVE PER CRANK (IN)"
+        ],
+        "published_values": {
+          "ratio": 6.3,
+          "in_per_turn": 38
+        },
+        "gear_mapping_basis": "Single-speed exact-SKU row; no low gear.",
+        "derived_from_gear_ratio": false,
+        "limitation": "Published pickup is not a constant for every spool fill level; handle-turn outputs remain estimates."
+      },
+      "image_download_status": "downloaded_verified",
+      "image_verification_status": "official_source_http200_signature_and_decode_verified"
+    },
+    {
+      "id": "shimano-torium-hg-a-16hg-a-tor16hga",
+      "brand": "Shimano",
+      "model": "Torium HG A",
+      "sku": "TOR16HGA",
+      "manufacturer_sku": "TOR16HGA",
+      "size_label": "16HG A",
+      "size_class": "16",
+      "recommendation_size_class": 16,
+      "reel_type": "saltwater_conventional",
+      "generation": "Torium A, HG right-hand variants; not PG, HG AL or Jigging Special",
+      "retrieve_hand": "Right",
+      "drag_system": "Star drag; Cross Carbon Drag",
+      "speed_count": 1,
+      "levelwind": null,
+      "levelwind_verification": "Not independently verified in the retrieved manufacturer text; do not infer true or false.",
+      "gear_ratio": "6.2:1",
+      "gear_ratios": {
+        "single": 6.2
+      },
+      "max_drag_lb": 24,
+      "max_drag_source_label": "MAX DRAG (LB)",
+      "weight_oz": 18.9,
+      "bearings": "3/1",
+      "line_retrieve_in": 46,
+      "capacity_yards": 320,
+      "rated_line_lb": 20,
+      "capacity_reference_type": "mono",
+      "capacity_options": [
+        {
+          "lb": 16,
+          "yards": 450,
+          "raw": "16-450"
+        },
+        {
+          "lb": 20,
+          "yards": 320,
+          "raw": "20-320"
+        },
+        {
+          "lb": 25,
+          "yards": 260,
+          "raw": "25-260"
+        }
+      ],
+      "capacity_note": "16-450, 20-320, 25-260",
+      "braid_capacity_note": "50-530, 65-330, 80-250",
+      "capacity_status": "published_specs_only",
+      "capacity_data_source": "Exact-SKU manufacturer pound-test capacities; reference-diameter normalization pending.",
+      "reference_diameter_provenance": "not_supplied",
+      "published_capacity_ratings": [
+        {
+          "material": "mono",
+          "strengthLb": 16,
+          "length": 450,
+          "unit": "yd",
+          "sourceUrl": "https://fish.shimano.com/en-US/product/reels/conventional/stardrag/a075f00002k1r1aqaa.html",
+          "checkedDate": "2026-12-04"
+        },
+        {
+          "material": "mono",
+          "strengthLb": 20,
+          "length": 320,
+          "unit": "yd",
+          "sourceUrl": "https://fish.shimano.com/en-US/product/reels/conventional/stardrag/a075f00002k1r1aqaa.html",
+          "checkedDate": "2026-12-04"
+        },
+        {
+          "material": "mono",
+          "strengthLb": 25,
+          "length": 260,
+          "unit": "yd",
+          "sourceUrl": "https://fish.shimano.com/en-US/product/reels/conventional/stardrag/a075f00002k1r1aqaa.html",
+          "checkedDate": "2026-12-04"
+        },
+        {
+          "material": "braid",
+          "strengthLb": 50,
+          "length": 530,
+          "unit": "yd",
+          "sourceUrl": "https://fish.shimano.com/en-US/product/reels/conventional/stardrag/a075f00002k1r1aqaa.html",
+          "checkedDate": "2026-12-04",
+          "lineBrand": "PowerPro"
+        },
+        {
+          "material": "braid",
+          "strengthLb": 65,
+          "length": 330,
+          "unit": "yd",
+          "sourceUrl": "https://fish.shimano.com/en-US/product/reels/conventional/stardrag/a075f00002k1r1aqaa.html",
+          "checkedDate": "2026-12-04",
+          "lineBrand": "PowerPro"
+        },
+        {
+          "material": "braid",
+          "strengthLb": 80,
+          "length": 250,
+          "unit": "yd",
+          "sourceUrl": "https://fish.shimano.com/en-US/product/reels/conventional/stardrag/a075f00002k1r1aqaa.html",
+          "checkedDate": "2026-12-04",
+          "lineBrand": "PowerPro"
+        }
+      ],
+      "source_url": "https://fish.shimano.com/en-US/product/reels/conventional/stardrag/a075f00002k1r1aqaa.html",
+      "source_file": "research/conventional-expansion-2026-12-04/other-brand-sources/shimano-torium.json",
+      "spec_date_checked": "2026-12-04",
+      "spec_verification_sources": [
+        "https://fish.shimano.com/en-US/product/reels/conventional/stardrag/a075f00002k1r1aqaa.html",
+        "https://fishshop.shimano.com/products/torium"
+      ],
+      "data_warnings": [
+        "Pound-test ratings do not verify line diameter. No estimated diameter or spool_space has been populated; parent must use the existing normalization and clearly identify estimates."
+      ],
+      "intended_applications": [
+        "Live bait fishing",
+        "Bottom fishing"
+      ],
+      "application_source_urls": [
+        "https://fish.shimano.com/en-US/product/reels/conventional/stardrag/a075f00002k1r1aqaa.html"
+      ],
+      "reelcalc_use_case": "Live bait fishing; Bottom fishing",
+      "introduction": "The right-hand Torium 16HG A combines a 46-inch pickup with a published 320 yards of 20 lb mono. Shimano positions the Torium family for live-bait and bottom-fishing work.",
+      "editorial_guidance": "This is TOR16HGA, not the left-hand HGAL or slower PGA. For a braid fill, the 50 lb / 530-yard PowerPro rating is a brand-specific reference rather than a universal braid capacity.",
+      "editorial_provenance": {
+        "classification": "ReelCalc editorial interpretation, not automated recommendations",
+        "basis": "Manufacturer exact-model specifications and explicitly identified family applications.",
+        "source_urls": [
+          "https://fish.shimano.com/en-US/product/reels/conventional/stardrag/a075f00002k1r1aqaa.html",
+          "https://fishshop.shimano.com/products/torium"
+        ]
+      },
+      "market_segment": "affordable",
+      "msrp_usd_at_check": 289.99,
+      "msrp_note": "Manufacturer listed price at research check; not a current offer or affiliate mapping.",
+      "image_url": "https://cdn.shopify.com/s/files/1/0913/0383/8066/files/stvpmwf8ww3xt2snunxi.png?v=1770666536",
+      "image_source_url": "https://fishshop.shimano.com/products/torium",
+      "image_scope": "representative_family",
+      "image_note": "Representative Torium HG A family image showing TOR20HGA; not an exact-size image claim for TOR16HGA. Downloaded and decoded successfully.",
+      "image_checked_date": "2026-12-04",
+      "image_source_json_url": "https://fishshop.shimano.com/products/torium.js",
+      "image_local_file": "C:/Users/Tyler/Documents/reelcalc WIZARD/tmp/conventional-expansion-2026-12-04/research/conventional-expansion-2026-12-04/other-brand-sources/images/tor20hga-24773c19d31d.png",
+      "image_evidence_file": "research/conventional-expansion-2026-12-04/other-brand-sources/image-downloads.json",
+      "image_pictured_sku": "TOR20HGA",
+      "image_download_verified": true,
+      "image_http_status": 200,
+      "image_content_type": "image/png",
+      "image_byte_length": 665231,
+      "image_sha256": "24773c19d31d5a56a3e5335e7022b9d7f0743533ac13adfac6188b367d6224d1",
+      "image_dimensions": {"width":2000,"height":2000},
+      "image_download_checked_at": "2026-12-05T01:52:40.789Z",
+      "notes": "Right-hand HG rows verified separately from left-hand HGAL and lower-ratio PGA models. Official shop has inconsistent PG rows; no PG model is included. Manufacturer names 20HG for California surface irons; 40PG grouper/snapper and 50HG Ulua examples are not transferred to the smaller included reels.",
+      "search_text": "shimano torium hg a 16hg a tor16hga live bait fishing bottom fishing",
+      "ipt_verified": true,
+      "ipt_status": "verified_exact_sku_manufacturer",
+      "ipt_source_url": "https://fish.shimano.com/en-US/product/reels/conventional/stardrag/a075f00002k1r1aqaa.html",
+      "retrieve_evidence": {
+        "sku": "TOR16HGA",
+        "checked_date": "2026-12-04",
+        "source_url": "https://fish.shimano.com/en-US/product/reels/conventional/stardrag/a075f00002k1r1aqaa.html",
+        "source_file": "research/conventional-expansion-2026-12-04/other-brand-sources/shimano-torium.json",
+        "status": "verified_exact_sku_manufacturer",
+        "retrieval_method": "Official manufacturer specification chart.",
+        "manufacturer_column_labels": [
+          "GEAR RATIO",
+          "LINE RETRIEVE PER CRANK (IN)"
+        ],
+        "published_values": {
+          "ratio": 6.2,
+          "in_per_turn": 46
+        },
+        "gear_mapping_basis": "Single-speed exact-SKU row; no low gear.",
+        "derived_from_gear_ratio": false,
+        "limitation": "Published pickup is not a constant for every spool fill level; handle-turn outputs remain estimates."
+      },
+      "image_download_status": "downloaded_verified",
+      "image_verification_status": "official_source_http200_signature_and_decode_verified"
+    },
+    {
+      "id": "shimano-torium-hg-a-20hg-a-tor20hga",
+      "brand": "Shimano",
+      "model": "Torium HG A",
+      "sku": "TOR20HGA",
+      "manufacturer_sku": "TOR20HGA",
+      "size_label": "20HG A",
+      "size_class": "20",
+      "recommendation_size_class": 20,
+      "reel_type": "saltwater_conventional",
+      "generation": "Torium A, HG right-hand variants; not PG, HG AL or Jigging Special",
+      "retrieve_hand": "Right",
+      "drag_system": "Star drag; Cross Carbon Drag",
+      "speed_count": 1,
+      "levelwind": null,
+      "levelwind_verification": "Not independently verified in the retrieved manufacturer text; do not infer true or false.",
+      "gear_ratio": "6.2:1",
+      "gear_ratios": {
+        "single": 6.2
+      },
+      "max_drag_lb": 24,
+      "max_drag_source_label": "MAX DRAG (LB)",
+      "weight_oz": 19.2,
+      "bearings": "3/1",
+      "line_retrieve_in": 46,
+      "capacity_yards": 340,
+      "rated_line_lb": 25,
+      "capacity_reference_type": "mono",
+      "capacity_options": [
+        {
+          "lb": 20,
+          "yards": 420,
+          "raw": "20-420"
+        },
+        {
+          "lb": 25,
+          "yards": 340,
+          "raw": "25-340"
+        },
+        {
+          "lb": 30,
+          "yards": 280,
+          "raw": "30-280"
+        }
+      ],
+      "capacity_note": "20-420, 25-340, 30-280",
+      "braid_capacity_note": "50-710, 65-375, 80-310",
+      "capacity_status": "published_specs_only",
+      "capacity_data_source": "Exact-SKU manufacturer pound-test capacities; reference-diameter normalization pending.",
+      "reference_diameter_provenance": "not_supplied",
+      "published_capacity_ratings": [
+        {
+          "material": "mono",
+          "strengthLb": 20,
+          "length": 420,
+          "unit": "yd",
+          "sourceUrl": "https://fish.shimano.com/en-US/product/reels/conventional/stardrag/a075f00002k1r1aqaa.html",
+          "checkedDate": "2026-12-04"
+        },
+        {
+          "material": "mono",
+          "strengthLb": 25,
+          "length": 340,
+          "unit": "yd",
+          "sourceUrl": "https://fish.shimano.com/en-US/product/reels/conventional/stardrag/a075f00002k1r1aqaa.html",
+          "checkedDate": "2026-12-04"
+        },
+        {
+          "material": "mono",
+          "strengthLb": 30,
+          "length": 280,
+          "unit": "yd",
+          "sourceUrl": "https://fish.shimano.com/en-US/product/reels/conventional/stardrag/a075f00002k1r1aqaa.html",
+          "checkedDate": "2026-12-04"
+        },
+        {
+          "material": "braid",
+          "strengthLb": 50,
+          "length": 710,
+          "unit": "yd",
+          "sourceUrl": "https://fish.shimano.com/en-US/product/reels/conventional/stardrag/a075f00002k1r1aqaa.html",
+          "checkedDate": "2026-12-04",
+          "lineBrand": "PowerPro"
+        },
+        {
+          "material": "braid",
+          "strengthLb": 65,
+          "length": 375,
+          "unit": "yd",
+          "sourceUrl": "https://fish.shimano.com/en-US/product/reels/conventional/stardrag/a075f00002k1r1aqaa.html",
+          "checkedDate": "2026-12-04",
+          "lineBrand": "PowerPro"
+        },
+        {
+          "material": "braid",
+          "strengthLb": 80,
+          "length": 310,
+          "unit": "yd",
+          "sourceUrl": "https://fish.shimano.com/en-US/product/reels/conventional/stardrag/a075f00002k1r1aqaa.html",
+          "checkedDate": "2026-12-04",
+          "lineBrand": "PowerPro"
+        }
+      ],
+      "source_url": "https://fish.shimano.com/en-US/product/reels/conventional/stardrag/a075f00002k1r1aqaa.html",
+      "source_file": "research/conventional-expansion-2026-12-04/other-brand-sources/shimano-torium.json",
+      "spec_date_checked": "2026-12-04",
+      "spec_verification_sources": [
+        "https://fish.shimano.com/en-US/product/reels/conventional/stardrag/a075f00002k1r1aqaa.html",
+        "https://fishshop.shimano.com/products/torium"
+      ],
+      "data_warnings": [
+        "Pound-test ratings do not verify line diameter. No estimated diameter or spool_space has been populated; parent must use the existing normalization and clearly identify estimates."
+      ],
+      "intended_applications": [
+        "Live bait fishing",
+        "Bottom fishing",
+        "Surface-iron casting"
+      ],
+      "application_source_urls": [
+        "https://fish.shimano.com/en-US/product/reels/conventional/stardrag/a075f00002k1r1aqaa.html"
+      ],
+      "reelcalc_use_case": "Live bait fishing; Bottom fishing",
+      "introduction": "Shimano specifically identifies the Torium 20HG for California surface-iron fishing. TOR20HGA retrieves 46 inches per turn and is rated for 420 yards of 20 lb mono.",
+      "editorial_guidance": "Allow line reserve beyond the length of a cast or drop, and compare your exact line diameter with the published references. Do not substitute 20PG A specifications for this high-gear reel.",
+      "editorial_provenance": {
+        "classification": "ReelCalc editorial interpretation, not automated recommendations",
+        "basis": "Manufacturer exact-model specifications and explicitly identified family applications.",
+        "source_urls": [
+          "https://fish.shimano.com/en-US/product/reels/conventional/stardrag/a075f00002k1r1aqaa.html",
+          "https://fishshop.shimano.com/products/torium"
+        ]
+      },
+      "market_segment": "affordable",
+      "msrp_usd_at_check": 299.99,
+      "msrp_note": "Manufacturer listed price at research check; not a current offer or affiliate mapping.",
+      "image_url": "https://cdn.shopify.com/s/files/1/0913/0383/8066/files/stvpmwf8ww3xt2snunxi.png?v=1770666536",
+      "image_source_url": "https://fishshop.shimano.com/products/torium",
+      "image_scope": "exact_sku",
+      "image_note": "Official shop product JSON maps this primary image to TOR20HGA. Downloaded and decoded successfully.",
+      "image_checked_date": "2026-12-04",
+      "image_source_json_url": "https://fishshop.shimano.com/products/torium.js",
+      "image_local_file": "C:/Users/Tyler/Documents/reelcalc WIZARD/tmp/conventional-expansion-2026-12-04/research/conventional-expansion-2026-12-04/other-brand-sources/images/tor20hga-24773c19d31d.png",
+      "image_evidence_file": "research/conventional-expansion-2026-12-04/other-brand-sources/image-downloads.json",
+      "image_pictured_sku": "TOR20HGA",
+      "image_download_verified": true,
+      "image_http_status": 200,
+      "image_content_type": "image/png",
+      "image_byte_length": 665231,
+      "image_sha256": "24773c19d31d5a56a3e5335e7022b9d7f0743533ac13adfac6188b367d6224d1",
+      "image_dimensions": {"width":2000,"height":2000},
+      "image_download_checked_at": "2026-12-05T01:52:40.789Z",
+      "notes": "Right-hand HG rows verified separately from left-hand HGAL and lower-ratio PGA models. Official shop has inconsistent PG rows; no PG model is included. Manufacturer names 20HG for California surface irons; 40PG grouper/snapper and 50HG Ulua examples are not transferred to the smaller included reels.",
+      "search_text": "shimano torium hg a 20hg a tor20hga live bait fishing bottom fishing",
+      "ipt_verified": true,
+      "ipt_status": "verified_exact_sku_manufacturer",
+      "ipt_source_url": "https://fish.shimano.com/en-US/product/reels/conventional/stardrag/a075f00002k1r1aqaa.html",
+      "retrieve_evidence": {
+        "sku": "TOR20HGA",
+        "checked_date": "2026-12-04",
+        "source_url": "https://fish.shimano.com/en-US/product/reels/conventional/stardrag/a075f00002k1r1aqaa.html",
+        "source_file": "research/conventional-expansion-2026-12-04/other-brand-sources/shimano-torium.json",
+        "status": "verified_exact_sku_manufacturer",
+        "retrieval_method": "Official manufacturer specification chart.",
+        "manufacturer_column_labels": [
+          "GEAR RATIO",
+          "LINE RETRIEVE PER CRANK (IN)"
+        ],
+        "published_values": {
+          "ratio": 6.2,
+          "in_per_turn": 46
+        },
+        "gear_mapping_basis": "Single-speed exact-SKU row; no low gear.",
+        "derived_from_gear_ratio": false,
+        "limitation": "Published pickup is not a constant for every spool fill level; handle-turn outputs remain estimates."
+      },
+      "image_download_status": "downloaded_verified",
+      "image_verification_status": "official_source_http200_signature_and_decode_verified"
+    },
+    {
+      "id": "shimano-talica-ii-a-12ii-a-tac12iia",
+      "brand": "Shimano",
+      "model": "Talica II A",
+      "sku": "TAC12IIA",
+      "manufacturer_sku": "TAC12IIA",
+      "size_label": "12II A",
+      "size_class": "12",
+      "recommendation_size_class": 12,
+      "reel_type": "saltwater_conventional",
+      "generation": "Talica A two-speed / TAC...IIA; not previous TAC...II or single-speed Talica",
+      "retrieve_hand": "Right",
+      "drag_system": "Lever drag; Cross Carbon Drag",
+      "speed_count": 2,
+      "levelwind": null,
+      "levelwind_verification": "Not independently verified in the retrieved manufacturer text; do not infer true or false.",
+      "gear_ratio": "5.7:1 high / 3.1:1 low",
+      "gear_ratios": {
+        "high": 5.7,
+        "low": 3.1
+      },
+      "max_drag_lb": 44,
+      "max_drag_source_label": "MAX DRAG (LB)",
+      "weight_oz": 24.9,
+      "bearings": "7/0",
+      "line_retrieve_in": null,
+      "retrieve_by_gear": {
+        "high": 42,
+        "low": 23
+      },
+      "capacity_yards": 280,
+      "rated_line_lb": 25,
+      "capacity_reference_type": "mono",
+      "capacity_options": [
+        {
+          "lb": 20,
+          "yards": 350,
+          "raw": "20-350"
+        },
+        {
+          "lb": 25,
+          "yards": 280,
+          "raw": "25-280"
+        },
+        {
+          "lb": 30,
+          "yards": 230,
+          "raw": "30-230"
+        }
+      ],
+      "capacity_note": "20-350, 25-280, 30-230",
+      "braid_capacity_note": "50-580, 65-400, 80-355",
+      "capacity_status": "published_specs_only",
+      "capacity_data_source": "Exact-SKU manufacturer pound-test capacities; reference-diameter normalization pending.",
+      "reference_diameter_provenance": "not_supplied",
+      "published_capacity_ratings": [
+        {
+          "material": "mono",
+          "strengthLb": 20,
+          "length": 350,
+          "unit": "yd",
+          "sourceUrl": "https://fish.shimano.com/en-US/product/reels/conventional/leverdrag/a075f00003iit9tqae.html",
+          "checkedDate": "2026-12-04"
+        },
+        {
+          "material": "mono",
+          "strengthLb": 25,
+          "length": 280,
+          "unit": "yd",
+          "sourceUrl": "https://fish.shimano.com/en-US/product/reels/conventional/leverdrag/a075f00003iit9tqae.html",
+          "checkedDate": "2026-12-04"
+        },
+        {
+          "material": "mono",
+          "strengthLb": 30,
+          "length": 230,
+          "unit": "yd",
+          "sourceUrl": "https://fish.shimano.com/en-US/product/reels/conventional/leverdrag/a075f00003iit9tqae.html",
+          "checkedDate": "2026-12-04"
+        },
+        {
+          "material": "braid",
+          "strengthLb": 50,
+          "length": 580,
+          "unit": "yd",
+          "sourceUrl": "https://fish.shimano.com/en-US/product/reels/conventional/leverdrag/a075f00003iit9tqae.html",
+          "checkedDate": "2026-12-04",
+          "lineBrand": "PowerPro"
+        },
+        {
+          "material": "braid",
+          "strengthLb": 65,
+          "length": 400,
+          "unit": "yd",
+          "sourceUrl": "https://fish.shimano.com/en-US/product/reels/conventional/leverdrag/a075f00003iit9tqae.html",
+          "checkedDate": "2026-12-04",
+          "lineBrand": "PowerPro"
+        },
+        {
+          "material": "braid",
+          "strengthLb": 80,
+          "length": 355,
+          "unit": "yd",
+          "sourceUrl": "https://fish.shimano.com/en-US/product/reels/conventional/leverdrag/a075f00003iit9tqae.html",
+          "checkedDate": "2026-12-04",
+          "lineBrand": "PowerPro"
+        },
+        {
+          "material": "mono",
+          "diameterMm": 0.47,
+          "length": 320,
+          "unit": "m",
+          "sourceUrl": "https://fish.shimano.com/en-GB/product/reels/multiplier/leverdrag/a075f00003iit9tqae.html",
+          "checkedDate": "2026-12-04",
+          "verification_status": "verified_exact_sku_manufacturer_diameter"
+        },
+        {
+          "material": "mono",
+          "diameterMm": 0.52,
+          "length": 250,
+          "unit": "m",
+          "sourceUrl": "https://fish.shimano.com/en-GB/product/reels/multiplier/leverdrag/a075f00003iit9tqae.html",
+          "checkedDate": "2026-12-04",
+          "verification_status": "verified_exact_sku_manufacturer_diameter"
+        },
+        {
+          "material": "mono",
+          "diameterMm": 0.57,
+          "length": 210,
+          "unit": "m",
+          "sourceUrl": "https://fish.shimano.com/en-GB/product/reels/multiplier/leverdrag/a075f00003iit9tqae.html",
+          "checkedDate": "2026-12-04",
+          "verification_status": "verified_exact_sku_manufacturer_diameter"
+        }
+      ],
+      "source_url": "https://fish.shimano.com/en-US/product/reels/conventional/leverdrag/a075f00003iit9tqae.html",
+      "source_file": "research/conventional-expansion-2026-12-04/other-brand-sources/shimano-talica-a.json",
+      "spec_date_checked": "2026-12-04",
+      "spec_verification_sources": [
+        "https://fish.shimano.com/en-US/product/reels/conventional/leverdrag/a075f00003iit9tqae.html",
+        "https://fish.shimano.com/en-GB/product/reels/multiplier/leverdrag/a075f00003iit9tqae.html"
+      ],
+      "data_warnings": [
+        "Pound-test ratings do not verify line diameter. No estimated diameter or spool_space has been populated; parent must use the existing normalization and clearly identify estimates.",
+        "Verified UK mono mm/m ratings are separate published anchors. Preserve metres; do not join them to US lb/yd rows by array position. Parent should admit these through existing diameter-evidence safeguards."
+      ],
+      "intended_applications": [
+        "Stand-up offshore fishing"
+      ],
+      "application_source_urls": [
+        "https://fish.shimano.com/en-US/product/reels/conventional/leverdrag/a075f00003iit9tqae.html",
+        "https://fish.shimano.com/en-GB/product/reels/multiplier/leverdrag/a075f00003iit9tqae.html"
+      ],
+      "reelcalc_use_case": "Stand-up offshore fishing",
+      "introduction": "The Talica 12II A is a compact two-speed lever-drag option for stand-up offshore fishing. TAC12IIA has a published 44 lb maximum drag and 42/23-inch high/low pickups; it is not the previous TAC12II.",
+      "editorial_guidance": "The exact IIA model also has published metric mono diameter ratings. Keep those independent from the US pound-test table instead of treating a matching row position as a universal pound-test-to-diameter conversion.",
+      "editorial_provenance": {
+        "classification": "ReelCalc editorial interpretation, not automated recommendations",
+        "basis": "Manufacturer exact-model specifications and explicitly identified family applications.",
+        "source_urls": [
+          "https://fish.shimano.com/en-US/product/reels/conventional/leverdrag/a075f00003iit9tqae.html",
+          "https://fish.shimano.com/en-GB/product/reels/multiplier/leverdrag/a075f00003iit9tqae.html"
+        ]
+      },
+      "market_segment": "premium",
+      "msrp_usd_at_check": 659.99,
+      "msrp_note": "Manufacturer listed price at research check; not a current offer or affiliate mapping.",
+      "image_url": "https://cdn.shopify.com/s/files/1/0913/0383/8066/files/xk851c2cx6ffqhbdx1kv.png?v=1770666372",
+      "image_source_url": "https://fishshop.shimano.com/products/talica-12ii-16ii",
+      "image_scope": "exact_sku",
+      "image_note": "Official shop product JSON maps this primary image to TAC12IIA. Downloaded and decoded successfully.",
+      "image_checked_date": "2026-12-04",
+      "image_source_json_url": "https://fishshop.shimano.com/products/talica-12ii-16ii.js",
+      "image_local_file": "C:/Users/Tyler/Documents/reelcalc WIZARD/tmp/conventional-expansion-2026-12-04/research/conventional-expansion-2026-12-04/other-brand-sources/images/tac12iia-a8f62574fd58.png",
+      "image_evidence_file": "research/conventional-expansion-2026-12-04/other-brand-sources/image-downloads.json",
+      "image_pictured_sku": "TAC12IIA",
+      "image_download_verified": true,
+      "image_http_status": 200,
+      "image_content_type": "image/png",
+      "image_byte_length": 597757,
+      "image_sha256": "a8f62574fd58e947106b358edfd1e00e818546e34c8f989638df5ef38a00ad32",
+      "image_dimensions": {"width":2000,"height":2000},
+      "image_download_checked_at": "2026-12-05T01:52:40.789Z",
+      "notes": "UK table explicitly labels nylon mono mm-m for the exact IIA SKUs. Store those independent diameter/length ratings without pairing them with US pound-test rows. UK line-up identifies right-hand variants. No release year inferred from product-page title or crawl date.",
+      "search_text": "shimano talica ii a 12ii a tac12iia stand-up offshore fishing",
+      "retrieve_by_gear_verified": true,
+      "retrieve_by_gear_status": "verified_exact_sku_manufacturer",
+      "retrieve_by_gear_source_url": "https://fish.shimano.com/en-US/product/reels/conventional/leverdrag/a075f00003iit9tqae.html",
+      "retrieve_evidence": {
+        "sku": "TAC12IIA",
+        "checked_date": "2026-12-04",
+        "source_url": "https://fish.shimano.com/en-US/product/reels/conventional/leverdrag/a075f00003iit9tqae.html",
+        "source_file": "research/conventional-expansion-2026-12-04/other-brand-sources/shimano-talica-a.json",
+        "status": "verified_exact_sku_manufacturer",
+        "retrieval_method": "Official manufacturer specification chart.",
+        "manufacturer_column_labels": [
+          "GEAR RATIO",
+          "GEAR RATIO/LOW",
+          "LINE RETRIEVE PER CRANK (IN)",
+          "LINE RETRIEVE PER CRANK/LOW (IN)"
+        ],
+        "published_values": {
+          "high_ratio": 5.7,
+          "low_ratio": 3.1,
+          "high_in_per_turn": 42,
+          "low_in_per_turn": 23
+        },
+        "gear_mapping_basis": "Separate named high/default and LOW columns in the same exact-SKU row.",
+        "derived_from_gear_ratio": false,
+        "limitation": "Published pickup is not a constant for every spool fill level; handle-turn outputs remain estimates."
+      },
+      "image_download_status": "downloaded_verified",
+      "image_verification_status": "official_source_http200_signature_and_decode_verified"
+    },
+    {
+      "id": "shimano-talica-ii-a-16ii-a-tac16iia",
+      "brand": "Shimano",
+      "model": "Talica II A",
+      "sku": "TAC16IIA",
+      "manufacturer_sku": "TAC16IIA",
+      "size_label": "16II A",
+      "size_class": "16",
+      "recommendation_size_class": 16,
+      "reel_type": "saltwater_conventional",
+      "generation": "Talica A two-speed / TAC...IIA; not previous TAC...II or single-speed Talica",
+      "retrieve_hand": "Right",
+      "drag_system": "Lever drag; Cross Carbon Drag",
+      "speed_count": 2,
+      "levelwind": null,
+      "levelwind_verification": "Not independently verified in the retrieved manufacturer text; do not infer true or false.",
+      "gear_ratio": "5.7:1 high / 3.1:1 low",
+      "gear_ratios": {
+        "high": 5.7,
+        "low": 3.1
+      },
+      "max_drag_lb": 44,
+      "max_drag_source_label": "MAX DRAG (LB)",
+      "weight_oz": 25.6,
+      "bearings": "7/0",
+      "line_retrieve_in": null,
+      "retrieve_by_gear": {
+        "high": 42,
+        "low": 23
+      },
+      "capacity_yards": 350,
+      "rated_line_lb": 25,
+      "capacity_reference_type": "mono",
+      "capacity_options": [
+        {
+          "lb": 20,
+          "yards": 440,
+          "raw": "20-440"
+        },
+        {
+          "lb": 25,
+          "yards": 350,
+          "raw": "25-350"
+        },
+        {
+          "lb": 30,
+          "yards": 300,
+          "raw": "30-300"
+        }
+      ],
+      "capacity_note": "20-440, 25-350, 30-300",
+      "braid_capacity_note": "50-750, 65-550, 80-450",
+      "capacity_status": "published_specs_only",
+      "capacity_data_source": "Exact-SKU manufacturer pound-test capacities; reference-diameter normalization pending.",
+      "reference_diameter_provenance": "not_supplied",
+      "published_capacity_ratings": [
+        {
+          "material": "mono",
+          "strengthLb": 20,
+          "length": 440,
+          "unit": "yd",
+          "sourceUrl": "https://fish.shimano.com/en-US/product/reels/conventional/leverdrag/a075f00003iit9tqae.html",
+          "checkedDate": "2026-12-04"
+        },
+        {
+          "material": "mono",
+          "strengthLb": 25,
+          "length": 350,
+          "unit": "yd",
+          "sourceUrl": "https://fish.shimano.com/en-US/product/reels/conventional/leverdrag/a075f00003iit9tqae.html",
+          "checkedDate": "2026-12-04"
+        },
+        {
+          "material": "mono",
+          "strengthLb": 30,
+          "length": 300,
+          "unit": "yd",
+          "sourceUrl": "https://fish.shimano.com/en-US/product/reels/conventional/leverdrag/a075f00003iit9tqae.html",
+          "checkedDate": "2026-12-04"
+        },
+        {
+          "material": "braid",
+          "strengthLb": 50,
+          "length": 750,
+          "unit": "yd",
+          "sourceUrl": "https://fish.shimano.com/en-US/product/reels/conventional/leverdrag/a075f00003iit9tqae.html",
+          "checkedDate": "2026-12-04",
+          "lineBrand": "PowerPro"
+        },
+        {
+          "material": "braid",
+          "strengthLb": 65,
+          "length": 550,
+          "unit": "yd",
+          "sourceUrl": "https://fish.shimano.com/en-US/product/reels/conventional/leverdrag/a075f00003iit9tqae.html",
+          "checkedDate": "2026-12-04",
+          "lineBrand": "PowerPro"
+        },
+        {
+          "material": "braid",
+          "strengthLb": 80,
+          "length": 450,
+          "unit": "yd",
+          "sourceUrl": "https://fish.shimano.com/en-US/product/reels/conventional/leverdrag/a075f00003iit9tqae.html",
+          "checkedDate": "2026-12-04",
+          "lineBrand": "PowerPro"
+        },
+        {
+          "material": "mono",
+          "diameterMm": 0.47,
+          "length": 400,
+          "unit": "m",
+          "sourceUrl": "https://fish.shimano.com/en-GB/product/reels/multiplier/leverdrag/a075f00003iit9tqae.html",
+          "checkedDate": "2026-12-04",
+          "verification_status": "verified_exact_sku_manufacturer_diameter"
+        },
+        {
+          "material": "mono",
+          "diameterMm": 0.52,
+          "length": 320,
+          "unit": "m",
+          "sourceUrl": "https://fish.shimano.com/en-GB/product/reels/multiplier/leverdrag/a075f00003iit9tqae.html",
+          "checkedDate": "2026-12-04",
+          "verification_status": "verified_exact_sku_manufacturer_diameter"
+        },
+        {
+          "material": "mono",
+          "diameterMm": 0.57,
+          "length": 270,
+          "unit": "m",
+          "sourceUrl": "https://fish.shimano.com/en-GB/product/reels/multiplier/leverdrag/a075f00003iit9tqae.html",
+          "checkedDate": "2026-12-04",
+          "verification_status": "verified_exact_sku_manufacturer_diameter"
+        }
+      ],
+      "source_url": "https://fish.shimano.com/en-US/product/reels/conventional/leverdrag/a075f00003iit9tqae.html",
+      "source_file": "research/conventional-expansion-2026-12-04/other-brand-sources/shimano-talica-a.json",
+      "spec_date_checked": "2026-12-04",
+      "spec_verification_sources": [
+        "https://fish.shimano.com/en-US/product/reels/conventional/leverdrag/a075f00003iit9tqae.html",
+        "https://fish.shimano.com/en-GB/product/reels/multiplier/leverdrag/a075f00003iit9tqae.html"
+      ],
+      "data_warnings": [
+        "Pound-test ratings do not verify line diameter. No estimated diameter or spool_space has been populated; parent must use the existing normalization and clearly identify estimates.",
+        "Verified UK mono mm/m ratings are separate published anchors. Preserve metres; do not join them to US lb/yd rows by array position. Parent should admit these through existing diameter-evidence safeguards."
+      ],
+      "intended_applications": [
+        "Stand-up offshore fishing"
+      ],
+      "application_source_urls": [
+        "https://fish.shimano.com/en-US/product/reels/conventional/leverdrag/a075f00003iit9tqae.html",
+        "https://fish.shimano.com/en-GB/product/reels/multiplier/leverdrag/a075f00003iit9tqae.html"
+      ],
+      "reelcalc_use_case": "Stand-up offshore fishing",
+      "introduction": "For additional reserve in the Talica A stand-up range, TAC16IIA is rated for 750 yards of 50 lb PowerPro. It retains the 12II A's published 5.7:1/3.1:1 gearing while weighing 25.6 oz.",
+      "editorial_guidance": "Choose your braid and mono topshot before calculating the two-layer fill. The manufacturer's alternate drag-cam provision is not an automatic line recommendation, and the original TAC16II specs must not be substituted.",
+      "editorial_provenance": {
+        "classification": "ReelCalc editorial interpretation, not automated recommendations",
+        "basis": "Manufacturer exact-model specifications and explicitly identified family applications.",
+        "source_urls": [
+          "https://fish.shimano.com/en-US/product/reels/conventional/leverdrag/a075f00003iit9tqae.html",
+          "https://fish.shimano.com/en-GB/product/reels/multiplier/leverdrag/a075f00003iit9tqae.html"
+        ]
+      },
+      "market_segment": "premium",
+      "msrp_usd_at_check": 669.99,
+      "msrp_note": "Manufacturer listed price at research check; not a current offer or affiliate mapping.",
+      "image_url": "https://cdn.shopify.com/s/files/1/0913/0383/8066/files/zyi0petkt1bk5x0xusbc.png?v=1770666372",
+      "image_source_url": "https://fishshop.shimano.com/products/talica-12ii-16ii",
+      "image_scope": "exact_sku",
+      "image_note": "Official shop product JSON maps this primary image to TAC16IIA. Downloaded and decoded successfully.",
+      "image_checked_date": "2026-12-04",
+      "image_source_json_url": "https://fishshop.shimano.com/products/talica-12ii-16ii.js",
+      "image_local_file": "C:/Users/Tyler/Documents/reelcalc WIZARD/tmp/conventional-expansion-2026-12-04/research/conventional-expansion-2026-12-04/other-brand-sources/images/tac16iia-ebf0a87b13f7.png",
+      "image_evidence_file": "research/conventional-expansion-2026-12-04/other-brand-sources/image-downloads.json",
+      "image_pictured_sku": "TAC16IIA",
+      "image_download_verified": true,
+      "image_http_status": 200,
+      "image_content_type": "image/png",
+      "image_byte_length": 553648,
+      "image_sha256": "ebf0a87b13f704935f059b03d836cdbf5d0c84401ffe284b2e2150191e101f59",
+      "image_dimensions": {"width":2000,"height":2000},
+      "image_download_checked_at": "2026-12-05T01:52:40.789Z",
+      "notes": "UK table explicitly labels nylon mono mm-m for the exact IIA SKUs. Store those independent diameter/length ratings without pairing them with US pound-test rows. UK line-up identifies right-hand variants. No release year inferred from product-page title or crawl date.",
+      "search_text": "shimano talica ii a 16ii a tac16iia stand-up offshore fishing",
+      "retrieve_by_gear_verified": true,
+      "retrieve_by_gear_status": "verified_exact_sku_manufacturer",
+      "retrieve_by_gear_source_url": "https://fish.shimano.com/en-US/product/reels/conventional/leverdrag/a075f00003iit9tqae.html",
+      "retrieve_evidence": {
+        "sku": "TAC16IIA",
+        "checked_date": "2026-12-04",
+        "source_url": "https://fish.shimano.com/en-US/product/reels/conventional/leverdrag/a075f00003iit9tqae.html",
+        "source_file": "research/conventional-expansion-2026-12-04/other-brand-sources/shimano-talica-a.json",
+        "status": "verified_exact_sku_manufacturer",
+        "retrieval_method": "Official manufacturer specification chart.",
+        "manufacturer_column_labels": [
+          "GEAR RATIO",
+          "GEAR RATIO/LOW",
+          "LINE RETRIEVE PER CRANK (IN)",
+          "LINE RETRIEVE PER CRANK/LOW (IN)"
+        ],
+        "published_values": {
+          "high_ratio": 5.7,
+          "low_ratio": 3.1,
+          "high_in_per_turn": 42,
+          "low_in_per_turn": 23
+        },
+        "gear_mapping_basis": "Separate named high/default and LOW columns in the same exact-SKU row.",
+        "derived_from_gear_ratio": false,
+        "limitation": "Published pickup is not a constant for every spool fill level; handle-turn outputs remain estimates."
+      },
+      "image_download_status": "downloaded_verified",
+      "image_verification_status": "official_source_http200_signature_and_decode_verified"
+    },
+    {
+      "id": "shimano-talica-ii-a-20ii-a-tac20iia",
+      "brand": "Shimano",
+      "model": "Talica II A",
+      "sku": "TAC20IIA",
+      "manufacturer_sku": "TAC20IIA",
+      "size_label": "20II A",
+      "size_class": "20",
+      "recommendation_size_class": 20,
+      "reel_type": "saltwater_conventional",
+      "generation": "Talica A two-speed / TAC...IIA; not previous TAC...II or single-speed Talica",
+      "retrieve_hand": "Right",
+      "drag_system": "Lever drag; Cross Carbon Drag",
+      "speed_count": 2,
+      "levelwind": null,
+      "levelwind_verification": "Not independently verified in the retrieved manufacturer text; do not infer true or false.",
+      "gear_ratio": "5.2:1 high / 1.9:1 low",
+      "gear_ratios": {
+        "high": 5.2,
+        "low": 1.9
+      },
+      "max_drag_lb": 50,
+      "max_drag_source_label": "MAX DRAG (LB)",
+      "weight_oz": 36.3,
+      "bearings": "6/0",
+      "line_retrieve_in": null,
+      "retrieve_by_gear": {
+        "high": 48,
+        "low": 17
+      },
+      "capacity_yards": 320,
+      "rated_line_lb": 40,
+      "capacity_reference_type": "mono",
+      "capacity_options": [
+        {
+          "lb": 30,
+          "yards": 470,
+          "raw": "30-470"
+        },
+        {
+          "lb": 40,
+          "yards": 320,
+          "raw": "40-320"
+        },
+        {
+          "lb": 50,
+          "yards": 260,
+          "raw": "50-260"
+        }
+      ],
+      "capacity_note": "30-470, 40-320, 50-260",
+      "braid_capacity_note": "65-725, 80-575, 100-490",
+      "capacity_status": "published_specs_only",
+      "capacity_data_source": "Exact-SKU manufacturer pound-test capacities; reference-diameter normalization pending.",
+      "reference_diameter_provenance": "not_supplied",
+      "published_capacity_ratings": [
+        {
+          "material": "mono",
+          "strengthLb": 30,
+          "length": 470,
+          "unit": "yd",
+          "sourceUrl": "https://fish.shimano.com/en-US/product/reels/conventional/leverdrag/a075f00003iit9tqae.html",
+          "checkedDate": "2026-12-04"
+        },
+        {
+          "material": "mono",
+          "strengthLb": 40,
+          "length": 320,
+          "unit": "yd",
+          "sourceUrl": "https://fish.shimano.com/en-US/product/reels/conventional/leverdrag/a075f00003iit9tqae.html",
+          "checkedDate": "2026-12-04"
+        },
+        {
+          "material": "mono",
+          "strengthLb": 50,
+          "length": 260,
+          "unit": "yd",
+          "sourceUrl": "https://fish.shimano.com/en-US/product/reels/conventional/leverdrag/a075f00003iit9tqae.html",
+          "checkedDate": "2026-12-04"
+        },
+        {
+          "material": "braid",
+          "strengthLb": 65,
+          "length": 725,
+          "unit": "yd",
+          "sourceUrl": "https://fish.shimano.com/en-US/product/reels/conventional/leverdrag/a075f00003iit9tqae.html",
+          "checkedDate": "2026-12-04",
+          "lineBrand": "PowerPro"
+        },
+        {
+          "material": "braid",
+          "strengthLb": 80,
+          "length": 575,
+          "unit": "yd",
+          "sourceUrl": "https://fish.shimano.com/en-US/product/reels/conventional/leverdrag/a075f00003iit9tqae.html",
+          "checkedDate": "2026-12-04",
+          "lineBrand": "PowerPro"
+        },
+        {
+          "material": "braid",
+          "strengthLb": 100,
+          "length": 490,
+          "unit": "yd",
+          "sourceUrl": "https://fish.shimano.com/en-US/product/reels/conventional/leverdrag/a075f00003iit9tqae.html",
+          "checkedDate": "2026-12-04",
+          "lineBrand": "PowerPro"
+        },
+        {
+          "material": "mono",
+          "diameterMm": 0.57,
+          "length": 430,
+          "unit": "m",
+          "sourceUrl": "https://fish.shimano.com/en-GB/product/reels/multiplier/leverdrag/a075f00003iit9tqae.html",
+          "checkedDate": "2026-12-04",
+          "verification_status": "verified_exact_sku_manufacturer_diameter"
+        },
+        {
+          "material": "mono",
+          "diameterMm": 0.66,
+          "length": 290,
+          "unit": "m",
+          "sourceUrl": "https://fish.shimano.com/en-GB/product/reels/multiplier/leverdrag/a075f00003iit9tqae.html",
+          "checkedDate": "2026-12-04",
+          "verification_status": "verified_exact_sku_manufacturer_diameter"
+        }
+      ],
+      "source_url": "https://fish.shimano.com/en-US/product/reels/conventional/leverdrag/a075f00003iit9tqae.html",
+      "source_file": "research/conventional-expansion-2026-12-04/other-brand-sources/shimano-talica-a.json",
+      "spec_date_checked": "2026-12-04",
+      "spec_verification_sources": [
+        "https://fish.shimano.com/en-US/product/reels/conventional/leverdrag/a075f00003iit9tqae.html",
+        "https://fish.shimano.com/en-GB/product/reels/multiplier/leverdrag/a075f00003iit9tqae.html"
+      ],
+      "data_warnings": [
+        "Pound-test ratings do not verify line diameter. No estimated diameter or spool_space has been populated; parent must use the existing normalization and clearly identify estimates.",
+        "Verified UK mono mm/m ratings are separate published anchors. Preserve metres; do not join them to US lb/yd rows by array position. Parent should admit these through existing diameter-evidence safeguards."
+      ],
+      "intended_applications": [
+        "Stand-up offshore fishing"
+      ],
+      "application_source_urls": [
+        "https://fish.shimano.com/en-US/product/reels/conventional/leverdrag/a075f00003iit9tqae.html",
+        "https://fish.shimano.com/en-GB/product/reels/multiplier/leverdrag/a075f00003iit9tqae.html"
+      ],
+      "reelcalc_use_case": "Stand-up offshore fishing",
+      "introduction": "The Talica 20II A steps up to a 50 lb published maximum drag with a 5.2:1 high and 1.9:1 low ratio. TAC20IIA's verified pickups are 48 and 17 inches per turn, respectively.",
+      "editorial_guidance": "For stand-up offshore work, check reserve after allowing room for the intended topshot. Use the A-generation's gear-specific retrieve rates; older Talica 20II data does not describe this exact model.",
+      "editorial_provenance": {
+        "classification": "ReelCalc editorial interpretation, not automated recommendations",
+        "basis": "Manufacturer exact-model specifications and explicitly identified family applications.",
+        "source_urls": [
+          "https://fish.shimano.com/en-US/product/reels/conventional/leverdrag/a075f00003iit9tqae.html",
+          "https://fish.shimano.com/en-GB/product/reels/multiplier/leverdrag/a075f00003iit9tqae.html"
+        ]
+      },
+      "market_segment": "premium",
+      "msrp_usd_at_check": 759.99,
+      "msrp_note": "Manufacturer listed price at research check; not a current offer or affiliate mapping.",
+      "image_url": "https://cdn.shopify.com/s/files/1/0913/0383/8066/files/io9pupgjaaykowm4qeez.png?v=1770666372",
+      "image_source_url": "https://fishshop.shimano.com/products/talica-12ii-16ii",
+      "image_scope": "exact_sku",
+      "image_note": "Official shop product JSON maps this primary image to TAC20IIA. Downloaded and decoded successfully.",
+      "image_checked_date": "2026-12-04",
+      "image_source_json_url": "https://fishshop.shimano.com/products/talica-12ii-16ii.js",
+      "image_local_file": "C:/Users/Tyler/Documents/reelcalc WIZARD/tmp/conventional-expansion-2026-12-04/research/conventional-expansion-2026-12-04/other-brand-sources/images/tac20iia-73109a2226f5.png",
+      "image_evidence_file": "research/conventional-expansion-2026-12-04/other-brand-sources/image-downloads.json",
+      "image_pictured_sku": "TAC20IIA",
+      "image_download_verified": true,
+      "image_http_status": 200,
+      "image_content_type": "image/png",
+      "image_byte_length": 629613,
+      "image_sha256": "73109a2226f5ec28705fe963f94c02f997fd92a85f4ae0f80e868b8fed81abbb",
+      "image_dimensions": {"width":2000,"height":2000},
+      "image_download_checked_at": "2026-12-05T01:52:40.789Z",
+      "notes": "UK table explicitly labels nylon mono mm-m for the exact IIA SKUs. Store those independent diameter/length ratings without pairing them with US pound-test rows. UK line-up identifies right-hand variants. No release year inferred from product-page title or crawl date.",
+      "search_text": "shimano talica ii a 20ii a tac20iia stand-up offshore fishing",
+      "retrieve_by_gear_verified": true,
+      "retrieve_by_gear_status": "verified_exact_sku_manufacturer",
+      "retrieve_by_gear_source_url": "https://fish.shimano.com/en-US/product/reels/conventional/leverdrag/a075f00003iit9tqae.html",
+      "retrieve_evidence": {
+        "sku": "TAC20IIA",
+        "checked_date": "2026-12-04",
+        "source_url": "https://fish.shimano.com/en-US/product/reels/conventional/leverdrag/a075f00003iit9tqae.html",
+        "source_file": "research/conventional-expansion-2026-12-04/other-brand-sources/shimano-talica-a.json",
+        "status": "verified_exact_sku_manufacturer",
+        "retrieval_method": "Official manufacturer specification chart.",
+        "manufacturer_column_labels": [
+          "GEAR RATIO",
+          "GEAR RATIO/LOW",
+          "LINE RETRIEVE PER CRANK (IN)",
+          "LINE RETRIEVE PER CRANK/LOW (IN)"
+        ],
+        "published_values": {
+          "high_ratio": 5.2,
+          "low_ratio": 1.9,
+          "high_in_per_turn": 48,
+          "low_in_per_turn": 17
+        },
+        "gear_mapping_basis": "Separate named high/default and LOW columns in the same exact-SKU row.",
+        "derived_from_gear_ratio": false,
+        "limitation": "Published pickup is not a constant for every spool fill level; handle-turn outputs remain estimates."
+      },
+      "image_download_status": "downloaded_verified",
+      "image_verification_status": "official_source_http200_signature_and_decode_verified"
+    },
+    {
+      "id": "shimano-tiagra-30a-ti30a",
+      "brand": "Shimano",
+      "model": "Tiagra",
+      "sku": "TI30A",
+      "manufacturer_sku": "TI30A",
+      "size_label": "30A",
+      "size_class": "30",
+      "recommendation_size_class": 30,
+      "reel_type": "saltwater_conventional",
+      "generation": "Tiagra A; exact A/WA suffix retained, not WLRS A",
+      "retrieve_hand": "Right",
+      "drag_system": "Lever drag; hydrothermal drag system",
+      "speed_count": 2,
+      "levelwind": null,
+      "levelwind_verification": "Not independently verified in the retrieved manufacturer text; do not infer true or false.",
+      "gear_ratio": "3.9:1 high / 1.7:1 low",
+      "gear_ratios": {
+        "high": 3.9,
+        "low": 1.7
+      },
+      "max_drag_lb": 35,
+      "max_drag_source_label": "MAX DRAG (LB)",
+      "weight_oz": 52.4,
+      "bearings": "4/0",
+      "line_retrieve_in": null,
+      "retrieve_by_gear": {
+        "high": 41,
+        "low": 18
+      },
+      "capacity_yards": 420,
+      "rated_line_lb": 50,
+      "capacity_reference_type": "mono",
+      "capacity_options": [
+        {
+          "lb": 30,
+          "yards": 700,
+          "raw": "30-700"
+        },
+        {
+          "lb": 50,
+          "yards": 420,
+          "raw": "50-420"
+        }
+      ],
+      "capacity_note": "30-700, 50-420",
+      "braid_capacity_note": "50-1805, 65-1065, 80-770",
+      "capacity_status": "published_specs_only",
+      "capacity_data_source": "Exact-SKU manufacturer pound-test capacities; reference-diameter normalization pending.",
+      "reference_diameter_provenance": "not_supplied",
+      "published_capacity_ratings": [
+        {
+          "material": "mono",
+          "strengthLb": 30,
+          "length": 700,
+          "unit": "yd",
+          "sourceUrl": "https://fish.shimano.com/en-US/product/reels/conventional/leverdrag/a071000000e4muhaaq.html",
+          "checkedDate": "2026-12-04"
+        },
+        {
+          "material": "mono",
+          "strengthLb": 50,
+          "length": 420,
+          "unit": "yd",
+          "sourceUrl": "https://fish.shimano.com/en-US/product/reels/conventional/leverdrag/a071000000e4muhaaq.html",
+          "checkedDate": "2026-12-04"
+        },
+        {
+          "material": "braid",
+          "strengthLb": 50,
+          "length": 1805,
+          "unit": "yd",
+          "sourceUrl": "https://fish.shimano.com/en-US/product/reels/conventional/leverdrag/a071000000e4muhaaq.html",
+          "checkedDate": "2026-12-04",
+          "lineBrand": "PowerPro"
+        },
+        {
+          "material": "braid",
+          "strengthLb": 65,
+          "length": 1065,
+          "unit": "yd",
+          "sourceUrl": "https://fish.shimano.com/en-US/product/reels/conventional/leverdrag/a071000000e4muhaaq.html",
+          "checkedDate": "2026-12-04",
+          "lineBrand": "PowerPro"
+        },
+        {
+          "material": "braid",
+          "strengthLb": 80,
+          "length": 770,
+          "unit": "yd",
+          "sourceUrl": "https://fish.shimano.com/en-US/product/reels/conventional/leverdrag/a071000000e4muhaaq.html",
+          "checkedDate": "2026-12-04",
+          "lineBrand": "PowerPro"
+        }
+      ],
+      "source_url": "https://fish.shimano.com/en-US/product/reels/conventional/leverdrag/a071000000e4muhaaq.html",
+      "source_file": "research/conventional-expansion-2026-12-04/other-brand-sources/shimano-tiagra.json",
+      "spec_date_checked": "2026-12-04",
+      "spec_verification_sources": [
+        "https://fish.shimano.com/en-US/product/reels/conventional/leverdrag/a071000000e4muhaaq.html",
+        "https://fishshop.shimano.com/products/tiagra"
+      ],
+      "data_warnings": [
+        "Pound-test ratings do not verify line diameter. No estimated diameter or spool_space has been populated; parent must use the existing normalization and clearly identify estimates."
+      ],
+      "intended_applications": [
+        "Big-game trolling",
+        "Long-range offshore fishing"
+      ],
+      "application_source_urls": [
+        "https://fish.shimano.com/en-US/product/reels/conventional/leverdrag/a071000000e4muhaaq.html"
+      ],
+      "reelcalc_use_case": "Big-game trolling; Long-range offshore fishing",
+      "introduction": "The Tiagra 30A is a two-speed offshore trolling reel with a published 700-yard capacity at 30 lb mono. TI30A uses 3.9:1 and 1.7:1 gearing and is distinct from the wider 30WLRSA.",
+      "editorial_guidance": "A trolling fill can be all mono or a calculated mono topshot over braid. Decide the intended working mono length and reserve before calculating backing; do not add the separate full-spool ratings together.",
+      "editorial_provenance": {
+        "classification": "ReelCalc editorial interpretation, not automated recommendations",
+        "basis": "Manufacturer exact-model specifications and explicitly identified family applications.",
+        "source_urls": [
+          "https://fish.shimano.com/en-US/product/reels/conventional/leverdrag/a071000000e4muhaaq.html",
+          "https://fishshop.shimano.com/products/tiagra"
+        ]
+      },
+      "market_segment": "premium",
+      "msrp_usd_at_check": 719.99,
+      "msrp_note": "Manufacturer listed price at research check; not a current offer or affiliate mapping.",
+      "image_url": "https://cdn.shopify.com/s/files/1/0913/0383/8066/files/weu23iwcxbbknjns61wt.png?v=1770666597",
+      "image_source_url": "https://fishshop.shimano.com/products/tiagra",
+      "image_scope": "exact_sku",
+      "image_note": "Official shop product JSON maps this primary image to TI30A. Downloaded and decoded successfully.",
+      "image_checked_date": "2026-12-04",
+      "image_source_json_url": "https://fishshop.shimano.com/products/tiagra.js",
+      "image_local_file": "C:/Users/Tyler/Documents/reelcalc WIZARD/tmp/conventional-expansion-2026-12-04/research/conventional-expansion-2026-12-04/other-brand-sources/images/ti30a-2bc23bcc47ac.png",
+      "image_evidence_file": "research/conventional-expansion-2026-12-04/other-brand-sources/image-downloads.json",
+      "image_pictured_sku": "TI30A",
+      "image_download_verified": true,
+      "image_http_status": 200,
+      "image_content_type": "image/png",
+      "image_byte_length": 598877,
+      "image_sha256": "2bc23bcc47ac282e8ab3f3456675897fa7691c2adf5b608654c92a138da2ee03",
+      "image_dimensions": {"width":2000,"height":2000},
+      "image_download_checked_at": "2026-12-05T01:52:40.789Z",
+      "notes": "Use exactly the US column labelled MAX DRAG (LB). TI50WA is 26 lb there; do not replace it with TI50WLRSA's 40 lb or an unsourced maximum/strike assumption. Capacities over 1000 yd are literal published values, not decimal errors. Right hand verified in official shop table. W variants are kept distinct from standard-width A and WLRS A.",
+      "search_text": "shimano tiagra 30a ti30a big-game trolling long-range offshore fishing",
+      "retrieve_by_gear_verified": true,
+      "retrieve_by_gear_status": "verified_exact_sku_manufacturer",
+      "retrieve_by_gear_source_url": "https://fish.shimano.com/en-US/product/reels/conventional/leverdrag/a071000000e4muhaaq.html",
+      "retrieve_evidence": {
+        "sku": "TI30A",
+        "checked_date": "2026-12-04",
+        "source_url": "https://fish.shimano.com/en-US/product/reels/conventional/leverdrag/a071000000e4muhaaq.html",
+        "source_file": "research/conventional-expansion-2026-12-04/other-brand-sources/shimano-tiagra.json",
+        "status": "verified_exact_sku_manufacturer",
+        "retrieval_method": "Official manufacturer specification chart.",
+        "manufacturer_column_labels": [
+          "GEAR RATIO",
+          "GEAR RATIO/LOW",
+          "LINE RETRIEVE PER CRANK (IN)",
+          "LINE RETRIEVE PER CRANK/LOW (IN)"
+        ],
+        "published_values": {
+          "high_ratio": 3.9,
+          "low_ratio": 1.7,
+          "high_in_per_turn": 41,
+          "low_in_per_turn": 18
+        },
+        "gear_mapping_basis": "Separate named high/default and LOW columns in the same exact-SKU row.",
+        "derived_from_gear_ratio": false,
+        "limitation": "Published pickup is not a constant for every spool fill level; handle-turn outputs remain estimates."
+      },
+      "image_download_status": "downloaded_verified",
+      "image_verification_status": "official_source_http200_signature_and_decode_verified"
+    },
+    {
+      "id": "shimano-tiagra-50wa-ti50wa",
+      "brand": "Shimano",
+      "model": "Tiagra",
+      "sku": "TI50WA",
+      "manufacturer_sku": "TI50WA",
+      "size_label": "50WA",
+      "size_class": "50",
+      "recommendation_size_class": 50,
+      "reel_type": "saltwater_conventional",
+      "generation": "Tiagra A; exact A/WA suffix retained, not WLRS A",
+      "retrieve_hand": "Right",
+      "drag_system": "Lever drag; hydrothermal drag system",
+      "speed_count": 2,
+      "levelwind": null,
+      "levelwind_verification": "Not independently verified in the retrieved manufacturer text; do not infer true or false.",
+      "gear_ratio": "3.1:1 high / 1.3:1 low",
+      "gear_ratios": {
+        "high": 3.1,
+        "low": 1.3
+      },
+      "max_drag_lb": 26,
+      "max_drag_source_label": "MAX DRAG (LB)",
+      "weight_oz": 86.2,
+      "bearings": "4/0",
+      "line_retrieve_in": null,
+      "retrieve_by_gear": {
+        "high": 37,
+        "low": 15
+      },
+      "capacity_yards": 850,
+      "rated_line_lb": 50,
+      "capacity_reference_type": "mono",
+      "capacity_options": [
+        {
+          "lb": 50,
+          "yards": 850,
+          "raw": "50-850"
+        }
+      ],
+      "capacity_note": "50-850",
+      "braid_capacity_note": "80-1575, 100-1235, 150-1180",
+      "capacity_status": "published_specs_only",
+      "capacity_data_source": "Exact-SKU manufacturer pound-test capacities; reference-diameter normalization pending.",
+      "reference_diameter_provenance": "not_supplied",
+      "published_capacity_ratings": [
+        {
+          "material": "mono",
+          "strengthLb": 50,
+          "length": 850,
+          "unit": "yd",
+          "sourceUrl": "https://fish.shimano.com/en-US/product/reels/conventional/leverdrag/a071000000e4muhaaq.html",
+          "checkedDate": "2026-12-04"
+        },
+        {
+          "material": "braid",
+          "strengthLb": 80,
+          "length": 1575,
+          "unit": "yd",
+          "sourceUrl": "https://fish.shimano.com/en-US/product/reels/conventional/leverdrag/a071000000e4muhaaq.html",
+          "checkedDate": "2026-12-04",
+          "lineBrand": "PowerPro"
+        },
+        {
+          "material": "braid",
+          "strengthLb": 100,
+          "length": 1235,
+          "unit": "yd",
+          "sourceUrl": "https://fish.shimano.com/en-US/product/reels/conventional/leverdrag/a071000000e4muhaaq.html",
+          "checkedDate": "2026-12-04",
+          "lineBrand": "PowerPro"
+        },
+        {
+          "material": "braid",
+          "strengthLb": 150,
+          "length": 1180,
+          "unit": "yd",
+          "sourceUrl": "https://fish.shimano.com/en-US/product/reels/conventional/leverdrag/a071000000e4muhaaq.html",
+          "checkedDate": "2026-12-04",
+          "lineBrand": "PowerPro"
+        }
+      ],
+      "source_url": "https://fish.shimano.com/en-US/product/reels/conventional/leverdrag/a071000000e4muhaaq.html",
+      "source_file": "research/conventional-expansion-2026-12-04/other-brand-sources/shimano-tiagra.json",
+      "spec_date_checked": "2026-12-04",
+      "spec_verification_sources": [
+        "https://fish.shimano.com/en-US/product/reels/conventional/leverdrag/a071000000e4muhaaq.html",
+        "https://fishshop.shimano.com/products/tiagra"
+      ],
+      "data_warnings": [
+        "Pound-test ratings do not verify line diameter. No estimated diameter or spool_space has been populated; parent must use the existing normalization and clearly identify estimates."
+      ],
+      "intended_applications": [
+        "Big-game trolling",
+        "Long-range offshore fishing"
+      ],
+      "application_source_urls": [
+        "https://fish.shimano.com/en-US/product/reels/conventional/leverdrag/a071000000e4muhaaq.html"
+      ],
+      "reelcalc_use_case": "Big-game trolling; Long-range offshore fishing",
+      "introduction": "The wide Tiagra 50WA is rated for 850 yards of 50 lb mono, making line reserve a central part of an offshore trolling setup. This TI50WA is not the 50WLRSA long-range variant.",
+      "editorial_guidance": "Keep the exact suffix visible when comparing drag and line setups: Shimano's US table lists 26 lb in the maximum-drag column for TI50WA. A heavier mono topshot consumes space otherwise available to braid backing.",
+      "editorial_provenance": {
+        "classification": "ReelCalc editorial interpretation, not automated recommendations",
+        "basis": "Manufacturer exact-model specifications and explicitly identified family applications.",
+        "source_urls": [
+          "https://fish.shimano.com/en-US/product/reels/conventional/leverdrag/a071000000e4muhaaq.html",
+          "https://fishshop.shimano.com/products/tiagra"
+        ]
+      },
+      "market_segment": "premium",
+      "msrp_usd_at_check": 839.99,
+      "msrp_note": "Manufacturer listed price at research check; not a current offer or affiliate mapping.",
+      "image_url": "https://cdn.shopify.com/s/files/1/0913/0383/8066/files/oev30nmfa11vddmk4srf.png?v=1770666598",
+      "image_source_url": "https://fishshop.shimano.com/products/tiagra",
+      "image_scope": "exact_sku",
+      "image_note": "Official shop product JSON maps this primary image to TI50WA. Downloaded and decoded successfully.",
+      "image_checked_date": "2026-12-04",
+      "image_source_json_url": "https://fishshop.shimano.com/products/tiagra.js",
+      "image_local_file": "C:/Users/Tyler/Documents/reelcalc WIZARD/tmp/conventional-expansion-2026-12-04/research/conventional-expansion-2026-12-04/other-brand-sources/images/ti50wa-66c567def195.png",
+      "image_evidence_file": "research/conventional-expansion-2026-12-04/other-brand-sources/image-downloads.json",
+      "image_pictured_sku": "TI50WA",
+      "image_download_verified": true,
+      "image_http_status": 200,
+      "image_content_type": "image/png",
+      "image_byte_length": 507771,
+      "image_sha256": "66c567def19526fa059de767185f37cd6224b5b09cc39c5a2181d582dfe49255",
+      "image_dimensions": {"width":2000,"height":2000},
+      "image_download_checked_at": "2026-12-05T01:52:40.789Z",
+      "notes": "Use exactly the US column labelled MAX DRAG (LB). TI50WA is 26 lb there; do not replace it with TI50WLRSA's 40 lb or an unsourced maximum/strike assumption. Capacities over 1000 yd are literal published values, not decimal errors. Right hand verified in official shop table. W variants are kept distinct from standard-width A and WLRS A.",
+      "search_text": "shimano tiagra 50wa ti50wa big-game trolling long-range offshore fishing",
+      "spool_variant": "Wide (W suffix)",
+      "retrieve_by_gear_verified": true,
+      "retrieve_by_gear_status": "verified_exact_sku_manufacturer",
+      "retrieve_by_gear_source_url": "https://fish.shimano.com/en-US/product/reels/conventional/leverdrag/a071000000e4muhaaq.html",
+      "retrieve_evidence": {
+        "sku": "TI50WA",
+        "checked_date": "2026-12-04",
+        "source_url": "https://fish.shimano.com/en-US/product/reels/conventional/leverdrag/a071000000e4muhaaq.html",
+        "source_file": "research/conventional-expansion-2026-12-04/other-brand-sources/shimano-tiagra.json",
+        "status": "verified_exact_sku_manufacturer",
+        "retrieval_method": "Official manufacturer specification chart.",
+        "manufacturer_column_labels": [
+          "GEAR RATIO",
+          "GEAR RATIO/LOW",
+          "LINE RETRIEVE PER CRANK (IN)",
+          "LINE RETRIEVE PER CRANK/LOW (IN)"
+        ],
+        "published_values": {
+          "high_ratio": 3.1,
+          "low_ratio": 1.3,
+          "high_in_per_turn": 37,
+          "low_in_per_turn": 15
+        },
+        "gear_mapping_basis": "Separate named high/default and LOW columns in the same exact-SKU row.",
+        "derived_from_gear_ratio": false,
+        "limitation": "Published pickup is not a constant for every spool fill level; handle-turn outputs remain estimates."
+      },
+      "image_download_status": "downloaded_verified",
+      "image_verification_status": "official_source_http200_signature_and_decode_verified"
+    },
+    {
+      "id": "shimano-tiagra-80wa-ti80wa",
+      "brand": "Shimano",
+      "model": "Tiagra",
+      "sku": "TI80WA",
+      "manufacturer_sku": "TI80WA",
+      "size_label": "80WA",
+      "size_class": "80",
+      "recommendation_size_class": 80,
+      "reel_type": "saltwater_conventional",
+      "generation": "Tiagra A; exact A/WA suffix retained, not WLRS A",
+      "retrieve_hand": "Right",
+      "drag_system": "Lever drag; hydrothermal drag system",
+      "speed_count": 2,
+      "levelwind": null,
+      "levelwind_verification": "Not independently verified in the retrieved manufacturer text; do not infer true or false.",
+      "gear_ratio": "2.5:1 high / 1.3:1 low",
+      "gear_ratios": {
+        "high": 2.5,
+        "low": 1.3
+      },
+      "max_drag_lb": 40,
+      "max_drag_source_label": "MAX DRAG (LB)",
+      "weight_oz": 115.2,
+      "bearings": "4/0",
+      "line_retrieve_in": null,
+      "retrieve_by_gear": {
+        "high": 37,
+        "low": 19
+      },
+      "capacity_yards": 950,
+      "rated_line_lb": 80,
+      "capacity_reference_type": "mono",
+      "capacity_options": [
+        {
+          "lb": 80,
+          "yards": 950,
+          "raw": "80-950"
+        }
+      ],
+      "capacity_note": "80-950",
+      "braid_capacity_note": "100-2445, 150-2365, 200-1920",
+      "capacity_status": "published_specs_only",
+      "capacity_data_source": "Exact-SKU manufacturer pound-test capacities; reference-diameter normalization pending.",
+      "reference_diameter_provenance": "not_supplied",
+      "published_capacity_ratings": [
+        {
+          "material": "mono",
+          "strengthLb": 80,
+          "length": 950,
+          "unit": "yd",
+          "sourceUrl": "https://fish.shimano.com/en-US/product/reels/conventional/leverdrag/a071000000e4muhaaq.html",
+          "checkedDate": "2026-12-04"
+        },
+        {
+          "material": "braid",
+          "strengthLb": 100,
+          "length": 2445,
+          "unit": "yd",
+          "sourceUrl": "https://fish.shimano.com/en-US/product/reels/conventional/leverdrag/a071000000e4muhaaq.html",
+          "checkedDate": "2026-12-04",
+          "lineBrand": "PowerPro"
+        },
+        {
+          "material": "braid",
+          "strengthLb": 150,
+          "length": 2365,
+          "unit": "yd",
+          "sourceUrl": "https://fish.shimano.com/en-US/product/reels/conventional/leverdrag/a071000000e4muhaaq.html",
+          "checkedDate": "2026-12-04",
+          "lineBrand": "PowerPro"
+        },
+        {
+          "material": "braid",
+          "strengthLb": 200,
+          "length": 1920,
+          "unit": "yd",
+          "sourceUrl": "https://fish.shimano.com/en-US/product/reels/conventional/leverdrag/a071000000e4muhaaq.html",
+          "checkedDate": "2026-12-04",
+          "lineBrand": "PowerPro"
+        }
+      ],
+      "source_url": "https://fish.shimano.com/en-US/product/reels/conventional/leverdrag/a071000000e4muhaaq.html",
+      "source_file": "research/conventional-expansion-2026-12-04/other-brand-sources/shimano-tiagra.json",
+      "spec_date_checked": "2026-12-04",
+      "spec_verification_sources": [
+        "https://fish.shimano.com/en-US/product/reels/conventional/leverdrag/a071000000e4muhaaq.html",
+        "https://fishshop.shimano.com/products/tiagra"
+      ],
+      "data_warnings": [
+        "Pound-test ratings do not verify line diameter. No estimated diameter or spool_space has been populated; parent must use the existing normalization and clearly identify estimates."
+      ],
+      "intended_applications": [
+        "Big-game trolling",
+        "Long-range offshore fishing"
+      ],
+      "application_source_urls": [
+        "https://fish.shimano.com/en-US/product/reels/conventional/leverdrag/a071000000e4muhaaq.html"
+      ],
+      "reelcalc_use_case": "Big-game trolling; Long-range offshore fishing",
+      "introduction": "The Tiagra 80WA is a heavy-line, big-game trolling reel with a published 950 yards of 80 lb mono. Its two-speed drive retrieves 37 inches in high gear and 19 inches in low gear.",
+      "editorial_guidance": "Plan a substantial mono topshot and braid reserve as a two-layer arrangement. The published 100 lb / 2445-yard PowerPro figure is a full braid fill, not the capacity remaining under an 80 lb mono topshot.",
+      "editorial_provenance": {
+        "classification": "ReelCalc editorial interpretation, not automated recommendations",
+        "basis": "Manufacturer exact-model specifications and explicitly identified family applications.",
+        "source_urls": [
+          "https://fish.shimano.com/en-US/product/reels/conventional/leverdrag/a071000000e4muhaaq.html",
+          "https://fishshop.shimano.com/products/tiagra"
+        ]
+      },
+      "market_segment": "premium",
+      "msrp_usd_at_check": 1049.99,
+      "msrp_note": "Manufacturer listed price at research check; not a current offer or affiliate mapping.",
+      "image_url": "https://cdn.shopify.com/s/files/1/0913/0383/8066/files/k0vcb6bz89kkllugiyes.png?v=1770666598",
+      "image_source_url": "https://fishshop.shimano.com/products/tiagra",
+      "image_scope": "exact_sku",
+      "image_note": "Official shop product JSON maps this primary image to TI80WA. Downloaded and decoded successfully.",
+      "image_checked_date": "2026-12-04",
+      "image_source_json_url": "https://fishshop.shimano.com/products/tiagra.js",
+      "image_local_file": "C:/Users/Tyler/Documents/reelcalc WIZARD/tmp/conventional-expansion-2026-12-04/research/conventional-expansion-2026-12-04/other-brand-sources/images/ti80wa-abbcf948ddae.png",
+      "image_evidence_file": "research/conventional-expansion-2026-12-04/other-brand-sources/image-downloads.json",
+      "image_pictured_sku": "TI80WA",
+      "image_download_verified": true,
+      "image_http_status": 200,
+      "image_content_type": "image/png",
+      "image_byte_length": 552194,
+      "image_sha256": "abbcf948ddaeea088749aac055af37bcbe58979a00ab18d26b4c980f2e99c1e9",
+      "image_dimensions": {"width":2000,"height":2000},
+      "image_download_checked_at": "2026-12-05T01:52:40.789Z",
+      "notes": "Use exactly the US column labelled MAX DRAG (LB). TI50WA is 26 lb there; do not replace it with TI50WLRSA's 40 lb or an unsourced maximum/strike assumption. Capacities over 1000 yd are literal published values, not decimal errors. Right hand verified in official shop table. W variants are kept distinct from standard-width A and WLRS A.",
+      "search_text": "shimano tiagra 80wa ti80wa big-game trolling long-range offshore fishing",
+      "spool_variant": "Wide (W suffix)",
+      "retrieve_by_gear_verified": true,
+      "retrieve_by_gear_status": "verified_exact_sku_manufacturer",
+      "retrieve_by_gear_source_url": "https://fish.shimano.com/en-US/product/reels/conventional/leverdrag/a071000000e4muhaaq.html",
+      "retrieve_evidence": {
+        "sku": "TI80WA",
+        "checked_date": "2026-12-04",
+        "source_url": "https://fish.shimano.com/en-US/product/reels/conventional/leverdrag/a071000000e4muhaaq.html",
+        "source_file": "research/conventional-expansion-2026-12-04/other-brand-sources/shimano-tiagra.json",
+        "status": "verified_exact_sku_manufacturer",
+        "retrieval_method": "Official manufacturer specification chart.",
+        "manufacturer_column_labels": [
+          "GEAR RATIO",
+          "GEAR RATIO/LOW",
+          "LINE RETRIEVE PER CRANK (IN)",
+          "LINE RETRIEVE PER CRANK/LOW (IN)"
+        ],
+        "published_values": {
+          "high_ratio": 2.5,
+          "low_ratio": 1.3,
+          "high_in_per_turn": 37,
+          "low_in_per_turn": 19
+        },
+        "gear_mapping_basis": "Separate named high/default and LOW columns in the same exact-SKU row.",
+        "derived_from_gear_ratio": false,
+        "limitation": "Published pickup is not a constant for every spool fill level; handle-turn outputs remain estimates."
+      },
+      "image_download_status": "downloaded_verified",
+      "image_verification_status": "official_source_http200_signature_and_decode_verified"
+    },
+    {
+      "id": "okuma-makaira-lever-drag-10ii-mk-10ii",
+      "brand": "Okuma",
+      "model": "Makaira Lever Drag",
+      "sku": "MK-10II",
+      "manufacturer_sku": "MK-10II",
+      "size_label": "10II",
+      "size_class": "10",
+      "recommendation_size_class": 10,
+      "reel_type": "saltwater_conventional",
+      "generation": "Standard gold Makaira II; not SEa, SEa-GOLD, matte black, silver or limited edition",
+      "retrieve_hand": "Right",
+      "drag_system": "Lever drag; Carbonite Dual Force Drag",
+      "speed_count": 2,
+      "levelwind": null,
+      "levelwind_verification": "Not independently verified in the retrieved manufacturer text; do not infer true or false.",
+      "gear_ratio": "4.7:1 high / 2.1:1 low",
+      "gear_ratios": {
+        "high": 4.7,
+        "low": 2.1
+      },
+      "max_drag_lb": 34,
+      "max_drag_source_label": "Max Drag",
+      "weight_oz": 26.1,
+      "bearings": "4BB + 1TB",
+      "line_retrieve_in": null,
+      "retrieve_by_gear": {
+        "high": 33.5,
+        "low": 15
+      },
+      "capacity_yards": 380,
+      "rated_line_lb": 20,
+      "capacity_reference_type": "mono",
+      "capacity_options": [
+        {
+          "lb": 15,
+          "yards": 460,
+          "raw": "15-460"
+        },
+        {
+          "lb": 20,
+          "yards": 380,
+          "raw": "20-380"
+        },
+        {
+          "lb": 25,
+          "yards": 280,
+          "raw": "25-280"
+        }
+      ],
+      "capacity_note": "15-460, 20-380, 25-280",
+      "braid_capacity_note": "50-300",
+      "capacity_status": "published_specs_only",
+      "capacity_data_source": "Exact-SKU manufacturer pound-test capacities; reference-diameter normalization pending.",
+      "reference_diameter_provenance": "not_supplied",
+      "published_capacity_ratings": [
+        {
+          "material": "mono",
+          "strengthLb": 15,
+          "length": 460,
+          "unit": "yd",
+          "sourceUrl": "https://okumafishingusa.com/collections/saltwater-conventional-reels/products/makaira",
+          "checkedDate": "2026-12-04"
+        },
+        {
+          "material": "mono",
+          "strengthLb": 20,
+          "length": 380,
+          "unit": "yd",
+          "sourceUrl": "https://okumafishingusa.com/collections/saltwater-conventional-reels/products/makaira",
+          "checkedDate": "2026-12-04"
+        },
+        {
+          "material": "mono",
+          "strengthLb": 25,
+          "length": 280,
+          "unit": "yd",
+          "sourceUrl": "https://okumafishingusa.com/collections/saltwater-conventional-reels/products/makaira",
+          "checkedDate": "2026-12-04"
+        },
+        {
+          "material": "braid",
+          "strengthLb": 50,
+          "length": 300,
+          "unit": "yd",
+          "sourceUrl": "https://okumafishingusa.com/collections/saltwater-conventional-reels/products/makaira",
+          "checkedDate": "2026-12-04",
+          "lineBrand": "Not specified"
+        }
+      ],
+      "source_url": "https://okumafishingusa.com/collections/saltwater-conventional-reels/products/makaira",
+      "source_file": "research/conventional-expansion-2026-12-04/other-brand-sources/okuma-makaira.json",
+      "spec_date_checked": "2026-12-04",
+      "spec_verification_sources": [
+        "https://okumafishingusa.com/collections/saltwater-conventional-reels/products/makaira",
+        "https://www.okumafishing.com/en/product/makaira-lever-drag-reel.html"
+      ],
+      "data_warnings": [
+        "Pound-test ratings do not verify line diameter. No estimated diameter or spool_space has been populated; parent must use the existing normalization and clearly identify estimates.",
+        "US parenthetical diameter values are held in source evidence pending an explicit unit legend; no diameter anchor admitted from them."
+      ],
+      "intended_applications": [
+        "Offshore trolling",
+        "Live bait fishing",
+        "Jigging"
+      ],
+      "application_source_urls": [
+        "https://okumafishingusa.com/collections/saltwater-conventional-reels/products/makaira"
+      ],
+      "reelcalc_use_case": "Offshore trolling; Live bait fishing; Jigging",
+      "introduction": "The standard gold Makaira 10II brings a two-speed lever drag to the smaller end of Okuma's offshore range. MK-10II is listed at 26.1 oz, with 27 lb at strike and 34 lb maximum drag.",
+      "editorial_guidance": "Use the standard model's 50 lb / 300-yard braid figure. The similarly named SEa version has a different published braid rating, so its numbers should not be copied into this spool plan.",
+      "editorial_provenance": {
+        "classification": "ReelCalc editorial interpretation, not automated recommendations",
+        "basis": "Manufacturer exact-model specifications and explicitly identified family applications.",
+        "source_urls": [
+          "https://okumafishingusa.com/collections/saltwater-conventional-reels/products/makaira",
+          "https://www.okumafishing.com/en/product/makaira-lever-drag-reel.html"
+        ]
+      },
+      "market_segment": "premium",
+      "msrp_usd_at_check": 519.99,
+      "msrp_note": "Manufacturer listed price at research check; not a current offer or affiliate mapping.",
+      "image_url": "https://cdn.shopify.com/s/files/1/2551/7764/files/MK-20II_A_6.jpg?v=1792602355",
+      "image_source_url": "https://okumafishingusa.com/products/makaira",
+      "image_scope": "representative_family",
+      "image_note": "Representative Makaira Lever Drag family image showing MK-20II; not an exact-size image claim for MK-10II. Downloaded and decoded successfully.",
+      "image_checked_date": "2026-12-04",
+      "image_source_json_url": "https://okumafishingusa.com/products/makaira.js",
+      "image_local_file": "C:/Users/Tyler/Documents/reelcalc WIZARD/tmp/conventional-expansion-2026-12-04/research/conventional-expansion-2026-12-04/other-brand-sources/images/mk-20ii-b145eb00983b.jpg",
+      "image_evidence_file": "research/conventional-expansion-2026-12-04/other-brand-sources/image-downloads.json",
+      "image_pictured_sku": "MK-20II",
+      "image_download_verified": true,
+      "image_http_status": 200,
+      "image_content_type": "image/jpeg",
+      "image_byte_length": 83200,
+      "image_sha256": "b145eb00983bb73809566403738745cc23025f7d95734c21a358602a0248c84a",
+      "image_dimensions": {"width":1562,"height":1551},
+      "image_download_checked_at": "2026-12-05T01:52:40.789Z",
+      "notes": "Complete US exact-model rows were available in official-page indexed web extraction; direct open omitted the dynamically rendered table. Parenthetical diameter numbers retained as raw evidence only for now: current extracted US header says Line Capacity without a diameter/length unit legend. Do not automatically admit them as verified calculator anchors. Standard MK-20II/MK-30II use 1.7:1 low gear and 17.5 in/turn. SEa 1.3:1 variants are not interchangeable. US MK-10II braid rating is 50 lb / 300 yd; current SEa page shows 350 yd for its different SKU. Do not borrow that figure. International older tables have different capacity/weight entries; none replaced the US values. The linked manufacturer PDF is a 2018 catalog extract, not current US specifications: https://www.okumafishing.com/Templates/att/Makaira-Lever-Drag-Reel.pdf?lng=en . Its MK-16II/MK-30II capacity rows differ; held and not merged.",
+      "search_text": "okuma makaira lever drag 10ii mk-10ii offshore trolling live bait fishing jigging",
+      "strike_drag_lb": 27,
+      "published_capacity_raw": "460/15 (0.37), 380/20 (0.42), 280/25 (0.48)",
+      "retrieve_by_gear_verified": true,
+      "retrieve_by_gear_status": "verified_exact_sku_manufacturer",
+      "retrieve_by_gear_source_url": "https://okumafishingusa.com/collections/saltwater-conventional-reels/products/makaira",
+      "retrieve_evidence": {
+        "sku": "MK-10II",
+        "checked_date": "2026-12-04",
+        "source_url": "https://okumafishingusa.com/collections/saltwater-conventional-reels/products/makaira",
+        "source_file": "research/conventional-expansion-2026-12-04/other-brand-sources/okuma-makaira.json",
+        "status": "verified_exact_sku_manufacturer",
+        "retrieval_method": "Official-page indexed specification table; direct-open extraction omits dynamic table.",
+        "manufacturer_column_labels": [
+          "Gear Ratio",
+          "Line Retrieve"
+        ],
+        "published_values": {
+          "high_ratio": 4.7,
+          "low_ratio": 2.1,
+          "high_in_per_turn": 33.5,
+          "low_in_per_turn": 15
+        },
+        "gear_mapping_basis": "Paired gear ratios and paired Line Retrieve values printed together for the same exact model, high then low.",
+        "derived_from_gear_ratio": false,
+        "limitation": "Published pickup is not a constant for every spool fill level; handle-turn outputs remain estimates."
+      },
+      "image_download_status": "downloaded_verified",
+      "image_verification_status": "official_source_http200_signature_and_decode_verified"
+    },
+    {
+      "id": "okuma-makaira-lever-drag-16ii-mk-16ii",
+      "brand": "Okuma",
+      "model": "Makaira Lever Drag",
+      "sku": "MK-16II",
+      "manufacturer_sku": "MK-16II",
+      "size_label": "16II",
+      "size_class": "16",
+      "recommendation_size_class": 16,
+      "reel_type": "saltwater_conventional",
+      "generation": "Standard gold Makaira II; not SEa, SEa-GOLD, matte black, silver or limited edition",
+      "retrieve_hand": "Right",
+      "drag_system": "Lever drag; Carbonite Dual Force Drag",
+      "speed_count": 2,
+      "levelwind": null,
+      "levelwind_verification": "Not independently verified in the retrieved manufacturer text; do not infer true or false.",
+      "gear_ratio": "4.3:1 high / 1.3:1 low",
+      "gear_ratios": {
+        "high": 4.3,
+        "low": 1.3
+      },
+      "max_drag_lb": 48,
+      "max_drag_source_label": "Max Drag",
+      "weight_oz": 40,
+      "bearings": "4BB + 1TB",
+      "line_retrieve_in": null,
+      "retrieve_by_gear": {
+        "high": 39.2,
+        "low": 11.8
+      },
+      "capacity_yards": 650,
+      "rated_line_lb": 25,
+      "capacity_reference_type": "mono",
+      "capacity_options": [
+        {
+          "lb": 20,
+          "yards": 870,
+          "raw": "20-870"
+        },
+        {
+          "lb": 25,
+          "yards": 650,
+          "raw": "25-650"
+        },
+        {
+          "lb": 30,
+          "yards": 500,
+          "raw": "30-500"
+        }
+      ],
+      "capacity_note": "20-870, 25-650, 30-500",
+      "braid_capacity_note": "80-600",
+      "capacity_status": "published_specs_only",
+      "capacity_data_source": "Exact-SKU manufacturer pound-test capacities; reference-diameter normalization pending.",
+      "reference_diameter_provenance": "not_supplied",
+      "published_capacity_ratings": [
+        {
+          "material": "mono",
+          "strengthLb": 20,
+          "length": 870,
+          "unit": "yd",
+          "sourceUrl": "https://okumafishingusa.com/collections/saltwater-conventional-reels/products/makaira",
+          "checkedDate": "2026-12-04"
+        },
+        {
+          "material": "mono",
+          "strengthLb": 25,
+          "length": 650,
+          "unit": "yd",
+          "sourceUrl": "https://okumafishingusa.com/collections/saltwater-conventional-reels/products/makaira",
+          "checkedDate": "2026-12-04"
+        },
+        {
+          "material": "mono",
+          "strengthLb": 30,
+          "length": 500,
+          "unit": "yd",
+          "sourceUrl": "https://okumafishingusa.com/collections/saltwater-conventional-reels/products/makaira",
+          "checkedDate": "2026-12-04"
+        },
+        {
+          "material": "braid",
+          "strengthLb": 80,
+          "length": 600,
+          "unit": "yd",
+          "sourceUrl": "https://okumafishingusa.com/collections/saltwater-conventional-reels/products/makaira",
+          "checkedDate": "2026-12-04",
+          "lineBrand": "Not specified"
+        }
+      ],
+      "source_url": "https://okumafishingusa.com/collections/saltwater-conventional-reels/products/makaira",
+      "source_file": "research/conventional-expansion-2026-12-04/other-brand-sources/okuma-makaira.json",
+      "spec_date_checked": "2026-12-04",
+      "spec_verification_sources": [
+        "https://okumafishingusa.com/collections/saltwater-conventional-reels/products/makaira",
+        "https://www.okumafishing.com/en/product/makaira-lever-drag-reel.html"
+      ],
+      "data_warnings": [
+        "Pound-test ratings do not verify line diameter. No estimated diameter or spool_space has been populated; parent must use the existing normalization and clearly identify estimates.",
+        "US parenthetical diameter values are held in source evidence pending an explicit unit legend; no diameter anchor admitted from them."
+      ],
+      "intended_applications": [
+        "Offshore trolling",
+        "Live bait fishing",
+        "Jigging"
+      ],
+      "application_source_urls": [
+        "https://okumafishingusa.com/collections/saltwater-conventional-reels/products/makaira"
+      ],
+      "reelcalc_use_case": "Offshore trolling; Live bait fishing; Jigging",
+      "introduction": "The Makaira 16II standard gold model offers a published 600 yards of 80 lb braid and a 4.3:1/1.3:1 two-speed drive. Okuma lists MK-16II at 40 oz with 34 lb strike and 48 lb maximum drag.",
+      "editorial_guidance": "Leave room for a mono topshot before committing to the full published braid yardage. The historical international table differs from the current US row, so keep the source and market attached to each capacity.",
+      "editorial_provenance": {
+        "classification": "ReelCalc editorial interpretation, not automated recommendations",
+        "basis": "Manufacturer exact-model specifications and explicitly identified family applications.",
+        "source_urls": [
+          "https://okumafishingusa.com/collections/saltwater-conventional-reels/products/makaira",
+          "https://www.okumafishing.com/en/product/makaira-lever-drag-reel.html"
+        ]
+      },
+      "market_segment": "premium",
+      "msrp_usd_at_check": 639.99,
+      "msrp_note": "Manufacturer listed price at research check; not a current offer or affiliate mapping.",
+      "image_url": "https://cdn.shopify.com/s/files/1/2551/7764/files/MK-20II_A_6.jpg?v=1792602355",
+      "image_source_url": "https://okumafishingusa.com/products/makaira",
+      "image_scope": "representative_family",
+      "image_note": "Representative Makaira Lever Drag family image showing MK-20II; not an exact-size image claim for MK-16II. Downloaded and decoded successfully.",
+      "image_checked_date": "2026-12-04",
+      "image_source_json_url": "https://okumafishingusa.com/products/makaira.js",
+      "image_local_file": "C:/Users/Tyler/Documents/reelcalc WIZARD/tmp/conventional-expansion-2026-12-04/research/conventional-expansion-2026-12-04/other-brand-sources/images/mk-20ii-b145eb00983b.jpg",
+      "image_evidence_file": "research/conventional-expansion-2026-12-04/other-brand-sources/image-downloads.json",
+      "image_pictured_sku": "MK-20II",
+      "image_download_verified": true,
+      "image_http_status": 200,
+      "image_content_type": "image/jpeg",
+      "image_byte_length": 83200,
+      "image_sha256": "b145eb00983bb73809566403738745cc23025f7d95734c21a358602a0248c84a",
+      "image_dimensions": {"width":1562,"height":1551},
+      "image_download_checked_at": "2026-12-05T01:52:40.789Z",
+      "notes": "Complete US exact-model rows were available in official-page indexed web extraction; direct open omitted the dynamically rendered table. Parenthetical diameter numbers retained as raw evidence only for now: current extracted US header says Line Capacity without a diameter/length unit legend. Do not automatically admit them as verified calculator anchors. Standard MK-20II/MK-30II use 1.7:1 low gear and 17.5 in/turn. SEa 1.3:1 variants are not interchangeable. US MK-10II braid rating is 50 lb / 300 yd; current SEa page shows 350 yd for its different SKU. Do not borrow that figure. International older tables have different capacity/weight entries; none replaced the US values. The linked manufacturer PDF is a 2018 catalog extract, not current US specifications: https://www.okumafishing.com/Templates/att/Makaira-Lever-Drag-Reel.pdf?lng=en . Its MK-16II/MK-30II capacity rows differ; held and not merged.",
+      "search_text": "okuma makaira lever drag 16ii mk-16ii offshore trolling live bait fishing jigging",
+      "strike_drag_lb": 34,
+      "published_capacity_raw": "870/20 (0.42), 650/25 (0.48), 500/30 (0.55)",
+      "retrieve_by_gear_verified": true,
+      "retrieve_by_gear_status": "verified_exact_sku_manufacturer",
+      "retrieve_by_gear_source_url": "https://okumafishingusa.com/collections/saltwater-conventional-reels/products/makaira",
+      "retrieve_evidence": {
+        "sku": "MK-16II",
+        "checked_date": "2026-12-04",
+        "source_url": "https://okumafishingusa.com/collections/saltwater-conventional-reels/products/makaira",
+        "source_file": "research/conventional-expansion-2026-12-04/other-brand-sources/okuma-makaira.json",
+        "status": "verified_exact_sku_manufacturer",
+        "retrieval_method": "Official-page indexed specification table; direct-open extraction omits dynamic table.",
+        "manufacturer_column_labels": [
+          "Gear Ratio",
+          "Line Retrieve"
+        ],
+        "published_values": {
+          "high_ratio": 4.3,
+          "low_ratio": 1.3,
+          "high_in_per_turn": 39.2,
+          "low_in_per_turn": 11.8
+        },
+        "gear_mapping_basis": "Paired gear ratios and paired Line Retrieve values printed together for the same exact model, high then low.",
+        "derived_from_gear_ratio": false,
+        "limitation": "Published pickup is not a constant for every spool fill level; handle-turn outputs remain estimates."
+      },
+      "image_download_status": "downloaded_verified",
+      "image_verification_status": "official_source_http200_signature_and_decode_verified"
+    },
+    {
+      "id": "okuma-makaira-lever-drag-20ii-mk-20ii",
+      "brand": "Okuma",
+      "model": "Makaira Lever Drag",
+      "sku": "MK-20II",
+      "manufacturer_sku": "MK-20II",
+      "size_label": "20II",
+      "size_class": "20",
+      "recommendation_size_class": 20,
+      "reel_type": "saltwater_conventional",
+      "generation": "Standard gold Makaira II; not SEa, SEa-GOLD, matte black, silver or limited edition",
+      "retrieve_hand": "Right",
+      "drag_system": "Lever drag; Carbonite Dual Force Drag",
+      "speed_count": 2,
+      "levelwind": null,
+      "levelwind_verification": "Not independently verified in the retrieved manufacturer text; do not infer true or false.",
+      "gear_ratio": "3.8:1 high / 1.7:1 low",
+      "gear_ratios": {
+        "high": 3.8,
+        "low": 1.7
+      },
+      "max_drag_lb": 55,
+      "max_drag_source_label": "Max Drag",
+      "weight_oz": 45.8,
+      "bearings": "4BB + 1TB",
+      "line_retrieve_in": null,
+      "retrieve_by_gear": {
+        "high": 39.4,
+        "low": 17.5
+      },
+      "capacity_yards": 660,
+      "rated_line_lb": 30,
+      "capacity_reference_type": "mono",
+      "capacity_options": [
+        {
+          "lb": 25,
+          "yards": 870,
+          "raw": "25-870"
+        },
+        {
+          "lb": 30,
+          "yards": 660,
+          "raw": "30-660"
+        },
+        {
+          "lb": 40,
+          "yards": 530,
+          "raw": "40-530"
+        }
+      ],
+      "capacity_note": "25-870, 30-660, 40-530",
+      "braid_capacity_note": "100-600",
+      "capacity_status": "published_specs_only",
+      "capacity_data_source": "Exact-SKU manufacturer pound-test capacities; reference-diameter normalization pending.",
+      "reference_diameter_provenance": "not_supplied",
+      "published_capacity_ratings": [
+        {
+          "material": "mono",
+          "strengthLb": 25,
+          "length": 870,
+          "unit": "yd",
+          "sourceUrl": "https://okumafishingusa.com/collections/saltwater-conventional-reels/products/makaira",
+          "checkedDate": "2026-12-04"
+        },
+        {
+          "material": "mono",
+          "strengthLb": 30,
+          "length": 660,
+          "unit": "yd",
+          "sourceUrl": "https://okumafishingusa.com/collections/saltwater-conventional-reels/products/makaira",
+          "checkedDate": "2026-12-04"
+        },
+        {
+          "material": "mono",
+          "strengthLb": 40,
+          "length": 530,
+          "unit": "yd",
+          "sourceUrl": "https://okumafishingusa.com/collections/saltwater-conventional-reels/products/makaira",
+          "checkedDate": "2026-12-04"
+        },
+        {
+          "material": "braid",
+          "strengthLb": 100,
+          "length": 600,
+          "unit": "yd",
+          "sourceUrl": "https://okumafishingusa.com/collections/saltwater-conventional-reels/products/makaira",
+          "checkedDate": "2026-12-04",
+          "lineBrand": "Not specified"
+        }
+      ],
+      "source_url": "https://okumafishingusa.com/collections/saltwater-conventional-reels/products/makaira",
+      "source_file": "research/conventional-expansion-2026-12-04/other-brand-sources/okuma-makaira.json",
+      "spec_date_checked": "2026-12-04",
+      "spec_verification_sources": [
+        "https://okumafishingusa.com/collections/saltwater-conventional-reels/products/makaira",
+        "https://www.okumafishing.com/en/product/makaira-lever-drag-reel.html"
+      ],
+      "data_warnings": [
+        "Pound-test ratings do not verify line diameter. No estimated diameter or spool_space has been populated; parent must use the existing normalization and clearly identify estimates.",
+        "US parenthetical diameter values are held in source evidence pending an explicit unit legend; no diameter anchor admitted from them."
+      ],
+      "intended_applications": [
+        "Offshore trolling",
+        "Live bait fishing",
+        "Jigging"
+      ],
+      "application_source_urls": [
+        "https://okumafishingusa.com/collections/saltwater-conventional-reels/products/makaira"
+      ],
+      "reelcalc_use_case": "Offshore trolling; Live bait fishing; Jigging",
+      "introduction": "In the standard gold Makaira range, MK-20II pairs a 3.8:1 high gear with a 1.7:1 low gear. The US row lists 600 yards of 100 lb braid and separate strike/maximum drag limits of 37/55 lb.",
+      "editorial_guidance": "Do not transfer the SEa 20's lower gearing into this record. For a topshot fill, account for both line diameters; the manufacturer's maximum drag is not a suggested line-system setting.",
+      "editorial_provenance": {
+        "classification": "ReelCalc editorial interpretation, not automated recommendations",
+        "basis": "Manufacturer exact-model specifications and explicitly identified family applications.",
+        "source_urls": [
+          "https://okumafishingusa.com/collections/saltwater-conventional-reels/products/makaira",
+          "https://www.okumafishing.com/en/product/makaira-lever-drag-reel.html"
+        ]
+      },
+      "market_segment": "premium",
+      "msrp_usd_at_check": 639.99,
+      "msrp_note": "Manufacturer listed price at research check; not a current offer or affiliate mapping.",
+      "image_url": "https://cdn.shopify.com/s/files/1/2551/7764/files/MK-20II_A_6.jpg?v=1792602355",
+      "image_source_url": "https://okumafishingusa.com/products/makaira",
+      "image_scope": "representative_family",
+      "image_note": "Representative Makaira Lever Drag family image showing MK-20II; not an exact-size image claim for MK-20II. Downloaded and decoded successfully.",
+      "image_checked_date": "2026-12-04",
+      "image_source_json_url": "https://okumafishingusa.com/products/makaira.js",
+      "image_local_file": "C:/Users/Tyler/Documents/reelcalc WIZARD/tmp/conventional-expansion-2026-12-04/research/conventional-expansion-2026-12-04/other-brand-sources/images/mk-20ii-b145eb00983b.jpg",
+      "image_evidence_file": "research/conventional-expansion-2026-12-04/other-brand-sources/image-downloads.json",
+      "image_pictured_sku": "MK-20II",
+      "image_download_verified": true,
+      "image_http_status": 200,
+      "image_content_type": "image/jpeg",
+      "image_byte_length": 83200,
+      "image_sha256": "b145eb00983bb73809566403738745cc23025f7d95734c21a358602a0248c84a",
+      "image_dimensions": {"width":1562,"height":1551},
+      "image_download_checked_at": "2026-12-05T01:52:40.789Z",
+      "notes": "Complete US exact-model rows were available in official-page indexed web extraction; direct open omitted the dynamically rendered table. Parenthetical diameter numbers retained as raw evidence only for now: current extracted US header says Line Capacity without a diameter/length unit legend. Do not automatically admit them as verified calculator anchors. Standard MK-20II/MK-30II use 1.7:1 low gear and 17.5 in/turn. SEa 1.3:1 variants are not interchangeable. US MK-10II braid rating is 50 lb / 300 yd; current SEa page shows 350 yd for its different SKU. Do not borrow that figure. International older tables have different capacity/weight entries; none replaced the US values. The linked manufacturer PDF is a 2018 catalog extract, not current US specifications: https://www.okumafishing.com/Templates/att/Makaira-Lever-Drag-Reel.pdf?lng=en . Its MK-16II/MK-30II capacity rows differ; held and not merged.",
+      "search_text": "okuma makaira lever drag 20ii mk-20ii offshore trolling live bait fishing jigging",
+      "strike_drag_lb": 37,
+      "published_capacity_raw": "870/25 (0.48), 660/30 (0.55), 530/40 (0.60)",
+      "retrieve_by_gear_verified": true,
+      "retrieve_by_gear_status": "verified_exact_sku_manufacturer",
+      "retrieve_by_gear_source_url": "https://okumafishingusa.com/collections/saltwater-conventional-reels/products/makaira",
+      "retrieve_evidence": {
+        "sku": "MK-20II",
+        "checked_date": "2026-12-04",
+        "source_url": "https://okumafishingusa.com/collections/saltwater-conventional-reels/products/makaira",
+        "source_file": "research/conventional-expansion-2026-12-04/other-brand-sources/okuma-makaira.json",
+        "status": "verified_exact_sku_manufacturer",
+        "retrieval_method": "Official-page indexed specification table; direct-open extraction omits dynamic table.",
+        "manufacturer_column_labels": [
+          "Gear Ratio",
+          "Line Retrieve"
+        ],
+        "published_values": {
+          "high_ratio": 3.8,
+          "low_ratio": 1.7,
+          "high_in_per_turn": 39.4,
+          "low_in_per_turn": 17.5
+        },
+        "gear_mapping_basis": "Paired gear ratios and paired Line Retrieve values printed together for the same exact model, high then low.",
+        "derived_from_gear_ratio": false,
+        "limitation": "Published pickup is not a constant for every spool fill level; handle-turn outputs remain estimates."
+      },
+      "image_download_status": "downloaded_verified",
+      "image_verification_status": "official_source_http200_signature_and_decode_verified"
+    },
+    {
+      "id": "okuma-makaira-lever-drag-30ii-mk-30ii",
+      "brand": "Okuma",
+      "model": "Makaira Lever Drag",
+      "sku": "MK-30II",
+      "manufacturer_sku": "MK-30II",
+      "size_label": "30II",
+      "size_class": "30",
+      "recommendation_size_class": 30,
+      "reel_type": "saltwater_conventional",
+      "generation": "Standard gold Makaira II; not SEa, SEa-GOLD, matte black, silver or limited edition",
+      "retrieve_hand": "Right",
+      "drag_system": "Lever drag; Carbonite Dual Force Drag",
+      "speed_count": 2,
+      "levelwind": null,
+      "levelwind_verification": "Not independently verified in the retrieved manufacturer text; do not infer true or false.",
+      "gear_ratio": "3.8:1 high / 1.7:1 low",
+      "gear_ratios": {
+        "high": 3.8,
+        "low": 1.7
+      },
+      "max_drag_lb": 55,
+      "max_drag_source_label": "Max Drag",
+      "weight_oz": 50,
+      "bearings": "4BB + 1TB",
+      "line_retrieve_in": null,
+      "retrieve_by_gear": {
+        "high": 39.4,
+        "low": 17.5
+      },
+      "capacity_yards": 700,
+      "rated_line_lb": 40,
+      "capacity_reference_type": "mono",
+      "capacity_options": [
+        {
+          "lb": 30,
+          "yards": 850,
+          "raw": "30-850"
+        },
+        {
+          "lb": 40,
+          "yards": 700,
+          "raw": "40-700"
+        },
+        {
+          "lb": 50,
+          "yards": 550,
+          "raw": "50-550"
+        }
+      ],
+      "capacity_note": "30-850, 40-700, 50-550",
+      "braid_capacity_note": "130-650",
+      "capacity_status": "published_specs_only",
+      "capacity_data_source": "Exact-SKU manufacturer pound-test capacities; reference-diameter normalization pending.",
+      "reference_diameter_provenance": "not_supplied",
+      "published_capacity_ratings": [
+        {
+          "material": "mono",
+          "strengthLb": 30,
+          "length": 850,
+          "unit": "yd",
+          "sourceUrl": "https://okumafishingusa.com/collections/saltwater-conventional-reels/products/makaira",
+          "checkedDate": "2026-12-04"
+        },
+        {
+          "material": "mono",
+          "strengthLb": 40,
+          "length": 700,
+          "unit": "yd",
+          "sourceUrl": "https://okumafishingusa.com/collections/saltwater-conventional-reels/products/makaira",
+          "checkedDate": "2026-12-04"
+        },
+        {
+          "material": "mono",
+          "strengthLb": 50,
+          "length": 550,
+          "unit": "yd",
+          "sourceUrl": "https://okumafishingusa.com/collections/saltwater-conventional-reels/products/makaira",
+          "checkedDate": "2026-12-04"
+        },
+        {
+          "material": "braid",
+          "strengthLb": 130,
+          "length": 650,
+          "unit": "yd",
+          "sourceUrl": "https://okumafishingusa.com/collections/saltwater-conventional-reels/products/makaira",
+          "checkedDate": "2026-12-04",
+          "lineBrand": "Not specified"
+        }
+      ],
+      "source_url": "https://okumafishingusa.com/collections/saltwater-conventional-reels/products/makaira",
+      "source_file": "research/conventional-expansion-2026-12-04/other-brand-sources/okuma-makaira.json",
+      "spec_date_checked": "2026-12-04",
+      "spec_verification_sources": [
+        "https://okumafishingusa.com/collections/saltwater-conventional-reels/products/makaira",
+        "https://www.okumafishing.com/en/product/makaira-lever-drag-reel.html"
+      ],
+      "data_warnings": [
+        "Pound-test ratings do not verify line diameter. No estimated diameter or spool_space has been populated; parent must use the existing normalization and clearly identify estimates.",
+        "US parenthetical diameter values are held in source evidence pending an explicit unit legend; no diameter anchor admitted from them."
+      ],
+      "intended_applications": [
+        "Offshore trolling",
+        "Live bait fishing",
+        "Jigging"
+      ],
+      "application_source_urls": [
+        "https://okumafishingusa.com/collections/saltwater-conventional-reels/products/makaira"
+      ],
+      "reelcalc_use_case": "Offshore trolling; Live bait fishing; Jigging",
+      "introduction": "The Makaira 30II standard gold reel adds capacity to the 20II while retaining its 3.8:1/1.7:1 gearing. Okuma's US table rates MK-30II for 650 yards of 130 lb braid and lists a 50 oz reel weight.",
+      "editorial_guidance": "Use the current US capacity row for this exact standard model. Do not import SEa, color-edition or older international diameter ratings into a calculation without a separate source review.",
+      "editorial_provenance": {
+        "classification": "ReelCalc editorial interpretation, not automated recommendations",
+        "basis": "Manufacturer exact-model specifications and explicitly identified family applications.",
+        "source_urls": [
+          "https://okumafishingusa.com/collections/saltwater-conventional-reels/products/makaira",
+          "https://www.okumafishing.com/en/product/makaira-lever-drag-reel.html"
+        ]
+      },
+      "market_segment": "premium",
+      "msrp_usd_at_check": 683.99,
+      "msrp_note": "Manufacturer listed price at research check; not a current offer or affiliate mapping.",
+      "image_url": "https://cdn.shopify.com/s/files/1/2551/7764/files/MK-20II_A_6.jpg?v=1792602355",
+      "image_source_url": "https://okumafishingusa.com/products/makaira",
+      "image_scope": "representative_family",
+      "image_note": "Representative Makaira Lever Drag family image showing MK-20II; not an exact-size image claim for MK-30II. Downloaded and decoded successfully.",
+      "image_checked_date": "2026-12-04",
+      "image_source_json_url": "https://okumafishingusa.com/products/makaira.js",
+      "image_local_file": "C:/Users/Tyler/Documents/reelcalc WIZARD/tmp/conventional-expansion-2026-12-04/research/conventional-expansion-2026-12-04/other-brand-sources/images/mk-20ii-b145eb00983b.jpg",
+      "image_evidence_file": "research/conventional-expansion-2026-12-04/other-brand-sources/image-downloads.json",
+      "image_pictured_sku": "MK-20II",
+      "image_download_verified": true,
+      "image_http_status": 200,
+      "image_content_type": "image/jpeg",
+      "image_byte_length": 83200,
+      "image_sha256": "b145eb00983bb73809566403738745cc23025f7d95734c21a358602a0248c84a",
+      "image_dimensions": {"width":1562,"height":1551},
+      "image_download_checked_at": "2026-12-05T01:52:40.789Z",
+      "notes": "Complete US exact-model rows were available in official-page indexed web extraction; direct open omitted the dynamically rendered table. Parenthetical diameter numbers retained as raw evidence only for now: current extracted US header says Line Capacity without a diameter/length unit legend. Do not automatically admit them as verified calculator anchors. Standard MK-20II/MK-30II use 1.7:1 low gear and 17.5 in/turn. SEa 1.3:1 variants are not interchangeable. US MK-10II braid rating is 50 lb / 300 yd; current SEa page shows 350 yd for its different SKU. Do not borrow that figure. International older tables have different capacity/weight entries; none replaced the US values. The linked manufacturer PDF is a 2018 catalog extract, not current US specifications: https://www.okumafishing.com/Templates/att/Makaira-Lever-Drag-Reel.pdf?lng=en . Its MK-16II/MK-30II capacity rows differ; held and not merged.",
+      "search_text": "okuma makaira lever drag 30ii mk-30ii offshore trolling live bait fishing jigging",
+      "strike_drag_lb": 37,
+      "published_capacity_raw": "850/30 (0.55), 700/40 (0.60), 550/50 (0.70)",
+      "retrieve_by_gear_verified": true,
+      "retrieve_by_gear_status": "verified_exact_sku_manufacturer",
+      "retrieve_by_gear_source_url": "https://okumafishingusa.com/collections/saltwater-conventional-reels/products/makaira",
+      "retrieve_evidence": {
+        "sku": "MK-30II",
+        "checked_date": "2026-12-04",
+        "source_url": "https://okumafishingusa.com/collections/saltwater-conventional-reels/products/makaira",
+        "source_file": "research/conventional-expansion-2026-12-04/other-brand-sources/okuma-makaira.json",
+        "status": "verified_exact_sku_manufacturer",
+        "retrieval_method": "Official-page indexed specification table; direct-open extraction omits dynamic table.",
+        "manufacturer_column_labels": [
+          "Gear Ratio",
+          "Line Retrieve"
+        ],
+        "published_values": {
+          "high_ratio": 3.8,
+          "low_ratio": 1.7,
+          "high_in_per_turn": 39.4,
+          "low_in_per_turn": 17.5
+        },
+        "gear_mapping_basis": "Paired gear ratios and paired Line Retrieve values printed together for the same exact model, high then low.",
+        "derived_from_gear_ratio": false,
+        "limitation": "Published pickup is not a constant for every spool fill level; handle-turn outputs remain estimates."
+      },
+      "image_download_status": "downloaded_verified",
+      "image_verification_status": "official_source_http200_signature_and_decode_verified"
+    }
+  ],
+  "existingReelAudit": {
+    "id": "daiwa-saltiga-ld-80-2spd-sagld80-2spd",
+    "sku": "SAGLD80-2SPD",
+    "brand": "Daiwa",
+    "model": "Saltiga LD 80-2SPD",
+    "checked_date": "2026-12-04",
+    "action": "Audit only; existing catalog, ID and registry entry are not modified and this reel is not included in reels.",
+    "capacity_verification_status": "verified_manufacturer_published_pound_test_ratings",
+    "source_url": "https://daiwa.us/collections/saltwater-conventional-reels/products/saltiga-lever-drag-copy",
+    "source_file": "research/conventional-expansion-2026-12-04/other-brand-sources/daiwa-saltiga-audit.json",
+    "source_access_note": "Official-page indexed specification table contains all three ratings. Direct page text also confirms 120 lb braid / 700 yd, but the dynamic table was omitted in direct-open extraction. No retailer data substituted.",
+    "published_capacity_ratings": [
+      {
+        "material": "mono",
+        "strengthLb": 80,
+        "length": 350,
+        "unit": "yd",
+        "sourceUrl": "https://daiwa.us/collections/saltwater-conventional-reels/products/saltiga-lever-drag-copy",
+        "checkedDate": "2026-12-04"
+      },
+      {
+        "material": "braid",
+        "lineBrand": "J-Braid",
+        "strengthLb": 120,
+        "length": 700,
+        "unit": "yd",
+        "sourceUrl": "https://daiwa.us/collections/saltwater-conventional-reels/products/saltiga-lever-drag-copy",
+        "checkedDate": "2026-12-04"
+      },
+      {
+        "material": "braid",
+        "lineBrand": "J-Braid",
+        "strengthLb": 150,
+        "length": 550,
+        "unit": "yd",
+        "sourceUrl": "https://daiwa.us/collections/saltwater-conventional-reels/products/saltiga-lever-drag-copy",
+        "checkedDate": "2026-12-04"
+      }
+    ],
+    "existing_reference_diameter": {
+      "value_in": 0.035,
+      "classification": "estimated",
+      "manufacturer_verified": false,
+      "origin": "The November import calls ReelCalcCore.assumedRatingDiameter(material, lb). Existing calculator-core.js maps 80 lb mono to 0.035 in.",
+      "local_evidence": [
+        {
+          "file": "scripts/reel-expansion-2026-11-14/build.mjs",
+          "line": 78,
+          "observation": "capacity_options obtains diameter_in from core.assumedRatingDiameter, not from Daiwa."
+        },
+        {
+          "file": "js/calculator-core.js",
+          "line": 13,
+          "observation": "Existing mono lookup maps 80 to 0.035."
+        },
+        {
+          "file": "research/reel-expansion-2026-11-14/requested.json",
+          "observation": "SAGLD80-2SPD diameter array is empty and notes say no exact-model diameter was verified."
+        }
+      ],
+      "derived_spool_space": 0.42875,
+      "derived_spool_space_classification": "Computed from the estimated diameter, not a measured spool volume or manufacturer verification.",
+      "rating_and_diameter_must_remain_separate": true
+    },
+    "verified_specifications": {
+      "generation": "2026 Saltiga Lever Drag 80 2-Speed",
+      "drag_system": "Lever drag; ATD carbon drag",
+      "gear_ratios": {
+        "high": 3.9,
+        "low": 1.7
+      },
+      "retrieve_by_gear": {
+        "high": 48.6,
+        "low": 21.6
+      },
+      "retrieve_unit": "inches per handle turn",
+      "max_drag_lb": 59.5,
+      "weight_oz": 60,
+      "bearings": "6 CRBB",
+      "source_scope": "Daiwa US product-table values only",
+      "retrieve_by_gear_verified": true,
+      "retrieve_by_gear_status": "verified_exact_sku_manufacturer",
+      "retrieve_by_gear_source_url": "https://daiwa.us/collections/saltwater-conventional-reels/products/saltiga-lever-drag-copy",
+      "retrieve_evidence": {
+        "sku": "SAGLD80-2SPD",
+        "checked_date": "2026-12-04",
+        "source_url": "https://daiwa.us/collections/saltwater-conventional-reels/products/saltiga-lever-drag-copy",
+        "source_file": "research/conventional-expansion-2026-12-04/other-brand-sources/daiwa-saltiga-audit.json",
+        "manufacturer_column_labels": [
+          "GEAR RATIO",
+          "GEAR RATIO LOW",
+          "LINE PER CRANK (IN)",
+          "LINE PER LOW GEAR TURN"
+        ],
+        "published_values": {
+          "high_ratio": 3.9,
+          "low_ratio": 1.7,
+          "high_in_per_turn": 48.6,
+          "low_in_per_turn": 21.6
+        },
+        "retrieval_method": "Official-page indexed specification table.",
+        "derived_from_gear_ratio": false
+      }
+    },
+    "recommended_parent_changes": {
+      "preserve_id": true,
+      "preserve_published_capacity_ratings": true,
+      "reference_diameter_provenance": "estimated",
+      "capacity_warning": "80 lb / 350 yd is manufacturer-published. The 0.035 in reference is a ReelCalc mono estimate, not Daiwa diameter data; calculated capacities remain estimates.",
+      "data_source_label": "Manufacturer-published pound-test capacity; estimated mono reference diameter.",
+      "do_not_mark_diameter_verified": true,
+      "do_not_create_duplicate_reel": true,
+      "line_retrieve_in": null,
+      "retrieve_by_gear": {
+        "high": 48.6,
+        "low": 21.6
+      },
+      "safeguards": "Use existing normalization and capacity resolver; do not mark estimated references as manufacturer_capacity_ratings or bypass quality gates.",
+      "retrieve_by_gear_verified": true
+    },
+    "historical_discrepancy_note": "Existing November research records a US launch-release weight/bearing discrepancy. This audit confirms the US product-table 60 oz / 6 CRBB figures only; it does not re-verify or average the launch-release values."
+  },
+  "researchMetadata": {
+    "checked_date": "2026-12-04",
+    "record_count": 20,
+    "brand_counts": {
+      "Shimano": 16,
+      "Okuma": 4
+    },
+    "family_counts": {
+      "TLD": 3,
+      "Speedmaster II": 4,
+      "Torium HG A": 3,
+      "Talica II A": 3,
+      "Tiagra": 3,
+      "Makaira Lever Drag": 4
+    },
+    "scope": "Non-PENN research-only handoff in the isolated copy. No production data, formulas, constants, calibration, affiliate mappings or page registry changed.",
+    "price_balance": {
+      "affordable_count": 10,
+      "premium_count": 10,
+      "basis": "Editorial research grouping using source MSRP: TLD/Speedmaster/Torium versus Talica/Tiagra/Makaira; not sales-volume data or automated line recommendations."
+    },
+    "normalization": "No estimated diameter_in, rated_line_diameter_in or spool_space fields supplied. Parent normalizes pound-test references with existing logic and labels estimates. Talica UK mm/m rows are verified published_capacity_ratings, not yet admitted into runtime manufacturer_capacity_ratings.",
+    "sources": "other-brand-sources/*.json",
+    "image_policy": "All 20 records have downloaded official images. HTTP 200, image content type, signatures and full decoding checked. Thirteen exact-SKU mappings; seven labelled family alternatives. Original bytes and SHA-256 receipts are under other-brand-sources/images and image-downloads.json. No assets published.",
+    "limitations": [
+      "Levelwind is null for all records because retrieved text did not independently establish it. Null does not mean no levelwind.",
+      "No launch year is claimed except Shimano's explicit 2023 introduction of Speedmaster 8II/10II.",
+      "Makaira US diameter values held pending explicit unit legend; historical international capacity values are not merged.",
+      "Speedmaster 20II/25II excluded because official US sources disagree on braid capacity.",
+      "New Daiwa Saltist records deferred: current official pages did not expose complete exact-SKU specification tables in this research. Makaira fulfills the requested Daiwa and/or Okuma branch.",
+      "No affiliate product mapping or automated conventional line recommendation is supplied.",
+      "Image downloads now verified. TLD15 uses TLD20; TOR14HGA and TOR16HGA use TOR20HGA; all four standard-gold Makaira records use the official MK-20II family image. Preserve representative-family labels; images are not published."
+    ],
+    "duplicate_check": {
+      "status": "passed_before_write",
+      "candidate_matches": 0,
+      "scope": [
+        "data/reels.json",
+        "data/conventional-guide-reels.json",
+        "data/baitcaster_reel_database_master.json",
+        "data/baitcaster-wizard-500-2026-08.json",
+        "data/reel-pages.json",
+        "data/reel-page-embeds.json",
+        "data/reel-guide-legacy.json",
+        "data/reel-affiliates.json",
+        "data/reel-family-features.json",
+        "data/reel-diameter-evidence.json"
+      ],
+      "notes": "Recursive SKU/model/code/ID/path checks across every data JSON filename matching reel or baitcaster, including the full registry. Existing Saltist MQ/Back Bay and Makaira spinning records are distinct. Existing SAGLD80-2SPD is audited separately."
+    }
+  }
+}

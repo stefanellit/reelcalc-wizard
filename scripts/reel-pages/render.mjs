@@ -1,5 +1,6 @@
 import { featureSentence } from "./features.mjs";
 import { braidFaqAdvice } from "./braid-faq.mjs";
+import { isConventional, isTwoSpeed, verifiedRetrieves, conventionalContext, conventionalPageContent, eligibleConventionalAnchors } from "./conventional.mjs";
 
 function escapeHtml(value) {
   return String(value ?? "")
@@ -33,7 +34,10 @@ function resourcesForReel(reel, resources) {
   const size = Number(reel.recommendationSizeClass) ||
     Number(String(reel.sizeClass || "").match(/\d+/)?.[0] || 0);
   const baitcaster = isBaitcaster(reel);
-  const sizeGuide = baitcaster ? null : SIZE_GUIDE_RESOURCES[size];
+  const conventional = isConventional(reel);
+  const sizeGuide = baitcaster || conventional ? null : SIZE_GUIDE_RESOURCES[size];
+  if (conventional) return [{ label: "Fishing Line Setup Guides", path: "/fishing-line-setup-guides" },
+    ...resources.filter(resource => !["/conventional-reels", "/fishing-line-setup-guides"].includes(resource.path) && !/spinning|baitcast/i.test(`${resource.label} ${resource.path}`)).slice(0, 5)];
   const applicableResources = baitcaster
     ? resources.filter((resource) => !/spinning reel/i.test(String(resource.label || "")))
     : resources;
@@ -41,6 +45,7 @@ function resourcesForReel(reel, resources) {
 }
 
 function isBaitcaster(reel) {
+  if (isConventional(reel)) return false;
   return /baitcast|casting/.test(String(reel?.reelType || reel?.reel_type || "").toLowerCase());
 }
 
@@ -237,7 +242,8 @@ export function buildPageModel({
 }) {
   const exactName = reel.displayName;
   const baitcaster = isBaitcaster(reel);
-  const pageName = baitcaster ? exactName : `${reel.brand} ${reel.model} ${reel.sizeClass}`;
+  const conventional = isConventional(reel);
+  const pageName = baitcaster || conventional ? exactName : `${reel.brand} ${reel.model} ${reel.sizeClass}`;
   const wizardUrl = `${registry.wizardPath}?reel=${encodeURIComponent(reel.id)}`;
   const comparisonUrl = `${registry.comparisonPath || "/reel-comparison"}?reel1=${encodeURIComponent(reel.id)}`;
   const monoText = formatCapacities(capacityRows.filter((row) => row.type === "Monofilament"));
@@ -253,7 +259,7 @@ export function buildPageModel({
   const reelTypeLabel = reelTypeLabelFor(reel, recommendation);
   const introModel = buildIntro(reel, recommendation, featureProfile);
 
-  return {
+  const model = {
     reel,
     page,
     registry,
@@ -304,10 +310,13 @@ export function buildPageModel({
     faqBraid: braidFaqAdvice(reel, recommendation).text,
     faqCapacity
   };
+  return conventional ? { ...model, ...conventionalPageContent(reel, capacityRows) } : model;
 }
 
 export function renderSquarespaceBlock(model, assetBase) {
   const { reel, recommendation, capacityRows } = model;
+  const conventional = isConventional(reel);
+  const context = conventional ? conventionalContext(reel) : null;
   const relatedLinks = model.related.length
     ? `<ul class="reelcalc-link-list">${linkList(model.related)}</ul>`
     : "<p>No verified related reel-page links are registered yet.</p>";
@@ -323,7 +332,7 @@ export function renderSquarespaceBlock(model, assetBase) {
   </section>
 `
     : "";
-  const setupRows = tableRows(recommendation.rows, [
+  const setupRows = tableRows(model.setupRows || recommendation.rows, [
     (row) => row.use,
     (row) => row.setup
   ]);
@@ -336,30 +345,59 @@ export function renderSquarespaceBlock(model, assetBase) {
     ["Exact model", reel.sku],
     ["Reel size", reel.sizeLabel],
     ...(isBaitcaster(reel) ? [["Retrieve hand", reel.retrieveHand || "Not specified"]] : []),
-    ["Gear ratio", formatGearRatio(reel.gearRatio)],
-    ["Line retrieve", reel.retrieveIn > 0 ? `${reel.retrieveIn} inches per crank` : reel.unavailableSpecs?.line_retrieve_in || "Not verified"],
+    ...(conventional ? [
+      ["Reel category", "Conventional"],
+      ["Drag system", context.drag || "Not verified"],
+      ["Levelwind", context.levelwind || "Not verified"],
+      ["Spool configuration", context.spool || "Not specified"],
+      ["Retrieve hand", reel.retrieveHand || "Not specified"],
+      ...(reel.raw.generation ? [["Generation", reel.raw.generation]] : [])
+    ] : []),
+    ["Gear ratio", conventional ? reel.gearRatio || "Not verified" : formatGearRatio(reel.gearRatio)],
+    ["Line retrieve", conventional && isTwoSpeed(reel)
+      ? verifiedRetrieves(reel).map(row => `${row.gear}: ${row.inches} inches per crank`).join("; ") || "Gear-specific retrieve not verified"
+      : reel.retrieveIn > 0 ? `${reel.retrieveIn} inches per crank` : reel.unavailableSpecs?.line_retrieve_in || "Not verified"],
     ["Weight", reel.weightOz > 0 ? `${reel.weightOz} oz` : reel.unavailableSpecs?.weight_oz || "Not verified"],
     ["Maximum drag", reel.maxDragLb > 0 ? `${reel.maxDragLb} lb` : reel.unavailableSpecs?.max_drag_lb || "Not verified"],
-    ["Bearings", reel.bearings],
-    ["Mono capacity", model.monoText],
+    ["Bearings", reel.bearings || "Not verified"],
+    ["Mono capacity", model.monoText || "Not published in the trusted record"],
     ["Braid capacity", model.braidText || "Not published in the trusted record"]
   ];
   const specsRows = specs.map(([label, value]) =>
     `<tr><td>${escapeHtml(label)}</td><td>${escapeHtml(value)}</td></tr>`
   ).join("\n");
-  const cssUrl = absoluteAsset(assetBase, "css/reel-page.css?v=4");
-  const calculatorUrl = absoluteAsset(assetBase, "js/reel-page-calculator.js");
-  const runtimeUrl = absoluteAsset(assetBase, "js/reel-page-runtime.js?v=3");
+  const cssUrl = absoluteAsset(assetBase, conventional ? "css/reel-page.css?v=conventional-pages-20261205" : "css/reel-page.css?v=4");
+  const calculatorUrl = absoluteAsset(assetBase, "js/reel-page-calculator.js" + (conventional ? "?v=conventional-pages-20261205" : ""));
+  const runtimeUrl = absoluteAsset(assetBase, conventional ? "js/reel-page-runtime.js?v=conventional-pages-20261205" : "js/reel-page-runtime.js?v=3");
+  const diameterSources = conventional ? [...new Set(eligibleConventionalAnchors(reel).map(row => row.source_url).filter(url => /^https:\/\//.test(url || "")))] : [];
+  const diameterSourceLinks = diameterSources.map(url => ` <a href="${escapeHtml(url)}" rel="nofollow noopener" target="_blank">Manufacturer diameter-and-length ratings</a>.`).join("");
 
-  return `<!-- ReelCalc generated reel page: ${escapeHtml(reel.id)} -->
+  const structuredData = conventional ? `<script type="application/ld+json">${JSON.stringify({
+    "@context": "https://schema.org",
+    "@graph": [
+      { "@type": "WebPage", "@id": model.suggestedUrl, url: model.suggestedUrl, name: model.pageTitle, description: model.metaDescription },
+      { "@type": "BreadcrumbList", itemListElement: [
+        { "@type": "ListItem", position: 1, name: "Home", item: `${model.registry.siteBaseUrl}/` },
+        { "@type": "ListItem", position: 2, name: "Fishing Line Setup Guides", item: `${model.registry.siteBaseUrl}/fishing-line-setup-guides` },
+        { "@type": "ListItem", position: 3, name: reel.displayName, item: model.suggestedUrl }
+      ] },
+      { "@type": "FAQPage", mainEntity: [
+        [`How Much Line Does the ${reel.displayName} Hold?`, model.faqCapacity],
+        ["Can I calculate braid backing under a monofilament topshot?", model.faqTopshot]
+      ].map(([name, text]) => ({ "@type": "Question", name, acceptedAnswer: { "@type": "Answer", text } })) }
+    ]
+  }).replace(/</g, "\\u003c")}</script>` : "";
+  const block = `<!-- ReelCalc generated reel page: ${escapeHtml(reel.id)} -->
 <link rel="stylesheet" href="${escapeHtml(cssUrl)}">
 <article
   class="reelcalc-reel-page"
   data-reel-id="${escapeHtml(reel.id)}"
+  ${conventional ? `data-reel-category="conventional" data-reel-brand="${escapeHtml(reel.brand)}" data-reel-model="${escapeHtml(reel.model)}" data-reel-size="${escapeHtml(reel.sizeLabel)}"` : ""}
   data-capacity-yards="${escapeHtml(reel.capacityYards)}"
   data-rated-line-lb="${escapeHtml(reel.ratedLineLb)}">
   <section class="reelcalc-page-section" data-section="introduction">
     <div class="reelcalc-page-content">
+      ${conventional ? `<nav class="reelcalc-breadcrumb" aria-label="Breadcrumb"><a href="/">Home</a> &gt; <a href="/fishing-line-setup-guides">Setup Guides</a> &gt; <span aria-current="page">${escapeHtml(reel.displayName)}</span></nav>` : ""}
       <img
         class="reelcalc-product-image"
         src="${escapeHtml(model.page.imageUrl)}"
@@ -376,10 +414,10 @@ export function renderSquarespaceBlock(model, assetBase) {
 
   <section class="reelcalc-page-section" data-section="quick-answer">
     <div class="reelcalc-page-content reelcalc-page-content--narrow">
-      <h2>Quick Answer: Best Line for the ${escapeHtml(reel.displayName)}</h2>
+      <h2>Quick Answer: ${conventional ? "Line Capacity for" : "Best Line for"} the ${escapeHtml(reel.displayName)}</h2>
       <div class="reelcalc-page-quick-answer">
-        <p><strong>Best overall range:</strong> ${escapeHtml(recommendation.braidRange)}</p>
-        <p><strong>Simple alternative:</strong> ${escapeHtml(recommendation.monoRange)}</p>
+        ${conventional ? "" : `<p><strong>Best overall range:</strong> ${escapeHtml(recommendation.braidRange)}</p>
+        <p><strong>Simple alternative:</strong> ${escapeHtml(recommendation.monoRange)}</p>`}
         <p>${escapeHtml([recommendation.quickAnswer, model.page.quickAnswerNote].filter(Boolean).join(" "))}</p>
       </div>
       <p><a href="${escapeHtml(model.wizardUrl)}">Open this exact reel in the Reel Setup Wizard.</a></p>
@@ -400,6 +438,7 @@ export function renderSquarespaceBlock(model, assetBase) {
       <div
         data-reelcalc-calculator
         data-reel-id="${escapeHtml(reel.id)}"
+        ${conventional ? `data-reel-category="conventional" data-default-mode="capacity" data-reels-url="${escapeHtml(absoluteAsset(assetBase, "data/conventional-guide-reels.json"))}"` : ""}
         data-main-line-lb="${escapeHtml(model.calculatorDefaults.mainLineLb)}"
         data-main-line-yards="${escapeHtml(model.calculatorDefaults.mainLineYards)}"
         data-main-line-diameter-in="${escapeHtml(model.calculatorDefaults.mainLineDiameterIn)}"
@@ -412,11 +451,11 @@ ${realWorldTestSection}
 
   <section class="reelcalc-page-section" data-section="best-line-setup">
     <div class="reelcalc-page-content">
-      <h2>Best Line Setup for the ${escapeHtml(reel.displayName)}</h2>
+      <h2>${conventional ? "Line Setup Planning" : "Best Line Setup"} for the ${escapeHtml(reel.displayName)}</h2>
       <p>${escapeHtml(model.setupIntro)}</p>
       <div class="reelcalc-table-wrap">
         <table>
-          <thead><tr><th>Fishing Use</th><th>Suggested Line Setup</th></tr></thead>
+          <thead><tr><th>${conventional ? "Configuration" : "Fishing Use"}</th><th>${conventional ? "Line Planning" : "Suggested Line Setup"}</th></tr></thead>
           <tbody>${setupRows}</tbody>
         </table>
       </div>
@@ -452,7 +491,7 @@ ${realWorldTestSection}
           <tbody>${specsRows}</tbody>
         </table>
       </div>
-      <p class="reelcalc-source-note">Specifications checked against <a href="${escapeHtml(reel.sourceUrl)}" rel="nofollow noopener" target="_blank">${escapeHtml(model.sourceLinkLabel)}</a>.</p>
+      <p class="reelcalc-source-note">Specifications checked against <a href="${escapeHtml(reel.sourceUrl)}" rel="nofollow noopener" target="_blank">${escapeHtml(model.sourceLinkLabel)}</a>.${diameterSourceLinks}</p>
       <div
         class="reelcalc-affiliate-area"
         data-reelcalc-affiliates
@@ -465,17 +504,18 @@ ${realWorldTestSection}
   <section class="reelcalc-page-section" data-section="faqs">
     <div class="reelcalc-page-content reelcalc-page-content--narrow">
       <h2>${escapeHtml(reel.displayName)} FAQs</h2>
-      <h3>What Size Braid Is Best for the ${escapeHtml(reel.displayName)}?</h3>
+      <h3>${conventional ? "How Should I Choose Braid for" : "What Size Braid Is Best for"} the ${escapeHtml(reel.displayName)}?</h3>
       <p>${escapeHtml(model.faqBraid)}</p>
       <h3>How Much Line Does the ${escapeHtml(reel.displayName)} Hold?</h3>
       <p>${escapeHtml(model.faqCapacity)}</p>
+      ${conventional ? `<h3>Can I calculate braid backing under a monofilament topshot?</h3><p>${escapeHtml(model.faqTopshot)}</p>` : ""}
     </div>
   </section>
 
   <section class="reelcalc-page-section" data-section="related-resources">
     <div class="reelcalc-page-content">
       <h2>Related Reel Pages and ReelCalc Resources</h2>
-      <h3>Compare Similar Reels</h3>
+      <h3>${conventional ? "More Conventional Reel Guides" : "Compare Similar Reels"}</h3>
       ${relatedLinks}
       <h3>Helpful Resources</h3>
       ${resourceLinks}
@@ -485,7 +525,7 @@ ${realWorldTestSection}
   <section class="reelcalc-page-section reelcalc-page-cta" data-section="wizard-cta">
     <div class="reelcalc-page-content">
       <h2>Build Your ${escapeHtml(reel.displayName)} Line Setup</h2>
-      <p>Open the Reel Setup Wizard with this exact reel already selected for a guided line and backing recommendation.</p>
+      <p>${conventional ? "Open the Reel Setup Wizard with this exact reel selected for line capacity and two-layer backing calculations." : "Open the Reel Setup Wizard with this exact reel already selected for a guided line and backing recommendation."}</p>
       <div class="reelcalc-page-actions">
         <a class="reelcalc-page-button" href="${escapeHtml(model.wizardUrl)}">Open This Reel in the Setup Wizard</a>
         <a class="reelcalc-page-button reelcalc-page-button--secondary reelcalc-comparison-link" data-reel-id="${escapeHtml(reel.id)}" data-link-placement="page_cta" href="${escapeHtml(model.comparisonUrl)}">Compare This Reel</a>
@@ -493,8 +533,10 @@ ${realWorldTestSection}
     </div>
   </section>
 </article>
+${structuredData}
 <script src="${escapeHtml(calculatorUrl)}"></script>
 <script src="${escapeHtml(runtimeUrl)}"></script>`;
+  return conventional ? block.replace(/^[\t ]+(?=\r?$)/gm, "") : block;
 }
 
 export function renderPreviewDocument(model, block) {
@@ -506,6 +548,7 @@ export function renderPreviewDocument(model, block) {
   <meta name="robots" content="noindex, nofollow">
   <title>${escapeHtml(model.pageTitle)} - Local Preview</title>
   <meta name="description" content="${escapeHtml(model.metaDescription)}">
+  ${model.conventional ? `<link rel="canonical" href="${escapeHtml(model.suggestedUrl)}">` : ""}
   <style>
     body { margin: 0; padding: 34px 0; font-family: Arial, sans-serif; color: #1f2528; }
   </style>

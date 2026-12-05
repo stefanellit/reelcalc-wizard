@@ -1,0 +1,198 @@
+{
+  "brand": "Okuma",
+  "model": "Makaira Lever Drag",
+  "generation": "Standard gold Makaira II; not SEa, SEa-GOLD, matte black, silver or limited edition",
+  "drag_system": "Lever drag; Carbonite Dual Force Drag",
+  "speed_count": 2,
+  "market_segment": "premium",
+  "source_url": "https://okumafishingusa.com/collections/saltwater-conventional-reels/products/makaira",
+  "corroborating_urls": [
+    "https://www.okumafishing.com/en/product/makaira-lever-drag-reel.html"
+  ],
+  "applications": [
+    "Offshore trolling",
+    "Live bait fishing",
+    "Jigging"
+  ],
+  "application_scope": "US manufacturer product tags support these methods; family description names tuna, billfish and sharks, not a species/size guarantee for every model.",
+  "strike_drag_lb": {
+    "MK-10II": 27,
+    "MK-16II": 34,
+    "MK-20II": 37,
+    "MK-30II": 37
+  },
+  "raw_capacity_cells": {
+    "MK-10II": "460/15 (0.37), 380/20 (0.42), 280/25 (0.48)",
+    "MK-16II": "870/20 (0.42), 650/25 (0.48), 500/30 (0.55)",
+    "MK-20II": "870/25 (0.48), 660/30 (0.55), 530/40 (0.60)",
+    "MK-30II": "850/30 (0.55), 700/40 (0.60), 550/50 (0.70)"
+  },
+  "notes": [
+    "Complete US exact-model rows were available in official-page indexed web extraction; direct open omitted the dynamically rendered table.",
+    "Parenthetical diameter numbers retained as raw evidence only for now: current extracted US header says Line Capacity without a diameter/length unit legend. Do not automatically admit them as verified calculator anchors.",
+    "Standard MK-20II/MK-30II use 1.7:1 low gear and 17.5 in/turn. SEa 1.3:1 variants are not interchangeable.",
+    "US MK-10II braid rating is 50 lb / 300 yd; current SEa page shows 350 yd for its different SKU. Do not borrow that figure.",
+    "International older tables have different capacity/weight entries; none replaced the US values.",
+    "The linked manufacturer PDF is a 2018 catalog extract, not current US specifications: https://www.okumafishing.com/Templates/att/Makaira-Lever-Drag-Reel.pdf?lng=en . Its MK-16II/MK-30II capacity rows differ; held and not merged."
+  ],
+  "checked_date": "2026-12-04",
+  "columns": [
+    "sku",
+    "sizeLabel",
+    "gearHigh",
+    "gearLow",
+    "maxDragLb",
+    "weightOz",
+    "monoLbYd",
+    "braidLbYd",
+    "retrieveHighIn",
+    "retrieveLowIn",
+    "bearings",
+    "msrpUsd"
+  ],
+  "capacity_units": {
+    "mono": "[lb, yd]",
+    "braid": "[lb, yd]",
+    "retrieve": "inches per handle turn"
+  },
+  "retrieval_method": "Official manufacturer web page text and indexed specification table; checked on the stated date, not a claim that the manufacturer's content was updated that day.",
+  "levelwind_verification": "Not independently verified in retrieved text; null in research records, not inferred from reel category.",
+  "records": [
+    {
+      "sku": "MK-10II",
+      "sizeLabel": "10II",
+      "gearHigh": 4.7,
+      "gearLow": 2.1,
+      "maxDragLb": 34,
+      "weightOz": 26.1,
+      "monoLbYd": [
+        [
+          15,
+          460
+        ],
+        [
+          20,
+          380
+        ],
+        [
+          25,
+          280
+        ]
+      ],
+      "braidLbYd": [
+        [
+          50,
+          300
+        ]
+      ],
+      "retrieveHighIn": 33.5,
+      "retrieveLowIn": 15,
+      "bearings": "4BB + 1TB",
+      "msrpUsd": 519.99
+    },
+    {
+      "sku": "MK-16II",
+      "sizeLabel": "16II",
+      "gearHigh": 4.3,
+      "gearLow": 1.3,
+      "maxDragLb": 48,
+      "weightOz": 40,
+      "monoLbYd": [
+        [
+          20,
+          870
+        ],
+        [
+          25,
+          650
+        ],
+        [
+          30,
+          500
+        ]
+      ],
+      "braidLbYd": [
+        [
+          80,
+          600
+        ]
+      ],
+      "retrieveHighIn": 39.2,
+      "retrieveLowIn": 11.8,
+      "bearings": "4BB + 1TB",
+      "msrpUsd": 639.99
+    },
+    {
+      "sku": "MK-20II",
+      "sizeLabel": "20II",
+      "gearHigh": 3.8,
+      "gearLow": 1.7,
+      "maxDragLb": 55,
+      "weightOz": 45.8,
+      "monoLbYd": [
+        [
+          25,
+          870
+        ],
+        [
+          30,
+          660
+        ],
+        [
+          40,
+          530
+        ]
+      ],
+      "braidLbYd": [
+        [
+          100,
+          600
+        ]
+      ],
+      "retrieveHighIn": 39.4,
+      "retrieveLowIn": 17.5,
+      "bearings": "4BB + 1TB",
+      "msrpUsd": 639.99
+    },
+    {
+      "sku": "MK-30II",
+      "sizeLabel": "30II",
+      "gearHigh": 3.8,
+      "gearLow": 1.7,
+      "maxDragLb": 55,
+      "weightOz": 50,
+      "monoLbYd": [
+        [
+          30,
+          850
+        ],
+        [
+          40,
+          700
+        ],
+        [
+          50,
+          550
+        ]
+      ],
+      "braidLbYd": [
+        [
+          130,
+          650
+        ]
+      ],
+      "retrieveHighIn": 39.4,
+      "retrieveLowIn": 17.5,
+      "bearings": "4BB + 1TB",
+      "msrpUsd": 683.99
+    }
+  ],
+  "image_url": "https://cdn.shopify.com/s/files/1/2551/7764/files/MK-20II_A_6.jpg?v=1792602355",
+  "image_source_url": "https://okumafishingusa.com/products/makaira",
+  "image_scope": "representative_family",
+  "image_note": "Official shop product image downloaded and decoded. This source-level image represents the family; consult image_records for SKU-specific mappings.",
+  "image_download_status": "downloaded_verified",
+  "image_local_file": "C:/Users/Tyler/Documents/reelcalc WIZARD/tmp/conventional-expansion-2026-12-04/research/conventional-expansion-2026-12-04/other-brand-sources/images/mk-20ii-b145eb00983b.jpg",
+  "image_evidence_file": "research/conventional-expansion-2026-12-04/other-brand-sources/image-downloads.json",
+  "image_records": [{"sku":"MK-10II","image_url":"https://cdn.shopify.com/s/files/1/2551/7764/files/MK-20II_A_6.jpg?v=1792602355","image_source_url":"https://okumafishingusa.com/products/makaira","image_scope":"representative_family","pictured_sku":"MK-20II","image_local_file":"C:/Users/Tyler/Documents/reelcalc WIZARD/tmp/conventional-expansion-2026-12-04/research/conventional-expansion-2026-12-04/other-brand-sources/images/mk-20ii-b145eb00983b.jpg"},{"sku":"MK-16II","image_url":"https://cdn.shopify.com/s/files/1/2551/7764/files/MK-20II_A_6.jpg?v=1792602355","image_source_url":"https://okumafishingusa.com/products/makaira","image_scope":"representative_family","pictured_sku":"MK-20II","image_local_file":"C:/Users/Tyler/Documents/reelcalc WIZARD/tmp/conventional-expansion-2026-12-04/research/conventional-expansion-2026-12-04/other-brand-sources/images/mk-20ii-b145eb00983b.jpg"},{"sku":"MK-20II","image_url":"https://cdn.shopify.com/s/files/1/2551/7764/files/MK-20II_A_6.jpg?v=1792602355","image_source_url":"https://okumafishingusa.com/products/makaira","image_scope":"representative_family","pictured_sku":"MK-20II","image_local_file":"C:/Users/Tyler/Documents/reelcalc WIZARD/tmp/conventional-expansion-2026-12-04/research/conventional-expansion-2026-12-04/other-brand-sources/images/mk-20ii-b145eb00983b.jpg"},{"sku":"MK-30II","image_url":"https://cdn.shopify.com/s/files/1/2551/7764/files/MK-20II_A_6.jpg?v=1792602355","image_source_url":"https://okumafishingusa.com/products/makaira","image_scope":"representative_family","pictured_sku":"MK-20II","image_local_file":"C:/Users/Tyler/Documents/reelcalc WIZARD/tmp/conventional-expansion-2026-12-04/research/conventional-expansion-2026-12-04/other-brand-sources/images/mk-20ii-b145eb00983b.jpg"}]
+}

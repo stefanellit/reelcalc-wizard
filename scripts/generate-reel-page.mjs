@@ -26,6 +26,7 @@ import {
   resolvePreferredReelOffer
 } from "./reel-pages/affiliates.mjs";
 import { featureProfileFor } from "./reel-pages/features.mjs";
+import { isConventional, conventionalCapacityRows, conventionalPageContent } from "./reel-pages/conventional.mjs";
 
 const root = path.resolve(path.dirname(fileURLToPath(import.meta.url)), "..");
 let sharedServices;
@@ -99,7 +100,14 @@ function lineEvidence(lines, recommendation) {
 }
 
 export function generateReelPage(query, options = {}) {
-  const reels = options.reels || readJson("data/reels.json");
+  let reels = options.reels || readJson("data/reels.json");
+  if (!options.reels) {
+    try {
+      const conventional = readJson("data/conventional-guide-reels.json");
+      const ids = new Set(reels.map(reel => reel.id));
+      if (Array.isArray(conventional)) reels = reels.concat(conventional.filter(reel => !ids.has(reel.id) && isConventional(reel)));
+    } catch { /* Optional catalog failure must not prevent existing page generation. */ }
+  }
   const lines = options.lines || readJson("data/lines.json");
   const registry = options.registry || readJson("data/reel-pages.json");
   const featureCatalog = options.featureCatalog || readJson("data/reel-family-features.json");
@@ -125,7 +133,8 @@ export function generateReelPage(query, options = {}) {
   const affiliateOffer = resolvePreferredReelOffer(affiliates, reel.id);
   if (!affiliateOffer) problems.push("verified direct or clearly labeled retailer search offer");
 
-  const capacityRows = buildCapacityRows(reel);
+  const conventional = isConventional(reel);
+  const capacityRows = conventional ? conventionalCapacityRows(reel, buildCapacityRows(reel)) : buildCapacityRows(reel);
   if (!capacityRows.length && hasPrintedDiameterBasis(reel)) {
     for (const row of reel.raw.manufacturer_capacity_ratings.filter(r => r.calculation_eligible && r.reel_id === reel.id)) {
       capacityRows.push({type:row.material === "braid" ? "Braid" : "Monofilament",ratingLabel:row.normalized.diameter_mm+" mm",capacityLabel:row.original.capacity.value+" "+row.original.capacity.unit});
@@ -136,10 +145,10 @@ export function generateReelPage(query, options = {}) {
     return { status: "needs-data", reel, problems };
   }
 
-  const recommendation = buildRecommendationModel(reel);
-  const evidence = lineEvidence(lines, recommendation);
-  if (!evidence.braidRows) problems.push("matching braid diameter rows in data/lines.json");
-  if (!evidence.monoFluoroRows) problems.push("matching mono/fluoro diameter rows in data/lines.json");
+  const recommendation = conventional ? conventionalPageContent(reel, capacityRows).recommendation : buildRecommendationModel(reel);
+  const evidence = conventional ? { selection: "intentional", recommendations: false } : lineEvidence(lines, recommendation);
+  if (!conventional && !evidence.braidRows) problems.push("matching braid diameter rows in data/lines.json");
+  if (!conventional && !evidence.monoFluoroRows) problems.push("matching mono/fluoro diameter rows in data/lines.json");
   if (problems.length) {
     return { status: "needs-data", reel, problems };
   }
@@ -147,7 +156,7 @@ export function generateReelPage(query, options = {}) {
     reel,
     recommendation,
     lines,
-    loadSharedServices()
+    conventional ? null : loadSharedServices()
   );
   if (!calculatorDefaults) {
     return {
@@ -171,10 +180,11 @@ export function generateReelPage(query, options = {}) {
     featureProfile
   });
   // Reviewed page-specific copy survives later regeneration without altering calculator inputs.
-  for (const key of ["intro", "introVariant", "introDetailMode", "introFeatureNames", "introEvidenceSource", "introEvidenceKey", "who", "calculatorIntro", "calculatorHeading", "setupIntro", "setupRows", "capacityIntro", "capacityRows", "monoText", "braidText", "specsIntro", "faqBraid", "faqCapacity", "seoTitle", "metaDescription", "sourceLinkLabel"]) {
-    if (Object.hasOwn(page.editorial || {}, key)) model[key] = structuredClone(page.editorial[key]);
+  const editorial = { ...(conventional ? reel.raw.editorial : {}), ...page.editorial };
+  for (const key of ["intro", "introVariant", "introDetailMode", "introFeatureNames", "introEvidenceSource", "introEvidenceKey", "who", "calculatorIntro", "calculatorHeading", "setupIntro", "setupRows", "capacityIntro", "capacityRows", "monoText", "braidText", "specsIntro", "faqBraid", "faqCapacity", "faqTopshot", "seoTitle", "metaDescription", "sourceLinkLabel"]) {
+    if (Object.hasOwn(editorial, key)) model[key] = structuredClone(editorial[key]);
   }
-  if (page.editorial?.quickAnswer) model.recommendation.quickAnswer = page.editorial.quickAnswer;
+  if (editorial.quickAnswer) model.recommendation.quickAnswer = editorial.quickAnswer;
   const productionBlock = renderSquarespaceBlock(model, registry.assetBaseUrl);
   const outputSlug = model.page.path.replace(/^\/+|\/+$/g, "");
   const localOutputDirectory = path.join(root, "generated", path.dirname(outputSlug));

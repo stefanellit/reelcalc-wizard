@@ -1,3 +1,5 @@
+import { isConventional, conventionalDefaults, conventionalPageContent, conventionalCapacityRows } from "./conventional.mjs";
+
 function parseStrengthRange(value) {
   const numbers = String(value || "").match(/\d+(?:\.\d+)?/g)?.map(Number) || [];
   if (!numbers.length) return null;
@@ -28,6 +30,7 @@ function withLeader(lineSetup, leaderSetup) {
 }
 
 function isBaitcaster(reel) {
+  if (isConventional(reel)) return false;
   return /baitcast|casting/.test(String(reel?.reelType || reel?.reel_type || "").toLowerCase());
 }
 
@@ -121,6 +124,7 @@ function specializedLeader(normalizedUse, braid) {
 }
 
 export function buildRecommendationModel(reel) {
+  if (isConventional(reel)) return conventionalPageContent(reel, conventionalCapacityRows(reel, buildCapacityRows(reel))).recommendation;
   const braid = parseStrengthRange(reel.recommendedBraid);
   const mono = parseStrengthRange(reel.recommendedMonoFluoro);
   const sizeNumber = Number(reel.recommendationSizeClass) || Number(String(reel.sizeClass || "").match(/\d+/)?.[0] || 0);
@@ -219,6 +223,7 @@ function reelSizeNumber(reel) {
 }
 
 export function recommendedBackingStrength(reel, mainLineLb) {
+  if (isConventional(reel)) return null;
   const sizeNumber = reelSizeNumber(reel);
   const braidLb = Number(mainLineLb) || 0;
   const publishedMonoLb = reel.capacityReferenceType === "braid" ? 0 : Number(reel.ratedLineLb) || 0;
@@ -250,6 +255,7 @@ export function recommendedBackingStrength(reel, mainLineLb) {
 }
 
 export function buildBackingPreset(reel, mainLineLb, lines, services) {
+  if (isConventional(reel)) return null;
   const backingLb = recommendedBackingStrength(reel, mainLineLb);
   const diameter = services?.typicalDiameter?.(lines, "Monofilament", backingLb);
   const backingDiameterIn = Number(diameter?.dia_in);
@@ -270,6 +276,7 @@ export function buildBackingPreset(reel, mainLineLb, lines, services) {
 }
 
 export function buildCalculatorDefaults(reel, recommendation, lines, services) {
+  if (isConventional(reel)) return conventionalDefaults();
   const braid = parseStrengthRange(reel.recommendedBraid);
   if (!braid || !services?.typicalDiameter || !services?.calculateMainLineCapacity) {
     return null;
@@ -374,11 +381,13 @@ export function relatedPagesFor(reel, registry, reelsById, limit = 6) {
 
   const sizeNumber = relatedReelSizeNumber(reel);
   const baitcaster = isBaitcaster(reel);
+  const conventional = isConventional(reel);
   const candidates = registry.pages.filter((page) => {
     if (page.reelId === reel.id || !reelsById.has(page.reelId)) return false;
-    return isBaitcaster(reelsById.get(page.reelId)) === baitcaster;
+    const candidate = reelsById.get(page.reelId);
+    return isConventional(candidate) === conventional && isBaitcaster(candidate) === baitcaster;
   });
-  const sameFamily = registry.pages.filter((page) =>
+  const sameFamily = candidates.filter((page) =>
     page.reelId !== reel.id &&
     page.family === current.family &&
     reelsById.has(page.reelId)

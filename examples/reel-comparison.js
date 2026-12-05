@@ -15,6 +15,8 @@
     reelA: null,
     reelB: null,
     backingEnabled: true,
+    conventionalSetup: false,
+    conventionalCatalogUnavailable: false,
     affiliateData: null,
     completedPairIds: new Set(),
     restoringHistory: false,
@@ -90,7 +92,7 @@
   }
 
   function measurement(value, decimals, suffix) {
-    return Number.isFinite(Number(value))
+    return value != null && String(value).trim() !== "" && Number.isFinite(Number(value))
       ? trimNumber(value, decimals) + suffix
       : "Not published";
   }
@@ -115,6 +117,7 @@
       : (normalized.includes("freshwater") ? "Freshwater" : "");
     var style = normalized.includes("spinning") || normalized.includes("front_drag")
       ? "spinning reel"
+      : /conventional|overhead/.test(normalized) ? "conventional reel"
       : normalized.replace(/[_-]+/g, " ").trim();
     return [water, style].filter(Boolean).join(" ") || "Fishing reel";
   }
@@ -195,12 +198,12 @@
   }
 
   function reelTypeKey(reel) {
-    return /baitcast/i.test(String(reel && reel.reel_type || "")) ? "baitcasting" : "spinning";
+    return comparisonData().reelType(reel);
   }
 
   function reelTypeLabel(reelOrType) {
     var type = typeof reelOrType === "string" ? reelOrType : reelTypeKey(reelOrType);
-    return type === "baitcasting" ? "Baitcasting" : "Spinning";
+    return type === "conventional" ? "Conventional" : type === "baitcasting" ? "Baitcasting" : "Spinning";
   }
 
   function reelFamilyName(reel) {
@@ -238,13 +241,14 @@
       '<div class="rc-reel-type-switch" role="group" aria-label="Reel ', number, ' type">',
       '<button type="button" data-reel-type="spinning" aria-pressed="false">Spinning</button>',
       '<button type="button" data-reel-type="baitcasting" aria-pressed="false">Baitcasting</button>',
+      '<button type="button" data-reel-type="conventional" aria-pressed="false">Conventional</button>',
       "</div></fieldset>",
       '<label for="reel-', id, '-input">Search for an exact reel</label>',
       '<div class="rc-reel-combobox">',
       '<input id="reel-', id, '-input" type="search" role="combobox" aria-autocomplete="list" aria-expanded="false" aria-controls="reel-', id, '-options" aria-describedby="reel-', id, '-search-help" autocomplete="off" placeholder="Choose a reel type first" disabled>',
       '<div class="rc-reel-options" id="reel-', id, '-options" role="listbox" aria-label="Reel ', number, ' search results" hidden></div>',
       "</div>",
-      '<p class="rc-selector-help" id="reel-', id, '-search-help">Choose Spinning or Baitcasting, then search by model, family, size, or model code.</p>',
+      '<p class="rc-selector-help" id="reel-', id, '-search-help">Choose Spinning, Baitcasting, or Conventional.</p>',
       '<button class="rc-browse-toggle" id="reel-', id, '-browse-toggle" type="button" aria-expanded="false" aria-controls="reel-', id, '-browse" disabled>Browse by brand</button>',
       '<div class="rc-browse-fields" id="reel-', id, '-browse" hidden>',
       '<label for="reel-', id, '-brand">Brand</label><select id="reel-', id, '-brand" disabled><option value="">Select brand</option></select>',
@@ -333,7 +337,10 @@
     controls.input.placeholder = ready ? "Search model, family, size, or code" : "Choose a reel type first";
     controls.help.textContent = ready
       ? "Search " + reelTypeLabel(selector.type).toLowerCase() + " reels, or browse by brand below."
-      : "Choose Spinning or Baitcasting, then search by model, family, size, or model code.";
+      : "Choose Spinning, Baitcasting, or Conventional.";
+    if (selector.type === "conventional" && state.conventionalCatalogUnavailable) {
+      controls.help.textContent = "The additional conventional catalog is unavailable. Any existing catalog entries remain available.";
+    }
   }
 
   function populateBrands(side, selectedValue) {
@@ -765,7 +772,7 @@
   function numericDifference(config, reelA, reelB) {
     var a = Number(reelA[config.key]);
     var b = Number(reelB[config.key]);
-    if (!Number.isFinite(a) || !Number.isFinite(b)) {
+    if (reelA[config.key] == null || reelB[config.key] == null || !Number.isFinite(a) || !Number.isFinite(b)) {
       return { label: config.label, value: "Published data is incomplete" };
     }
     if (Math.abs(a - b) < 0.001) {
@@ -788,7 +795,9 @@
         unit: "oz",
         lowerWins: true
       }, reelA, reelB),
-      numericDifference({
+      comparisonData().isTwoSpeed(reelA) || comparisonData().isTwoSpeed(reelB)
+      ? { label: "More line pickup", value: "Compare gear-specific retrieve rates below" }
+      : numericDifference({
         key: "line_retrieve_in",
         label: "More line pickup",
         equalLabel: "retrieve rate",
@@ -819,10 +828,36 @@
   }
 
   function turnsLabel(turns) {
+    if (turns && turns.gears) {
+      return ["high", "low"].map(function(gear) {
+        var entry = turns.gears.find(function(item) { return item.gear === gear; });
+        return '<span class="rc-value-note">' + (gear === "high" ? "High" : "Low") + ' gear</span>' +
+          (entry ? turnsLabel(entry.turns) : "Verified retrieve unavailable");
+      }).join("<br>");
+    }
     if (!turns || !(turns.approximateTurns >= 0)) return "Not published";
     return '<span class="rc-fit-primary">About ' + escapeHtml(trimNumber(turns.approximateTurns, 0)) +
       ' turns</span><span class="rc-value-note">Approximate range: ' +
       escapeHtml(trimNumber(turns.rangeMin, 0) + "-" + trimNumber(turns.rangeMax, 0) + " turns") + "</span>";
+  }
+
+  function handleTurns(reel, yards) {
+    var core = window.ReelCalcCore;
+    if (comparisonData().isTwoSpeed(reel)) {
+      return { gears: comparisonData().verifiedRetrieves(reel).map(function(entry) {
+        return { gear: entry.gear, turns: core.calculateHandleTurns(yards, entry.inches) };
+      }) };
+    }
+    return Number(reel.line_retrieve_in) > 0 ? core.calculateHandleTurns(yards, Number(reel.line_retrieve_in)) : null;
+  }
+
+  function retrieveLabel(reel) {
+    if (!comparisonData().isTwoSpeed(reel)) return measurement(reel.line_retrieve_in, 1, " in/turn");
+    var rates = comparisonData().verifiedRetrieves(reel);
+    return ["high", "low"].map(function(gear) {
+      var rate = rates.find(function(entry) { return entry.gear === gear; });
+      return (gear === "high" ? "High" : "Low") + " gear: " + (rate ? measurement(rate.inches, 1, " in/turn") : "verified retrieve unavailable");
+    }).join("; ");
   }
 
   function lineStrengthWarning(reel, line) {
@@ -847,8 +882,12 @@
       pages.record('comparison', resolved, mainLine);
       return {capacityResult:resolved, capacity:view.capacity_yards, capacityRange:null, basis:null,
         backing:null, backingRange:null, backingEnabled:false, overCapacity:!view.numeric_available,
-        mainTurns:view.numeric_available && Number(reel.line_retrieve_in) > 0 ? core.calculateHandleTurns(view.capacity_yards, Number(reel.line_retrieve_in)) : null,
+        mainTurns:view.numeric_available ? handleTurns(reel, view.capacity_yards) : null,
         backingTurns:null};
+    }
+    if (reelTypeKey(reel) === "conventional" && !comparisonData().conventionalReferenceReady(reel)) {
+      return { capacity: null, backingEnabled: state.backingEnabled, overCapacity: true,
+        referenceMissing: true, referenceWarning: "A usable capacity reference has not been established. Published specifications are shown separately; no estimate is available from an unverified or missing diameter." };
     }
     var basis = core.capacityBasisForActualLine(reel, mainLine, state.lines);
     var capacity = core.calculateFullSpoolCapacity(reel, mainLine, { lineCatalog: state.lines });
@@ -856,8 +895,9 @@
       ? core.calculateActualLineBraidCapacityRange(reel, mainLine, state.lines)
       : null;
     if (!state.backingEnabled) {
-      var fullSpoolRetrieve = Number(reel.line_retrieve_in);
       return {
+        referenceWarning: reelTypeKey(reel) === "conventional" && reel.reference_diameter_provenance === "estimated"
+          ? "Estimated reference diameter, not manufacturer-verified. This is a compatibility estimate." : "",
         basis: basis,
         capacity: capacity,
         capacityRange: capacityRange,
@@ -866,7 +906,7 @@
         backingRange: null,
         backingEnabled: false,
         overCapacity: !(capacity > 0),
-        mainTurns: capacity > 0 && fullSpoolRetrieve > 0 ? core.calculateHandleTurns(capacity, fullSpoolRetrieve) : null,
+        mainTurns: capacity > 0 ? handleTurns(reel, capacity) : null,
         backingTurns: null
       };
     }
@@ -875,8 +915,9 @@
       ? core.calculateActualLineCalibratedBackingRange(reel, mainLine, desiredYards, backingLine, state.lines)
       : null;
     var overCapacity = !backing || backing.overCapacity || !(capacity > 0);
-    var retrieve = Number(reel.line_retrieve_in);
     return {
+      referenceWarning: reelTypeKey(reel) === "conventional" && reel.reference_diameter_provenance === "estimated"
+        ? "Estimated reference diameter, not manufacturer-verified. This is a compatibility estimate." : "",
       basis: basis,
       capacity: capacity,
       capacityRange: capacityRange,
@@ -885,13 +926,14 @@
       backingRange: backingRange,
       backingEnabled: true,
       overCapacity: overCapacity,
-      mainTurns: !overCapacity && retrieve > 0 ? core.calculateHandleTurns(desiredYards, retrieve) : null,
-      backingTurns: !overCapacity && backing && retrieve > 0 ? core.calculateHandleTurns(backing.backingYards, retrieve) : null
+      mainTurns: !overCapacity ? handleTurns(reel, desiredYards) : null,
+      backingTurns: !overCapacity && backing ? handleTurns(reel, backing.backingYards) : null
     };
   }
 
   function capacityFitHtml(fit) {
     if (fit.capacityResult) return window.ReelCalcCapacityPages.html(fit.capacityResult);
+    if (fit.referenceMissing) return '<span class="rc-fit-warning">' + escapeHtml(fit.referenceWarning) + '</span>';
     if (!(fit.capacity > 0)) return '<span class="rc-fit-warning">Capacity could not be calculated</span>';
     var html = '<span class="rc-fit-primary">' + escapeHtml(yardsLabel(fit.capacity, 0)) + "</span>";
     if (fit.capacityRange) {
@@ -905,6 +947,7 @@
 
   function backingFitHtml(fit, desiredYards) {
     if (fit.capacityResult) return textValue("Not part of this calculation");
+    if (fit.referenceMissing || (fit.backingEnabled && !fit.backing)) return textValue("Capacity reference unavailable");
     if (!fit.backingEnabled) {
       return '<span class="rc-fit-primary">No backing</span><span class="rc-value-note">The full spool estimate is main line only.</span>';
     }
@@ -929,7 +972,8 @@
     if (fit.basis.fallback) {
       note += ". This reel does not have a usable published braid rating, so ReelCalc is using its mono capacity as a fallback.";
     }
-    return '<span class="rc-fit-basis">' + escapeHtml(note) + "</span>";
+    return '<span class="rc-fit-basis">' + escapeHtml(note) + "</span>" +
+      (fit.referenceWarning ? '<span class="rc-fit-warning">' + escapeHtml(fit.referenceWarning) + '</span>' : '');
   }
 
   function backingTurnsHtml(fit) {
@@ -938,6 +982,12 @@
     if (fit.overCapacity) return textValue("Not applicable");
     if (fit.backing && fit.backing.backingYards < 0.5) return textValue("No backing needed");
     return turnsLabel(fit.backingTurns);
+  }
+
+  function mainTurnsHtml(fit) {
+    if (fit.referenceMissing) return textValue("Capacity reference unavailable");
+    if (fit.overCapacity) return textValue(state.backingEnabled ? "Reduce main-line amount" : "Unavailable");
+    return turnsLabel(fit.mainTurns);
   }
 
   function renderLineFit() {
@@ -956,7 +1006,10 @@
     var mainLine = state.lineRoles.main.line;
     var backingLine = state.lineRoles.backing.line;
     var desiredYards = Number(elements.mainLineYards.value);
-    if (!state.reelA || !state.reelB || !mainLine || (state.backingEnabled && (!backingLine || !(desiredYards > 0)))) {
+    var topshot = state.conventionalSetup && mainLine?.material === "Monofilament" && backingLine?.material === "Braid";
+    var amountLabel = document.querySelector('label[for="main-line-yards"]');
+    if (amountLabel) amountLabel.textContent = topshot ? "Monofilament topshot amount" : "Main line amount";
+    if (!state.reelA || !state.reelB || !mainLine || (state.backingEnabled && (!backingLine || !Number.isFinite(desiredYards) || !(desiredYards > 0)))) {
       elements.lineFitSummary.textContent = state.backingEnabled
         ? "Choose both lines and enter a main-line amount to compare line fit."
         : "Choose a main line to compare full-spool capacity.";
@@ -986,15 +1039,15 @@
     elements.lineFitSummary.innerHTML = state.backingEnabled
       ? "Comparing <strong>" + escapeHtml(lineLabel(mainLine)) + "</strong> over <strong>" +
         escapeHtml(lineLabel(backingLine)) + "</strong>, with <strong>" + escapeHtml(trimNumber(desiredYards, 0)) +
-        " yards of main line</strong>."
+        (topshot ? " yards of monofilament topshot</strong>." : " yards of main line</strong>.")
       : fitA.capacityResult || fitB.capacityResult
         ? "Capacity estimates for each reel and its selected line."
         : "Comparing a full spool of <strong>" + escapeHtml(lineLabel(mainLine)) + "</strong> with no backing.";
     var capacityRows = fitA.capacityResult || fitB.capacityResult ? [{label:"Selected main line", a:textValue(lineLabel(mainLine)), b:textValue(lineLabel(secondLine))}] : [];
     elements.lineFitComparison.innerHTML = ratingWarnings + comparisonTable(capacityRows.concat([
       { label: "Full spool estimate", a: capacityFitHtml(fitA), b: capacityFitHtml(fitB) },
-      { label: "Backing needed", a: backingFitHtml(fitA, desiredYards), b: backingFitHtml(fitB, desiredYards) },
-      { label: "Main-line handle turns", a: fitA.overCapacity ? textValue(state.backingEnabled ? "Reduce main-line amount" : "Unavailable") : turnsLabel(fitA.mainTurns), b: fitB.overCapacity ? textValue(state.backingEnabled ? "Reduce main-line amount" : "Unavailable") : turnsLabel(fitB.mainTurns) },
+      { label: topshot ? "Braid backing needed" : "Backing needed", a: backingFitHtml(fitA, desiredYards), b: backingFitHtml(fitB, desiredYards) },
+      { label: "Main-line handle turns", a: mainTurnsHtml(fitA), b: mainTurnsHtml(fitB) },
       { label: "Backing handle turns", a: backingTurnsHtml(fitA), b: backingTurnsHtml(fitB) },
       { label: "Capacity basis", a: basisHtml(fitA), b: basisHtml(fitB) }
     ]), state.reelA, state.reelB);
@@ -1038,7 +1091,7 @@
   }
 
   function sourceColumn(reel, page, position) {
-    var pageUrl = SITE_BASE + page.path;
+    var pageUrl = page.verifiedLive === true ? SITE_BASE + page.path : "";
     var wizardUrl = SITE_BASE + "/reelcalc-wizard?reel=" + encodeURIComponent(reel.id);
     var mainLine = state.lineRoles.main.line;
     if (position === "right" && !state.backingEnabled) {
@@ -1067,7 +1120,7 @@
       "<h3>", escapeHtml(displayName(reel)), "</h3>",
       "<p>See the complete line-capacity guide, continue with this reel preloaded in the Setup Wizard, or check its current price.</p>",
       '<div class="rc-action-links">',
-      '<a class="rc-action-link" data-comparison-action="reel-page"', attributes, ' href="', escapeHtml(pageUrl), '" target="_blank" rel="noopener">View full reel guide</a>',
+      pageUrl ? '<a class="rc-action-link" data-comparison-action="reel-page"' + attributes + ' href="' + escapeHtml(pageUrl) + '" target="_blank" rel="noopener">View full reel guide</a>' : '<span>Local draft: guide not published</span>',
       '<a class="rc-action-link is-secondary" data-comparison-action="wizard"', attributes, ' href="', escapeHtml(wizardUrl), '" target="_blank" rel="noopener">Open in Setup Wizard</a>',
       affiliate ? '<a class="rc-action-link is-amazon" data-comparison-action="amazon"' + attributes + ' data-link-type="' + affiliate.matchType + '" href="' + escapeHtml(affiliate.url) + '" target="_blank" rel="sponsored nofollow noopener">' + escapeHtml(affiliate.label) + "</a>" : "",
       "</div>",
@@ -1080,6 +1133,17 @@
     var settings = options || {};
     var reelA = state.reelA;
     var reelB = state.reelB;
+    var conventional = [reelA, reelB].some(function(reel) { return reel && reelTypeKey(reel) === "conventional"; });
+    if (conventional !== state.conventionalSetup) {
+      state.conventionalSetup = conventional;
+      if (conventional) {
+        elements.mainLineYards.value = "";
+        state.lineRoles.backing.line = null;
+        if (state.sourcePickers) state.sourcePickers.backing.setSelection({ source: "manufacturer", id: "" });
+        refreshLineRole("backing", "");
+      } else if (!elements.mainLineYards.value) elements.mainLineYards.value = "100";
+    }
+    elements.mainLineYards.placeholder = conventional ? "Enter amount" : "";
     var hasBothReels = Boolean(reelA && reelB);
     elements.swap.disabled = !hasBothReels;
     elements.copy.disabled = !hasBothReels;
@@ -1109,7 +1173,7 @@
       { label: "Reel type", a: textValue(humanizeReelType(reelA.reel_type)), b: textValue(humanizeReelType(reelB.reel_type)) },
       { label: "Weight", a: textValue(measurement(reelA.weight_oz, 1, " oz")), b: textValue(measurement(reelB.weight_oz, 1, " oz")) },
       { label: "Gear ratio", a: textValue(gearRatio(reelA.gear_ratio)), b: textValue(gearRatio(reelB.gear_ratio)) },
-      { label: "Retrieve", a: textValue(measurement(reelA.line_retrieve_in, 1, " in/turn")), b: textValue(measurement(reelB.line_retrieve_in, 1, " in/turn")) },
+      { label: "Retrieve", a: textValue(retrieveLabel(reelA)), b: textValue(retrieveLabel(reelB)) },
       { label: "Maximum drag", a: textValue(measurement(reelA.max_drag_lb, 1, " lb")), b: textValue(measurement(reelB.max_drag_lb, 1, " lb")) },
       { label: "Bearings", a: textValue(reelA.bearings), b: textValue(reelB.bearings) },
       { label: "MSRP", a: textValue(formatMoney(reelA.msrp_usd)), b: textValue(formatMoney(reelB.msrp_usd)) }
@@ -1130,9 +1194,10 @@
     ], reelA, reelB);
     renderLineFit();
 
+    elements.setups.closest("section").hidden = reelTypeKey(reelA) === "conventional" && reelTypeKey(reelB) === "conventional";
     elements.setups.innerHTML = comparisonTable([
-      { label: "Recommended braid", a: textValue(reelA.reelcalc_recommended_braid), b: textValue(reelB.reelcalc_recommended_braid) },
-      { label: "Mono / fluoro", a: textValue(reelA.reelcalc_recommended_mono_fluoro), b: textValue(reelB.reelcalc_recommended_mono_fluoro) },
+      { label: "Recommended braid", a: textValue(reelTypeKey(reelA) === "conventional" ? "Conventional recommendations are not available" : reelA.reelcalc_recommended_braid), b: textValue(reelTypeKey(reelB) === "conventional" ? "Conventional recommendations are not available" : reelB.reelcalc_recommended_braid) },
+      { label: "Mono / fluoro", a: textValue(reelTypeKey(reelA) === "conventional" ? "Choose your exact line above" : reelA.reelcalc_recommended_mono_fluoro), b: textValue(reelTypeKey(reelB) === "conventional" ? "Choose your exact line above" : reelB.reelcalc_recommended_mono_fluoro) },
       { label: "Best fit", a: textValue(reelA.reelcalc_use_case), b: textValue(reelB.reelcalc_use_case) }
     ], reelA, reelB);
 
@@ -1164,7 +1229,8 @@
     else url.searchParams.delete("backingLine");
     url.searchParams.set("backing", state.backingEnabled ? "on" : "off");
     var desiredYards = Number(elements.mainLineYards.value);
-    if (desiredYards > 0) url.searchParams.set("mainYards", trimNumber(desiredYards, 1));
+    if (Number.isFinite(desiredYards) && desiredYards > 0) url.searchParams.set("mainYards", trimNumber(desiredYards, 1));
+    else url.searchParams.delete("mainYards");
   }
 
   function updateUrl(mode) {
@@ -1177,7 +1243,8 @@
   }
 
   function comparisonShareUrl() {
-    var url = new URL(SITE_BASE + "/reel-comparison");
+    var draft = [state.reelA, state.reelB].some(function(reel) { return reel && pageForReel(reel)?.verifiedLive !== true; });
+    var url = new URL(draft ? window.location.href : SITE_BASE + "/reel-comparison");
     applyComparisonParameters(url);
     return url.href;
   }
@@ -1236,6 +1303,7 @@
     var previousB = state.reelB;
     state.reelA = null;
     state.reelB = null;
+    state.conventionalSetup = false;
     resetSelector("A", true);
     resetSelector("B", true);
     closeReelMenu("A");
@@ -1447,7 +1515,7 @@
         var material = button.dataset.material;
         var previous = state.lineRoles[role].line;
         state.lineRoles[role].material = material;
-        var closest = previous
+        var closest = previous && !(state.conventionalSetup && role === "backing")
           ? window.ReelCalcLineSelector.closestLine(state.lines, {
               material: material,
               lb: previous.lb,
@@ -1567,7 +1635,7 @@
     state.lineRoles.backing.material = "Monofilament";
     if (mainLine) state.lineRoles.main.material = mainLine.material;
     if (backingLine) state.lineRoles.backing.material = backingLine.material === "Braid" ? "Braid" : "Monofilament";
-    elements.mainLineYards.value = desiredYards > 0 ? trimNumber(desiredYards, 1) : "100";
+    elements.mainLineYards.value = Number.isFinite(desiredYards) && desiredYards > 0 ? trimNumber(desiredYards, 1) : state.conventionalSetup ? "" : "100";
     refreshLineRole("main", mainLine ? mainLine.id : "");
     refreshLineRole("backing", backingLine ? backingLine.id : "");
     if (state.sourcePickers) ["main", "backing"].forEach(function(role) {
@@ -1623,8 +1691,8 @@
   function chooseReelsFromParams(params, source) {
     var firstId = params.get("reel1") || "";
     var secondId = params.get("reel2") || "";
-    state.reelA = firstId ? state.reelById.get(firstId) || null : null;
-    state.reelB = secondId ? state.reelById.get(secondId) || null : null;
+    state.reelA = state.optionByReelId.get(firstId)?.reel || null;
+    state.reelB = state.optionByReelId.get(secondId)?.reel || null;
     if (state.reelA) syncSelectorFromReel("A", state.reelA);
     else resetSelector("A", true);
     if (state.reelB) syncSelectorFromReel("B", state.reelB);
@@ -1639,6 +1707,9 @@
     state.restoringHistory = true;
     try {
       var params = new URLSearchParams(window.location.search);
+      state.conventionalSetup = [params.get("reel1"), params.get("reel2")].some(function(id) {
+        return state.optionByReelId.get(id)?.type === "conventional";
+      });
       chooseLinesFromParams(params);
       chooseReelsFromParams(params, source || "other");
     } finally {
@@ -1694,13 +1765,14 @@
         fetch(assetUrl("data/reels.json?v=10"), { credentials: "omit" }),
         fetch(assetUrl("data/reel-pages.json"), { credentials: "omit" }),
         fetch(assetUrl("data/lines.json"), { credentials: "omit" }),
-        fetch(assetUrl("data/reel-affiliates.json"), { credentials: "omit" })
+        fetch(assetUrl("data/reel-affiliates.json"), { credentials: "omit" }),
+        loadConventionalCatalog()
       ]);
       if (!responses[0].ok || !responses[1].ok || !responses[2].ok || !responses[3].ok) {
         throw new Error("The verified reel, line, or purchase-link data could not be loaded.");
       }
-      var data = await Promise.all(responses.map(function(response) { return response.json(); }));
-      var reels = data[0];
+      var data = await Promise.all(responses.slice(0, 4).map(function(response) { return response.json(); }));
+      var reels = comparisonData().mergeCatalogs(data[0], responses[4]);
       var registry = data[1];
       state.lines = window.ReelCalcLineSelector.prepareLines(data[2]);
       mountSecondLineChoice();
@@ -1708,6 +1780,7 @@
       state.reelById = new Map(reels.map(function(reel) { return [reel.id, reel]; }));
       state.pageByReelId = new Map(registry.pages.map(function(page) { return [page.reelId, page]; }));
       state.options = registry.pages.map(function(page) {
+        if (!comparisonData().pageAvailable(page, window.location)) return null;
         var reel = state.reelById.get(page.reelId);
         if (!reel) return null;
         var type = reelTypeKey(reel);
@@ -1742,7 +1815,8 @@
       }));
       state.optionsByType = new Map([
         ["spinning", state.options.filter(function(option) { return option.type === "spinning"; })],
-        ["baitcasting", state.options.filter(function(option) { return option.type === "baitcasting"; })]
+        ["baitcasting", state.options.filter(function(option) { return option.type === "baitcasting"; })],
+        ["conventional", state.options.filter(function(option) { return option.type === "conventional"; })]
       ]);
       installEvents();
       await initializeLaboratory();
@@ -1754,6 +1828,23 @@
     } catch (error) {
       elements.results.hidden = true;
       setStatus(error.message || "The comparison tool could not load.", true);
+    }
+  }
+
+  async function loadConventionalCatalog() {
+    var controller = new AbortController();
+    var timeout = window.setTimeout(function() { controller.abort(); }, 5000);
+    try {
+      var response = await fetch(assetUrl("data/conventional-guide-reels.json"), { credentials: "omit", signal: controller.signal });
+      if (!response.ok) throw new Error("Conventional catalog unavailable");
+      var records = await response.json();
+      if (!Array.isArray(records)) throw new Error("Invalid conventional catalog");
+      return records;
+    } catch (_) {
+      state.conventionalCatalogUnavailable = true;
+      return [];
+    } finally {
+      window.clearTimeout(timeout);
     }
   }
 

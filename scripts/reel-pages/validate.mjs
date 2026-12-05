@@ -1,4 +1,5 @@
 import { recommendedBackingStrength } from "./recommendations.mjs";
+import { isConventional, conventionalReferenceReady } from "./conventional.mjs";
 
 function duplicateValues(values) {
   const seen = new Set();
@@ -27,7 +28,20 @@ function decodeBasicHtmlEntities(value) {
     .replace(/&gt;/g, ">");
 }
 
+function exactPublishedCapacityInIntro(reel, intro) {
+  const numberPattern = value => String(value).replace(/\./g, "\\.");
+  return (reel.raw?.published_capacity_ratings || []).some(row => {
+    if (!(row.length > 0)) return false;
+    const units = row.unit === "m" ? "m(?:eters?)?" : "(?:yards?|yds?)";
+    const length = new RegExp(`\\b${numberPattern(row.length)}[ -]+${units}\\b`, "i");
+    const rating = row.diameterMm > 0 ? new RegExp(`\\b${numberPattern(row.diameterMm)}\\s*mm\\b`, "i")
+      : row.strengthLb > 0 ? new RegExp(`\\b${numberPattern(row.strengthLb)}\\s*(?:lb|pounds?)\\b`, "i") : null;
+    return length.test(intro) && rating?.test(intro);
+  });
+}
+
 export function validateGeneratedPage({ html, reel, model, registry, projectFiles }) {
+  const conventional = isConventional(reel);
   const visibleText = decodeBasicHtmlEntities(html
     .replace(/<!--[\s\S]*?-->/g, "")
     .replace(/<script[\s\S]*?<\/script>/gi, "")
@@ -36,6 +50,7 @@ export function validateGeneratedPage({ html, reel, model, registry, projectFile
   const ids = [...html.matchAll(/\sid=["']([^"']+)["']/gi)].map((match) => match[1]);
   const duplicateIds = duplicateValues(ids);
   const registeredPaths = new Set([
+    ...(conventional ? ["/", "/conventional-reels"] : []),
     registry.wizardPath,
     registry.comparisonPath || "/reel-comparison",
     ...registry.pages.map((page) => page.path),
@@ -78,7 +93,7 @@ export function validateGeneratedPage({ html, reel, model, registry, projectFile
         Boolean(model.page.imageAlt),
       "A verified product image or alt text is missing."
     ),
-    check("Capacity data exists", reel.capacityYards > 0 && reel.ratedLineDiameterIn > 0, "Capacity fields are missing."),
+    check("Capacity data exists", conventional ? model.capacityRows.length > 0 : reel.capacityYards > 0 && reel.ratedLineDiameterIn > 0, "Capacity fields are missing."),
     check(
       "Capacity data matches source",
       html.includes(`data-capacity-yards="${reel.capacityYards}"`) &&
@@ -89,14 +104,14 @@ export function validateGeneratedPage({ html, reel, model, registry, projectFile
     check("Calculator preload is valid", projectFiles.calculatorExists && projectFiles.coreExists, "Shared calculator or core file is missing."),
     check(
       "Main-line preload is reel-appropriate",
-      Number(model.calculatorDefaults?.mainLineLb) > 0 &&
+      conventional ? model.calculatorDefaults?.defaultMode === "capacity" && !model.calculatorDefaults.mainLineYards : Number(model.calculatorDefaults?.mainLineLb) > 0 &&
         Number(model.calculatorDefaults?.mainLineYards) > 0 &&
         Number(model.calculatorDefaults?.mainLineDiameterIn) > 0,
       "Main-line preload is missing."
     ),
     check(
       "Backing preload follows practical size and braid-strength guidance",
-      Number(model.calculatorDefaults?.backingLb) === recommendedBackingStrength(
+      conventional ? !model.calculatorDefaults?.backingLb && !model.calculatorDefaults?.backingDiameterIn : Number(model.calculatorDefaults?.backingLb) === recommendedBackingStrength(
         reel,
         model.calculatorDefaults?.mainLineLb
       ) && Number(model.calculatorDefaults?.backingDiameterIn) > 0,
@@ -104,7 +119,7 @@ export function validateGeneratedPage({ html, reel, model, registry, projectFile
     ),
     check(
       "Calculator preload values are embedded",
-      /data-main-line-lb="[^"]+"[\s\S]*data-main-line-yards="[^"]+"[\s\S]*data-backing-diameter-in="[^"]+"/i.test(html),
+      conventional ? html.includes('data-default-mode="capacity"') && html.includes('data-main-line-yards=""') && html.includes('data-backing-lb=""') : /data-main-line-lb="[^"]+"[\s\S]*data-main-line-yards="[^"]+"[\s\S]*data-backing-diameter-in="[^"]+"/i.test(html),
       "Generated calculator preload attributes are missing."
     ),
     check("Wizard points to correct reel", html.includes(expectedWizardUrl), "Wizard reel ID is wrong."),
@@ -135,6 +150,7 @@ export function validateGeneratedPage({ html, reel, model, registry, projectFile
     check(
       "Specification fallback remains model-specific",
       model.introDetailMode !== "verified-specifications" ||
+        (conventional && exactPublishedCapacityInIntro(reel, model.intro)) ||
         [reel.retrieveIn, reel.weightOz, reel.maxDragLb, reel.capacityYards]
           .some((value) => value > 0 && model.intro.includes(String(value))) ||
         (reel.raw?.published_capacity_ratings || []).some(row => row.length > 0 && model.intro.includes(row.length + " " + (row.unit === "m" ? "m" : "yards"))) ||
@@ -147,14 +163,19 @@ export function validateGeneratedPage({ html, reel, model, registry, projectFile
     check("No dummy URLs remain", !/href=["'](?:#|javascript:|https?:\/\/example\.com)/i.test(html), "Dummy URL remains."),
     check("No empty affiliate buttons appear", !/reelcalc-affiliate-link[^>]*>\s*<\/a>/i.test(html), "An empty affiliate button exists."),
     check("Internal links use known URLs", unknownInternalLinks.length === 0, `Unknown links: ${unknownInternalLinks.join(", ")}`),
-    check("Related reels are focused", relatedCount >= 4 && relatedCount <= 6, `Expected 4-6 related reels; found ${relatedCount}.`),
+    check("Related reels are focused", relatedCount >= (conventional ? 0 : 4) && relatedCount <= 6, `Unexpected related-reel count: ${relatedCount}.`),
     ...requiredSections.map((section) =>
       check(`${section} section present`, html.includes(`data-section="${section}"`), `Missing ${section} section.`)
     ),
     check("H1 is present", /<h1>[\s\S]+?<\/h1>/i.test(html), "H1 is missing."),
     check("No duplicate HTML IDs", duplicateIds.length === 0, `Duplicate IDs: ${duplicateIds.join(", ")}`),
     check("Mobile stylesheet remains available", projectFiles.mobileCssPresent, "Shared page CSS has no mobile media query."),
-    check("No fabricated specifications", reel.warnings.length === 0, `Data warnings: ${reel.warnings.join("; ")}`),
+    check("No fabricated specifications", conventional ? conventionalReferenceReady(reel) || model.referenceReady === false : reel.warnings.length === 0, `Data warnings: ${reel.warnings.join("; ")}`),
+    ...(conventional ? [
+      check("No conventional automated recommendations", !/Best overall range|Suggested starting setup|guided line and backing recommendation/.test(visibleText), "Conventional page contains an automatic recommendation."),
+      check("Conventional category is explicit", html.includes('data-reel-category="conventional"'), "Missing category marker."),
+      check("Reference uncertainty is disclosed", reel.raw.reference_diameter_provenance !== "estimated" || /Where a manufacturer diameter is unavailable, ReelCalc estimates it/.test(visibleText), "Estimated reference lacks its disclosure.")
+    ] : []),
     check("No accidental duplicate reel-page URL", duplicatePagePaths.length === 0, `Duplicate paths: ${duplicatePagePaths.join(", ")}`),
     check("Existing page URL is preserved", model.page.path.startsWith("/"), "No registered page URL.")
   ];

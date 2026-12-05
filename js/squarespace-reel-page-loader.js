@@ -18,9 +18,17 @@
     return new URL(relativePath, assetBase).href;
   }
 
-  function loadStylesheet() {
-    var href = assetUrl("css/reel-page.css?v=4");
-    if (document.querySelector('link[data-reelcalc-reel-page-css]')) return;
+  function isConventionalEntry(entry) {
+    return entry && entry.calculator && entry.calculator.catalog === "conventional";
+  }
+
+  function loadStylesheet(conventional) {
+    var href = assetUrl(conventional ? "css/reel-page.css?v=conventional-pages-20261205" : "css/reel-page.css?v=4");
+    var existing = document.querySelector('link[data-reelcalc-reel-page-css]');
+    if (existing) {
+      if (conventional) existing.href = href;
+      return;
+    }
     var link = document.createElement("link");
     link.rel = "stylesheet";
     link.href = href;
@@ -141,7 +149,7 @@
     });
   }
 
-  function sectionKey(content, index) {
+  function sectionKey(content, index, conventional) {
     if (index === 0) return "introduction";
     var heading = content.querySelector("h2");
     var text = heading ? heading.textContent.trim().toLowerCase() : "";
@@ -150,6 +158,7 @@
     if (text.indexOf("use the pre-loaded") === 0) return "calculator";
     if (text.indexOf("real-world") === 0) return "real-world-test";
     if (text.indexOf("best line setup") === 0) return "best-line-setup";
+    if (conventional && text.indexOf("line setup planning") === 0) return "best-line-setup";
     if (text.indexOf("line capacity") >= 0) return "line-capacity";
     if (/ specs$/.test(text)) return "specifications";
     if (/ faqs$/.test(text)) return "faqs";
@@ -222,7 +231,16 @@
     if (!section) return;
     var content = section.querySelector(".reelcalc-page-content") || section;
     replaceRelatedLinkList(content, "compare similar reels", entry.related);
+    if (isConventionalEntry(entry)) {
+      replaceRelatedLinkList(content, "more conventional reel guides", entry.related);
+      Array.from(content.querySelectorAll("h3")).forEach(function(heading) {
+        if (heading.textContent.trim().toLowerCase() === "compare similar reels") heading.textContent = "More Conventional Reel Guides";
+      });
+    }
     prependHelpfulResource(content, entry.sizeGuide);
+    if (isConventionalEntry(entry)) prependHelpfulResource(content, {
+      label: "Fishing Line Setup Guides", path: "/fishing-line-setup-guides"
+    });
   }
 
   function insertRealWorldTest(description, entry) {
@@ -258,10 +276,25 @@
   function updateExactPageContent(description, entry) {
     var content = entry.content;
     if (!content) return;
+    var conventional = isConventionalEntry(entry);
 
     function firstParagraph(sectionName) {
       var section = description.querySelector('[data-section="' + sectionName + '"]');
       return section ? section.querySelector("p") : null;
+    }
+
+    if (conventional) {
+      var quick = description.querySelector('[data-section="quick-answer"]');
+      var quickHeading = quick && quick.querySelector("h2");
+      var answer = quick && quick.querySelector("h2 + div");
+      if (quickHeading) quickHeading.textContent = quickHeading.textContent.replace(/^Quick Answer: Best Line for /i, "Quick Answer: Line Capacity for ");
+      if (answer && typeof content.quickAnswer === "string" && content.quickAnswer.trim()) {
+        var paragraph = document.createElement("p");
+        paragraph.textContent = content.quickAnswer;
+        answer.replaceChildren(paragraph);
+      }
+      var calculatorIntro = firstParagraph("calculator");
+      if (calculatorIntro && content.calculatorIntro) calculatorIntro.textContent = content.calculatorIntro;
     }
 
     var who = firstParagraph("who-is-this-reel-for");
@@ -327,7 +360,10 @@
       Array.from(faqSection.querySelectorAll("h3")).forEach(function(heading) {
         var question = heading.textContent.trim().toLowerCase();
         var text = question.indexOf("how much line does") === 0 ? content.faqCapacity
-          : question.indexOf("what size braid is best for") === 0 ? content.faqBraid : null;
+          : question.indexOf("what size braid is best for") === 0 ? content.faqBraid
+          : conventional && question.indexOf("how should i choose braid for") === 0 ? content.faqBraid
+          : conventional && question.indexOf("can i calculate braid backing under a monofilament topshot") === 0 ? content.faqTopshot : null;
+        if (conventional) heading.textContent = heading.textContent.replace(/^What Size Braid Is Best for /i, "How Should I Choose Braid for ");
         if (!text) return;
         var answer = heading.nextElementSibling;
         if (answer && answer.tagName === "P") answer.textContent = text;
@@ -340,13 +376,19 @@
     description.dataset.reelcalcEnhanced = "true";
     description.dataset.reelId = entry.reelId;
     description.classList.add("reelcalc-reel-page");
+    var conventional = isConventionalEntry(entry);
+    if (conventional) {
+      description.dataset.reelCategory = "conventional";
+      var breadcrumb = description.querySelector('nav[aria-label="Breadcrumb"]');
+      if (breadcrumb) breadcrumb.classList.add("reelcalc-breadcrumb");
+    }
 
     var rawSections = Array.from(description.children).filter(function(child) {
       return child.tagName === "DIV";
     });
 
     rawSections.forEach(function(content, index) {
-      var key = sectionKey(content, index);
+      var key = sectionKey(content, index, conventional);
       var section = document.createElement("section");
       section.className = "reelcalc-page-section";
       section.dataset.section = key;
@@ -373,9 +415,11 @@
         if (calculator) {
           calculator.dataset.reelcalcCalculator = "true";
           calculator.dataset.reelId = entry.reelId;
-          // Conventional guides use the same calculator, outside the two Wizard categories.
-          if (entry.calculator.catalog === "conventional") {
+          // Restore the exact-line mode and catalog removed by the CSV importer.
+          if (conventional) {
             calculator.dataset.reelsUrl = assetUrl("data/conventional-guide-reels.json");
+            calculator.dataset.reelCategory = "conventional";
+            calculator.dataset.defaultMode = "capacity";
           }
           calculator.dataset.mainLineLb = entry.calculator.mainLineLb;
           calculator.dataset.mainLineYards = entry.calculator.mainLineYards;
@@ -517,6 +561,12 @@
         item: canonicalUrl
       }
     ];
+    if (isConventionalEntry(entry)) {
+      breadcrumbs[0].name = "Home";
+      breadcrumbs[1].name = "Fishing Line Setup Guides";
+      breadcrumbs[1].item = "https://www.reelcalc.com/fishing-line-setup-guides";
+      breadcrumbs[2].name = entry.pageTitle.replace(/ Line Capacity & Reel Setup Guide$/, "");
+    }
     var article = {
       "@type": "Article",
       "@id": `${canonicalUrl}#article`,
@@ -669,7 +719,7 @@
 
     var slug = loaderScript.dataset.pageSlug ||
       decodeURIComponent(location.pathname.split("/").filter(Boolean).pop() || "");
-    fetch(assetUrl("data/reel-page-embeds.json?v=16"), { credentials: "omit" })
+    fetch(assetUrl("data/reel-page-embeds.json?v=conventional-pages-20261205"), { credentials: "omit" })
       .then(function(response) {
         if (!response.ok) throw new Error("Reel page mapping returned HTTP " + response.status + ".");
         return response.json();
@@ -680,6 +730,8 @@
           : slug;
         var entry = manifest.pages && manifest.pages[canonicalSlug];
         if (!entry) throw new Error("No verified ReelCalc page mapping exists for this URL.");
+        var conventional = isConventionalEntry(entry);
+        if (conventional) loadStylesheet(true);
 
         applyPageMetadata(entry);
 
@@ -689,8 +741,8 @@
         });
 
         return Promise.all([
-          loadScript("js/reel-page-calculator.js?v=17", "ReelCalcReelPageCalculator"),
-          loadScript("js/reel-page-runtime.js?v=4", "ReelCalcReelPageRuntime")
+          loadScript(conventional ? "js/reel-page-calculator.js?v=conventional-pages-20261205" : "js/reel-page-calculator.js?v=17", "ReelCalcReelPageCalculator"),
+          loadScript(conventional ? "js/reel-page-runtime.js?v=conventional-pages-20261205" : "js/reel-page-runtime.js?v=4", "ReelCalcReelPageRuntime")
         ]).then(function(services) {
           if (services[0] && services[0].initialize) services[0].initialize();
           if (services[1] && services[1].initialize) services[1].initialize();

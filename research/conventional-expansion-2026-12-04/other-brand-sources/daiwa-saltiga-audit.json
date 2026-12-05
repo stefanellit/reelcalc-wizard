@@ -1,0 +1,122 @@
+{
+  "id": "daiwa-saltiga-ld-80-2spd-sagld80-2spd",
+  "sku": "SAGLD80-2SPD",
+  "brand": "Daiwa",
+  "model": "Saltiga LD 80-2SPD",
+  "checked_date": "2026-12-04",
+  "action": "Audit only; existing catalog, ID and registry entry are not modified and this reel is not included in reels.",
+  "capacity_verification_status": "verified_manufacturer_published_pound_test_ratings",
+  "source_url": "https://daiwa.us/collections/saltwater-conventional-reels/products/saltiga-lever-drag-copy",
+  "source_file": "research/conventional-expansion-2026-12-04/other-brand-sources/daiwa-saltiga-audit.json",
+  "source_access_note": "Official-page indexed specification table contains all three ratings. Direct page text also confirms 120 lb braid / 700 yd, but the dynamic table was omitted in direct-open extraction. No retailer data substituted.",
+  "published_capacity_ratings": [
+    {
+      "material": "mono",
+      "strengthLb": 80,
+      "length": 350,
+      "unit": "yd",
+      "sourceUrl": "https://daiwa.us/collections/saltwater-conventional-reels/products/saltiga-lever-drag-copy",
+      "checkedDate": "2026-12-04"
+    },
+    {
+      "material": "braid",
+      "lineBrand": "J-Braid",
+      "strengthLb": 120,
+      "length": 700,
+      "unit": "yd",
+      "sourceUrl": "https://daiwa.us/collections/saltwater-conventional-reels/products/saltiga-lever-drag-copy",
+      "checkedDate": "2026-12-04"
+    },
+    {
+      "material": "braid",
+      "lineBrand": "J-Braid",
+      "strengthLb": 150,
+      "length": 550,
+      "unit": "yd",
+      "sourceUrl": "https://daiwa.us/collections/saltwater-conventional-reels/products/saltiga-lever-drag-copy",
+      "checkedDate": "2026-12-04"
+    }
+  ],
+  "existing_reference_diameter": {
+    "value_in": 0.035,
+    "classification": "estimated",
+    "manufacturer_verified": false,
+    "origin": "The November import calls ReelCalcCore.assumedRatingDiameter(material, lb). Existing calculator-core.js maps 80 lb mono to 0.035 in.",
+    "local_evidence": [
+      {
+        "file": "scripts/reel-expansion-2026-11-14/build.mjs",
+        "line": 78,
+        "observation": "capacity_options obtains diameter_in from core.assumedRatingDiameter, not from Daiwa."
+      },
+      {
+        "file": "js/calculator-core.js",
+        "line": 13,
+        "observation": "Existing mono lookup maps 80 to 0.035."
+      },
+      {
+        "file": "research/reel-expansion-2026-11-14/requested.json",
+        "observation": "SAGLD80-2SPD diameter array is empty and notes say no exact-model diameter was verified."
+      }
+    ],
+    "derived_spool_space": 0.42875,
+    "derived_spool_space_classification": "Computed from the estimated diameter, not a measured spool volume or manufacturer verification.",
+    "rating_and_diameter_must_remain_separate": true
+  },
+  "verified_specifications": {
+    "generation": "2026 Saltiga Lever Drag 80 2-Speed",
+    "drag_system": "Lever drag; ATD carbon drag",
+    "gear_ratios": {
+      "high": 3.9,
+      "low": 1.7
+    },
+    "retrieve_by_gear": {
+      "high": 48.6,
+      "low": 21.6
+    },
+    "retrieve_unit": "inches per handle turn",
+    "max_drag_lb": 59.5,
+    "weight_oz": 60,
+    "bearings": "6 CRBB",
+    "source_scope": "Daiwa US product-table values only",
+    "retrieve_by_gear_verified": true,
+    "retrieve_by_gear_status": "verified_exact_sku_manufacturer",
+    "retrieve_by_gear_source_url": "https://daiwa.us/collections/saltwater-conventional-reels/products/saltiga-lever-drag-copy",
+    "retrieve_evidence": {
+      "sku": "SAGLD80-2SPD",
+      "checked_date": "2026-12-04",
+      "source_url": "https://daiwa.us/collections/saltwater-conventional-reels/products/saltiga-lever-drag-copy",
+      "source_file": "research/conventional-expansion-2026-12-04/other-brand-sources/daiwa-saltiga-audit.json",
+      "manufacturer_column_labels": [
+        "GEAR RATIO",
+        "GEAR RATIO LOW",
+        "LINE PER CRANK (IN)",
+        "LINE PER LOW GEAR TURN"
+      ],
+      "published_values": {
+        "high_ratio": 3.9,
+        "low_ratio": 1.7,
+        "high_in_per_turn": 48.6,
+        "low_in_per_turn": 21.6
+      },
+      "retrieval_method": "Official-page indexed specification table.",
+      "derived_from_gear_ratio": false
+    }
+  },
+  "recommended_parent_changes": {
+    "preserve_id": true,
+    "preserve_published_capacity_ratings": true,
+    "reference_diameter_provenance": "estimated",
+    "capacity_warning": "80 lb / 350 yd is manufacturer-published. The 0.035 in reference is a ReelCalc mono estimate, not Daiwa diameter data; calculated capacities remain estimates.",
+    "data_source_label": "Manufacturer-published pound-test capacity; estimated mono reference diameter.",
+    "do_not_mark_diameter_verified": true,
+    "do_not_create_duplicate_reel": true,
+    "line_retrieve_in": null,
+    "retrieve_by_gear": {
+      "high": 48.6,
+      "low": 21.6
+    },
+    "safeguards": "Use existing normalization and capacity resolver; do not mark estimated references as manufacturer_capacity_ratings or bypass quality gates.",
+    "retrieve_by_gear_verified": true
+  },
+  "historical_discrepancy_note": "Existing November research records a US launch-release weight/bearing discrepancy. This audit confirms the US product-table 60 oz / 6 CRBB figures only; it does not re-verify or average the launch-release values."
+}

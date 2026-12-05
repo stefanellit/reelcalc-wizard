@@ -63,11 +63,48 @@
     return [reel.brand, reel.model, reel.size_label || reel.size_class].filter(Boolean).join(" ");
   }
 
+  function isConventional(reel) {
+    return /conventional|overhead/i.test(String(reel.reel_type || ""));
+  }
+
+  function isTwoSpeed(reel) {
+    return Number(reel.speed_count) === 2 || /two[ -]?speed|2[ -]?(?:spd|speed)|\bhigh\b.*\blow\b/i.test(
+      [reel.gear_ratio, reel.model, reel.size_label, reel.sku].join(" ")
+    ) || Object.keys(reel.retrieve_by_gear || {}).length > 1 || /\d(?:\.\d+)?(?::1)?\s*\/\s*\d/.test(String(reel.gear_ratio || ""));
+  }
+
+  function verifiedRetrieves(reel) {
+    return Object.entries(reel.retrieve_by_gear || {}).flatMap(function(pair) {
+      var gear = pair[0], entry = pair[1];
+      var value = Number(typeof entry === "object" ? entry && entry.inches_per_turn : entry);
+      var verified = typeof entry === "object" ? entry && entry.verified === true : reel.retrieve_by_gear_verification_status === "verified";
+      var source = typeof entry === "object" ? entry && entry.source_url : reel.retrieve_by_gear_source_url || reel.source_url;
+      return value > 0 && Number.isFinite(value) && verified && /^https:\/\//.test(source || "") ? [{ gear: gear, inches: value }] : [];
+    });
+  }
+
+  function conventionalReferenceReady(reel) {
+    var provenance = reel.reference_diameter_provenance;
+    var printed = reel.reference_from_printed_diameter === true && (reel.manufacturer_capacity_ratings || []).some(function(row) {
+      return row.reel_id === reel.id && row.calculation_eligible === true && row.normalized?.diameter_mm > 0 && row.normalized?.capacity_meters > 0;
+    });
+    var anchors = (reel.manufacturer_capacity_ratings || []).some(function(row) {
+      return row && row.reel_id === reel.id && ["mono", "braid"].includes(row.material) && row.calculation_eligible === true &&
+        ["verified_source", "reviewed_physical_source"].includes(row.verification_status) &&
+        Number.isFinite(row.normalized?.diameter_mm) && row.normalized.diameter_mm > 0 &&
+        Number.isFinite(row.normalized?.capacity_meters) && row.normalized.capacity_meters > 0;
+    });
+    return reel.capacity_status === "ready" && !(reel.data_warnings || []).length &&
+      (anchors || (Number(reel.capacity_yards) > 0 && Number(reel.rated_line_diameter_in) > 0 &&
+      Boolean(printed || ["verified", "estimated"].includes(provenance) || (provenance?.status === "verified" && /^https:\/\//.test(provenance.source_url || "")))));
+  }
+
   function renderLoadError(mount, message) {
     mount.innerHTML = '<div class="reelcalc-page-status" role="status">' + escapeHtml(message) + "</div>";
   }
 
-  function defaultsForMount(mount) {
+  function defaultsForMount(mount, conventional) {
+    if (conventional) return { mainLineLb: null, mainLineYards: null, mainLineDiameterIn: null, backingLb: null, backingDiameterIn: null, mainLineId: "", backingLineId: "" };
     return {
       mainLineLb: Number(mount.dataset.mainLineLb) || 15,
       mainLineYards: Number(mount.dataset.mainLineYards) || 150,
@@ -119,24 +156,27 @@
   }
 
   function calculatorTemplate(reel, defaults) {
+    var conventional = isConventional(reel);
+    var gears = conventional && isTwoSpeed(reel) ? verifiedRetrieves(reel) : [];
     return `
       <style>
         :host{color:#1f2528;display:block;font-family:Arial,sans-serif;--green:#2f7d32;--green-dark:#256728;--blue:#24688f;--border:#d8dee2;--soft:#f4f7f6;--muted:#5e666a}*{box-sizing:border-box}.calculator{margin:18px auto;max-width:720px;padding:14px 0}.reel-name{color:var(--muted);font-size:13px;margin:0 0 10px;text-align:center}.starting-setup{background:#eef7ef;border-left:4px solid var(--green);border-radius:6px;font-size:13px;line-height:1.5;margin:0 0 14px;padding:11px 12px}.starting-setup .small-button{margin-left:6px}.toolbar{display:grid;gap:10px;margin-bottom:14px}.segmented{background:#f0f2f2;border:1px solid var(--border);border-radius:8px;display:grid;grid-template-columns:1fr 1fr;padding:3px}.segment-button,.material-button{background:transparent;border:0;border-radius:6px;color:#4f585c;cursor:pointer;font:inherit;font-size:13px;font-weight:800;min-height:42px;padding:8px}.segment-button.active,.material-button.active{background:#fff;box-shadow:0 1px 4px rgba(0,0,0,.12);color:#1f2528}.mode-note{color:var(--muted);font-size:13px;margin:0;text-align:center}.guidance{align-items:center;background:#f2f7fa;border-left:4px solid var(--blue);display:flex;font-size:13px;gap:8px;line-height:1.45;margin:14px 0;padding:10px 12px}.info-button{background:transparent;border:1px solid #8a969b;border-radius:50%;color:#344247;cursor:pointer;flex:0 0 auto;font-size:12px;font-weight:800;height:22px;margin:0;padding:0;width:22px}.line-selector{border:1px solid var(--border);border-radius:8px;margin-top:14px;padding:14px}.main-selector{border-left:5px solid var(--green)}.backing-selector{border-left:5px solid #6d5b91}.line-selector-head{align-items:center;display:flex;gap:10px;justify-content:space-between}.line-selector-actions{align-items:center;display:flex;flex-wrap:wrap;gap:7px;justify-content:flex-end}.line-selector h3{font-size:16px;letter-spacing:0;margin:0}.text-button{background:transparent;border:0;color:#215e86;cursor:pointer;font-size:12px;font-weight:700;padding:5px;text-decoration:underline;text-underline-offset:3px}.text-button.active{color:#7a3f17}.no-backing-button{background:#f5f1f8;border:1px solid #8d7baa;border-radius:6px;color:#55456f;cursor:pointer;font-size:12px;font-weight:800;min-height:36px;padding:7px 10px}.no-backing-button:hover{background:#ebe4f1}.material-tabs{display:grid;gap:5px;grid-template-columns:repeat(4,minmax(0,1fr));margin:12px 0}.material-button{border:1px solid var(--border);min-width:0}.material-button.active{background:#e9f4ea;border-color:#80aa83;box-shadow:none;color:#1f5622}label{display:block;font-size:13px;font-weight:700;letter-spacing:0;margin:10px 0 4px}select,input{background:#fff;border:1px solid #bcc5c9;border-radius:6px;color:#111;font:inherit;min-height:44px;padding:8px;width:100%}select:focus,input:focus,button:focus-visible{outline:3px solid rgba(36,104,143,.2);outline-offset:1px}.selection-detail{color:var(--muted);font-size:12px;line-height:1.45;margin:7px 0 0}.field-grid{display:grid;gap:10px;grid-template-columns:1fr 1fr}.length-field{background:var(--soft);border-radius:8px;margin:12px 0 0;padding:12px}.calculate-button{background:var(--green);border:0;border-radius:7px;color:#fff;cursor:pointer;font-size:16px;font-weight:800;margin-top:16px;min-height:48px;padding:11px 16px;width:100%}.calculate-button:hover{background:var(--green-dark)}.advanced{border-top:1px solid var(--border);margin-top:16px;padding-top:12px}.advanced summary{color:var(--muted);cursor:pointer;font-size:13px;font-weight:700}.output{margin-top:18px;min-height:48px}.output:empty{display:none}.result{border:1px solid var(--border);border-radius:8px;overflow:hidden}.result-head{background:#edf6ee;border-left:6px solid var(--green);padding:16px}.result-kicker{color:#315c34;display:block;font-size:12px;font-weight:800;text-transform:uppercase}.result-number{color:#235e27;display:block;font-size:32px;font-weight:900;line-height:1.15;margin-top:4px}.result-subtitle{margin:5px 0 0}.basis{align-items:flex-start;background:#f5f7f8;display:flex;font-size:13px;gap:8px;padding:11px 14px}.setup-summary{display:grid;gap:1px;background:var(--border);grid-template-columns:1fr 1fr}.summary-item{background:#fff;padding:13px}.summary-item span{color:var(--muted);display:block;font-size:12px}.summary-item strong{display:block;font-size:14px;margin-top:3px}.practical-warning{background:#fff8e5;border-left:4px solid #ad7b00;color:#5f4607;font-size:13px;line-height:1.5;margin:12px 14px;padding:10px 12px}.result-note{color:var(--muted);font-size:12px;line-height:1.5;margin:0;padding:12px 14px}.affiliate-grid{border-top:1px solid var(--border);display:grid;gap:10px;padding:14px}.affiliate-card{background:#f7f8f8;border:1px solid var(--border);border-radius:7px;padding:12px}.affiliate-card strong{display:block;font-size:14px}.affiliate-card p{color:var(--muted);font-size:12px;margin:5px 0 10px}.affiliate-link{align-items:center;background:var(--green);border-radius:6px;color:#fff!important;display:inline-flex;font-size:13px;font-weight:800;min-height:40px;padding:9px 12px;text-decoration:none!important}.disclosure{color:var(--muted);display:block;font-size:10px;line-height:1.4;margin-top:8px}.savings{background:#eef7ef;border-left:4px solid var(--green);font-size:13px;line-height:1.5;margin:12px 14px;padding:10px 12px}.turns{border-top:1px solid var(--border);font-size:13px;line-height:1.6;padding:13px 14px}.error{background:#fff8e5;border:1px solid #d7a72f;border-radius:7px;color:#5f4607;padding:13px}.hidden{display:none!important}.modal-overlay{align-items:center;background:rgba(0,0,0,.6);display:none;inset:0;justify-content:center;position:fixed;z-index:9999}.modal{background:#fff;border-radius:8px;color:#1f2528;max-width:440px;padding:20px;width:90%}.modal h3{font-size:18px;margin:0 0 10px}.modal p{line-height:1.55;margin:0}.modal-close{background:#3e484c;border:0;border-radius:6px;color:#fff;cursor:pointer;font-weight:700;margin-top:18px;min-height:42px;width:100%}@media(max-width:520px){.calculator{padding:4px 0}.segment-button,.material-button{font-size:12px;padding:7px 4px}.material-tabs{grid-template-columns:repeat(2,minmax(0,1fr))}.field-grid,.setup-summary{grid-template-columns:1fr}.result-number{font-size:29px}.line-selector-head{align-items:flex-start;flex-direction:column;gap:5px}.line-selector-actions{justify-content:flex-start;width:100%}.text-button{padding-left:0}.guidance{align-items:flex-start}}
       </style>
+      <style>select,input{min-width:0}.calculator{overflow-wrap:anywhere}.segmented{grid-template-columns:repeat(2,minmax(0,1fr))}[hidden]{display:none!important}</style>
       <div class="calculator">
         <p class="reel-name">Pre-loaded for ${escapeHtml(displayName(reel))}</p>
-        <div class="starting-setup">
+        ${conventional ? "" : `<div class="starting-setup">
           <strong>Suggested starting setup:</strong> <span data-role="recommended-summary">${escapeHtml(defaults.mainLineLb)} lb braid, ${escapeHtml(defaults.mainLineYards)} yards, over ${escapeHtml(defaults.backingLb)} lb mono backing</span>. Using more backing can reduce how much premium line you need.
           <button type="button" class="text-button small-button" data-action="recommended">Use suggested setup</button>
-        </div>
+        </div>`}
         <div class="toolbar">
           <div class="segmented" role="group" aria-label="Measurement units">
             <button type="button" class="segment-button active" data-action="unit" data-unit="standard">Standard</button>
             <button type="button" class="segment-button" data-action="unit" data-unit="metric">Metric</button>
           </div>
           <div class="segmented" role="group" aria-label="Calculator mode">
-            <button type="button" class="segment-button active" data-action="mode" data-mode="backing">Backing + Main Line</button>
-            <button type="button" class="segment-button" data-action="mode" data-mode="capacity">Capacity Only</button>
+            <button type="button" class="segment-button active" data-action="mode" data-mode="backing">${conventional ? "Backing + Main Line / Topshot" : "Backing + Main Line"}</button>
+            <button type="button" class="segment-button" data-action="mode" data-mode="capacity">${conventional ? "Full Spool Capacity" : "Capacity Only"}</button>
           </div>
           <p class="mode-note" data-role="mode-note">Choose your main-line amount, then ReelCalc calculates the backing.</p>
         </div>
@@ -146,15 +186,16 @@
         </div>
         <div class="main-selector">${lineSelectorTemplate("main", "Main Line", "Braid")}</div>
         <div class="length-field" data-role="main-yards-wrap">
-          <label for="main-yards">Main line amount (<span data-role="length-unit">yards</span>)</label>
+          <label for="main-yards"><span data-role="main-amount-label">Main line amount</span> (<span data-role="length-unit">yards</span>)</label>
           <input id="main-yards" data-role="main-yards" type="number" inputmode="decimal" min="1" step="1" value="${escapeHtml(defaults.mainLineYards)}">
         </div>
         <div class="backing-selector" data-role="backing-wrap">${lineSelectorTemplate("backing", "Backing Line", "Monofilament")}</div>
         <button type="button" class="calculate-button" data-action="calculate">Calculate My Setup</button>
-        <details class="advanced">
+        <details class="advanced" ${conventional && (isTwoSpeed(reel) ? !gears.length : reel.ipt_verification_status !== "verified" || !(Number(reel.line_retrieve_in) > 0)) ? "hidden" : ""}>
           <summary>Handle-turn estimate</summary>
+          ${gears.length ? `<label for="retrieve-gear">Retrieve gear</label><select id="retrieve-gear" data-role="retrieve-gear"><option value="">Choose a verified gear</option>${gears.map(function(row) { return '<option value="' + escapeHtml(row.gear) + '">' + escapeHtml(row.gear) + ' gear</option>'; }).join("")}</select>` : ""}
           <label for="reel-ipt">Reel retrieve (<span data-role="ipt-unit">inches</span> per turn)</label>
-          <input id="reel-ipt" data-role="reel-ipt" type="number" inputmode="decimal" step="0.1" placeholder="Optional">
+          <input id="reel-ipt" data-role="reel-ipt" type="number" inputmode="decimal" step="0.1" placeholder="${conventional ? "Verified retrieve only" : "Optional"}" ${conventional ? "readonly" : ""}>
         </details>
         <div class="output" data-role="output" aria-live="polite"></div>
       </div>
@@ -173,9 +214,11 @@
     var affiliates = services.affiliates;
     var sources = window.ReelCalcLineSources;
     var sourcePickers = {};
-    var defaults = defaultsForMount(mount);
+    var conventional = isConventional(reel);
+    var defaults = defaultsForMount(mount, conventional);
     var preload = selector.parsePreload(location.search);
     if (!preload.mode && mount.dataset.defaultMode === "capacity") preload.mode = "capacity";
+    if (conventional && preload.mode !== "backing") preload.mode = "capacity";
     var shadow = mount.shadowRoot || mount.attachShadow({ mode: "open" });
     window.ReelCalcCapacityPages?.observe?.(shadow);
     shadow.innerHTML = calculatorTemplate(reel, defaults);
@@ -210,6 +253,7 @@
           reelId: reel.id,
           reelBrand: reel.brand || "",
           reelModel: reel.model || "",
+          ...(conventional ? { reelCategory: "conventional" } : {}),
           reelSize: reel.size_label || reel.size_class || ""
         }, detail || {})
       }));
@@ -220,6 +264,10 @@
         minimumFractionDigits: 0,
         maximumFractionDigits: digits == null ? 1 : digits
       });
+    }
+
+    function inputNumber(value, digits) {
+      return Number.isFinite(Number(value)) ? String(Number(Number(value).toFixed(digits == null ? 1 : digits))) : "";
     }
 
     function yardsToDisplay(yards) {
@@ -307,10 +355,14 @@
       });
       var product = products.find(function(item) { return item.key === currentProductKey; }) || products[0];
       if (!currentProductKey) product = null;
+      if (conventional && roleState.productKey && !current) {
+        product = products.find(function(item) { return item.key === roleState.productKey; }) || null;
+        q(role + "-product").value = product ? product.key : "";
+      }
       var strengths = selector.strengthsFor(preparedLines, product);
-      if (!strengths.some(function(line) { return current && line.id === current.id; })) current = strengths[0] || null;
+      if (!strengths.some(function(line) { return current && line.id === current.id; })) current = conventional ? null : strengths[0] || null;
       roleState.line = current;
-      q(role + "-strength").innerHTML = (strengths.length ? "" : '<option value="">Choose a line first</option>') + optionsHtml(strengths, current ? current.id : "", "id", function(line) {
+      q(role + "-strength").innerHTML = (strengths.length ? conventional ? '<option value="">Choose a strength</option>' : "" : '<option value="">Choose a line first</option>') + optionsHtml(strengths, current ? current.id : "", "id", function(line) {
         return strengthLabel(line);
       });
       q(role + "-strength").disabled = !strengths.length;
@@ -363,10 +415,10 @@
       if (roleState.custom && !q(role + "-custom-lb").value) {
         var source = roleState.line;
         q(role + "-custom-lb").value = source
-          ? formatNumber(state.unit === "metric" ? core.lbToKg(source.lb) : source.lb, 1)
+          ? inputNumber(state.unit === "metric" ? core.lbToKg(source.lb) : source.lb, 1)
           : "";
         q(role + "-custom-dia").value = source
-          ? formatNumber(inchesToDisplay(source.dia_in), state.unit === "metric" ? 3 : 4)
+          ? inputNumber(inchesToDisplay(source.dia_in), state.unit === "metric" ? 3 : 4)
           : "";
       }
       emit("reelcalc:custom-line-changed", { lineRole: role, enabled: roleState.custom });
@@ -377,13 +429,29 @@
 
     function updateMode() {
       var capacityOnly = state.mode === "capacity";
-      shadow.querySelector(".starting-setup").hidden = capacityOnly;
+      var suggested = shadow.querySelector(".starting-setup");
+      if (suggested) suggested.hidden = capacityOnly;
       q("backing-wrap").classList.toggle("hidden", capacityOnly);
       q("main-yards-wrap").classList.toggle("hidden", capacityOnly);
       q("mode-note").textContent = capacityOnly
         ? "Choose your exact line to see how much fits without backing."
         : "Choose your main-line amount, then ReelCalc calculates the backing.";
       setActiveButtons("mode", "mode", state.mode);
+      if (conventional) updateConventionalLabels();
+    }
+
+    function topshotSetup() {
+      return conventional && state.mode === "backing" && state.main.material === "Monofilament" && state.backing.material === "Braid";
+    }
+
+    function updateConventionalLabels() {
+      var topshot = topshotSetup();
+      q("main-selector").querySelector("h3").textContent = topshot ? "Monofilament Topshot (Outer Layer)" : "Main Line";
+      q("backing-selector").querySelector("h3").textContent = topshot ? "Braid Backing (Inner Layer)" : "Backing Line (Inner Layer)";
+      q("main-amount-label").textContent = topshot ? "Monofilament topshot amount" : "Main line amount";
+      if (state.mode === "backing") q("mode-note").textContent = topshot
+        ? "The result is the braid backing beneath your chosen monofilament topshot."
+        : "Choose the outer main line, its working length, and the backing underneath. Allow for line reserve.";
     }
 
     function updateUnits(nextUnit) {
@@ -391,13 +459,13 @@
       var toMetric = nextUnit === "metric";
       var mainYards = Number(q("main-yards").value);
       var ipt = Number(q("reel-ipt").value);
-      if (mainYards > 0) q("main-yards").value = formatNumber(toMetric ? core.yardsToMeters(mainYards) : core.metersToYards(mainYards), 1);
-      if (ipt > 0) q("reel-ipt").value = formatNumber(toMetric ? ipt * 2.54 : ipt / 2.54, 1);
+      if (mainYards > 0) q("main-yards").value = inputNumber(toMetric ? core.yardsToMeters(mainYards) : core.metersToYards(mainYards), 3);
+      if (ipt > 0) q("reel-ipt").value = inputNumber(toMetric ? ipt * 2.54 : ipt / 2.54, 3);
       ["main", "backing"].forEach(function(role) {
         var lb = Number(q(role + "-custom-lb").value);
         var dia = Number(q(role + "-custom-dia").value);
-        if (lb > 0) q(role + "-custom-lb").value = formatNumber(toMetric ? core.lbToKg(lb) : core.kgToLb(lb), 1);
-        if (dia > 0) q(role + "-custom-dia").value = formatNumber(toMetric ? core.inchesToMm(dia) : core.mmToInches(dia), toMetric ? 3 : 4);
+        if (lb > 0) q(role + "-custom-lb").value = inputNumber(toMetric ? core.lbToKg(lb) : core.kgToLb(lb), 3);
+        if (dia > 0) q(role + "-custom-dia").value = inputNumber(toMetric ? core.inchesToMm(dia) : core.mmToInches(dia), toMetric ? 5 : 6);
       });
       state.unit = nextUnit;
       qa('[data-role="length-unit"]').forEach(function(element) { element.textContent = toMetric ? "meters" : "yards"; });
@@ -439,15 +507,26 @@
 
     function handleTurnsHtml(mainYards, backingYards) {
       var iptDisplay = Number(q("reel-ipt").value);
-      if (!(iptDisplay > 0)) return "";
       var ipt = state.unit === "metric" ? iptDisplay / 2.54 : iptDisplay;
+      var gear = null;
+      if (conventional) {
+        if (isTwoSpeed(reel)) {
+          gear = verifiedRetrieves(reel).find(function(row) { return row.gear === q("retrieve-gear")?.value; });
+          if (!gear) return "";
+          ipt = gear.inches;
+        } else {
+          if (reel.ipt_verification_status !== "verified") return "";
+          ipt = Number(reel.line_retrieve_in);
+        }
+      }
+      if (!(ipt > 0)) return "";
       var main = core.calculateHandleTurns(mainYards, ipt);
       if (!main) return "";
-      var html = '<div class="turns"><strong>Estimated Handle Turns</strong><br>';
+      var html = '<div class="turns"><strong>Estimated Handle Turns' + (gear ? ' (' + escapeHtml(gear.gear) + ' gear)' : '') + '</strong><br>';
       if (backingYards != null) {
         var backing = core.calculateHandleTurns(backingYards, ipt);
         html += "Backing: about " + formatNumber(backing.approximateTurns, 0) + " turns<br>";
-        html += "Main line: about " + formatNumber(main.approximateTurns, 0) + " turns";
+        html += (topshotSetup() ? "Monofilament topshot: about " : "Main line: about ") + formatNumber(main.approximateTurns, 0) + " turns";
       } else {
         html += "Total line: about " + formatNumber(main.approximateTurns, 0) + " turns";
       }
@@ -481,7 +560,7 @@
           suggestedSpoolYards: offer.suggestedSpoolYards
         });
       }
-      var roleLabel = role === "main" ? "Main line" : "Backing";
+      var roleLabel = role === "main" ? topshotSetup() ? "Monofilament topshot" : "Main line" : topshotSetup() ? "Braid backing" : "Backing";
       var amountText = purchaseYards > requiredYards + 0.05
         ? "Best estimate: " + lengthLabel(requiredYards, 1) + ". Plan for up to " + lengthLabel(purchaseYards, 1) + ". "
         : "Calculated amount: " + lengthLabel(requiredYards, 1) + ". ";
@@ -493,6 +572,7 @@
     }
 
     function savingsHtml(mainLine, mainYards, backingYards, fullCapacity) {
+      if (conventional) return "";
       var premiumAvoided = Math.max(0, fullCapacity - mainYards);
       var low = Math.max(0, premiumAvoided * PREMIUM_LINE_COST_LOW - backingYards * BACKING_COST_HIGH);
       var high = Math.max(low, premiumAvoided * PREMIUM_LINE_COST_HIGH - backingYards * BACKING_COST_LOW);
@@ -505,6 +585,7 @@
     }
 
     function recommendedMainYards(mainLine) {
+      if (conventional) return Number(preload.mainLineYards) > 0 ? preload.mainLineYards : null;
       var requested = preload.mainLineYards || defaults.mainLineYards;
       if (preload.mainLineYards || state.mode !== "backing") return requested;
       var range = core.calculateActualLineBraidCapacityRange(reel, mainLine, preparedLines);
@@ -516,6 +597,7 @@
     }
 
     function practicalLineWarning(mainLine) {
+      if (conventional) return "";
       if (!/baitcast|casting/i.test(String(reel.reel_type || ""))) return "";
       var material = selector.normalizedMaterial(mainLine.type);
       var sourceRange = material === "Braid"
@@ -548,6 +630,7 @@
     }
 
     function updateSuggestedSummary() {
+      if (conventional) { updateConventionalLabels(); return; }
       var setup = state.suggestedSetup;
       var main = setup && setup.main;
       var backing = setup && setup.backing;
@@ -595,9 +678,15 @@
         output.innerHTML = '<div class="error">Choose lines with a usable diameter, or complete the custom-line fields.</div>';
         return;
       }
+      if (conventional && !conventionalReferenceReady(reel)) {
+        output.innerHTML = '<div class="error" role="status">A usable capacity reference has not been established for this reel. Published specifications remain available above; no backing or capacity estimate can be calculated from an unverified or missing diameter.</div>';
+        emit("reelcalc:capacity-reference-missing", { mode: state.mode });
+        return;
+      }
       var basis = core.capacityBasisForActualLine(reel, mainLine, preparedLines);
       if (!basis) {
         output.innerHTML = '<div class="error">ReelCalc could not establish a usable capacity reference for this setup.</div>';
+        if (conventional) emit("reelcalc:capacity-reference-missing", { mode: state.mode });
         return;
       }
       var braidRange = core.calculateActualLineBraidCapacityRange(reel, mainLine, preparedLines);
@@ -609,6 +698,12 @@
         return assessment && assessment.warning
           ? '<div class="practical-warning" data-capacity-rating-warning><strong>' + escapeHtml((backingMode ? entry.role + ": " : "") + assessment.title) + '</strong><br>' + escapeHtml(backingMode ? assessment.backingMessage : assessment.message) + '</div>' : "";
       }).join("");
+      if (conventional && reel.reference_diameter_provenance === "estimated") {
+        var estimatedRoles = warningLines.filter(function(entry) {
+          return core.capacityBasisForActualLine(reel, entry.line, preparedLines)?.type !== "manufacturer-diameter";
+        }).map(function(entry) { return entry.role; });
+        if (estimatedRoles.length) ratingWarning = '<div class="practical-warning" data-reference-provenance="estimated"><strong>' + escapeHtml(estimatedRoles.join(" and ")) + ': the reference diameter is estimated, not manufacturer-verified.</strong> Pound-test labels do not specify line thickness. Where a manufacturer diameter is unavailable, ReelCalc estimates it before calculating how much of your chosen line will fit. Watch the fill level while spooling.</div>' + ratingWarning;
+      }
       var basisText = basisExplanation(basis, mainLine, braidRange);
       var capacityBasisKey = [basis.type, mainLine.id || "custom", mainLine.lb].join("|");
       if (capacityBasisKey !== state.lastCapacityBasisKey) {
@@ -645,7 +740,7 @@
 
       var desiredDisplay = Number(q("main-yards").value);
       var desiredYards = displayToYards(desiredDisplay);
-      if (!(desiredYards > 0)) {
+      if (!(desiredYards > 0) || !Number.isFinite(desiredYards)) {
         output.innerHTML = '<div class="error">Enter how much main line you want on the reel.</div>';
         return;
       }
@@ -664,7 +759,7 @@
         : "";
       output.innerHTML = '<section class="result"><div class="result-head"><span class="result-kicker">' + (backingRange ? "Best backing estimate" : "Estimated backing needed") + '</span><strong class="result-number">' + escapeHtml(backingDisplay) + '</strong><p class="result-subtitle">of ' + escapeHtml(lineLabel(backingLine)) + '</p>' + backingRangeSummary + '</div>' +
         '<div class="basis"><button type="button" class="info-button" data-action="capacity-info" aria-label="How ReelCalc chooses a capacity rating">i</button><span>' + escapeHtml(basisText) + '</span></div>' +
-        '<div class="setup-summary"><div class="summary-item"><span>Main line</span><strong>' + escapeHtml(lineLabel(mainLine)) + " - " + escapeHtml(lengthLabel(desiredYards, 1)) + '</strong></div><div class="summary-item"><span>Backing</span><strong>' + escapeHtml(lineLabel(backingLine)) + " - " + escapeHtml(backingDisplay) + '</strong></div></div>' +
+        '<div class="setup-summary"><div class="summary-item"><span>' + (topshotSetup() ? "Monofilament topshot" : "Main line") + '</span><strong>' + escapeHtml(lineLabel(mainLine)) + " - " + escapeHtml(lengthLabel(desiredYards, 1)) + '</strong></div><div class="summary-item"><span>' + (topshotSetup() ? "Braid backing" : "Backing") + '</span><strong>' + escapeHtml(lineLabel(backingLine)) + " - " + escapeHtml(backingDisplay) + '</strong></div></div>' +
         ratingWarning + practicalLineWarning(mainLine) +
         (backingNote ? '<p class="result-note">' + escapeHtml(backingNote) + '</p>' : "") +
         savingsHtml(mainLine, desiredYards, result.backingYards, basis.capacityYards) +
@@ -681,6 +776,7 @@
         interactionSource: interactionSource || "automatic",
         isUserInitiated: !!userInitiated,
         mode: state.mode,
+        lineConfiguration: state.mode === "capacity" ? "full_spool" : topshotSetup() ? "braid_backing_mono_topshot" : "backing_main_line",
         unitSystem: state.unit,
         capacityBasis: basis.type,
         fallbackUsed: basis.fallback,
@@ -704,6 +800,7 @@
     }
 
     function useRecommendedSetup(userInitiated) {
+      if (conventional && userInitiated) return;
       if (userInitiated) Object.keys(sourcePickers).forEach(function(role) { sourcePickers[role].reset(); });
       var main = selector.findLine(preparedLines, "", preload.mainLineId || defaults.mainLineId);
       var backing = selector.findLine(preparedLines, "", preload.backingLineId || defaults.backingLineId);
@@ -718,9 +815,15 @@
       if (main) setRoleLine("main", main); else refreshRole("main");
       if (backing) setRoleLine("backing", backing); else refreshRole("backing");
       state.mode = preload.mode === "capacity" ? "capacity" : "backing";
+      if (conventional) {
+        q("main-yards").value = Number(preload.mainLineYards) > 0 ? inputNumber(preload.mainLineYards, 3) : "";
+        updateMode();
+        if (main && (state.mode === "capacity" || backing)) calculate("initial", false);
+        return;
+      }
       var suggestedMainYards = recommendedMainYards(main || genericSuggestedMainLine());
       state.suggestedSetup = { main: main, backing: backing, yards: suggestedMainYards };
-      q("main-yards").value = formatNumber(yardsToDisplay(suggestedMainYards), 1);
+      q("main-yards").value = inputNumber(yardsToDisplay(suggestedMainYards), 1);
       updateSuggestedSummary();
       shadow.querySelector('[data-action="recommended"]').hidden = !(main && (state.mode === "capacity" || backing));
       updateMode();
@@ -757,6 +860,7 @@
           var role = button.dataset.lineRole;
           state[role].material = button.dataset.material;
           state[role].line = null;
+          state[role].productKey = "";
           state[role].awaitingChoice = true;
           refreshRole(role);
           emit("reelcalc:line-selection-changed", { lineRole: role, selectionStage: "type", lineType: state[role].material });
@@ -796,10 +900,11 @@
         });
         var productStrengths = selector.strengthsFor(preparedLines, product);
         var suggestedLb = role === "main" ? defaults.mainLineLb : defaults.backingLb;
-        var nextLine = productStrengths.slice().sort(function(a, b) {
+        var nextLine = conventional ? null : productStrengths.slice().sort(function(a, b) {
           return Math.abs(a.lb - suggestedLb) - Math.abs(b.lb - suggestedLb) || a.lb - b.lb;
         })[0] || null;
         state[role].awaitingChoice = !nextLine;
+        state[role].productKey = product ? product.key : "";
         state[role].line = nextLine;
         refreshRole(role, nextLine && nextLine.id);
         updateSuggestedSummary();
@@ -829,6 +934,10 @@
           lineLb: state[role].line ? state[role].line.lb : 0
         });
         calculateIfReady("line_strength_change");
+      } else if (event.target.matches('[data-role="retrieve-gear"]')) {
+        var selectedGear = verifiedRetrieves(reel).find(function(row) { return row.gear === event.target.value; });
+        q("reel-ipt").value = selectedGear ? inputNumber(state.unit === "metric" ? selectedGear.inches * 2.54 : selectedGear.inches, 3) : "";
+        calculateIfReady("retrieve_gear_change");
       } else if (event.target.matches("input")) {
         updateSuggestedSummary();
         calculateIfReady("input_change");
@@ -838,7 +947,7 @@
     q("modal-overlay").addEventListener("click", function(event) {
       if (event.target === q("modal-overlay")) q("modal-overlay").style.display = "none";
     });
-    if (Number(reel.line_retrieve_in) > 0) q("reel-ipt").value = Number(reel.line_retrieve_in);
+    if (Number(reel.line_retrieve_in) > 0 && (!conventional || (!isTwoSpeed(reel) && reel.ipt_verification_status === "verified"))) q("reel-ipt").value = Number(reel.line_retrieve_in);
     useRecommendedSetup(false);
     if (sources && services.catalog) ["main", "backing"].forEach(function(role) {
       var container = q(role + "-selector");
@@ -851,6 +960,7 @@
         onSourceChange: function(source) {
           state[role].source = source; state[role].custom = false;
           state[role].line = null; state[role].awaitingChoice = true;
+          state[role].productKey = "";
           q(role + "-database-fields").classList.remove("hidden");
           q(role + "-custom-fields").classList.add("hidden");
           customButton.classList.remove("active"); customButton.setAttribute("aria-pressed", "false");
@@ -902,8 +1012,13 @@
       var reels = values[3];
       var lines = values[4];
       var reel = Array.isArray(reels) ? reels.find(function(record) { return record.id === reelId; }) : null;
+      if (!reel) {
+        var conventionalUrl = mount.dataset.conventionalReelsUrl ? new URL(mount.dataset.conventionalReelsUrl, document.baseURI).href : assetUrl("data/conventional-guide-reels.json");
+        var conventionalReels = await loadJson(conventionalUrl).catch(function() { return []; });
+        reel = Array.isArray(conventionalReels) ? conventionalReels.find(function(record) { return record.id === reelId && isConventional(record); }) : null;
+      }
       if (!reel) throw new Error('ReelCalc could not find the reel record "' + reelId + '".');
-      if (!values[0].isReelReady(reel) && !window.ReelCalcCapacityPages?.enabled()) throw new Error("This reel is missing required mono capacity data.");
+      if (!isConventional(reel) && !values[0].isReelReady(reel) && !window.ReelCalcCapacityPages?.enabled()) throw new Error("This reel is missing required mono capacity data.");
       if (!Array.isArray(lines)) throw new Error("The central line database is unavailable.");
       var sources = await loadScript("js/line-sources.js?v=2", "ReelCalcLineSources").catch(function() { return null; });
       var catalog = sources ? await sources.load(lines, assetBase.href) : null;
@@ -916,7 +1031,9 @@
       });
       var introduction = mount.previousElementSibling;
       if (introduction && introduction.tagName === "P") {
-        introduction.textContent = "This calculator is pre-loaded for the exact reel shown on this page. Choose the actual line you plan to spool and ReelCalc automatically uses the appropriate published mono or braid capacity. In backing mode, the suggested main-line amount adjusts when needed to leave practical room for backing. The handle-turn estimate uses the reel's published retrieve when available.";
+        introduction.textContent = isConventional(reel)
+          ? "Choose your main line to estimate a full spool, or enter the amount you want and select the backing beneath it. For a mono topshot over braid, choose mono as the main line and braid as the backing."
+          : "This calculator is pre-loaded for the exact reel shown on this page. Choose the actual line you plan to spool and ReelCalc automatically uses the appropriate published mono or braid capacity. In backing mode, the suggested main-line amount adjusts when needed to leave practical room for backing. The handle-turn estimate uses the reel's published retrieve when available.";
       }
     }).catch(function(error) {
       renderLoadError(mount, "The ReelCalc calculator could not load. " + error.message);

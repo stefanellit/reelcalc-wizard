@@ -1,0 +1,112 @@
+{
+  "schemaVersion": 1,
+  "reviewDate": "2026-12-04",
+  "scope": "Read-only coverage review; no line records, diameters, identifiers, or product mappings added or changed.",
+  "baselineCommit": "2fad80c31b1f157c91fbd25a91290c03cae7100a",
+  "manufacturerCatalog": {
+    "file": "data/lines.json",
+    "originalSha256": "ee7c0e165783bc179e9b22294d972a910d91bddd755ad739d80fce5acef95e0c",
+    "records": 1276,
+    "uniqueIds": 1276,
+    "brandModelPairs": 144,
+    "heavyThresholdLb": 50,
+    "heavyRecords": 202,
+    "heavyBrandModelPairs": 60,
+    "byType": {
+      "Monofilament": { "records": 322, "minLb": 1, "maxLb": 180, "atLeast50Lb": 22 },
+      "Fluorocarbon Leader": { "records": 130, "minLb": 1.5, "maxLb": 300, "atLeast50Lb": 38 },
+      "Braid": { "records": 427, "minLb": 3, "maxLb": 250, "atLeast50Lb": 135 },
+      "Fluorocarbon": { "records": 331, "minLb": 2, "maxLb": 60, "atLeast50Lb": 2 },
+      "Copolymer": { "records": 66, "minLb": 1, "maxLb": 130, "atLeast50Lb": 5 }
+    },
+    "heavyProvenanceFields": {
+      "recordsWithStructuredSourceUrl": 166,
+      "recordsWithSourceNoteOnly": 36,
+      "interpretation": "Counts reflect stored product_source_url, diameter_source_url, or source_url fields. A URL is not independent verification; a note-only record is not necessarily unsourced. Some notes contain retailer or manufacturer URLs. Do not silently relabel all existing diameters as manufacturer-verified."
+    }
+  },
+  "otherCatalogsReviewed": [
+    { "file": "data/pe-lines.json", "records": 586, "note": "PE identity and strength listings are not automatically exact manufacturer diameters for the Wizard." },
+    { "file": "data/line-laboratory.json", "records": 204, "note": "Separate, attributed measured-diameter choices; manufacturer selection remains the default." },
+    { "file": "data/line-page-products.json", "products": 136, "note": "Product-page registry does not replace strength-level calculator records." }
+  ],
+  "reusableCoverage": [
+    { "brand": "PowerPro", "model": "Spectra", "type": "Braid", "strengthsLb": [3,5,8,10,15,20,30,40,50,65,80,100,150,200,250], "exampleId": "powerpro-spectra-braid-250", "note": "Existing heavy solid-braid option; check exact strength and source scope rather than assuming every catalog record has the same verification quality." },
+    { "brand": "PowerPro", "model": "Maxcuatro", "type": "Braid", "strengthsLb": [20,30,40,50,65,80,100], "exampleId": "powerpro-maxcuatro-braid-100", "note": "100 lb record cites official availability and retailer diameter evidence; not solely a manufacturer-verified diameter." },
+    { "brand": "Daiwa", "model": "J-Braid Grand X8", "type": "Braid", "strengthsLb": [6,8,10,15,20,30,40,50,65,80,100,120,150], "exampleId": "daiwa-j-braid-grand-x8-braid-150", "note": "Existing 120/150 lb records do not prove that a reel's unspecified J-Braid rating used this exact product or diameter." },
+    { "brand": "Daiwa", "model": "J-Braid X4", "type": "Braid", "strengthsLb": [8,10,15,20,30,40,50,65,80], "exampleId": "daiwa-j-braid-x4-braid-80" },
+    { "brand": "Daiwa", "model": "J-Braid X8", "type": "Braid", "strengthsLb": [6,8,10,15,20,30,40,50,65], "exampleId": "daiwa-j-braid-x8-braid-65", "note": "Do not copy heavier Grand X8 strengths into this distinct product." },
+    { "brand": "Maxima", "model": "Ultragreen", "type": "Monofilament", "heavyStrengthsLb": [50,60,80,100,130,150,180], "exampleId": "maxima-ultragreen-monofilament-180" },
+    { "brand": "Maxima", "model": "Clear", "type": "Monofilament", "heavyStrengthsLb": [50,60,80,100,130], "exampleId": "maxima-clear-monofilament-130" },
+    { "brand": "Sufix", "model": "Tritanium Plus", "type": "Monofilament", "strengthsLb": [8,10,12,14,17,20,25,30,40,50,80,100], "exampleId": "sufix-tritanium-plus-monofilament-100" },
+    { "brand": "Berkley", "model": "Trilene Big Game", "type": "Monofilament", "strengthsLb": [6,8,10,12,15,20,25,30,40,50], "exampleId": "berkley-trilene-big-game-monofilament-50", "note": "Product already exists. Above-50 lb variants are a research gap, not permission to copy another mono's diameter." },
+    { "brand": "Yo-Zuri", "model": "SuperFluoro Leader", "type": "Fluorocarbon Leader", "maximumLb": 300, "exampleId": "yo-zuri-superfluoro-leader-fluorocarbon-leader-300", "note": "Leader coverage, not an automatic full-spool recommendation." },
+    { "brand": "Yo-Zuri", "model": "H.D. Carbon Leader", "type": "Fluorocarbon Leader", "maximumLb": 300, "exampleId": "yo-zuri-h-d-carbon-leader-fluorocarbon-leader-300" },
+    { "brand": "Shimano", "model": "Ocea EX Fluorocarbon Leader", "type": "Fluorocarbon Leader", "maximumLb": 130, "exampleId": "shimano-ocea-ex-fluorocarbon-leader-fluorocarbon-130" },
+    { "brand": "Shimano", "model": "Grappler 8", "type": "Braid", "strengthsLb": [20,24.7,30,38.6,40,50,59.5,65,73.6,99,134], "exampleId": "shimano-grappler-8-braid-134", "note": "Existing regional/source-scoped jigging coverage. Preserve scope labels and exact rated strength." },
+    { "brand": "Shimano", "model": "Ocea 8 PE", "type": "Braid", "strengthsLb": [30,40,50,65,80], "exampleId": "shimano-ocea-8-pe-braid-80", "note": "Stored legacy source notes, no structured source URL on these rows; improve evidence before making stronger provenance claims." }
+  ],
+  "namedCandidates": [
+    {
+      "candidate": "Jerry Brown Line One",
+      "manufacturerCatalogMatches": 0,
+      "status": "Partial coverage through a distinct measured hollow-core product; solid Line One manufacturer coverage remains a research candidate.",
+      "existingMeasuredRecords": [{ "sourceRecordId": "rc-api-40b6371a-13c7-44bc-bcd6-16ec63598e14", "brand": "Jerry Brown", "product": "Hollow Core x16", "ratedLb": 100 }],
+      "priority": "P2",
+      "admissionGate": "Obtain primary product-specific solid-core diameters or approved attributed measurements. Do not duplicate or relabel the hollow-core measurement. No verified manufacturer solid-core chart was established in this review.",
+      "calculationLimit": "Existing generic diameter scaling is not validation of hollow-core compression, splicing, loops, inserted topshots, or extra layers."
+    },
+    {
+      "candidate": "Momoi Diamond",
+      "manufacturerCatalogMatches": 0,
+      "status": "Diamond monofilament is absent, but Momoi is not absent from all ReelCalc catalogs.",
+      "existingPeProducts": [{ "model": "Jigline MX8", "records": 7 }, { "model": "Jigline MX8 Pro", "records": 12, "maximumPublishedLb": 120 }],
+      "existingMeasuredRecords": [{ "sourceRecordId": "rc-api-1a7c7253-5db5-4b7e-a00a-7c5c4264c7a0", "product": "Jigline MX8 PE1.2", "ratedLb": 25 }, { "sourceRecordId": "rc-api-bef04abd-1985-4733-b4c1-f5c37e1c8e33", "product": "RYUJIN PE1", "ratedLb": 25 }],
+      "priority": "P1",
+      "primarySourceUrls": ["https://diamondfishing.com/monofilament-fishing-lines/momois-hi-catch-diamond-monofilament-line/", "https://momoifishing.jp/en/products/hicatch"],
+      "admissionGate": "Match US Hi-Catch Diamond product, strength, color and package scope; distinguish Diamond from Hi-Catch Nylon and IGFA-class variants. Resolve regional chart differences before importing."
+    },
+    {
+      "candidate": "Berkley ProSpec Chrome",
+      "manufacturerCatalogMatches": 0,
+      "status": "Product-level gap; existing Trilene Big Game is not equivalent.",
+      "priority": "P1",
+      "primarySourceUrls": ["https://www.berkley-fishing.com/products/prospec-chrome-monofilament-1310256"],
+      "admissionGate": "The manufacturer page confirms the product and selectable strengths/packages, but the unselected diameter field is blank. Capture exact variant diameter evidence, SKU, package and region before adding a row."
+    },
+    {
+      "candidate": "Izorline",
+      "manufacturerCatalogMatches": 0,
+      "status": "Brand/product gap across the reviewed calculator, PE and measured catalogs.",
+      "priority": "P2",
+      "primarySourceUrls": ["https://izorline.com/monofilament.php", "https://izorline.com/products/"],
+      "admissionGate": "First String and XXX are distinct products. Published bulk-spool yardages establish availability, not diameter. Obtain manufacturer diameter tables or approved measured data; do not infer diameter from spool weight."
+    },
+    {
+      "candidate": "Heavy Seaguar leader products",
+      "manufacturerCatalogMatches": 17,
+      "matchDefinition": "Existing Seaguar JDM Grand Max Leader records, 2-40 lb; not heavy Blue Label products.",
+      "heavyLeaderMatchesAtLeast50Lb": 0,
+      "status": "Brand already present; heavy offshore leader families absent.",
+      "priority": "P1",
+      "primarySourceUrls": ["https://seaguar.com/products/big-game-blue-label", "https://seaguar.com/collections/leader"],
+      "admissionGate": "Research exact US Blue Label/Big Game Blue Label and Fluoro Premier variants and manufacturer charts. Keep each product and region separate, retain leader role, and avoid turning leader strength into a full-spool recommendation.",
+      "otherExistingCoverage": "Seaguar Threadlock already has four PE records at 60, 80, 100 and 130 lb; this is not heavy fluorocarbon-leader coverage or proof of hollow-core compatibility."
+    }
+  ],
+  "meaningfulGaps": [
+    { "priority": "P1", "gap": "Auditable diameter provenance on heavy existing records", "action": "Resolve the 36 heavy source-note-only rows and mixed manufacturer/retailer evidence before asserting manufacturer verification. Preserve published independent inch/mm pairs and regional labels." },
+    { "priority": "P1", "gap": "Bulk offshore mono product choice and package mappings", "action": "Research Momoi Diamond and ProSpec Chrome plus exact above-50 lb Trilene Big Game variants. Existing Maxima and Sufix rows already cover substantial strength range; missing products do not imply missing heavy mono entirely." },
+    { "priority": "P1", "gap": "Seaguar offshore leader families", "action": "Add only after exact variant diameter review; preserve leader/mainline role distinction." },
+    { "priority": "P2", "gap": "Offshore solid-braid product identity and bulk spool availability", "action": "Reuse PowerPro, Daiwa, Sufix and existing measured options; verify line construction and exact SKU/spool-length mappings before making bulk-purchase or solid-core claims." },
+    { "priority": "P2", "gap": "Saltwater jigging scope and evidence", "action": "Ocea, Grappler and Momoi PE coverage already exists. Improve regional identity, diameter provenance and measured-source handoff instead of duplicating these families." }
+  ],
+  "rules": [
+    "No new line records in this workstream.",
+    "Manufacturer is the default source; an unavailable laboratory record must not silently substitute a manufacturer diameter.",
+    "Search exact brand, product, variant, material, strength and region across main, PE, laboratory and page catalogs before adding anything.",
+    "A retailer table, estimated reference, PE number or nominal pound test must not be described as a verified manufacturer diameter.",
+    "No new hollow-core splice, three-layer, wire-line or lead-core calculation claims.",
+    "Catalog coverage and qualitative opportunity priorities are not search-volume or revenue estimates."
+  ]
+}

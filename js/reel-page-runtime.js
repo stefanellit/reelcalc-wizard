@@ -35,6 +35,11 @@
   }
 
   function track(name, parameters, options) {
+    if (parameters?.reel_category === "conventional" && name === "reel_calculation_completed") {
+      // Exact line IDs preserve identity while staying within GA4's 25-parameter limit.
+      parameters = Object.assign({}, parameters);
+      ["main_line_brand", "main_line_model", "backing_line_brand", "backing_line_model"].forEach(function(key) { delete parameters[key]; });
+    }
     if (window.ReelCalcAnalytics && typeof window.ReelCalcAnalytics.track === "function") {
       window.ReelCalcAnalytics.track(name, parameters || {}, options || {});
       return;
@@ -55,8 +60,31 @@
       reel_id: data.reelId || "",
       reel_brand: data.reelBrand || "",
       reel_model: data.reelModel || "",
-      reel_size: data.reelSize || ""
+      reel_size: data.reelSize || "",
+      ...(data.reelCategory === "conventional" ? { reel_category: "conventional" } : {})
     };
+  }
+
+  function pageCategoryParameters(element) {
+    var page = element?.closest?.(".reelcalc-reel-page");
+    return page?.dataset.reelCategory ? {
+      reel_category: page.dataset.reelCategory,
+      reel_brand: page.dataset.reelBrand || "",
+      reel_model: page.dataset.reelModel || "",
+      reel_size: page.dataset.reelSize || ""
+    } : {};
+  }
+
+  function prepareConventionalPages() {
+    document.querySelectorAll(".reelcalc-reel-page[data-reel-id]").forEach(function(page) {
+      var calculator = page.querySelector("[data-reelcalc-calculator]");
+      if (page.dataset.reelCategory !== "conventional" && !/conventional-guide-reels\.json(?:\?|$)/.test(calculator?.dataset.reelsUrl || "")) return;
+      // Squarespace's importer removes data attributes before the loader restores the calculator.
+      page.dataset.reelCategory = "conventional";
+      page.querySelectorAll("section").forEach(function(section) {
+        if (/^Line Setup Planning for /i.test(section.querySelector("h2")?.textContent || "")) section.dataset.section = "best-line-setup";
+      });
+    });
   }
 
   function selectedLineParameters(detail) {
@@ -127,12 +155,14 @@
       if (!reelId) return;
       track("reel_page_view", {
         page_type: "reel_guide",
-        reel_id: reelId
+        reel_id: reelId,
+        ...pageCategoryParameters(page)
       }, { onceKey: location.pathname + "|" + reelId });
     });
   }
 
   function initializeAnalytics() {
+    prepareConventionalPages();
     if (document.documentElement.dataset.reelcalcPageAnalyticsReady === "true") {
       trackReelPageViews();
       return;
@@ -154,6 +184,7 @@
         reelDetailParameters(detail),
         {
           calculator_mode: detail.mode || "",
+          ...(detail.reelCategory === "conventional" ? { line_configuration: detail.lineConfiguration || "" } : {}),
           interaction_source: detail.interactionSource || "",
           unit_system: detail.unitSystem || "",
           capacity_basis: detail.capacityBasis || "",
@@ -209,6 +240,13 @@
       track("reel_calculator_mode_selected", Object.assign(reelDetailParameters(detail), {
         calculator_mode: detail.mode || ""
       }));
+    });
+
+    document.addEventListener("reelcalc:capacity-reference-missing", function(event) {
+      var detail = event.detail || {};
+      track("reel_capacity_reference_missing", Object.assign(reelDetailParameters(detail), {
+        calculator_mode: detail.mode || ""
+      }), { onceKey: [location.pathname, detail.reelId, detail.mode].join("|") });
     });
 
     document.addEventListener("reelcalc:recommended-setup-loaded", function(event) {
@@ -269,7 +307,8 @@
           placement: "reel_page",
           reel_id: affiliateMount ? affiliateMount.dataset.reelId || "" : "",
           retailer: target.dataset.retailer || "",
-          match_type: target.dataset.matchType || ""
+          match_type: target.dataset.matchType || "",
+          ...pageCategoryParameters(target)
         });
         return;
       }
@@ -278,6 +317,7 @@
         track("reel_comparison_opened", {
           page_type: "reel_guide",
           reel_id: target.dataset.reelId || "",
+          ...pageCategoryParameters(target),
           link_placement: target.dataset.linkPlacement || "page_cta"
         });
         return;
@@ -293,7 +333,8 @@
         track("wizard_opened_from_reel_page", {
           page_type: "reel_guide",
           reel_id: reelId,
-          link_placement: target.closest('[data-section="cta"]') ? "page_cta" : "content_link"
+          ...pageCategoryParameters(target),
+          link_placement: target.closest('[data-section="wizard-cta"], [data-section="cta"]') ? "page_cta" : "content_link"
         });
       }
     });

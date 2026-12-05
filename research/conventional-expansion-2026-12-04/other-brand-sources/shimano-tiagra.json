@@ -1,0 +1,154 @@
+{
+  "brand": "Shimano",
+  "model": "Tiagra",
+  "generation": "Tiagra A; exact A/WA suffix retained, not WLRS A",
+  "drag_system": "Lever drag; hydrothermal drag system",
+  "speed_count": 2,
+  "market_segment": "premium",
+  "source_url": "https://fish.shimano.com/en-US/product/reels/conventional/leverdrag/a071000000e4muhaaq.html",
+  "corroborating_urls": [
+    "https://fishshop.shimano.com/products/tiagra"
+  ],
+  "applications": [
+    "Big-game trolling",
+    "Long-range offshore fishing"
+  ],
+  "application_scope": "US family description and exact line-up call these trolling two-speed reels for heavier line and large offshore fish.",
+  "notes": [
+    "Use exactly the US column labelled MAX DRAG (LB). TI50WA is 26 lb there; do not replace it with TI50WLRSA's 40 lb or an unsourced maximum/strike assumption.",
+    "Capacities over 1000 yd are literal published values, not decimal errors.",
+    "Right hand verified in official shop table. W variants are kept distinct from standard-width A and WLRS A."
+  ],
+  "checked_date": "2026-12-04",
+  "columns": [
+    "sku",
+    "sizeLabel",
+    "gearHigh",
+    "gearLow",
+    "maxDragLb",
+    "weightOz",
+    "monoLbYd",
+    "braidLbYd",
+    "retrieveHighIn",
+    "retrieveLowIn",
+    "bearings",
+    "msrpUsd"
+  ],
+  "capacity_units": {
+    "mono": "[lb, yd]",
+    "braid": "[lb, yd]",
+    "retrieve": "inches per handle turn"
+  },
+  "retrieval_method": "Official manufacturer web page text and indexed specification table; checked on the stated date, not a claim that the manufacturer's content was updated that day.",
+  "levelwind_verification": "Not independently verified in retrieved text; null in research records, not inferred from reel category.",
+  "records": [
+    {
+      "sku": "TI30A",
+      "sizeLabel": "30A",
+      "gearHigh": 3.9,
+      "gearLow": 1.7,
+      "maxDragLb": 35,
+      "weightOz": 52.4,
+      "monoLbYd": [
+        [
+          30,
+          700
+        ],
+        [
+          50,
+          420
+        ]
+      ],
+      "braidLbYd": [
+        [
+          50,
+          1805
+        ],
+        [
+          65,
+          1065
+        ],
+        [
+          80,
+          770
+        ]
+      ],
+      "retrieveHighIn": 41,
+      "retrieveLowIn": 18,
+      "bearings": "4/0",
+      "msrpUsd": 719.99
+    },
+    {
+      "sku": "TI50WA",
+      "sizeLabel": "50WA",
+      "gearHigh": 3.1,
+      "gearLow": 1.3,
+      "maxDragLb": 26,
+      "weightOz": 86.2,
+      "monoLbYd": [
+        [
+          50,
+          850
+        ]
+      ],
+      "braidLbYd": [
+        [
+          80,
+          1575
+        ],
+        [
+          100,
+          1235
+        ],
+        [
+          150,
+          1180
+        ]
+      ],
+      "retrieveHighIn": 37,
+      "retrieveLowIn": 15,
+      "bearings": "4/0",
+      "msrpUsd": 839.99
+    },
+    {
+      "sku": "TI80WA",
+      "sizeLabel": "80WA",
+      "gearHigh": 2.5,
+      "gearLow": 1.3,
+      "maxDragLb": 40,
+      "weightOz": 115.2,
+      "monoLbYd": [
+        [
+          80,
+          950
+        ]
+      ],
+      "braidLbYd": [
+        [
+          100,
+          2445
+        ],
+        [
+          150,
+          2365
+        ],
+        [
+          200,
+          1920
+        ]
+      ],
+      "retrieveHighIn": 37,
+      "retrieveLowIn": 19,
+      "bearings": "4/0",
+      "msrpUsd": 1049.99
+    }
+  ],
+  "image_url": "https://cdn.shopify.com/s/files/1/0913/0383/8066/files/weu23iwcxbbknjns61wt.png?v=1770666597",
+  "image_source_url": "https://fishshop.shimano.com/products/tiagra",
+  "image_scope": "representative_family",
+  "image_note": "Official shop product image downloaded and decoded. This source-level image represents the family; consult image_records for SKU-specific mappings.",
+  "image_download_status": "downloaded_verified",
+  "image_local_file": "C:/Users/Tyler/Documents/reelcalc WIZARD/tmp/conventional-expansion-2026-12-04/research/conventional-expansion-2026-12-04/other-brand-sources/images/ti30a-2bc23bcc47ac.png",
+  "image_evidence_file": "research/conventional-expansion-2026-12-04/other-brand-sources/image-downloads.json",
+  "image_records": [{"sku":"TI30A","image_url":"https://cdn.shopify.com/s/files/1/0913/0383/8066/files/weu23iwcxbbknjns61wt.png?v=1770666597","image_source_url":"https://fishshop.shimano.com/products/tiagra","image_scope":"exact_sku","pictured_sku":"TI30A","image_local_file":"C:/Users/Tyler/Documents/reelcalc WIZARD/tmp/conventional-expansion-2026-12-04/research/conventional-expansion-2026-12-04/other-brand-sources/images/ti30a-2bc23bcc47ac.png"},{"sku":"TI50WA","image_url":"https://cdn.shopify.com/s/files/1/0913/0383/8066/files/oev30nmfa11vddmk4srf.png?v=1770666598","image_source_url":"https://fishshop.shimano.com/products/tiagra","image_scope":"exact_sku","pictured_sku":"TI50WA","image_local_file":"C:/Users/Tyler/Documents/reelcalc WIZARD/tmp/conventional-expansion-2026-12-04/research/conventional-expansion-2026-12-04/other-brand-sources/images/ti50wa-66c567def195.png"},{"sku":"TI80WA","image_url":"https://cdn.shopify.com/s/files/1/0913/0383/8066/files/k0vcb6bz89kkllugiyes.png?v=1770666598","image_source_url":"https://fishshop.shimano.com/products/tiagra","image_scope":"exact_sku","pictured_sku":"TI80WA","image_local_file":"C:/Users/Tyler/Documents/reelcalc WIZARD/tmp/conventional-expansion-2026-12-04/research/conventional-expansion-2026-12-04/other-brand-sources/images/ti80wa-abbcf948ddae.png"}]
+}

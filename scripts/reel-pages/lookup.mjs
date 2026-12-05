@@ -1,3 +1,5 @@
+import { isConventional, conventionalContext } from "./conventional.mjs";
+
 export function normalizeText(value) {
   return String(value || "")
     .toLowerCase()
@@ -129,6 +131,15 @@ export function normalizeReel(reel) {
 }
 
 export function requiredDataProblems(reel, unavailableSpecs = {}) {
+  if (isConventional(reel)) {
+    // A specifications-only page is useful without an eligible numerical reference.
+    return [
+      ["id", reel.id], ["brand", reel.brand], ["model", reel.model],
+      ["size_label", reel.sizeLabel], ["sku", reel.sku],
+      ["source_url", reel.sourceUrl], ["source_file", reel.sourceFile],
+      ["exact-model applications or editorial context", conventionalContext(reel).applications.length || reel.raw.editorial?.who]
+    ].filter(([, value]) => !value).map(([field]) => field);
+  }
   const checks = [
     ["id", reel.id],
     ["brand", reel.brand],
