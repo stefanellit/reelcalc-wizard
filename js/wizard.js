@@ -1,8 +1,9 @@
 const DATA_PATHS = {
   reels: "data/reels.json?v=11",
+  conventional: "data/conventional-guide-reels.json?v=conventional-20261205",
   lines: "data/lines.json",
   quality: "data/data-quality-report.json?v=2",
-  reelAffiliates: "data/reel-affiliates.json?v=2"
+  reelAffiliates: "data/reel-affiliates.json?v=conventional-20261205"
 };
 
 const {
@@ -51,6 +52,8 @@ const state = {
   manualReel: null,
   manualLine: null,
   path: "recommend",
+  previousPath: "recommend",
+  handleGear: "",
   backingMode: "none",
   backingFilters: { brand: "", model: "", lb: "" },
   backingLine: null,
@@ -62,6 +65,7 @@ const state = {
   lineLabelMap: new Map(),
   lineSource: "manufacturer",
   backingSource: "manufacturer",
+  lineSourcesInitialized: false,
 };
 
 const el = {};
@@ -86,6 +90,7 @@ async function init() {
   var preloadedLine = applyLinePreloadFromUrl();
   populateBackingFilters();
   await initializeLineSources();
+  state.lineSourcesInitialized = true;
   renderAll();
   trackWizardEvent("wizard_viewed", {
     page_type: "setup_wizard",
@@ -93,7 +98,14 @@ async function init() {
     line_preloaded: Boolean(preloadedLine)
   }, { onceKey: "wizard-view" });
   if (preloadedReel) trackSelectedReel("url_preload");
-  if (preloadedLine) trackSelectedLine(preloadedLine, "url_preload", "main_line");
+  if (preloadedLine) {
+    trackSelectedLine(preloadedLine, "url_preload", "main_line");
+    if (isConventionalSelection()) trackWizardCalculation("url_preload");
+  }
+  if (isConventionalSelection() && !preloadedLine && state.selectedLine && state.lineSource === "line_laboratory") {
+    trackSelectedLine(state.selectedLine, "url_preload", "main_line");
+    trackWizardCalculation("url_preload");
+  }
 }
 
 function cacheElements() {
@@ -108,13 +120,18 @@ function cacheElements() {
     "mainLineYards", "mainLineSlider", "backingResult", "similarPanel", "similarLines",
     "manualReelCapacityLabel", "manualReelStrengthLabel", "lineLbLabel",
     "manualLineStrengthLabel", "manualLineDiameterLabel", "backingLbLabel",
-    "manualBackingStrengthLabel", "manualBackingDiameterLabel", "mainLineYardsLabel"
+    "manualBackingStrengthLabel", "manualBackingDiameterLabel", "mainLineYardsLabel",
+    "handleGear", "handleGearField", "conventionalBackingNote"
   ].forEach(function(id) {
     el[id] = byId(id);
   });
 }
 
 function bindEvents() {
+  el.handleGear.addEventListener("change", function() {
+    state.handleGear = el.handleGear.value;
+    renderAll();
+  });
   document.querySelectorAll("[data-unit]").forEach(function(button) {
     button.addEventListener("click", function() {
       switchUnitSystem(button.dataset.unit);
@@ -125,7 +142,7 @@ function bindEvents() {
     button.addEventListener("click", function() {
       var nextCategory = button.dataset.reelCategory;
       if (!nextCategory || nextCategory === state.reelCategory) return;
-      state.reelCategory = nextCategory;
+      setReelCategory(nextCategory);
       state.reelFilters = { brand: "", model: "", size: "" };
       state.selectedReel = null;
       state.selectedSetup = null;
@@ -189,8 +206,8 @@ function bindEvents() {
       : -1;
     trackWizardEvent("line_affiliate_clicked", Object.assign({
       page_type: "setup_wizard",
-      placement: "wizard_recommendation_result",
-      affiliate_context: "generic_recommendation",
+      placement: isConventionalSelection() ? "wizard_exact_result" : "wizard_recommendation_result",
+      affiliate_context: isConventionalSelection() ? "exact_line" : "generic_recommendation",
       retailer: link.dataset.retailer || "",
       match_type: link.dataset.matchType || "generic_search",
       required_line_yards: Number(link.dataset.requiredYards) || 0,
@@ -227,7 +244,7 @@ function bindEvents() {
 
   document.querySelectorAll("[data-path]").forEach(function(button) {
     button.addEventListener("click", function() {
-      state.path = button.dataset.path;
+      state.path = isConventionalSelection() ? "exact" : button.dataset.path;
       if (state.path === "exact") {
         state.selectedSetup = null;
       }
@@ -259,6 +276,7 @@ function bindEvents() {
     }, reelEventParameters(getActiveReel())));
   });
   el.recommendations.addEventListener("click", function(event) {
+    if (isConventionalSelection()) return;
     var button = event.target.closest("[data-setup-index]");
     if (!button) return;
     var setup = state.recommendations[Number(button.dataset.setupIndex)];
@@ -444,6 +462,18 @@ function bindEvents() {
 
 async function loadData() {
   try {
+    var conventionalController = new AbortController();
+    var conventionalTimeout = setTimeout(function() { conventionalController.abort(); }, 5000);
+    var conventionalRequest = fetch(DATA_PATHS.conventional, { signal: conventionalController.signal }).then(function(response) {
+      if (!response.ok) throw new Error("Conventional catalog unavailable");
+      return response.json();
+    }).then(function(records) {
+      if (!Array.isArray(records)) throw new Error("Invalid conventional catalog");
+      return records.filter(function(reel) { return reel && reel.id && reelCategoryFor(reel) === "conventional"; });
+    }).catch(function() {
+      trackWizardEvent("reelcalc_data_error", { page_type: "setup_wizard", data_area: "conventional_catalog" }, { onceKey: "conventional-catalog" });
+      return [];
+    }).finally(function() { clearTimeout(conventionalTimeout); });
     var affiliateRequest = fetch(DATA_PATHS.reelAffiliates).then(function(response) {
       if (!response.ok) return null;
       return response.json();
@@ -454,12 +484,15 @@ async function loadData() {
       fetch(DATA_PATHS.reels),
       fetch(DATA_PATHS.lines),
       fetch(DATA_PATHS.quality),
-      affiliateRequest
+      affiliateRequest,
+      conventionalRequest
     ]);
     responses.slice(0, 3).forEach(function(response) {
       if (!response.ok) throw new Error("Data request failed");
     });
     state.reels = await responses[0].json();
+    var existingIds = new Set(state.reels.map(function(reel) { return reel.id; }));
+    state.reels = state.reels.concat(responses[4].filter(function(reel) { return !existingIds.has(reel.id); }));
     state.lines = await responses[1].json();
     state.quality = await responses[2].json();
     state.affiliateData = responses[3] && responses[3].reels
@@ -483,6 +516,11 @@ function capacityPageReelReady(reel) {
 }
 
 function renderAll() {
+  if (isConventionalSelection()) {
+    state.path = "exact";
+    state.selectedSetup = null;
+    state.recommendations = [];
+  }
   var reel = getActiveReel();
   var line = getActiveMainLine();
   var reelReady = capacityPageReelReady(reel) || isReelReady(reel);
@@ -491,7 +529,7 @@ function renderAll() {
 
   updateUnitLabels();
   updateManualToggleStates();
-  el.pathPanel.classList.toggle("hidden", !reelStarted);
+  el.pathPanel.classList.toggle("hidden", !reelStarted || isConventionalSelection());
   el.recommendPanel.classList.toggle("hidden", !reelStarted || state.path !== "recommend");
   el.exactPanel.classList.toggle("hidden", !reelStarted || state.path !== "exact");
   el.resultPanel.classList.toggle("hidden", !reelStarted);
@@ -502,6 +540,7 @@ function renderAll() {
   setActiveButtons("data-reel-category", state.reelCategory);
   setActiveButtons("data-path", state.path);
   setActiveButtons("data-backing", state.backingMode);
+  renderConventionalControls();
   renderReelSummary();
   renderRecommendations();
   renderLineSummary();
@@ -805,8 +844,10 @@ function resolveReelFromFilters() {
 }
 
 function selectReel(reel, updateSearch) {
+  setReelCategory(reelCategoryFor(reel));
   state.selectedReel = reel;
-  state.reelCategory = reelCategoryFor(reel);
+  state.handleGear = "";
+  if (el.handleGear) el.handleGear.value = "";
   state.useManualReel = false;
   state.manualReel = null;
   state.reelFilters.brand = reel.brand || "";
@@ -822,9 +863,55 @@ function selectReel(reel, updateSearch) {
 }
 
 function reelCategoryFor(reel) {
+  if (/conventional|overhead/i.test(String(reel && (reel.reel_type || reel.reel_category) || ""))) return "conventional";
   return /baitcast|casting/.test(String(reel && reel.reel_type || "").toLowerCase())
     ? "baitcasting"
     : "spinning";
+}
+
+function isConventionalSelection() {
+  return state.reelCategory === "conventional" || reelCategoryFor(getActiveReel()) === "conventional";
+}
+
+function setReelCategory(category) {
+  if (category === state.reelCategory) return;
+  var wasConventional = state.reelCategory === "conventional";
+  if (category === "conventional") {
+    state.previousPath = state.path;
+    state.path = "exact";
+    state.backingLine = null;
+    state.backingFilters = { brand: "", model: "", lb: "" };
+    state.useManualBacking = false;
+    state.manualBacking = null;
+    state.desiredMainYards = null;
+    if (el.manualBackingLb) el.manualBackingLb.value = "";
+    if (el.manualBackingDiameter) el.manualBackingDiameter.value = "";
+  } else if (wasConventional) {
+    state.path = state.previousPath || "recommend";
+    if (el.manualBackingLb && !el.manualBackingLb.value) el.manualBackingLb.value = formatInputNumber(isMetric() ? DEFAULT_BACKING.lb / LB_PER_KG : DEFAULT_BACKING.lb, isMetric() ? 1 : 0);
+    if (el.manualBackingDiameter && !el.manualBackingDiameter.value) el.manualBackingDiameter.value = formatInputNumber(isMetric() ? DEFAULT_BACKING.dia_in * MM_PER_INCH : DEFAULT_BACKING.dia_in, isMetric() ? 3 : 4);
+  }
+  state.reelCategory = category;
+  state.handleGear = "";
+  state.selectedSetup = null;
+  state.recommendations = [];
+  if (el.backingBrand) populateBackingFilters();
+}
+
+function renderConventionalControls() {
+  var conventional = isConventionalSelection();
+  var reel = getActiveReel();
+  var line = getActiveMainLine();
+  var topshot = conventional && line && /mono/i.test(line.type || "");
+  if (el.conventionalBackingNote) el.conventionalBackingNote.classList.toggle("hidden", !conventional);
+  var title = byId("backingTitle");
+  if (title) title.textContent = conventional ? "Backing and Topshot" : "Want to Use Backing?";
+  if (topshot) el.mainLineYardsLabel.textContent = "Desired monofilament topshot " + lengthUnitLong();
+  var twoSpeed = conventional && isTwoSpeedReel(reel);
+  var verifiedGears = twoSpeed && reel.retrieve_by_gear_verification_status === "verified" &&
+    Object.values(reel.retrieve_by_gear || {}).some(function(value) { return Number(value) > 0; });
+  if (el.handleGearField) el.handleGearField.classList.toggle("hidden", !verifiedGears || state.useManualReel);
+  if (el.handleGear && !twoSpeed) el.handleGear.value = "";
 }
 
 function applyReelPreloadFromUrl() {
@@ -978,6 +1065,11 @@ async function initializeLineSources() {
         if (backing) state.backingLine = line;
         else state.selectedLine = line;
         renderAll();
+        if (isConventionalSelection() && state.lineSourcesInitialized && line) {
+          trackSelectedLine(line, "laboratory_selector", backing ? "backing" : "main_line");
+          if (backing) trackBackingCalculation("laboratory_selector");
+          else trackWizardCalculation("laboratory_selector");
+        }
       }
     });
   });
@@ -1071,6 +1163,7 @@ function updateManualReel() {
   if (yards > 0 && lb > 0 && diameter > 0) {
     state.manualReel = {
       id: "manual-reel",
+      reel_type: state.reelCategory,
       brand: "Manual",
       model: "Manual reel entry",
       sku: "",
@@ -1136,12 +1229,13 @@ function getActiveReel() {
 }
 
 function getActiveMainLine() {
-  var line = state.path === "recommend" ? (state.selectedSetup ? state.selectedSetup.line : null) :
+  var line = state.path === "recommend" && !isConventionalSelection() ? (state.selectedSetup ? state.selectedSetup.line : null) :
     state.useManualLine ? state.manualLine : state.selectedLine;
   return line;
 }
 
 function getBackingLine() {
+  if (isConventionalSelection()) return state.useManualBacking ? state.manualBacking : state.backingLine;
   var line = state.backingSource !== "manufacturer" ? state.backingLine :
     state.useManualBacking && state.manualBacking ? state.manualBacking : state.backingLine || DEFAULT_BACKING;
   return line;
@@ -1210,7 +1304,7 @@ function renderReelSummary() {
         ? "Estimated braid diameter"
         : reel.id === "manual-reel" && reel.manual_reel_entry_mode !== "metric-diameter"
           ? "Estimated mono diameter"
-          : "Rated diameter";
+          : reel.reference_diameter_provenance === "estimated" ? "Estimated mono diameter" : "Rated diameter";
       html += "<div><span>" + diameterLabel + "</span><strong>" + formatDiameterWithUnit(reel.rated_line_diameter_in) + "</strong></div>";
     }
     var capacityNote = reel.id === "manual-reel" ? formatManualReelCapacityNote(reel.capacity_yards, reel.rated_line_lb, reel.rated_line_diameter_in, reel.manual_reel_entry_mode) : reel.capacity_note;
@@ -1286,6 +1380,16 @@ function resolvePreferredReelAffiliate(reelId) {
 }
 
 function trackWizardEvent(name, parameters, options) {
+  if (isConventionalSelection()) {
+    parameters = Object.assign({ reel_category: "conventional" }, parameters);
+    // Preserve selected identities within GA4's parameter budget.
+    delete parameters.reel_size_class;
+    delete parameters.recommendation_rank;
+    delete parameters.recommendation_type;
+    Object.keys(parameters).forEach(function(key) {
+      if (parameters[key] === "" || parameters[key] == null) delete parameters[key];
+    });
+  }
   if (window.ReelCalcAnalytics && typeof window.ReelCalcAnalytics.track === "function") {
     window.ReelCalcAnalytics.track(name, parameters || {}, options || {});
     return;
@@ -1312,7 +1416,7 @@ function reelEventParameters(reel) {
 
 function lineEventParameters(line) {
   if (!line) return {};
-  return {
+  var parameters = {
     line_id: line.id || "",
     line_brand: line.brand || "",
     line_model: line.model || "",
@@ -1322,11 +1426,17 @@ function lineEventParameters(line) {
       ? Number((Number(line.dia_in) * MM_PER_INCH).toFixed(3))
       : 0
   };
+  if (isConventionalSelection()) parameters.line_source = line.diameter_source || (/^manual-/.test(line.id) ? "manual" : "manufacturer");
+  return parameters;
 }
 
 function trackSelectedReel(selectionSource) {
   var reel = getActiveReel();
+  if (!reel && isConventionalSelection() && state.selectedReel) reel = state.selectedReel;
   if (!reel) return;
+  if (!isReelReady(reel)) trackWizardEvent("reelcalc_data_error", {
+    page_type: "setup_wizard", data_area: "capacity_reference", reel_id: reel.id
+  }, { onceKey: "missing-reference-" + reel.id });
   trackWizardEvent("wizard_reel_selected", Object.assign({
     page_type: "setup_wizard",
     selection_source: selectionSource,
@@ -1389,6 +1499,22 @@ function trackBackingCalculation(selectionSource) {
       !isLineReady(mainLine) ||
       !isLineReady(backing) ||
       !(Number(state.desiredMainYards) > 0)) return;
+  if (isConventionalSelection()) {
+    var result = calculateActualLineCalibratedBacking(reel, mainLine, state.desiredMainYards, backing, state.lines);
+    if (!result || result.overCapacity) return;
+    trackWizardEvent("wizard_backing_calculated", {
+      page_type: "setup_wizard", selection_source: selectionSource,
+      reel_id: reel.id, reel_brand: reel.brand, reel_model: reel.model, reel_size: reel.size_label,
+      main_line_id: mainLine.id, main_line_type: genericLineType(mainLine.type), main_line_lb: Number(mainLine.lb),
+      main_line_source: mainLine.diameter_source || "manufacturer",
+      backing_line_id: backing.id, backing_type: genericLineType(backing.type), backing_lb: Number(backing.lb),
+      backing_source: backing.diameter_source || "manufacturer",
+      desired_main_yards: Number(state.desiredMainYards.toFixed(1)),
+      backing_yards: Number(result.backingYards.toFixed(1)), unit_system: state.unitSystem,
+      setup_type: /mono/i.test(mainLine.type) && /braid/i.test(backing.type) ? "mono_topshot" : "backing_main_line"
+    });
+    return;
+  }
   trackWizardEvent("wizard_backing_calculated", Object.assign({
     page_type: "setup_wizard",
     selection_source: selectionSource,
@@ -1432,6 +1558,12 @@ function renderLineSummary() {
 }
 
 function renderRecommendations() {
+  if (isConventionalSelection()) {
+    state.recommendations = [];
+    state.selectedSetup = null;
+    el.recommendations.innerHTML = "";
+    return;
+  }
   if (state.path !== "recommend") return;
   var reel = getActiveReel();
   if (!reel || (!capacityPageReelReady(reel) && !isReelReady(reel))) {
@@ -1607,9 +1739,18 @@ function genericLineType(typeValue) {
   return type;
 }
 
+function isTwoSpeedReel(reel) {
+  return Boolean(reel && (Number(reel.speed_count) === 2 || reel.retrieve_by_gear || /two.speed|2.speed|high.*low/i.test(reel.gear_ratio || "")));
+}
+
 function getVerifiedHandleTurnReel() {
   if (state.useManualReel || !state.selectedReel) return null;
   var reel = state.selectedReel;
+  if (isConventionalSelection() && isTwoSpeedReel(reel)) {
+    var retrieve = reel.retrieve_by_gear && Number(reel.retrieve_by_gear[state.handleGear]);
+    return reel.retrieve_by_gear_verification_status === "verified" && retrieve > 0
+      ? Object.assign({}, reel, { line_retrieve_in: retrieve }) : null;
+  }
   return reel.ipt_verification_status === "verified" && Number(reel.line_retrieve_in) > 0
     ? reel
     : null;
@@ -1629,6 +1770,7 @@ function formatTurnEstimate(estimate) {
 }
 
 function handleTurnEstimateHtml(parts) {
+  if (isConventionalSelection() && !getVerifiedHandleTurnReel()) return "";
   var exactReel = getVerifiedHandleTurnReel();
   if (!exactReel) {
     return "<div class=\"handle-turn-unavailable\"><span class=\"estimate-flag\">ESTIMATE UNAVAILABLE</span><h3>Estimated Handle Turns</h3><p>Handle-turn estimate unavailable: a verified inches-per-turn specification has not yet been added for this exact reel variant.</p></div>";
@@ -1642,7 +1784,7 @@ function handleTurnEstimateHtml(parts) {
     return sum + Number(part.yards);
   }, 0);
   var html = "<section class=\"handle-turn-estimate\" aria-label=\"Estimated handle turns\">";
-  html += "<div class=\"handle-turn-heading\"><div><span class=\"estimate-flag\">ESTIMATED HANDLE TURNS ONLY</span><h3>Estimated Handle Turns</h3></div><span class=\"ipt-badge\">" + escapeHtml(formatIpt(ipt)) + "</span></div>";
+  html += "<div class=\"handle-turn-heading\"><div><span class=\"estimate-flag\">ESTIMATED HANDLE TURNS ONLY</span><h3>Estimated Handle Turns" + (isConventionalSelection() && state.handleGear ? " (" + escapeHtml(state.handleGear) + " gear)" : "") + "</h3></div><span class=\"ipt-badge\">" + escapeHtml(formatIpt(ipt)) + "</span></div>";
   html += "<div class=\"handle-turn-grid\">";
   validParts.forEach(function(part) {
     var itemClass = part.kind === "backing" ? " backing" : " main-line";
@@ -1669,7 +1811,7 @@ function formatRetailSpoolLength(yards) {
 
 function recommendationAffiliateHtml(line, fullCapacity, capacityRange) {
   if (line && line.diameter_source === "line_laboratory") return "";
-  if (state.path !== "recommend" || !state.selectedSetup || !line ||
+  if ((!isConventionalSelection() && (state.path !== "recommend" || !state.selectedSetup)) || !line ||
       !window.ReelCalcAffiliateLinks || !state.affiliateData) return "";
 
   var requiredYards = state.backingMode === "yes"
@@ -1679,12 +1821,12 @@ function recommendationAffiliateHtml(line, fullCapacity, capacityRange) {
 
   var offer = window.ReelCalcAffiliateLinks.buildRecommendedLineOffer({
     affiliateData: state.affiliateData,
-    line: line,
+    line: line.id === "manual-line" ? Object.assign({}, line, { custom_line: true }) : line,
     requiredYards: requiredYards
   });
   if (!offer) return "";
 
-  var lineLabel = formatGenericLineShort(line);
+  var lineLabel = isConventionalSelection() ? formatLineShort(line) : formatGenericLineShort(line);
   var setupDescription = state.backingMode === "yes"
     ? "Your backing setup uses about " + formatLength(requiredYards, 0, true) + " of main line."
     : capacityRange
@@ -1826,7 +1968,9 @@ function renderBackingResult() {
   var backing = getBackingLine();
   if (!isLineReady(backing)) {
     el.backingResult.className = "empty-state";
-    el.backingResult.textContent = "Choose an available backing measurement. No manufacturer diameter will be substituted.";
+    el.backingResult.textContent = isConventionalSelection()
+      ? "Choose the backing line and strength, or enter its diameter. No backing line is assumed."
+      : "Choose an available backing measurement. No manufacturer diameter will be substituted.";
     return;
   }
   var desired = Number(state.desiredMainYards) || 0;
@@ -1950,7 +2094,7 @@ function updateSliderBounds(fullCapacity) {
     return;
   }
   var desiredDisplay = yardsToDisplayLength(Number(state.desiredMainYards) || 0);
-  if (!state.desiredMainYards || state.desiredMainYards <= 0 || (!isEditingMainLine && desiredDisplay > max * 1.5)) {
+  if (!isConventionalSelection() && (!state.desiredMainYards || state.desiredMainYards <= 0 || (!isEditingMainLine && desiredDisplay > max * 1.5))) {
     resetDesiredMainLine();
   }
   syncDesiredMainLineInputs({ preserveMainLineInput: isEditingMainLine });
@@ -1960,12 +2104,16 @@ function syncDesiredMainLineInputs(options) {
   var preserveInput = options && options.preserveMainLineInput;
   var desiredDisplay = yardsToDisplayLength(Number(state.desiredMainYards) || 1);
   if (!preserveInput) {
-    el.mainLineYards.value = formatLengthInput(state.desiredMainYards);
+    el.mainLineYards.value = isConventionalSelection() && !(state.desiredMainYards > 0) ? "" : formatLengthInput(state.desiredMainYards);
   }
   el.mainLineSlider.value = String(clampSliderValue(desiredDisplay));
 }
 
 function resetDesiredMainLine() {
+  if (isConventionalSelection()) {
+    state.desiredMainYards = null;
+    return;
+  }
   var reel = getActiveReel();
   var line = getActiveMainLine();
   if (reel && line && isReelReady(reel) && isLineReady(line)) {

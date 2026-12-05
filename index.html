@@ -4,15 +4,15 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>ReelCalc Reel Setup Wizard</title>
-  <link rel="stylesheet" href="wizard.css?v=9">
+  <link rel="stylesheet" href="wizard.css?v=conventional-20261205">
   <script defer src="js/calculator-core.js?v=11"></script>
   <script defer src="js/capacity-page-bridge.js?v=monitoring-20260930"></script>
-  <script defer src="js/recommendation-engine.js?v=11"></script>
+  <script defer src="js/recommendation-engine.js?v=conventional-20261205"></script>
   <script defer src="js/affiliate-links.js?v=3"></script>
   <script defer src="js/analytics.js?v=2"></script>
   <script defer src="js/line-guide-links.js?v=1"></script>
   <script defer src="js/line-sources.js?v=2"></script>
-  <script defer src="js/wizard.js?v=28"></script>
+  <script defer src="js/wizard.js?v=conventional-20261205"></script>
 </head>
 <body>
   <header class="site-header">
@@ -48,6 +48,7 @@
       <div class="segmented-control compact reel-type-control" role="tablist" aria-label="Reel type">
         <button class="segment-button active" type="button" data-reel-category="spinning">Spinning reels</button>
         <button class="segment-button" type="button" data-reel-category="baitcasting">Baitcasters</button>
+        <button class="segment-button" type="button" data-reel-category="conventional">Conventional</button>
       </div>
 
       <div class="form-grid three">
@@ -83,6 +84,14 @@
       </div>
 
       <div class="summary-strip hidden" id="reelSummary"></div>
+      <label class="field hidden" id="handleGearField">
+        <span>Gear for handle-turn estimates</span>
+        <select id="handleGear">
+          <option value="">Choose a gear, or leave turns off</option>
+          <option value="high">High gear</option>
+          <option value="low">Low gear</option>
+        </select>
+      </label>
     </section>
 
     <section class="panel hidden" id="pathPanel" aria-labelledby="pathTitle">
@@ -209,6 +218,7 @@
       </div>
 
       <div class="backing-fields hidden" id="backingFields">
+        <p class="tiny-note hidden" id="conventionalBackingNote">Backing goes on first. For a mono topshot, choose mono as your main line and braid below as backing. Enter the topshot length you want; the remaining spool space is for braid. This is a two-line estimate, not a splice or leader calculation.</p>
         <div class="form-grid three">
           <label class="field">
             <span>Backing brand</span>

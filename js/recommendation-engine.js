@@ -581,6 +581,9 @@
   }
 
   function recommendationCompatibility(reel, fishingType) {
+    if (/conventional|overhead/i.test(String(reel && (reel.reel_type || reel.reel_category) || ""))) {
+      return { recommend: false, message: "Choose your exact line for this conventional reel. Conventional setup recommendations are not available yet." };
+    }
     if (isBaitcaster(reel)) return baitcasterCompatibility(reel, fishingType);
     var reelSize = reelSizeClass(reel);
     var reelLabel = reelDisplaySize(reel, reelSize);

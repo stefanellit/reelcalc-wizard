@@ -327,6 +327,21 @@ button {
 
 .reel-type-control {
   margin-bottom: 16px;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+}
+
+.segmented-control.reel-type-control {
+  max-width: 600px;
+}
+
+.reel-type-control .segment-button {
+  padding-inline: 6px;
+  overflow-wrap: anywhere;
+}
+
+#handleGearField {
+  max-width: 360px;
+  margin-top: 14px;
 }
 
 .unit-toggle {
