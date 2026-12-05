@@ -1,0 +1,28 @@
+{
+  "passed": true,
+  "admitted": 109,
+  "checks": [
+    "JSON array and required complete record keys",
+    "No SKU, ID or display-name duplicates, including existing catalogs",
+    "Held records and excluded categories absent",
+    "All raw archives match recorded SHA-256 and source paths exist",
+    "Every admitted capacity tuple occurs in exact-SKU source evidence",
+    "All admitted diameter rows are monotonic within their cited source and material",
+    "Optional unknowns remain null and no synthetic diameter/spool-space fields exist",
+    "All 109 intros have SKU plus an actual published numeric detail",
+    "Representative photo labels and manufacturer URLs preserved"
+  ],
+  "sourceArchives": 108,
+  "outputSha256": "e7efe111f1f3fe6996ef024d65c87bdd36ed9d843052c6d2cedde41d1c0cf1b6",
+  "finalCopyReview": {
+    "passed": true,
+    "revisedGuidanceSkus": ["FTHII40NLDHS", "FTHII60NLDHS", "SQLII25NLD", "TRQ40NLD2S", "WARII20LW"],
+    "checks": [
+      "Only these five editorial_guidance values changed in the 109-record JSON array",
+      "All other data, introductions, notes and records preserved exactly",
+      "Research editorial source matches delivered guidance",
+      "All numeric guidance claims checked against existing verified record fields",
+      "No production build or browser work performed"
+    ]
+  }
+}

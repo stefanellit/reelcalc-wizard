@@ -1,0 +1,1191 @@
+{
+  "dateChecked": "2026-12-05",
+  "records": 62,
+  "status": "PASSED",
+  "detailCounts": {
+    "mono_capacity": 41,
+    "weight": 6,
+    "retrieve": 15
+  },
+  "validationMode": "generateReelPage in memory with temporary page registrations and retailer-search fixtures; no production write or assumed diameter",
+  "receipts": [
+    {
+      "sku": "SAGLD10H",
+      "facts": [
+        {
+          "kind": "weight",
+          "text": "15.7 ounces",
+          "sourceColumn": "WEIGHT (OZ)",
+          "sourceRaw": "15.7"
+        }
+      ],
+      "sourceUrl": "https://daiwa.us/products/saltiga-lever-drag",
+      "sourceFile": "research/conventional-expansion-2026-12-05-batch2/daiwa-sources/exact-model-rows.json",
+      "jsonPointer": "/valueRanges/0/values/1",
+      "exactSkuPresent": true,
+      "sourceEditorialMatches": true,
+      "numericSpecGate": "PASSED",
+      "pageValidation": "PASSED",
+      "checks": 46
+    },
+    {
+      "sku": "SAGLD15H",
+      "facts": [
+        {
+          "kind": "mono_capacity",
+          "text": "270 yards of 14 lb",
+          "sourceColumn": "MONO CAPACITY",
+          "sourceRaw": "12/310, 14/270"
+        }
+      ],
+      "sourceUrl": "https://daiwa.us/products/saltiga-lever-drag",
+      "sourceFile": "research/conventional-expansion-2026-12-05-batch2/daiwa-sources/exact-model-rows.json",
+      "jsonPointer": "/valueRanges/0/values/2",
+      "exactSkuPresent": true,
+      "sourceEditorialMatches": true,
+      "numericSpecGate": "PASSED",
+      "pageValidation": "PASSED",
+      "checks": 46
+    },
+    {
+      "sku": "SAGLD20H",
+      "facts": [
+        {
+          "kind": "mono_capacity",
+          "text": "210 yards of 20 lb",
+          "sourceColumn": "MONO CAPACITY",
+          "sourceRaw": "14/350, 20/210"
+        }
+      ],
+      "sourceUrl": "https://daiwa.us/products/saltiga-lever-drag",
+      "sourceFile": "research/conventional-expansion-2026-12-05-batch2/daiwa-sources/exact-model-rows.json",
+      "jsonPointer": "/valueRanges/0/values/3",
+      "exactSkuPresent": true,
+      "sourceEditorialMatches": true,
+      "numericSpecGate": "PASSED",
+      "pageValidation": "PASSED",
+      "checks": 46
+    },
+    {
+      "sku": "SAGLD35H",
+      "facts": [
+        {
+          "kind": "retrieve",
+          "text": "47 inches per turn",
+          "sourceColumn": "LINE PER CRANK (IN)",
+          "sourceRaw": "47"
+        }
+      ],
+      "sourceUrl": "https://daiwa.us/products/saltiga-lever-drag",
+      "sourceFile": "research/conventional-expansion-2026-12-05-batch2/daiwa-sources/exact-model-rows.json",
+      "jsonPointer": "/valueRanges/0/values/4",
+      "exactSkuPresent": true,
+      "sourceEditorialMatches": true,
+      "numericSpecGate": "PASSED",
+      "pageValidation": "PASSED",
+      "checks": 46
+    },
+    {
+      "sku": "SAGLD40H",
+      "facts": [
+        {
+          "kind": "mono_capacity",
+          "text": "400 yards of 25 lb",
+          "sourceColumn": "MONO CAPACITY",
+          "sourceRaw": "25/400, 30/270"
+        }
+      ],
+      "sourceUrl": "https://daiwa.us/products/saltiga-lever-drag",
+      "sourceFile": "research/conventional-expansion-2026-12-05-batch2/daiwa-sources/exact-model-rows.json",
+      "jsonPointer": "/valueRanges/0/values/6",
+      "exactSkuPresent": true,
+      "sourceEditorialMatches": true,
+      "numericSpecGate": "PASSED",
+      "pageValidation": "PASSED",
+      "checks": 46
+    },
+    {
+      "sku": "SAGLD50HS",
+      "facts": [
+        {
+          "kind": "retrieve",
+          "text": "56 inches per turn",
+          "sourceColumn": "LINE PER CRANK (IN)",
+          "sourceRaw": "56"
+        }
+      ],
+      "sourceUrl": "https://daiwa.us/products/saltiga-lever-drag",
+      "sourceFile": "research/conventional-expansion-2026-12-05-batch2/daiwa-sources/exact-model-rows.json",
+      "jsonPointer": "/valueRanges/0/values/7",
+      "exactSkuPresent": true,
+      "sourceEditorialMatches": true,
+      "numericSpecGate": "PASSED",
+      "pageValidation": "PASSED",
+      "checks": 46
+    },
+    {
+      "sku": "SAGLD60H",
+      "facts": [
+        {
+          "kind": "mono_capacity",
+          "text": "420 yards of 40 lb",
+          "sourceColumn": "MONO CAPACITY",
+          "sourceRaw": "30/550, 40/420"
+        }
+      ],
+      "sourceUrl": "https://daiwa.us/products/saltiga-lever-drag",
+      "sourceFile": "research/conventional-expansion-2026-12-05-batch2/daiwa-sources/exact-model-rows.json",
+      "jsonPointer": "/valueRanges/0/values/8",
+      "exactSkuPresent": true,
+      "sourceEditorialMatches": true,
+      "numericSpecGate": "PASSED",
+      "pageValidation": "PASSED",
+      "checks": 46
+    },
+    {
+      "sku": "SAGLD15-2SPD",
+      "facts": [
+        {
+          "kind": "mono_capacity",
+          "text": "270 yards of 14 lb",
+          "sourceColumn": "MONO CAPACITY",
+          "sourceRaw": "12/310, 14/270"
+        }
+      ],
+      "sourceUrl": "https://daiwa.us/products/saltiga-lever-drag",
+      "sourceFile": "research/conventional-expansion-2026-12-05-batch2/daiwa-sources/exact-model-rows.json",
+      "jsonPointer": "/valueRanges/0/values/9",
+      "exactSkuPresent": true,
+      "sourceEditorialMatches": true,
+      "numericSpecGate": "PASSED",
+      "pageValidation": "PASSED",
+      "checks": 46
+    },
+    {
+      "sku": "SAGLD20-2SPD",
+      "facts": [
+        {
+          "kind": "mono_capacity",
+          "text": "210 yards of 20 lb",
+          "sourceColumn": "MONO CAPACITY",
+          "sourceRaw": "14/350, 20/210"
+        }
+      ],
+      "sourceUrl": "https://daiwa.us/products/saltiga-lever-drag",
+      "sourceFile": "research/conventional-expansion-2026-12-05-batch2/daiwa-sources/exact-model-rows.json",
+      "jsonPointer": "/valueRanges/0/values/10",
+      "exactSkuPresent": true,
+      "sourceEditorialMatches": true,
+      "numericSpecGate": "PASSED",
+      "pageValidation": "PASSED",
+      "checks": 46
+    },
+    {
+      "sku": "SAGLD35-2SPD",
+      "facts": [
+        {
+          "kind": "mono_capacity",
+          "text": "240 yards at 25 lb",
+          "sourceColumn": "MONO CAPACITY",
+          "sourceRaw": "20/300, 25/240"
+        }
+      ],
+      "sourceUrl": "https://daiwa.us/products/saltiga-lever-drag",
+      "sourceFile": "research/conventional-expansion-2026-12-05-batch2/daiwa-sources/exact-model-rows.json",
+      "jsonPointer": "/valueRanges/0/values/11",
+      "exactSkuPresent": true,
+      "sourceEditorialMatches": true,
+      "numericSpecGate": "PASSED",
+      "pageValidation": "PASSED",
+      "checks": 46
+    },
+    {
+      "sku": "SAGLD40-2SPD",
+      "facts": [
+        {
+          "kind": "mono_capacity",
+          "text": "270 yards of 30 lb",
+          "sourceColumn": "MONO CAPACITY",
+          "sourceRaw": "25/400, 30/270"
+        }
+      ],
+      "sourceUrl": "https://daiwa.us/products/saltiga-lever-drag",
+      "sourceFile": "research/conventional-expansion-2026-12-05-batch2/daiwa-sources/exact-model-rows.json",
+      "jsonPointer": "/valueRanges/0/values/12",
+      "exactSkuPresent": true,
+      "sourceEditorialMatches": true,
+      "numericSpecGate": "PASSED",
+      "pageValidation": "PASSED",
+      "checks": 46
+    },
+    {
+      "sku": "SAGLD55-2SPD",
+      "facts": [
+        {
+          "kind": "mono_capacity",
+          "text": "340 yards of 40 lb",
+          "sourceColumn": "MONO CAPACITY",
+          "sourceRaw": "30/440, 40/340"
+        }
+      ],
+      "sourceUrl": "https://daiwa.us/products/saltiga-lever-drag",
+      "sourceFile": "research/conventional-expansion-2026-12-05-batch2/daiwa-sources/exact-model-rows.json",
+      "jsonPointer": "/valueRanges/0/values/14",
+      "exactSkuPresent": true,
+      "sourceEditorialMatches": true,
+      "numericSpecGate": "PASSED",
+      "pageValidation": "PASSED",
+      "checks": 46
+    },
+    {
+      "sku": "SAGLD60-2SPD",
+      "facts": [
+        {
+          "kind": "mono_capacity",
+          "text": "420 yards of 40 lb",
+          "sourceColumn": "MONO CAPACITY",
+          "sourceRaw": "30/550, 40/420"
+        }
+      ],
+      "sourceUrl": "https://daiwa.us/products/saltiga-lever-drag",
+      "sourceFile": "research/conventional-expansion-2026-12-05-batch2/daiwa-sources/exact-model-rows.json",
+      "jsonPointer": "/valueRanges/0/values/15",
+      "exactSkuPresent": true,
+      "sourceEditorialMatches": true,
+      "numericSpecGate": "PASSED",
+      "pageValidation": "PASSED",
+      "checks": 46
+    },
+    {
+      "sku": "SGTLW50H",
+      "facts": [
+        {
+          "kind": "mono_capacity",
+          "text": "330 yards at 30 lb",
+          "sourceColumn": "MONO CAPACITY",
+          "sourceRaw": "20/580, 25/430, 30/330"
+        }
+      ],
+      "sourceUrl": "https://daiwa.us/products/seagate-levelwind",
+      "sourceFile": "research/conventional-expansion-2026-12-05-batch2/daiwa-sources/exact-model-rows.json",
+      "jsonPointer": "/valueRanges/0/values/110",
+      "exactSkuPresent": true,
+      "sourceEditorialMatches": true,
+      "numericSpecGate": "PASSED",
+      "pageValidation": "PASSED",
+      "checks": 46
+    },
+    {
+      "sku": "SGTLW60H",
+      "facts": [
+        {
+          "kind": "retrieve",
+          "text": "48.2 inches per turn",
+          "sourceColumn": "LINE PER CRANK (IN)",
+          "sourceRaw": "48.2"
+        }
+      ],
+      "sourceUrl": "https://daiwa.us/products/seagate-levelwind",
+      "sourceFile": "research/conventional-expansion-2026-12-05-batch2/daiwa-sources/exact-model-rows.json",
+      "jsonPointer": "/valueRanges/0/values/111",
+      "exactSkuPresent": true,
+      "sourceEditorialMatches": true,
+      "numericSpecGate": "PASSED",
+      "pageValidation": "PASSED",
+      "checks": 46
+    },
+    {
+      "sku": "SGT20H",
+      "facts": [
+        {
+          "kind": "weight",
+          "text": "14.3 ounces",
+          "sourceColumn": "WEIGHT (OZ)",
+          "sourceRaw": "14.3"
+        }
+      ],
+      "sourceUrl": "https://daiwa.us/products/seagate-star-drag",
+      "sourceFile": "research/conventional-expansion-2026-12-05-batch2/daiwa-sources/exact-model-rows.json",
+      "jsonPointer": "/valueRanges/0/values/185",
+      "exactSkuPresent": true,
+      "sourceEditorialMatches": true,
+      "numericSpecGate": "PASSED",
+      "pageValidation": "PASSED",
+      "checks": 46
+    },
+    {
+      "sku": "SGT30H",
+      "facts": [
+        {
+          "kind": "mono_capacity",
+          "text": "295 yards of 20 lb",
+          "sourceColumn": "MONO CAPACITY",
+          "sourceRaw": "14/490, 20/295, 25/230"
+        }
+      ],
+      "sourceUrl": "https://daiwa.us/products/seagate-star-drag",
+      "sourceFile": "research/conventional-expansion-2026-12-05-batch2/daiwa-sources/exact-model-rows.json",
+      "jsonPointer": "/valueRanges/0/values/186",
+      "exactSkuPresent": true,
+      "sourceEditorialMatches": true,
+      "numericSpecGate": "PASSED",
+      "pageValidation": "PASSED",
+      "checks": 46
+    },
+    {
+      "sku": "SGT35H",
+      "facts": [
+        {
+          "kind": "retrieve",
+          "text": "48 inches per turn",
+          "sourceColumn": "LINE PER CRANK (IN)",
+          "sourceRaw": "48"
+        }
+      ],
+      "sourceUrl": "https://daiwa.us/products/seagate-star-drag",
+      "sourceFile": "research/conventional-expansion-2026-12-05-batch2/daiwa-sources/exact-model-rows.json",
+      "jsonPointer": "/valueRanges/0/values/187",
+      "exactSkuPresent": true,
+      "sourceEditorialMatches": true,
+      "numericSpecGate": "PASSED",
+      "pageValidation": "PASSED",
+      "checks": 46
+    },
+    {
+      "sku": "SGT40H",
+      "facts": [
+        {
+          "kind": "mono_capacity",
+          "text": "270 yards of 30 lb",
+          "sourceColumn": "MONO CAPACITY",
+          "sourceRaw": "25/400, 30/270, 40/240"
+        }
+      ],
+      "sourceUrl": "https://daiwa.us/products/seagate-star-drag",
+      "sourceFile": "research/conventional-expansion-2026-12-05-batch2/daiwa-sources/exact-model-rows.json",
+      "jsonPointer": "/valueRanges/0/values/188",
+      "exactSkuPresent": true,
+      "sourceEditorialMatches": true,
+      "numericSpecGate": "PASSED",
+      "pageValidation": "PASSED",
+      "checks": 46
+    },
+    {
+      "sku": "SGT50H",
+      "facts": [
+        {
+          "kind": "mono_capacity",
+          "text": "220 yards of 50 lb",
+          "sourceColumn": "MONO CAPACITY",
+          "sourceRaw": "30/350, 40/310, 50/220"
+        }
+      ],
+      "sourceUrl": "https://daiwa.us/products/seagate-star-drag",
+      "sourceFile": "research/conventional-expansion-2026-12-05-batch2/daiwa-sources/exact-model-rows.json",
+      "jsonPointer": "/valueRanges/0/values/189",
+      "exactSkuPresent": true,
+      "sourceEditorialMatches": true,
+      "numericSpecGate": "PASSED",
+      "pageValidation": "PASSED",
+      "checks": 46
+    },
+    {
+      "sku": "SLW50H",
+      "facts": [
+        {
+          "kind": "mono_capacity",
+          "text": "430 yards at 25 lb",
+          "sourceColumn": "MONO CAPACITY",
+          "sourceRaw": "20/580, 25/430, 30/330"
+        }
+      ],
+      "sourceUrl": "https://daiwa.us/products/sealine-slw-levelwind",
+      "sourceFile": "research/conventional-expansion-2026-12-05-batch2/daiwa-sources/exact-model-rows.json",
+      "jsonPointer": "/valueRanges/0/values/204",
+      "exactSkuPresent": true,
+      "sourceEditorialMatches": true,
+      "numericSpecGate": "PASSED",
+      "pageValidation": "PASSED",
+      "checks": 46
+    },
+    {
+      "sku": "SASD20HA",
+      "facts": [
+        {
+          "kind": "weight",
+          "text": "16.4 ounces",
+          "sourceColumn": "WEIGHT (OZ)",
+          "sourceRaw": "16.4"
+        }
+      ],
+      "sourceUrl": "https://daiwa.us/products/saltiga-star-drag-20-50",
+      "sourceFile": "research/conventional-expansion-2026-12-05-batch2/daiwa-sources/exact-model-rows.json",
+      "jsonPointer": "/valueRanges/0/values/313",
+      "exactSkuPresent": true,
+      "sourceEditorialMatches": true,
+      "numericSpecGate": "PASSED",
+      "pageValidation": "PASSED",
+      "checks": 46
+    },
+    {
+      "sku": "SASD30HA",
+      "facts": [
+        {
+          "kind": "mono_capacity",
+          "text": "235 yards of 25 lb",
+          "sourceColumn": "MONO CAPACITY",
+          "sourceRaw": "14/490, 20/295, 25/235"
+        }
+      ],
+      "sourceUrl": "https://daiwa.us/products/saltiga-star-drag-20-50",
+      "sourceFile": "research/conventional-expansion-2026-12-05-batch2/daiwa-sources/exact-model-rows.json",
+      "jsonPointer": "/valueRanges/0/values/314",
+      "exactSkuPresent": true,
+      "sourceEditorialMatches": true,
+      "numericSpecGate": "PASSED",
+      "pageValidation": "PASSED",
+      "checks": 46
+    },
+    {
+      "sku": "SASD35HA",
+      "facts": [
+        {
+          "kind": "retrieve",
+          "text": "47.4 inches per turn",
+          "sourceColumn": "LINE PER CRANK (IN)",
+          "sourceRaw": "47.4"
+        }
+      ],
+      "sourceUrl": "https://daiwa.us/products/saltiga-star-drag-20-50",
+      "sourceFile": "research/conventional-expansion-2026-12-05-batch2/daiwa-sources/exact-model-rows.json",
+      "jsonPointer": "/valueRanges/0/values/315",
+      "exactSkuPresent": true,
+      "sourceEditorialMatches": true,
+      "numericSpecGate": "PASSED",
+      "pageValidation": "PASSED",
+      "checks": 46
+    },
+    {
+      "sku": "SASD40HA",
+      "facts": [
+        {
+          "kind": "retrieve",
+          "text": "47.4 inches per turn",
+          "sourceColumn": "LINE PER CRANK (IN)",
+          "sourceRaw": "47.4"
+        }
+      ],
+      "sourceUrl": "https://daiwa.us/products/saltiga-star-drag-20-50",
+      "sourceFile": "research/conventional-expansion-2026-12-05-batch2/daiwa-sources/exact-model-rows.json",
+      "jsonPointer": "/valueRanges/0/values/316",
+      "exactSkuPresent": true,
+      "sourceEditorialMatches": true,
+      "numericSpecGate": "PASSED",
+      "pageValidation": "PASSED",
+      "checks": 46
+    },
+    {
+      "sku": "SASD50HA",
+      "facts": [
+        {
+          "kind": "mono_capacity",
+          "text": "220 yards of 50 lb",
+          "sourceColumn": "MONO CAPACITY",
+          "sourceRaw": "30/350, 40/310, 50/220"
+        }
+      ],
+      "sourceUrl": "https://daiwa.us/products/saltiga-star-drag-20-50",
+      "sourceFile": "research/conventional-expansion-2026-12-05-batch2/daiwa-sources/exact-model-rows.json",
+      "jsonPointer": "/valueRanges/0/values/317",
+      "exactSkuPresent": true,
+      "sourceEditorialMatches": true,
+      "numericSpecGate": "PASSED",
+      "pageValidation": "PASSED",
+      "checks": 46
+    },
+    {
+      "sku": "SASD40A",
+      "facts": [
+        {
+          "kind": "retrieve",
+          "text": "37.8 inches per turn",
+          "sourceColumn": "LINE PER CRANK (IN)",
+          "sourceRaw": "37.8"
+        }
+      ],
+      "sourceUrl": "https://daiwa.us/products/saltiga-star-drag-20-50",
+      "sourceFile": "research/conventional-expansion-2026-12-05-batch2/daiwa-sources/exact-model-rows.json",
+      "jsonPointer": "/valueRanges/0/values/318",
+      "exactSkuPresent": true,
+      "sourceEditorialMatches": true,
+      "numericSpecGate": "PASSED",
+      "pageValidation": "PASSED",
+      "checks": 46
+    },
+    {
+      "sku": "SASD50A",
+      "facts": [
+        {
+          "kind": "retrieve",
+          "text": "37.8 inches of pickup per turn",
+          "sourceColumn": "LINE PER CRANK (IN)",
+          "sourceRaw": "37.8"
+        }
+      ],
+      "sourceUrl": "https://daiwa.us/products/saltiga-star-drag-20-50",
+      "sourceFile": "research/conventional-expansion-2026-12-05-batch2/daiwa-sources/exact-model-rows.json",
+      "jsonPointer": "/valueRanges/0/values/319",
+      "exactSkuPresent": true,
+      "sourceEditorialMatches": true,
+      "numericSpecGate": "PASSED",
+      "pageValidation": "PASSED",
+      "checks": 46
+    },
+    {
+      "sku": "SASD10H",
+      "facts": [
+        {
+          "kind": "weight",
+          "text": "14.3 ounces",
+          "sourceColumn": "WEIGHT (OZ)",
+          "sourceRaw": "14.3oz"
+        }
+      ],
+      "sourceUrl": "https://daiwa.us/products/saltiga-star-drag-10-15",
+      "sourceFile": "research/conventional-expansion-2026-12-05-batch2/daiwa-sources/exact-model-rows.json",
+      "jsonPointer": "/valueRanges/0/values/345",
+      "exactSkuPresent": true,
+      "sourceEditorialMatches": true,
+      "numericSpecGate": "PASSED",
+      "pageValidation": "PASSED",
+      "checks": 46
+    },
+    {
+      "sku": "SASD10HL",
+      "facts": [
+        {
+          "kind": "mono_capacity",
+          "text": "180 yards at 14 lb",
+          "sourceColumn": "MONO CAPACITY",
+          "sourceRaw": "12/220, 14/180"
+        }
+      ],
+      "sourceUrl": "https://daiwa.us/products/saltiga-star-drag-10-15",
+      "sourceFile": "research/conventional-expansion-2026-12-05-batch2/daiwa-sources/exact-model-rows.json",
+      "jsonPointer": "/valueRanges/0/values/346",
+      "exactSkuPresent": true,
+      "sourceEditorialMatches": true,
+      "numericSpecGate": "PASSED",
+      "pageValidation": "PASSED",
+      "checks": 46
+    },
+    {
+      "sku": "STTLW20LCH",
+      "facts": [
+        {
+          "kind": "mono_capacity",
+          "text": "210 yards of 20 lb",
+          "sourceColumn": "MONO CAPACITY",
+          "sourceRaw": "12/420, 14/350, 20/210"
+        }
+      ],
+      "sourceUrl": "https://daiwa.us/products/new-saltist%C2%AE-levelwind-line-counter",
+      "sourceFile": "research/conventional-expansion-2026-12-05-batch2/daiwa-sources/exact-model-rows.json",
+      "jsonPointer": "/valueRanges/0/values/405",
+      "exactSkuPresent": true,
+      "sourceEditorialMatches": true,
+      "numericSpecGate": "PASSED",
+      "pageValidation": "PASSED",
+      "checks": 46
+    },
+    {
+      "sku": "STTLW30LCH",
+      "facts": [
+        {
+          "kind": "mono_capacity",
+          "text": "295 yards of 20 lb",
+          "sourceColumn": "MONO CAPACITY",
+          "sourceRaw": "14/490, 20/295, 25/235"
+        }
+      ],
+      "sourceUrl": "https://daiwa.us/products/new-saltist%C2%AE-levelwind-line-counter",
+      "sourceFile": "research/conventional-expansion-2026-12-05-batch2/daiwa-sources/exact-model-rows.json",
+      "jsonPointer": "/valueRanges/0/values/406",
+      "exactSkuPresent": true,
+      "sourceEditorialMatches": true,
+      "numericSpecGate": "PASSED",
+      "pageValidation": "PASSED",
+      "checks": 46
+    },
+    {
+      "sku": "STTLW40LCH",
+      "facts": [
+        {
+          "kind": "mono_capacity",
+          "text": "270 yards of 30 lb",
+          "sourceColumn": "MONO CAPACITY",
+          "sourceRaw": "25/400, 30/270, 40/240"
+        }
+      ],
+      "sourceUrl": "https://daiwa.us/products/new-saltist%C2%AE-levelwind-line-counter",
+      "sourceFile": "research/conventional-expansion-2026-12-05-batch2/daiwa-sources/exact-model-rows.json",
+      "jsonPointer": "/valueRanges/0/values/407",
+      "exactSkuPresent": true,
+      "sourceEditorialMatches": true,
+      "numericSpecGate": "PASSED",
+      "pageValidation": "PASSED",
+      "checks": 46
+    },
+    {
+      "sku": "STTLW50LCH",
+      "facts": [
+        {
+          "kind": "retrieve",
+          "text": "47.2 inches per turn",
+          "sourceColumn": "LINE PER CRANK (IN)",
+          "sourceRaw": "47.2"
+        }
+      ],
+      "sourceUrl": "https://daiwa.us/products/new-saltist%C2%AE-levelwind-line-counter",
+      "sourceFile": "research/conventional-expansion-2026-12-05-batch2/daiwa-sources/exact-model-rows.json",
+      "jsonPointer": "/valueRanges/0/values/408",
+      "exactSkuPresent": true,
+      "sourceEditorialMatches": true,
+      "numericSpecGate": "PASSED",
+      "pageValidation": "PASSED",
+      "checks": 46
+    },
+    {
+      "sku": "STTLW20HB",
+      "facts": [
+        {
+          "kind": "weight",
+          "text": "18.5 ounces",
+          "sourceColumn": "WEIGHT (OZ)",
+          "sourceRaw": "18.5"
+        }
+      ],
+      "sourceUrl": "https://daiwa.us/products/saltist-lw",
+      "sourceFile": "research/conventional-expansion-2026-12-05-batch2/daiwa-sources/exact-model-rows.json",
+      "jsonPointer": "/valueRanges/0/values/441",
+      "exactSkuPresent": true,
+      "sourceEditorialMatches": true,
+      "numericSpecGate": "PASSED",
+      "pageValidation": "PASSED",
+      "checks": 46
+    },
+    {
+      "sku": "STTLW30HB",
+      "facts": [
+        {
+          "kind": "mono_capacity",
+          "text": "295 yards of 20 lb",
+          "sourceColumn": "MONO CAPACITY",
+          "sourceRaw": "14/490, 20/295, 25/235"
+        }
+      ],
+      "sourceUrl": "https://daiwa.us/products/saltist-lw",
+      "sourceFile": "research/conventional-expansion-2026-12-05-batch2/daiwa-sources/exact-model-rows.json",
+      "jsonPointer": "/valueRanges/0/values/442",
+      "exactSkuPresent": true,
+      "sourceEditorialMatches": true,
+      "numericSpecGate": "PASSED",
+      "pageValidation": "PASSED",
+      "checks": 46
+    },
+    {
+      "sku": "STTLW40HB",
+      "facts": [
+        {
+          "kind": "retrieve",
+          "text": "47.2 inches per turn",
+          "sourceColumn": "LINE PER CRANK (IN)",
+          "sourceRaw": "47.2"
+        }
+      ],
+      "sourceUrl": "https://daiwa.us/products/saltist-lw",
+      "sourceFile": "research/conventional-expansion-2026-12-05-batch2/daiwa-sources/exact-model-rows.json",
+      "jsonPointer": "/valueRanges/0/values/443",
+      "exactSkuPresent": true,
+      "sourceEditorialMatches": true,
+      "numericSpecGate": "PASSED",
+      "pageValidation": "PASSED",
+      "checks": 46
+    },
+    {
+      "sku": "STTLW50HB",
+      "facts": [
+        {
+          "kind": "mono_capacity",
+          "text": "310 yards of 40 lb",
+          "sourceColumn": "MONO CAPACITY",
+          "sourceRaw": "30/350, 40/310, 50/220"
+        }
+      ],
+      "sourceUrl": "https://daiwa.us/products/saltist-lw",
+      "sourceFile": "research/conventional-expansion-2026-12-05-batch2/daiwa-sources/exact-model-rows.json",
+      "jsonPointer": "/valueRanges/0/values/444",
+      "exactSkuPresent": true,
+      "sourceEditorialMatches": true,
+      "numericSpecGate": "PASSED",
+      "pageValidation": "PASSED",
+      "checks": 46
+    },
+    {
+      "sku": "SL20LC3BW",
+      "facts": [
+        {
+          "kind": "mono_capacity",
+          "text": "360 yards of 14 lb",
+          "sourceColumn": "MONO CAPACITY",
+          "sourceRaw": "12/450,14/360,20/210"
+        }
+      ],
+      "sourceUrl": "https://daiwa.us/products/sealine-sg",
+      "sourceFile": "research/conventional-expansion-2026-12-05-batch2/daiwa-sources/exact-model-rows.json",
+      "jsonPointer": "/valueRanges/0/values/446",
+      "exactSkuPresent": true,
+      "sourceEditorialMatches": true,
+      "numericSpecGate": "PASSED",
+      "pageValidation": "PASSED",
+      "checks": 46
+    },
+    {
+      "sku": "SL20LC3B",
+      "facts": [
+        {
+          "kind": "mono_capacity",
+          "text": "210 yards of 20 lb",
+          "sourceColumn": "MONO CAPACITY",
+          "sourceRaw": "12/450,14/360,20/210"
+        }
+      ],
+      "sourceUrl": "https://daiwa.us/products/sealine-sg",
+      "sourceFile": "research/conventional-expansion-2026-12-05-batch2/daiwa-sources/exact-model-rows.json",
+      "jsonPointer": "/valueRanges/0/values/447",
+      "exactSkuPresent": true,
+      "sourceEditorialMatches": true,
+      "numericSpecGate": "PASSED",
+      "pageValidation": "PASSED",
+      "checks": 46
+    },
+    {
+      "sku": "SL40LC3B",
+      "facts": [
+        {
+          "kind": "mono_capacity",
+          "text": "280 yards of 20 lb",
+          "sourceColumn": "MONO CAPACITY",
+          "sourceRaw": "14/480,20/280,25/230"
+        }
+      ],
+      "sourceUrl": "https://daiwa.us/products/sealine-sg",
+      "sourceFile": "research/conventional-expansion-2026-12-05-batch2/daiwa-sources/exact-model-rows.json",
+      "jsonPointer": "/valueRanges/0/values/448",
+      "exactSkuPresent": true,
+      "sourceEditorialMatches": true,
+      "numericSpecGate": "PASSED",
+      "pageValidation": "PASSED",
+      "checks": 46
+    },
+    {
+      "sku": "SL50LC3B",
+      "facts": [
+        {
+          "kind": "retrieve",
+          "text": "42.9 inches per turn",
+          "sourceColumn": "LINE PER CRANK (IN)",
+          "sourceRaw": "42.9"
+        }
+      ],
+      "sourceUrl": "https://daiwa.us/products/sealine-sg",
+      "sourceFile": "research/conventional-expansion-2026-12-05-batch2/daiwa-sources/exact-model-rows.json",
+      "jsonPointer": "/valueRanges/0/values/449",
+      "exactSkuPresent": true,
+      "sourceEditorialMatches": true,
+      "numericSpecGate": "PASSED",
+      "pageValidation": "PASSED",
+      "checks": 46
+    },
+    {
+      "sku": "SL20LC3BLW",
+      "facts": [
+        {
+          "kind": "mono_capacity",
+          "text": "360 yards of 14 lb",
+          "sourceColumn": "MONO CAPACITY",
+          "sourceRaw": "12/450,14/360,20/210"
+        }
+      ],
+      "sourceUrl": "https://daiwa.us/products/sealine-sg",
+      "sourceFile": "research/conventional-expansion-2026-12-05-batch2/daiwa-sources/exact-model-rows.json",
+      "jsonPointer": "/valueRanges/0/values/450",
+      "exactSkuPresent": true,
+      "sourceEditorialMatches": true,
+      "numericSpecGate": "PASSED",
+      "pageValidation": "PASSED",
+      "checks": 46
+    },
+    {
+      "sku": "SL20LC3BL",
+      "facts": [
+        {
+          "kind": "mono_capacity",
+          "text": "210 yards of 20 lb",
+          "sourceColumn": "MONO CAPACITY",
+          "sourceRaw": "12/450,14/360,20/210"
+        }
+      ],
+      "sourceUrl": "https://daiwa.us/products/sealine-sg",
+      "sourceFile": "research/conventional-expansion-2026-12-05-batch2/daiwa-sources/exact-model-rows.json",
+      "jsonPointer": "/valueRanges/0/values/451",
+      "exactSkuPresent": true,
+      "sourceEditorialMatches": true,
+      "numericSpecGate": "PASSED",
+      "pageValidation": "PASSED",
+      "checks": 46
+    },
+    {
+      "sku": "SL40LC3BL",
+      "facts": [
+        {
+          "kind": "mono_capacity",
+          "text": "230 yards at 25 lb",
+          "sourceColumn": "MONO CAPACITY",
+          "sourceRaw": "14/480,20/280,25/230"
+        }
+      ],
+      "sourceUrl": "https://daiwa.us/products/sealine-sg",
+      "sourceFile": "research/conventional-expansion-2026-12-05-batch2/daiwa-sources/exact-model-rows.json",
+      "jsonPointer": "/valueRanges/0/values/452",
+      "exactSkuPresent": true,
+      "sourceEditorialMatches": true,
+      "numericSpecGate": "PASSED",
+      "pageValidation": "PASSED",
+      "checks": 46
+    },
+    {
+      "sku": "ACDP15LCBW",
+      "facts": [
+        {
+          "kind": "mono_capacity",
+          "text": "250 yards of 12 lb",
+          "sourceColumn": "MONO CAPACITY",
+          "sourceRaw": "10/290,12/250,14/200"
+        }
+      ],
+      "sourceUrl": "https://daiwa.us/products/accudepth-lc",
+      "sourceFile": "research/conventional-expansion-2026-12-05-batch2/daiwa-sources/exact-model-rows.json",
+      "jsonPointer": "/valueRanges/0/values/453",
+      "exactSkuPresent": true,
+      "sourceEditorialMatches": true,
+      "numericSpecGate": "PASSED",
+      "pageValidation": "PASSED",
+      "checks": 46
+    },
+    {
+      "sku": "ACDP20LCBW",
+      "facts": [
+        {
+          "kind": "mono_capacity",
+          "text": "360 yards of 14 lb",
+          "sourceColumn": "MONO CAPACITY",
+          "sourceRaw": "12/450,14/360,20/210"
+        }
+      ],
+      "sourceUrl": "https://daiwa.us/products/accudepth-lc",
+      "sourceFile": "research/conventional-expansion-2026-12-05-batch2/daiwa-sources/exact-model-rows.json",
+      "jsonPointer": "/valueRanges/0/values/454",
+      "exactSkuPresent": true,
+      "sourceEditorialMatches": true,
+      "numericSpecGate": "PASSED",
+      "pageValidation": "PASSED",
+      "checks": 46
+    },
+    {
+      "sku": "ACDP20LCB",
+      "facts": [
+        {
+          "kind": "mono_capacity",
+          "text": "210 yards at 20 lb",
+          "sourceColumn": "MONO CAPACITY",
+          "sourceRaw": "12/450,14/360,20/210"
+        }
+      ],
+      "sourceUrl": "https://daiwa.us/products/accudepth-lc",
+      "sourceFile": "research/conventional-expansion-2026-12-05-batch2/daiwa-sources/exact-model-rows.json",
+      "jsonPointer": "/valueRanges/0/values/455",
+      "exactSkuPresent": true,
+      "sourceEditorialMatches": true,
+      "numericSpecGate": "PASSED",
+      "pageValidation": "PASSED",
+      "checks": 46
+    },
+    {
+      "sku": "ACDP40LCB",
+      "facts": [
+        {
+          "kind": "retrieve",
+          "text": "24.4 inches per turn",
+          "sourceColumn": "LINE PER CRANK (IN)",
+          "sourceRaw": "24.4"
+        }
+      ],
+      "sourceUrl": "https://daiwa.us/products/accudepth-lc",
+      "sourceFile": "research/conventional-expansion-2026-12-05-batch2/daiwa-sources/exact-model-rows.json",
+      "jsonPointer": "/valueRanges/0/values/456",
+      "exactSkuPresent": true,
+      "sourceEditorialMatches": true,
+      "numericSpecGate": "PASSED",
+      "pageValidation": "PASSED",
+      "checks": 46
+    },
+    {
+      "sku": "ACDP50LCB",
+      "facts": [
+        {
+          "kind": "mono_capacity",
+          "text": "430 yards of 25 lb",
+          "sourceColumn": "MONO CAPACITY",
+          "sourceRaw": "20/580, 25/430, 30/330"
+        }
+      ],
+      "sourceUrl": "https://daiwa.us/products/accudepth-lc",
+      "sourceFile": "research/conventional-expansion-2026-12-05-batch2/daiwa-sources/exact-model-rows.json",
+      "jsonPointer": "/valueRanges/0/values/457",
+      "exactSkuPresent": true,
+      "sourceEditorialMatches": true,
+      "numericSpecGate": "PASSED",
+      "pageValidation": "PASSED",
+      "checks": 46
+    },
+    {
+      "sku": "ACDP20LCBLW",
+      "facts": [
+        {
+          "kind": "mono_capacity",
+          "text": "360 yards of 14 lb",
+          "sourceColumn": "MONO CAPACITY",
+          "sourceRaw": "12/450,14/360,20/210"
+        }
+      ],
+      "sourceUrl": "https://daiwa.us/products/accudepth-lc",
+      "sourceFile": "research/conventional-expansion-2026-12-05-batch2/daiwa-sources/exact-model-rows.json",
+      "jsonPointer": "/valueRanges/0/values/458",
+      "exactSkuPresent": true,
+      "sourceEditorialMatches": true,
+      "numericSpecGate": "PASSED",
+      "pageValidation": "PASSED",
+      "checks": 46
+    },
+    {
+      "sku": "ACDP20LCBL",
+      "facts": [
+        {
+          "kind": "weight",
+          "text": "15.2 ounces",
+          "sourceColumn": "WEIGHT (OZ)",
+          "sourceRaw": "15.2"
+        }
+      ],
+      "sourceUrl": "https://daiwa.us/products/accudepth-lc",
+      "sourceFile": "research/conventional-expansion-2026-12-05-batch2/daiwa-sources/exact-model-rows.json",
+      "jsonPointer": "/valueRanges/0/values/459",
+      "exactSkuPresent": true,
+      "sourceEditorialMatches": true,
+      "numericSpecGate": "PASSED",
+      "pageValidation": "PASSED",
+      "checks": 46
+    },
+    {
+      "sku": "ACDP40LCBL",
+      "facts": [
+        {
+          "kind": "retrieve",
+          "text": "42.9 inches per turn",
+          "sourceColumn": "LINE PER CRANK (IN)",
+          "sourceRaw": "42.9"
+        }
+      ],
+      "sourceUrl": "https://daiwa.us/products/accudepth-lc",
+      "sourceFile": "research/conventional-expansion-2026-12-05-batch2/daiwa-sources/exact-model-rows.json",
+      "jsonPointer": "/valueRanges/0/values/460",
+      "exactSkuPresent": true,
+      "sourceEditorialMatches": true,
+      "numericSpecGate": "PASSED",
+      "pageValidation": "PASSED",
+      "checks": 46
+    },
+    {
+      "sku": "PRXLW30LCH",
+      "facts": [
+        {
+          "kind": "mono_capacity",
+          "text": "295 yards at 20 lb",
+          "sourceColumn": "MONO CAPACITY",
+          "sourceRaw": "14/490, 20/295"
+        }
+      ],
+      "sourceUrl": "https://daiwa.us/products/prorex-lwlc-1",
+      "sourceFile": "research/conventional-expansion-2026-12-05-batch2/daiwa-sources/exact-model-rows.json",
+      "jsonPointer": "/valueRanges/0/values/497",
+      "exactSkuPresent": true,
+      "sourceEditorialMatches": true,
+      "numericSpecGate": "PASSED",
+      "pageValidation": "PASSED",
+      "checks": 46
+    },
+    {
+      "sku": "PRXLW40LCH",
+      "facts": [
+        {
+          "kind": "mono_capacity",
+          "text": "275 yards at 30 lb",
+          "sourceColumn": "MONO CAPACITY",
+          "sourceRaw": "25/402, 30/275"
+        }
+      ],
+      "sourceUrl": "https://daiwa.us/products/prorex-lwlc-1",
+      "sourceFile": "research/conventional-expansion-2026-12-05-batch2/daiwa-sources/exact-model-rows.json",
+      "jsonPointer": "/valueRanges/0/values/498",
+      "exactSkuPresent": true,
+      "sourceEditorialMatches": true,
+      "numericSpecGate": "PASSED",
+      "pageValidation": "PASSED",
+      "checks": 46
+    },
+    {
+      "sku": "SLTSD15",
+      "facts": [
+        {
+          "kind": "mono_capacity",
+          "text": "270 yards of 14 lb",
+          "sourceColumn": "MONO CAPACITY",
+          "sourceRaw": "12/310, 14/270"
+        }
+      ],
+      "sourceUrl": "https://daiwa.us/products/25-saltist-sd",
+      "sourceFile": "research/conventional-expansion-2026-12-05-batch2/daiwa-sources/exact-model-rows.json",
+      "jsonPointer": "/valueRanges/0/values/650",
+      "exactSkuPresent": true,
+      "sourceEditorialMatches": true,
+      "numericSpecGate": "PASSED",
+      "pageValidation": "PASSED",
+      "checks": 46
+    },
+    {
+      "sku": "SLTSD20",
+      "facts": [
+        {
+          "kind": "retrieve",
+          "text": "39.5 inches per turn",
+          "sourceColumn": "LINE PER CRANK (IN)",
+          "sourceRaw": "39.5"
+        }
+      ],
+      "sourceUrl": "https://daiwa.us/products/25-saltist-sd",
+      "sourceFile": "research/conventional-expansion-2026-12-05-batch2/daiwa-sources/exact-model-rows.json",
+      "jsonPointer": "/valueRanges/0/values/651",
+      "exactSkuPresent": true,
+      "sourceEditorialMatches": true,
+      "numericSpecGate": "PASSED",
+      "pageValidation": "PASSED",
+      "checks": 46
+    },
+    {
+      "sku": "SLTSD30",
+      "facts": [
+        {
+          "kind": "mono_capacity",
+          "text": "300 yards of 20 lb",
+          "sourceColumn": "MONO CAPACITY",
+          "sourceRaw": "14/490, 20/300"
+        }
+      ],
+      "sourceUrl": "https://daiwa.us/products/25-saltist-sd",
+      "sourceFile": "research/conventional-expansion-2026-12-05-batch2/daiwa-sources/exact-model-rows.json",
+      "jsonPointer": "/valueRanges/0/values/652",
+      "exactSkuPresent": true,
+      "sourceEditorialMatches": true,
+      "numericSpecGate": "PASSED",
+      "pageValidation": "PASSED",
+      "checks": 46
+    },
+    {
+      "sku": "SLTSD35",
+      "facts": [
+        {
+          "kind": "retrieve",
+          "text": "47.4 inches per turn",
+          "sourceColumn": "LINE PER CRANK (IN)",
+          "sourceRaw": "47.4"
+        }
+      ],
+      "sourceUrl": "https://daiwa.us/products/25-saltist-sd",
+      "sourceFile": "research/conventional-expansion-2026-12-05-batch2/daiwa-sources/exact-model-rows.json",
+      "jsonPointer": "/valueRanges/0/values/653",
+      "exactSkuPresent": true,
+      "sourceEditorialMatches": true,
+      "numericSpecGate": "PASSED",
+      "pageValidation": "PASSED",
+      "checks": 46
+    },
+    {
+      "sku": "SLTSD40",
+      "facts": [
+        {
+          "kind": "mono_capacity",
+          "text": "400 yards of 25 lb",
+          "sourceColumn": "MONO CAPACITY",
+          "sourceRaw": "25/400, 30/270"
+        }
+      ],
+      "sourceUrl": "https://daiwa.us/products/25-saltist-sd",
+      "sourceFile": "research/conventional-expansion-2026-12-05-batch2/daiwa-sources/exact-model-rows.json",
+      "jsonPointer": "/valueRanges/0/values/654",
+      "exactSkuPresent": true,
+      "sourceEditorialMatches": true,
+      "numericSpecGate": "PASSED",
+      "pageValidation": "PASSED",
+      "checks": 46
+    },
+    {
+      "sku": "SLTSD50",
+      "facts": [
+        {
+          "kind": "mono_capacity",
+          "text": "310 yards of 40 lb",
+          "sourceColumn": "MONO CAPACITY",
+          "sourceRaw": "30/350, 40/310"
+        }
+      ],
+      "sourceUrl": "https://daiwa.us/products/25-saltist-sd",
+      "sourceFile": "research/conventional-expansion-2026-12-05-batch2/daiwa-sources/exact-model-rows.json",
+      "jsonPointer": "/valueRanges/0/values/655",
+      "exactSkuPresent": true,
+      "sourceEditorialMatches": true,
+      "numericSpecGate": "PASSED",
+      "pageValidation": "PASSED",
+      "checks": 46
+    },
+    {
+      "sku": "GL40LC",
+      "facts": [
+        {
+          "kind": "mono_capacity",
+          "text": "380 yards of 20 lb",
+          "sourceColumn": "MONO CAPACITY",
+          "sourceRaw": "20/380, 25/300"
+        }
+      ],
+      "sourceUrl": "https://daiwa.us/products/2026-great-lakes",
+      "sourceFile": "research/conventional-expansion-2026-12-05-batch2/daiwa-sources/exact-model-rows.json",
+      "jsonPointer": "/valueRanges/0/values/702",
+      "exactSkuPresent": true,
+      "sourceEditorialMatches": true,
+      "numericSpecGate": "PASSED",
+      "pageValidation": "PASSED",
+      "checks": 46
+    }
+  ]
+}

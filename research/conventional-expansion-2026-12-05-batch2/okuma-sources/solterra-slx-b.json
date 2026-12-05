@@ -1,0 +1,428 @@
+{
+  "productType": "Lever Drag Reel",
+  "config": {
+    "variantOptions": [
+      {
+        "label": "Size",
+        "metafield": "variant_size",
+        "display": "pills",
+        "tooltip": "Reel size designation (e.g. 5, 12, 15, 130, 2000)"
+      },
+      {
+        "label": "Speed",
+        "metafield": "reel_speed",
+        "display": "pills",
+        "tooltip": "Single-speed or two-speed gearing"
+      },
+      {
+        "label": "Width",
+        "metafield": "reel_width",
+        "display": "pills",
+        "tooltip": "Narrow or standard spool width"
+      },
+      {
+        "label": "Retrieve",
+        "metafield": "retrieve",
+        "display": "pills",
+        "tooltip": "Left or right hand retrieve orientation"
+      }
+    ],
+    "specColumns": [
+      {
+        "label": "Size",
+        "metafield": "variant_size"
+      },
+      {
+        "label": "Speed",
+        "metafield": "reel_speed"
+      },
+      {
+        "label": "Width",
+        "metafield": "reel_width"
+      },
+      {
+        "label": "Gear Ratio",
+        "metafield": "gear_ratio"
+      },
+      {
+        "label": "Retrieve",
+        "metafield": "retrieve"
+      },
+      {
+        "label": "Weight (oz)",
+        "metafield": "weight_oz"
+      },
+      {
+        "label": "Max Drag",
+        "metafield": "max_drag_pressure"
+      },
+      {
+        "label": "Line Capacity",
+        "metafield": "line_capacity"
+      }
+    ],
+    "variantMetafields": [
+      {
+        "key": "variant_size",
+        "label": "Size"
+      },
+      {
+        "key": "reel_speed",
+        "label": "Speed"
+      },
+      {
+        "key": "reel_width",
+        "label": "Width"
+      },
+      {
+        "key": "gear_ratio",
+        "label": "Gear Ratio"
+      },
+      {
+        "key": "retrieve",
+        "label": "Retrieve"
+      },
+      {
+        "key": "weight_oz",
+        "label": "Weight (oz)"
+      },
+      {
+        "key": "bearings",
+        "label": "Bearings"
+      },
+      {
+        "key": "max_drag_pressure",
+        "label": "Max Drag"
+      },
+      {
+        "key": "line_capacity",
+        "label": "Line Capacity"
+      },
+      {
+        "key": "braid_line_capacity",
+        "label": "Braid Line Capacity"
+      },
+      {
+        "key": "bearings",
+        "label": "Bearings"
+      },
+      {
+        "key": "line_retrieve",
+        "label": "Line Retrieve"
+      },
+      {
+        "key": "max_drag_at_strike",
+        "label": "Max Drag at Strike"
+      },
+      {
+        "key": "detail",
+        "label": "Detail"
+      }
+    ]
+  },
+  "product": {
+    "id": 7767077880053,
+    "title": "Solterra SLX \"b\"",
+    "url": "/products/solterra-slx-b",
+    "description": "<h2>Okuma Solterra SLX \"b\" Series Leverdrag Reels</h2>\n<p>The re-designed Solterra SLX \"b\" reels deliver advanced performance with key components such as 2 thrust bearings that help you in reducing handle turning force by over 50%. These reels feature durable corrosion-resistant frame &amp; side plates, stainless steel main gears, pinion gears, and shafts, a carbonite drag system, and a ratcheting drag lever that you can tailor for precise drag settings. With plenty of models to choose from, the Solterra SLX \"b\" series has a reel that's right for you.  From high-speed jigging reels to large lever drag reels, these powerful reels will land you some big game fish.<br></p>"
+  },
+  "variants": [
+    {
+      "id": 42984969240821,
+      "title": "SLX-15CSb",
+      "sku": "SLX-15CSb",
+      "price": 17299,
+      "compareAtPrice": null,
+      "available": true,
+      "featuredImage": "//okumafishingusa.com/cdn/shop/files/SLX-15CSb.01.02.jpg?v=1787177666",
+      "inventoryQuantity": 71,
+      "inventoryPolicy": "deny",
+      "inventoryManagement": "shopify",
+      "metafields": {
+        "variant_size": "15",
+        "reel_speed": null,
+        "reel_width": null,
+        "gear_ratio": "6.0:1",
+        "retrieve": "Right",
+        "weight_oz": "24.6",
+        "bearings": "5BB + 2TB + 1RB",
+        "max_drag_pressure": "15-lbs / 22-lbs",
+        "line_capacity": "550/20 (0.42), 410/25 (0.48), 310/30 (0.55)",
+        "braid_line_capacity": "560/65, 510/80",
+        "line_retrieve": "42\"",
+        "max_drag_at_strike": null,
+        "detail": null
+      }
+    },
+    {
+      "id": 42984969273589,
+      "title": "SLX-20b",
+      "sku": "SLX-20b",
+      "price": 23599,
+      "compareAtPrice": null,
+      "available": true,
+      "featuredImage": "//okumafishingusa.com/cdn/shop/files/SLX-20b.01.02_6739f329-8b26-45b2-9bae-b497f50b61f5.jpg?v=1787177730",
+      "inventoryQuantity": 139,
+      "inventoryPolicy": "deny",
+      "inventoryManagement": "shopify",
+      "metafields": {
+        "variant_size": "20",
+        "reel_speed": null,
+        "reel_width": null,
+        "gear_ratio": "3.5:1",
+        "retrieve": "Right",
+        "weight_oz": "38.8",
+        "bearings": "5BB + 2TB",
+        "max_drag_pressure": "26-lbs / 33-lbs",
+        "line_capacity": "620/25 (0.48), 480/30 (0.55), 400/40 (0.60)",
+        "braid_line_capacity": "850/65, 770/80",
+        "line_retrieve": "32\"",
+        "max_drag_at_strike": null,
+        "detail": null
+      }
+    },
+    {
+      "id": 42984969306357,
+      "title": "SLX-30b",
+      "sku": "SLX-30b",
+      "price": 25899,
+      "compareAtPrice": null,
+      "available": true,
+      "featuredImage": "//okumafishingusa.com/cdn/shop/products/SLX-20b.01.01.jpg?v=1777392946",
+      "inventoryQuantity": 33,
+      "inventoryPolicy": "deny",
+      "inventoryManagement": "shopify",
+      "metafields": {
+        "variant_size": "30",
+        "reel_speed": null,
+        "reel_width": null,
+        "gear_ratio": "3.5:1",
+        "retrieve": "Right",
+        "weight_oz": "40",
+        "bearings": "5BB + 2TB",
+        "max_drag_pressure": "26-lbs / 33-lbs",
+        "line_capacity": "640/30 (0.55), 540/40 (0.60), 400/50 (0.70)",
+        "braid_line_capacity": "1050/80, 880/100",
+        "line_retrieve": "32\"",
+        "max_drag_at_strike": null,
+        "detail": null
+      }
+    },
+    {
+      "id": 42984969339125,
+      "title": "SLX-50Wb",
+      "sku": "SLX-50Wb",
+      "price": 31699,
+      "compareAtPrice": null,
+      "available": true,
+      "featuredImage": "//okumafishingusa.com/cdn/shop/files/SLX-50LB.01.03.jpg?v=1787177458",
+      "inventoryQuantity": 154,
+      "inventoryPolicy": "deny",
+      "inventoryManagement": "shopify",
+      "metafields": {
+        "variant_size": "50",
+        "reel_speed": null,
+        "reel_width": null,
+        "gear_ratio": "3.1:1",
+        "retrieve": "Right",
+        "weight_oz": "52.5",
+        "bearings": "5BB + 2TB",
+        "max_drag_pressure": "32-lbs / 40-lbs",
+        "line_capacity": "710/50 (0.70), 600/60 (0.75), 420/80 (0.90)",
+        "braid_line_capacity": "1825/80, 1530/100",
+        "line_retrieve": "32\"",
+        "max_drag_at_strike": null,
+        "detail": null
+      }
+    },
+    {
+      "id": 42984969371893,
+      "title": "SLX-20IIb",
+      "sku": "SLX-20IIb",
+      "price": 29399,
+      "compareAtPrice": null,
+      "available": true,
+      "featuredImage": "//okumafishingusa.com/cdn/shop/products/SLX-20b.01.01.jpg?v=1777392946",
+      "inventoryQuantity": 114,
+      "inventoryPolicy": "deny",
+      "inventoryManagement": "shopify",
+      "metafields": {
+        "variant_size": "20",
+        "reel_speed": null,
+        "reel_width": null,
+        "gear_ratio": "3.8:1 / 1.7:1",
+        "retrieve": "Right",
+        "weight_oz": "39.2",
+        "bearings": "5BB + 2TB",
+        "max_drag_pressure": "26-lbs / 33-lbs",
+        "line_capacity": "620/25 (0.48), 480/30 (0.55), 400/40 (0.60)",
+        "braid_line_capacity": "850/65, 770/80",
+        "line_retrieve": "35\" & 15\"",
+        "max_drag_at_strike": null,
+        "detail": null
+      }
+    },
+    {
+      "id": 42985071247605,
+      "title": "SLX-30IIb",
+      "sku": "SLX-30IIb",
+      "price": 30499,
+      "compareAtPrice": null,
+      "available": true,
+      "featuredImage": "//okumafishingusa.com/cdn/shop/products/SLX-20b.01.01.jpg?v=1777392946",
+      "inventoryQuantity": 89,
+      "inventoryPolicy": "deny",
+      "inventoryManagement": "shopify",
+      "metafields": {
+        "variant_size": "30",
+        "reel_speed": null,
+        "reel_width": null,
+        "gear_ratio": "3.8:1 / 1.7:1",
+        "retrieve": "Right",
+        "weight_oz": "40.5",
+        "bearings": "5BB + 2TB",
+        "max_drag_pressure": "26-lbs / 33-lbs",
+        "line_capacity": "640/30 (0.55), 540/40 (0.60), 400/50 (0.70)",
+        "braid_line_capacity": "1050/80, 880/100",
+        "line_retrieve": "35\" & 15\"",
+        "max_drag_at_strike": null,
+        "detail": null
+      }
+    },
+    {
+      "id": 42985080553717,
+      "title": "SLX-50WIIb",
+      "sku": "SLX-50WIIb",
+      "price": 36799,
+      "compareAtPrice": null,
+      "available": true,
+      "featuredImage": "//okumafishingusa.com/cdn/shop/files/SLX-50LB.01.03.jpg?v=1787177458",
+      "inventoryQuantity": 92,
+      "inventoryPolicy": "deny",
+      "inventoryManagement": "shopify",
+      "metafields": {
+        "variant_size": "50",
+        "reel_speed": null,
+        "reel_width": null,
+        "gear_ratio": "3.1:1 / 1.3:1",
+        "retrieve": "Right",
+        "weight_oz": "53.3",
+        "bearings": "5BB + 2TB",
+        "max_drag_pressure": "32-lbs / 40-lbs",
+        "line_capacity": "710/50 (0.70), 600/60 (0.75), 420/80 (0.90)",
+        "braid_line_capacity": "1825/80, 1530/100",
+        "line_retrieve": "32\" & 13\"",
+        "max_drag_at_strike": null,
+        "detail": null
+      }
+    },
+    {
+      "id": 42985080717557,
+      "title": "SLX-10Lb",
+      "sku": "SLX-10Lb",
+      "price": 18999,
+      "compareAtPrice": null,
+      "available": true,
+      "featuredImage": "//okumafishingusa.com/cdn/shop/products/SLX-20b.01.01.jpg?v=1777392946",
+      "inventoryQuantity": 57,
+      "inventoryPolicy": "deny",
+      "inventoryManagement": "shopify",
+      "metafields": {
+        "variant_size": "10",
+        "reel_speed": null,
+        "reel_width": null,
+        "gear_ratio": "4.2:1",
+        "retrieve": "Right",
+        "weight_oz": "24.4",
+        "bearings": "5BB + 2TB + 1RB",
+        "max_drag_pressure": "15-lbs / 22-lbs",
+        "line_capacity": "460/15 (0.37), 380/20 (0.42), 280/25 (0.48)",
+        "braid_line_capacity": "550/50, 380/65",
+        "line_retrieve": "29\"",
+        "max_drag_at_strike": null,
+        "detail": null
+      }
+    },
+    {
+      "id": 42985081078005,
+      "title": "SLX-15Lb",
+      "sku": "SLX-15Lb",
+      "price": 19599,
+      "compareAtPrice": null,
+      "available": true,
+      "featuredImage": "//okumafishingusa.com/cdn/shop/files/SLX-15Lb.01.01_14dfbf3c-dd18-4aa1-91b3-fcca6bdbeddf.jpg?v=1777393584",
+      "inventoryQuantity": 511,
+      "inventoryPolicy": "deny",
+      "inventoryManagement": "shopify",
+      "metafields": {
+        "variant_size": "15",
+        "reel_speed": null,
+        "reel_width": null,
+        "gear_ratio": "4.2:1",
+        "retrieve": "Right",
+        "weight_oz": "25.9",
+        "bearings": "5BB + 2TB + 1RB",
+        "max_drag_pressure": "15-lbs / 22-lbs",
+        "line_capacity": "550/20 (0.42), 410/25 (0.48), 310/30 (0.55)",
+        "braid_line_capacity": "560/65, 510/80",
+        "line_retrieve": "29\"",
+        "max_drag_at_strike": null,
+        "detail": null
+      }
+    },
+    {
+      "id": 42985087303925,
+      "title": "SLX-20Lb",
+      "sku": "SLX-20Lb",
+      "price": 25299,
+      "compareAtPrice": null,
+      "available": true,
+      "featuredImage": "//okumafishingusa.com/cdn/shop/files/SLX-20Lb.01.jpg?v=1787177782",
+      "inventoryQuantity": 51,
+      "inventoryPolicy": "deny",
+      "inventoryManagement": "shopify",
+      "metafields": {
+        "variant_size": "20",
+        "reel_speed": null,
+        "reel_width": null,
+        "gear_ratio": "3.5:1",
+        "retrieve": "Right",
+        "weight_oz": "40.7",
+        "bearings": "5BB + 2TB",
+        "max_drag_pressure": "26-lbs / 33-lbs",
+        "line_capacity": "620/25 (0.48), 480/30 (0.55), 400/40 (0.60)",
+        "braid_line_capacity": "850/65, 770/80",
+        "line_retrieve": "32\"",
+        "max_drag_at_strike": null,
+        "detail": null
+      }
+    },
+    {
+      "id": 43855107326197,
+      "title": "SLX-50Lb",
+      "sku": "SLX-50Lb",
+      "price": 32199,
+      "compareAtPrice": null,
+      "available": true,
+      "featuredImage": "//okumafishingusa.com/cdn/shop/files/SLX-50LB.01.03.jpg?v=1787177458",
+      "inventoryQuantity": 231,
+      "inventoryPolicy": "deny",
+      "inventoryManagement": "shopify",
+      "metafields": {
+        "variant_size": "50",
+        "reel_speed": null,
+        "reel_width": null,
+        "gear_ratio": "3.1:1",
+        "retrieve": "Right",
+        "weight_oz": "52.4",
+        "bearings": "5BB + 2TB",
+        "max_drag_pressure": "32-lbs / 40-lbs",
+        "line_capacity": "830/30, 520/50, 310/80",
+        "braid_line_capacity": "Copper Line - 600 ft./ 1,000 ft. 50-lbs Braid",
+        "line_retrieve": "29.1",
+        "max_drag_at_strike": null,
+        "detail": null
+      }
+    }
+  ]
+}

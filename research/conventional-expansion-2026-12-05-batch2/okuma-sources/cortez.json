@@ -1,0 +1,190 @@
+{
+  "productType": "Star Drag Reel",
+  "config": {
+    "variantOptions": [
+      {
+        "label": "Size",
+        "metafield": "variant_size",
+        "display": "pills",
+        "tooltip": "Reel size designation (e.g. 12, 55)"
+      },
+      {
+        "label": "Retrieve",
+        "metafield": "retrieve",
+        "display": "pills",
+        "tooltip": "Left or right hand retrieve orientation"
+      },
+      {
+        "label": "Line Counter",
+        "metafield": "line_counter",
+        "display": "pills",
+        "tooltip": "Line counter or non-line counter model"
+      },
+      {
+        "label": "Gear Ratio",
+        "metafield": "gear_ratio",
+        "display": "pills",
+        "tooltip": "Spool rotations per handle turn — higher means faster retrieve"
+      }
+    ],
+    "specColumns": [
+      {
+        "label": "Size",
+        "metafield": "variant_size"
+      },
+      {
+        "label": "Retrieve",
+        "metafield": "retrieve"
+      },
+      {
+        "label": "Line Counter",
+        "metafield": "line_counter"
+      },
+      {
+        "label": "Gear Ratio",
+        "metafield": "gear_ratio"
+      },
+      {
+        "label": "Weight (oz)",
+        "metafield": "weight_oz"
+      },
+      {
+        "label": "Max Drag",
+        "metafield": "max_drag_pressure"
+      },
+      {
+        "label": "Line Capacity",
+        "metafield": "line_capacity"
+      }
+    ],
+    "variantMetafields": [
+      {
+        "key": "variant_size",
+        "label": "Size"
+      },
+      {
+        "key": "retrieve",
+        "label": "Retrieve"
+      },
+      {
+        "key": "line_counter",
+        "label": "Line Counter"
+      },
+      {
+        "key": "gear_ratio",
+        "label": "Gear Ratio"
+      },
+      {
+        "key": "weight_oz",
+        "label": "Weight (oz)"
+      },
+      {
+        "key": "max_drag_pressure",
+        "label": "Max Drag"
+      },
+      {
+        "key": "line_capacity",
+        "label": "Line Capacity"
+      },
+      {
+        "key": "bearings",
+        "label": "Bearings"
+      },
+      {
+        "key": "braid_line_capacity",
+        "label": "Braid Line Capacity"
+      },
+      {
+        "key": "line_retrieve",
+        "label": "Line Retrieve"
+      },
+      {
+        "key": "detail",
+        "label": "Detail"
+      }
+    ]
+  },
+  "product": {
+    "id": 1303937384490,
+    "title": "Cortez Black",
+    "url": "/products/cortez-black",
+    "description": "<p>Okuma Cortez star drag reels are designed for light tackle performance, delivering power and balance in a compact package. The dropdown gearbox swept in the handle and Ergo Grip handle knob accentuate balance and deliver smooth power from theXL gearing, anodized machined aluminum spool, and multi-disc Carbonite drag system. The graphite frame and side plates maintain a feather-light feel and balance while increasing corrosion resistance. With its thoughtful design and quality construction, the Okuma Cortez is a reel that any angler can appreciate. The Cortez star drag reel is backed by a 1-yr limited warranty.</p>"
+  },
+  "variants": [
+    {
+      "id": 12128821444650,
+      "title": "CZ-5CSA",
+      "sku": "CZ-5CSA",
+      "price": 19999,
+      "compareAtPrice": null,
+      "available": true,
+      "featuredImage": "//okumafishingusa.com/cdn/shop/products/CZ-12CSa-01-TR-2016.jpg?v=1777392618",
+      "inventoryQuantity": 31,
+      "inventoryPolicy": "deny",
+      "inventoryManagement": "shopify",
+      "metafields": {
+        "variant_size": "5",
+        "retrieve": "Right",
+        "line_counter": null,
+        "gear_ratio": "6.2:1",
+        "weight_oz": "14",
+        "max_drag_pressure": "15-lbs",
+        "line_capacity": "410/14 (0.35), 305/18 (0.40), 270/20 (0.42)",
+        "bearings": "4BB + 1RB",
+        "braid_line_capacity": "365/50, 240/65",
+        "line_retrieve": "38\"",
+        "detail": null
+      }
+    },
+    {
+      "id": 12128821477418,
+      "title": "CZ-10CSA",
+      "sku": "CZ-10CSA",
+      "price": 20999,
+      "compareAtPrice": null,
+      "available": true,
+      "featuredImage": "//okumafishingusa.com/cdn/shop/products/CZ-12CSa-01-TR-2016.jpg?v=1777392618",
+      "inventoryQuantity": 12,
+      "inventoryPolicy": "deny",
+      "inventoryManagement": "shopify",
+      "metafields": {
+        "variant_size": "10",
+        "retrieve": "Right",
+        "line_counter": null,
+        "gear_ratio": "6.2:1",
+        "weight_oz": "17.6",
+        "max_drag_pressure": "18-lbs",
+        "line_capacity": "260/25 (0.48), 350/20 (0.42), 430/15 (0.37)",
+        "bearings": "4BB + 1RB",
+        "braid_line_capacity": "485/50,  325/65",
+        "line_retrieve": "43\"",
+        "detail": null
+      }
+    },
+    {
+      "id": 12128821510186,
+      "title": "CZ-12CSA",
+      "sku": "CZ-12CSA",
+      "price": 21499,
+      "compareAtPrice": null,
+      "available": false,
+      "featuredImage": "//okumafishingusa.com/cdn/shop/products/CZ-12CSa-01-TR-2016.jpg?v=1777392618",
+      "inventoryQuantity": 0,
+      "inventoryPolicy": "deny",
+      "inventoryManagement": "shopify",
+      "metafields": {
+        "variant_size": "12",
+        "retrieve": "Right",
+        "line_counter": null,
+        "gear_ratio": "6.2:1",
+        "weight_oz": "18.4",
+        "max_drag_pressure": "18-lbs",
+        "line_capacity": "300/30 (0.55), 400/25 (0.48), 540/20 (0.42)",
+        "bearings": "4BB + 1RB",
+        "braid_line_capacity": "425/80, 350/100",
+        "line_retrieve": "43\"",
+        "detail": null
+      }
+    }
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "status": "PASS",
+  "checked_date": "2026-12-05",
+  "records": 63,
+  "catalog_counts": {
+    "data/conventional-guide-reels.json": 41,
+    "data/reels.json": 1726
+  },
+  "existing_sku_collisions": 0,
+  "normalized_path_collisions": 0,
+  "exact_sku_intros": 63,
+  "published_numeric_detail_intros": 63,
+  "mono_ratings": 189,
+  "braid_ratings": 108,
+  "diameter_ratings": 6,
+  "raw_evidence_hashes_checked": 31,
+  "source_checks": "Exact source rows, capacity order and values, image URL provenance, evidence paths, date/status restrictions, held exclusions, non-null weight, pickup units, two-speed scalar nulls"
+}

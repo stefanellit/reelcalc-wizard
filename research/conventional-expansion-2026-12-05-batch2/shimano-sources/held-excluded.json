@@ -1,0 +1,805 @@
+{
+  "dateChecked": "2026-12-05",
+  "held": [
+    {
+      "sku": "SPM20II",
+      "reason": "Braid capacity conflict: US technical 100-490 versus US shop 100/435.",
+      "evidence": [
+        {
+          "source_url": "https://fish.shimano.com/en-US/product/reels/conventional/leverdrag/a071000001mvko6aap.html",
+          "source_file": "research/conventional-expansion-2026-12-05-batch2/shimano-sources/us-speedmaster-ii.html",
+          "extracted_file": "research/conventional-expansion-2026-12-05-batch2/shimano-sources/us-speedmaster-ii.extracted.json",
+          "sha256": "d016920b2d208e110d9f9bb79bffa896c98f6e5a56c3f913d8440e9c3f38c9bb",
+          "manufacturer_column_labels": [
+            "SKU",
+            "GEAR RATIO",
+            "GEAR RATIO/LOW",
+            "MAX DRAG (LB)",
+            "WEIGHT (OZ)",
+            "MONO LINE CAPACITY (LB-YD)",
+            "POWERPRO LINE CAPACITY (LB-YD)",
+            "LINE RETRIEVE PER CRANK (IN)",
+            "LINE RETRIEVE PER CRANK/LOW (IN)",
+            "BALL BEARINGS",
+            "MSRP USD"
+          ],
+          "exact_row": [
+            "SPM20II",
+            "5.2",
+            "2.3",
+            "44",
+            "34.6",
+            "30-470, 40-320, 50-260",
+            "65-725, 80-575, 100-490",
+            "47",
+            "21",
+            "4/0",
+            "374.99"
+          ]
+        },
+        {
+          "source_url": "https://fishshop.shimano.com/products/speedmaster-ii-1",
+          "source_file": "research/conventional-expansion-2026-12-05-batch2/shimano-sources/shop-speedmaster-ii.html",
+          "extracted_file": "research/conventional-expansion-2026-12-05-batch2/shimano-sources/shop-speedmaster-ii.extracted.json",
+          "sha256": "03030a8c60237bdc691e900bad093238aa7ec3b8c772942d83e62f3d851eb0bf",
+          "manufacturer_column_labels": [
+            "Model",
+            "Gear Ratio",
+            "Mono Line Capacity",
+            "PowerPro Line Capacity",
+            "Bearings",
+            "Retrieve",
+            "Weight",
+            "Price",
+            "More information buttons",
+            "Add to Cart buttons"
+          ],
+          "exact_row": [
+            "SPEEDMASTER II 20 SKU: SPM20II In stock",
+            "5.2:1",
+            "30/470, 40/320, 50/260",
+            "65/725, 80/575, 100/435",
+            "4",
+            "Right",
+            "34.6 oz",
+            "$374.99",
+            "More info about SPEEDMASTER II 20",
+            "Add to Cart"
+          ]
+        },
+        {
+          "source_url": "https://fish.shimano.com/en-GB/product/reels/multiplier/leverdrag/a071000001mvko6aap.html",
+          "source_file": "research/conventional-expansion-2026-12-05-batch2/shimano-sources/gb-speedmaster-ii.html",
+          "extracted_file": "research/conventional-expansion-2026-12-05-batch2/shimano-sources/gb-speedmaster-ii.extracted.json",
+          "sha256": "eadd29853188939c49b5bfc3194dd4ac6be723f92ebcabf179336d882b61f127",
+          "manufacturer_column_labels": [
+            "SKU NUMBER",
+            "GEAR RATIO",
+            "MAXIMUM DRAG FORCE(KG)",
+            "MAXIMUM DRAG FORCE(LB)",
+            "WEIGHT(G)",
+            "WEIGHT(OZ)",
+            "LINE CAPACITY / NYLON MONO(LB-YD)",
+            "LINE RETRIEVE CRANK(CM)",
+            "LINE RETRIEVE CRANK(INCH)",
+            "HANDLE LENGTH (MM)",
+            "BALL BEARING TOTAL AMOUNT"
+          ],
+          "exact_row": [
+            "SPM20II",
+            "5.2",
+            "20",
+            "44",
+            "980",
+            "34.6",
+            "30-470, 40-320, 50-260",
+            "118",
+            "47",
+            "85",
+            "4/0"
+          ]
+        }
+      ]
+    },
+    {
+      "sku": "SPM25II",
+      "reason": "Braid capacity conflicts: US technical 65-900 and 100-620 versus US shop 65/1010 and 100/470.",
+      "evidence": [
+        {
+          "source_url": "https://fish.shimano.com/en-US/product/reels/conventional/leverdrag/a071000001mvko6aap.html",
+          "source_file": "research/conventional-expansion-2026-12-05-batch2/shimano-sources/us-speedmaster-ii.html",
+          "extracted_file": "research/conventional-expansion-2026-12-05-batch2/shimano-sources/us-speedmaster-ii.extracted.json",
+          "sha256": "d016920b2d208e110d9f9bb79bffa896c98f6e5a56c3f913d8440e9c3f38c9bb",
+          "manufacturer_column_labels": [
+            "SKU",
+            "GEAR RATIO",
+            "GEAR RATIO/LOW",
+            "MAX DRAG (LB)",
+            "WEIGHT (OZ)",
+            "MONO LINE CAPACITY (LB-YD)",
+            "POWERPRO LINE CAPACITY (LB-YD)",
+            "LINE RETRIEVE PER CRANK (IN)",
+            "LINE RETRIEVE PER CRANK/LOW (IN)",
+            "BALL BEARINGS",
+            "MSRP USD"
+          ],
+          "exact_row": [
+            "SPM25II",
+            "5.2",
+            "2.3",
+            "44",
+            "36.2",
+            "30-550, 40-420, 50-340",
+            "65-900, 80-730, 100-620",
+            "47",
+            "21",
+            "4/0",
+            "404.99"
+          ]
+        },
+        {
+          "source_url": "https://fishshop.shimano.com/products/speedmaster-ii-1",
+          "source_file": "research/conventional-expansion-2026-12-05-batch2/shimano-sources/shop-speedmaster-ii.html",
+          "extracted_file": "research/conventional-expansion-2026-12-05-batch2/shimano-sources/shop-speedmaster-ii.extracted.json",
+          "sha256": "03030a8c60237bdc691e900bad093238aa7ec3b8c772942d83e62f3d851eb0bf",
+          "manufacturer_column_labels": [
+            "Model",
+            "Gear Ratio",
+            "Mono Line Capacity",
+            "PowerPro Line Capacity",
+            "Bearings",
+            "Retrieve",
+            "Weight",
+            "Price",
+            "More information buttons",
+            "Add to Cart buttons"
+          ],
+          "exact_row": [
+            "SPEEDMASTER II 25 SKU: SPM25II Only 4 left",
+            "5.2:1",
+            "30/550, 40/420, 50/340",
+            "65/1010, 80/730, 100/470",
+            "4",
+            "Right",
+            "36.2 oz",
+            "$404.99",
+            "More info about SPEEDMASTER II 25",
+            "Add to Cart"
+          ]
+        }
+      ]
+    },
+    {
+      "sku": "TOR1500HGA",
+      "reason": "No published mono capacity or explicit line diameter anchor in saved exact-SKU sources. Braid-only ratings do not satisfy admission policy.",
+      "evidence": [
+        {
+          "source_url": "https://fish.shimano.com/en-US/product/reels/conventional/leverdrag/a07f900004grty9iah.html",
+          "source_file": "research/conventional-expansion-2026-12-05-batch2/shimano-sources/us-torium-jigging-special.html",
+          "extracted_file": "research/conventional-expansion-2026-12-05-batch2/shimano-sources/us-torium-jigging-special.extracted.json",
+          "sha256": "241adb159141f3ab5c00fc6584826045eb0c9f671ee4ec03725703179d1fa96a",
+          "manufacturer_column_labels": [
+            "SKU",
+            "GEAR RATIO",
+            "MAX DRAG (LB)",
+            "WEIGHT (OZ)",
+            "POWERPRO LINE CAPACITY (LB-YD)",
+            "LINE RETRIEVE PER CRANK (IN)",
+            "BALL BEARINGS",
+            "MSRP USD"
+          ],
+          "exact_row": [
+            "TOR1500HGA",
+            "6.3",
+            "15",
+            "15.3",
+            "40-270, 50-225, 65-165",
+            "38",
+            "3/1",
+            "299.99"
+          ]
+        },
+        {
+          "source_url": "https://fishshop.shimano.com/products/25torium-jigging-special",
+          "source_file": "research/conventional-expansion-2026-12-05-batch2/shimano-sources/shop-torium-jigging-special.html",
+          "extracted_file": "research/conventional-expansion-2026-12-05-batch2/shimano-sources/shop-torium-jigging-special.extracted.json",
+          "sha256": "e421fe2051617a28645920825a8c711aaab2f0a963e6c16f914a049e4685e9e3",
+          "manufacturer_column_labels": [
+            "Model",
+            "Gear Ratio",
+            "PowerPro Line Capacity",
+            "Bearings",
+            "Retrieve",
+            "Weight",
+            "Price",
+            "More information buttons",
+            "Add to Cart buttons"
+          ],
+          "exact_row": [
+            "TORIUM 1500HGA SKU: TOR1500HGA In stock",
+            "6.3",
+            "40-270, 50-225, 65-165",
+            "3/1",
+            "Right",
+            "15.3 oz",
+            "$299.99",
+            "More info about TORIUM 1500HGA",
+            "Add to Cart"
+          ]
+        }
+      ]
+    },
+    {
+      "sku": "TOR2000PGA",
+      "reason": "No published mono capacity or explicit line diameter anchor in saved exact-SKU sources. Braid-only ratings do not satisfy admission policy.",
+      "evidence": [
+        {
+          "source_url": "https://fish.shimano.com/en-US/product/reels/conventional/leverdrag/a07f900004grty9iah.html",
+          "source_file": "research/conventional-expansion-2026-12-05-batch2/shimano-sources/us-torium-jigging-special.html",
+          "extracted_file": "research/conventional-expansion-2026-12-05-batch2/shimano-sources/us-torium-jigging-special.extracted.json",
+          "sha256": "241adb159141f3ab5c00fc6584826045eb0c9f671ee4ec03725703179d1fa96a",
+          "manufacturer_column_labels": [
+            "SKU",
+            "GEAR RATIO",
+            "MAX DRAG (LB)",
+            "WEIGHT (OZ)",
+            "POWERPRO LINE CAPACITY (LB-YD)",
+            "LINE RETRIEVE PER CRANK (IN)",
+            "BALL BEARINGS",
+            "MSRP USD"
+          ],
+          "exact_row": [
+            "TOR2000PGA",
+            "4.6",
+            "33",
+            "19.4",
+            "40-330, 50-280, 65-210",
+            "34",
+            "3/1",
+            "309.99"
+          ]
+        },
+        {
+          "source_url": "https://fishshop.shimano.com/products/25torium-jigging-special",
+          "source_file": "research/conventional-expansion-2026-12-05-batch2/shimano-sources/shop-torium-jigging-special.html",
+          "extracted_file": "research/conventional-expansion-2026-12-05-batch2/shimano-sources/shop-torium-jigging-special.extracted.json",
+          "sha256": "e421fe2051617a28645920825a8c711aaab2f0a963e6c16f914a049e4685e9e3",
+          "manufacturer_column_labels": [
+            "Model",
+            "Gear Ratio",
+            "PowerPro Line Capacity",
+            "Bearings",
+            "Retrieve",
+            "Weight",
+            "Price",
+            "More information buttons",
+            "Add to Cart buttons"
+          ],
+          "exact_row": [
+            "TORIUM 2000PGA SKU: TOR2000PGA In stock",
+            "4.6",
+            "40-330, 50-280, 65-210",
+            "3/1",
+            "Right",
+            "19.4 oz",
+            "$309.99",
+            "More info about TORIUM 2000PGA",
+            "Add to Cart"
+          ]
+        }
+      ]
+    },
+    {
+      "sku": "TOR2000HGA",
+      "reason": "No published mono capacity or explicit line diameter anchor in saved exact-SKU sources. Braid-only ratings do not satisfy admission policy.",
+      "evidence": [
+        {
+          "source_url": "https://fish.shimano.com/en-US/product/reels/conventional/leverdrag/a07f900004grty9iah.html",
+          "source_file": "research/conventional-expansion-2026-12-05-batch2/shimano-sources/us-torium-jigging-special.html",
+          "extracted_file": "research/conventional-expansion-2026-12-05-batch2/shimano-sources/us-torium-jigging-special.extracted.json",
+          "sha256": "241adb159141f3ab5c00fc6584826045eb0c9f671ee4ec03725703179d1fa96a",
+          "manufacturer_column_labels": [
+            "SKU",
+            "GEAR RATIO",
+            "MAX DRAG (LB)",
+            "WEIGHT (OZ)",
+            "POWERPRO LINE CAPACITY (LB-YD)",
+            "LINE RETRIEVE PER CRANK (IN)",
+            "BALL BEARINGS",
+            "MSRP USD"
+          ],
+          "exact_row": [
+            "TOR2000HGA",
+            "6.2",
+            "24",
+            "19.6",
+            "40-330, 50-280, 65-210",
+            "46",
+            "3/1",
+            "309.99"
+          ]
+        },
+        {
+          "source_url": "https://fishshop.shimano.com/products/25torium-jigging-special",
+          "source_file": "research/conventional-expansion-2026-12-05-batch2/shimano-sources/shop-torium-jigging-special.html",
+          "extracted_file": "research/conventional-expansion-2026-12-05-batch2/shimano-sources/shop-torium-jigging-special.extracted.json",
+          "sha256": "e421fe2051617a28645920825a8c711aaab2f0a963e6c16f914a049e4685e9e3",
+          "manufacturer_column_labels": [
+            "Model",
+            "Gear Ratio",
+            "PowerPro Line Capacity",
+            "Bearings",
+            "Retrieve",
+            "Weight",
+            "Price",
+            "More information buttons",
+            "Add to Cart buttons"
+          ],
+          "exact_row": [
+            "TORIUM 2000HGA SKU: TOR2000HGA In stock",
+            "6.2",
+            "40-330, 50-280, 65-210",
+            "3/1",
+            "Right",
+            "19.6 oz",
+            "$309.99",
+            "More info about TORIUM 2000HGA",
+            "Add to Cart"
+          ]
+        }
+      ]
+    },
+    {
+      "sku": "TOR20PGA",
+      "reason": "Mono capacity conflict: US/UK technical row 20-420, 25-340, 30-280; US shop 16/450, 20/320, 25/260.",
+      "evidence": [
+        {
+          "source_url": "https://fish.shimano.com/en-US/product/reels/conventional/stardrag/a075f00002k1r1aqaa.html",
+          "source_file": "research/conventional-expansion-2026-12-05-batch2/shimano-sources/us-torium.html",
+          "extracted_file": "research/conventional-expansion-2026-12-05-batch2/shimano-sources/us-torium.extracted.json",
+          "sha256": "d7e89df761d605dec49c2857057eda4bea618e19250d3f62c60ce6396938914c",
+          "manufacturer_column_labels": [
+            "SKU",
+            "GEAR RATIO",
+            "MAX DRAG (LB)",
+            "WEIGHT (OZ)",
+            "MONO LINE CAPACITY (LB-YD)",
+            "POWERPRO LINE CAPACITY (LB-YD)",
+            "LINE RETRIEVE PER CRANK (IN)",
+            "BALL BEARINGS",
+            "MSRP USD"
+          ],
+          "exact_row": [
+            "TOR20PGA",
+            "4.6",
+            "33",
+            "19.8",
+            "20-420, 25-340, 30-280",
+            "50-710, 65-375, 80-310",
+            "34",
+            "3/1",
+            "299.99"
+          ]
+        },
+        {
+          "source_url": "https://fishshop.shimano.com/products/torium",
+          "source_file": "research/conventional-expansion-2026-12-05-batch2/shimano-sources/shop-torium.html",
+          "extracted_file": "research/conventional-expansion-2026-12-05-batch2/shimano-sources/shop-torium.extracted.json",
+          "sha256": "9cdab3cfa480ddc4b6063a7da93c58bc1891b9c89cf9ac0b39014104c1de56ef",
+          "manufacturer_column_labels": [
+            "Model",
+            "Gear Ratio",
+            "Mono Line Capacity",
+            "PowerPro Line Capacity",
+            "Bearings",
+            "Retrieve",
+            "Weight",
+            "Price",
+            "More information buttons",
+            "Add to Cart buttons"
+          ],
+          "exact_row": [
+            "TORIUM 20PG A SKU: TOR20PGA In stock",
+            "4.6:1",
+            "16/450, 20/320, 25/260",
+            "50/710, 65/375, 80/310",
+            "3/1",
+            "Right",
+            "19.4 oz",
+            "$299.99",
+            "More info about TORIUM 20PG A",
+            "Add to Cart"
+          ]
+        },
+        {
+          "source_url": "https://fish.shimano.com/en-GB/product/reels/multiplier/stardrag/a075f00002k1r1aqaa.html",
+          "source_file": "research/conventional-expansion-2026-12-05-batch2/shimano-sources/gb-torium-a.html",
+          "extracted_file": "research/conventional-expansion-2026-12-05-batch2/shimano-sources/gb-torium-a.extracted.json",
+          "sha256": "7ed62143b519e79cb855211c43f3dbc451b3d02b34e1569521be36f200dbb3c3",
+          "manufacturer_column_labels": [
+            "SKU NUMBER",
+            "GEAR RATIO",
+            "MAXIMUM DRAG FORCE(KG)",
+            "MAXIMUM DRAG FORCE(LB)",
+            "WEIGHT(G)",
+            "WEIGHT(OZ)",
+            "LINE CAPACITY / NYLON MONO(LB-YD)",
+            "LINE RETRIEVE CRANK(CM)",
+            "LINE RETRIEVE CRANK(INCH)",
+            "HANDLE LENGTH (MM)",
+            "BALL BEARING TOTAL AMOUNT"
+          ],
+          "exact_row": [
+            "TOR20PGA",
+            "4.6",
+            "15",
+            "33",
+            "560",
+            "19.8",
+            "20-420, 25-340, 30-280",
+            "86",
+            "34",
+            "92",
+            "3/1"
+          ]
+        }
+      ]
+    },
+    {
+      "sku": "TOR30PGA",
+      "reason": "Mono and braid capacity conflicts: technical mono 25-420, 30-350, 40-260 and braid 50-1015, 65-515, 80-415; shop mono 16/450, 20/320, 25/260 and braid 50/530, 65/330, 80/250.",
+      "evidence": [
+        {
+          "source_url": "https://fish.shimano.com/en-US/product/reels/conventional/stardrag/a075f00002k1r1aqaa.html",
+          "source_file": "research/conventional-expansion-2026-12-05-batch2/shimano-sources/us-torium.html",
+          "extracted_file": "research/conventional-expansion-2026-12-05-batch2/shimano-sources/us-torium.extracted.json",
+          "sha256": "d7e89df761d605dec49c2857057eda4bea618e19250d3f62c60ce6396938914c",
+          "manufacturer_column_labels": [
+            "SKU",
+            "GEAR RATIO",
+            "MAX DRAG (LB)",
+            "WEIGHT (OZ)",
+            "MONO LINE CAPACITY (LB-YD)",
+            "POWERPRO LINE CAPACITY (LB-YD)",
+            "LINE RETRIEVE PER CRANK (IN)",
+            "BALL BEARINGS",
+            "MSRP USD"
+          ],
+          "exact_row": [
+            "TOR30PGA",
+            "4.6",
+            "33",
+            "20.3",
+            "25-420, 30-350, 40-260",
+            "50-1015, 65-515, 80-415",
+            "34",
+            "3/1",
+            "309.99"
+          ]
+        },
+        {
+          "source_url": "https://fishshop.shimano.com/products/torium",
+          "source_file": "research/conventional-expansion-2026-12-05-batch2/shimano-sources/shop-torium.html",
+          "extracted_file": "research/conventional-expansion-2026-12-05-batch2/shimano-sources/shop-torium.extracted.json",
+          "sha256": "9cdab3cfa480ddc4b6063a7da93c58bc1891b9c89cf9ac0b39014104c1de56ef",
+          "manufacturer_column_labels": [
+            "Model",
+            "Gear Ratio",
+            "Mono Line Capacity",
+            "PowerPro Line Capacity",
+            "Bearings",
+            "Retrieve",
+            "Weight",
+            "Price",
+            "More information buttons",
+            "Add to Cart buttons"
+          ],
+          "exact_row": [
+            "TORIUM 30PG A SKU: TOR30PGA In stock",
+            "4.6:1",
+            "16/450, 20/320, 25/260",
+            "50/530, 65/330, 80/250",
+            "3/1",
+            "Right",
+            "20.3 oz",
+            "$309.99",
+            "More info about TORIUM 30PG A",
+            "Add to Cart"
+          ]
+        },
+        {
+          "source_url": "https://fish.shimano.com/en-GB/product/reels/multiplier/stardrag/a075f00002k1r1aqaa.html",
+          "source_file": "research/conventional-expansion-2026-12-05-batch2/shimano-sources/gb-torium-a.html",
+          "extracted_file": "research/conventional-expansion-2026-12-05-batch2/shimano-sources/gb-torium-a.extracted.json",
+          "sha256": "7ed62143b519e79cb855211c43f3dbc451b3d02b34e1569521be36f200dbb3c3",
+          "manufacturer_column_labels": [
+            "SKU NUMBER",
+            "GEAR RATIO",
+            "MAXIMUM DRAG FORCE(KG)",
+            "MAXIMUM DRAG FORCE(LB)",
+            "WEIGHT(G)",
+            "WEIGHT(OZ)",
+            "LINE CAPACITY / NYLON MONO(LB-YD)",
+            "LINE RETRIEVE CRANK(CM)",
+            "LINE RETRIEVE CRANK(INCH)",
+            "HANDLE LENGTH (MM)",
+            "BALL BEARING TOTAL AMOUNT"
+          ],
+          "exact_row": [
+            "TOR30PGA",
+            "4.6",
+            "15",
+            "33",
+            "575",
+            "20.3",
+            "25-420, 30-350, 40-260",
+            "86",
+            "34",
+            "92",
+            "3/1"
+          ]
+        }
+      ]
+    },
+    {
+      "sku": "TYR20II",
+      "reason": "Braid capacity conflict: US technical 80-600 versus US shop 80/660.",
+      "evidence": [
+        {
+          "source_url": "https://fish.shimano.com/en-US/product/reels/conventional/leverdrag/a075f00002voqfbqau.html",
+          "source_file": "research/conventional-expansion-2026-12-05-batch2/shimano-sources/us-tyrnos-ii.html",
+          "extracted_file": "research/conventional-expansion-2026-12-05-batch2/shimano-sources/us-tyrnos-ii.extracted.json",
+          "sha256": "8f01cb08e7966d81946b32609375d4969baf295f2faa1d239fa0aad20d1d6d20",
+          "manufacturer_column_labels": [
+            "SKU",
+            "GEAR RATIO",
+            "GEAR RATIO/LOW",
+            "MAX DRAG (LB)",
+            "WEIGHT (OZ)",
+            "MONO LINE CAPACITY (LB-YD)",
+            "POWERPRO LINE CAPACITY (LB-YD)",
+            "LINE RETRIEVE PER CRANK (IN)",
+            "LINE RETRIEVE PER CRANK/LOW (IN)",
+            "BALL BEARINGS",
+            "MSRP USD"
+          ],
+          "exact_row": [
+            "TYR20II",
+            "5",
+            "2",
+            "33",
+            "39.2",
+            "20-700, 30-450, 40-330",
+            "50-820, 65-745, 80-600",
+            "45",
+            "18",
+            "4/0",
+            "479.99"
+          ]
+        },
+        {
+          "source_url": "https://fishshop.shimano.com/products/tyrnos-ii",
+          "source_file": "research/conventional-expansion-2026-12-05-batch2/shimano-sources/shop-tyrnos-ii.html",
+          "extracted_file": "research/conventional-expansion-2026-12-05-batch2/shimano-sources/shop-tyrnos-ii.extracted.json",
+          "sha256": "0d93abbd80f2ac562d603b20610facb9ebabd399f201fe23d20b6156db5f28da",
+          "manufacturer_column_labels": [
+            "Model",
+            "Gear Ratio",
+            "Mono Line Capacity",
+            "PowerPro Line Capacity",
+            "Bearings",
+            "Retrieve",
+            "Weight",
+            "Price",
+            "More information buttons",
+            "Add to Cart buttons"
+          ],
+          "exact_row": [
+            "TYRNOS 20II SKU: TYR20II In stock",
+            "5.0:1",
+            "20/700, 30/450, 40/330",
+            "50/820, 65/745, 80/660",
+            "4",
+            "Right",
+            "39.2 oz",
+            "$479.99",
+            "More info about TYRNOS 20II",
+            "Add to Cart"
+          ]
+        },
+        {
+          "source_url": "https://fish.shimano.com/en-GB/product/reels/multiplier/leverdrag/a075f00002voqfbqau.html",
+          "source_file": "research/conventional-expansion-2026-12-05-batch2/shimano-sources/gb-tyrnos-ii-speed.html",
+          "extracted_file": "research/conventional-expansion-2026-12-05-batch2/shimano-sources/gb-tyrnos-ii-speed.extracted.json",
+          "sha256": "84b629db6d42fe9450436e3e0ad77dd44a0678bf93c36519a7873d720001f186",
+          "manufacturer_column_labels": [
+            "SKU NUMBER",
+            "GEAR RATIO",
+            "MAXIMUM DRAG FORCE(KG)",
+            "MAXIMUM DRAG FORCE(LB)",
+            "WEIGHT(G)",
+            "WEIGHT(OZ)",
+            "LINE CAPACITY / NYLON MONO(LB-YD)",
+            "LINE RETRIEVE CRANK(CM)",
+            "LINE RETRIEVE CRANK(INCH)",
+            "BALL BEARING TOTAL AMOUNT"
+          ],
+          "exact_row": [
+            "TYR20II",
+            "5",
+            "15",
+            "33",
+            "1112",
+            "39.2",
+            "20-700, 30-450, 40-330",
+            "115",
+            "45",
+            "4/0"
+          ]
+        }
+      ]
+    }
+  ],
+  "excluded": [
+    {
+      "sku": "SPM12II",
+      "reason": "Exact SKU already in catalog",
+      "existing": [
+        {
+          "id": "shimano-speedmaster-ii-12ii-spm12ii",
+          "catalog": "data/conventional-guide-reels.json"
+        }
+      ]
+    },
+    {
+      "sku": "SPM16II",
+      "reason": "Exact SKU already in catalog",
+      "existing": [
+        {
+          "id": "shimano-speedmaster-ii-16ii-spm16ii",
+          "catalog": "data/conventional-guide-reels.json"
+        }
+      ]
+    },
+    {
+      "sku": "SPM8II",
+      "reason": "Exact SKU already in catalog",
+      "existing": [
+        {
+          "id": "shimano-speedmaster-ii-8ii-spm8ii",
+          "catalog": "data/conventional-guide-reels.json"
+        }
+      ]
+    },
+    {
+      "sku": "SPM10II",
+      "reason": "Exact SKU already in catalog",
+      "existing": [
+        {
+          "id": "shimano-speedmaster-ii-10ii-spm10ii",
+          "catalog": "data/conventional-guide-reels.json"
+        }
+      ]
+    },
+    {
+      "sku": "TAC12IIA",
+      "reason": "Exact SKU already in catalog",
+      "existing": [
+        {
+          "id": "shimano-talica-ii-a-12ii-a-tac12iia",
+          "catalog": "data/conventional-guide-reels.json"
+        }
+      ]
+    },
+    {
+      "sku": "TAC16IIA",
+      "reason": "Exact SKU already in catalog",
+      "existing": [
+        {
+          "id": "shimano-talica-ii-a-16ii-a-tac16iia",
+          "catalog": "data/conventional-guide-reels.json"
+        }
+      ]
+    },
+    {
+      "sku": "TAC20IIA",
+      "reason": "Exact SKU already in catalog",
+      "existing": [
+        {
+          "id": "shimano-talica-ii-a-20ii-a-tac20iia",
+          "catalog": "data/conventional-guide-reels.json"
+        }
+      ]
+    },
+    {
+      "sku": "TI30A",
+      "reason": "Exact SKU already in catalog",
+      "existing": [
+        {
+          "id": "shimano-tiagra-30a-ti30a",
+          "catalog": "data/conventional-guide-reels.json"
+        }
+      ]
+    },
+    {
+      "sku": "TI50WA",
+      "reason": "Exact SKU already in catalog",
+      "existing": [
+        {
+          "id": "shimano-tiagra-50wa-ti50wa",
+          "catalog": "data/conventional-guide-reels.json"
+        }
+      ]
+    },
+    {
+      "sku": "TI80WA",
+      "reason": "Exact SKU already in catalog",
+      "existing": [
+        {
+          "id": "shimano-tiagra-80wa-ti80wa",
+          "catalog": "data/conventional-guide-reels.json"
+        }
+      ]
+    },
+    {
+      "sku": "TLD15",
+      "reason": "Exact SKU already in catalog",
+      "existing": [
+        {
+          "id": "shimano-tld-15-tld15",
+          "catalog": "data/conventional-guide-reels.json"
+        }
+      ]
+    },
+    {
+      "sku": "TLD20",
+      "reason": "Exact SKU already in catalog",
+      "existing": [
+        {
+          "id": "shimano-tld-20-tld20",
+          "catalog": "data/conventional-guide-reels.json"
+        }
+      ]
+    },
+    {
+      "sku": "TLD25",
+      "reason": "Exact SKU already in catalog",
+      "existing": [
+        {
+          "id": "shimano-tld-25-tld25",
+          "catalog": "data/conventional-guide-reels.json"
+        }
+      ]
+    },
+    {
+      "sku": "TOR14HGA",
+      "reason": "Exact SKU already in catalog",
+      "existing": [
+        {
+          "id": "shimano-torium-hg-a-14hg-a-tor14hga",
+          "catalog": "data/conventional-guide-reels.json"
+        }
+      ]
+    },
+    {
+      "sku": "TOR16HGA",
+      "reason": "Exact SKU already in catalog",
+      "existing": [
+        {
+          "id": "shimano-torium-hg-a-16hg-a-tor16hga",
+          "catalog": "data/conventional-guide-reels.json"
+        }
+      ]
+    },
+    {
+      "sku": "TOR20HGA",
+      "reason": "Exact SKU already in catalog",
+      "existing": [
+        {
+          "id": "shimano-torium-hg-a-20hg-a-tor20hga",
+          "catalog": "data/conventional-guide-reels.json"
+        }
+      ]
+    }
+  ]
+}

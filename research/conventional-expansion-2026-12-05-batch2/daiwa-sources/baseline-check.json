@@ -1,0 +1,2254 @@
+{
+  "dateChecked": "2026-12-05",
+  "head": "2df16ba00bac0837cbd02c8dcdd9cac5d9f7d193",
+  "inputs": [
+    {
+      "file": "data/conventional-guide-reels.json",
+      "count": 41,
+      "sha256": "37c96d119eac2215c15e673a15c8f3ca29bb16c582c8af5ac83d955d946e6812"
+    },
+    {
+      "file": "data/reels.json",
+      "count": 1726,
+      "sha256": "2a4ca7e8e82854c8cd2ba5ddfaa54d738a266df87eaa7425c03cae57dd206cbc"
+    }
+  ],
+  "compared_fields": [
+    "id",
+    "brand + normalized sku",
+    "brand + normalized manufacturer_sku"
+  ],
+  "existing_daiwa_identities": [
+    {
+      "id": "daiwa-saltiga-ld-80-2spd-sagld80-2spd",
+      "sku": "SAGLD80-2SPD",
+      "manufacturer_sku": "SAGLD80-2SPD"
+    },
+    {
+      "id": "daiwa-crossfire-lt-1000-crflt1000-89",
+      "sku": "CRFLT1000",
+      "manufacturer_sku": null
+    },
+    {
+      "id": "daiwa-crossfire-lt-2000-crflt2000-90",
+      "sku": "CRFLT2000",
+      "manufacturer_sku": null
+    },
+    {
+      "id": "daiwa-crossfire-lt-2500-crflt2500-91",
+      "sku": "CRFLT2500",
+      "manufacturer_sku": null
+    },
+    {
+      "id": "daiwa-crossfire-lt-3000-c-crflt3000-c-92",
+      "sku": "CRFLT3000-C",
+      "manufacturer_sku": null
+    },
+    {
+      "id": "daiwa-crossfire-lt-4000-c-crflt4000-c-93",
+      "sku": "CRFLT4000-C",
+      "manufacturer_sku": null
+    },
+    {
+      "id": "daiwa-crossfire-lt-5000-c-crflt5000-c-94",
+      "sku": "CRFLT5000-C",
+      "manufacturer_sku": null
+    },
+    {
+      "id": "daiwa-laguna-lt-1000-lagunalt1000-95",
+      "sku": "LAGUNALT1000",
+      "manufacturer_sku": null
+    },
+    {
+      "id": "daiwa-laguna-lt-2000-lagunalt2000-96",
+      "sku": "LAGUNALT2000",
+      "manufacturer_sku": null
+    },
+    {
+      "id": "daiwa-laguna-lt-2500-lagunalt2500-97",
+      "sku": "LAGUNALT2500",
+      "manufacturer_sku": null
+    },
+    {
+      "id": "daiwa-laguna-lt-3000-c-lagunalt3000-c-98",
+      "sku": "LAGUNALT3000-C",
+      "manufacturer_sku": null
+    },
+    {
+      "id": "daiwa-laguna-lt-4000-c-lagunalt4000-c-99",
+      "sku": "LAGUNALT4000-C",
+      "manufacturer_sku": null
+    },
+    {
+      "id": "daiwa-laguna-lt-5000-c-lagunalt5000-c-100",
+      "sku": "LAGUNALT5000-C",
+      "manufacturer_sku": null
+    },
+    {
+      "id": "daiwa-revros-lt-1000d-rvslt1000d-101",
+      "sku": "RVSLT1000D",
+      "manufacturer_sku": null
+    },
+    {
+      "id": "daiwa-revros-lt-2000d-rvslt2000d-102",
+      "sku": "RVSLT2000D",
+      "manufacturer_sku": null
+    },
+    {
+      "id": "daiwa-revros-lt-2500d-xh-rvslt2500d-xh-103",
+      "sku": "RVSLT2500D-XH",
+      "manufacturer_sku": null
+    },
+    {
+      "id": "daiwa-revros-lt-3000d-c-rvslt3000d-c-104",
+      "sku": "RVSLT3000D-C",
+      "manufacturer_sku": null
+    },
+    {
+      "id": "daiwa-revros-lt-4000d-c-rvslt4000d-c-105",
+      "sku": "RVSLT4000D-C",
+      "manufacturer_sku": null
+    },
+    {
+      "id": "daiwa-revros-lt-5000d-c-rvslt5000d-c-106",
+      "sku": "RVSLT5000D-C",
+      "manufacturer_sku": null
+    },
+    {
+      "id": "daiwa-revros-lt-6000d-rvslt6000d-107",
+      "sku": "RVSLT6000D",
+      "manufacturer_sku": null
+    },
+    {
+      "id": "daiwa-regal-lt-1000d-rglt1000d-108",
+      "sku": "RGLT1000D",
+      "manufacturer_sku": null
+    },
+    {
+      "id": "daiwa-regal-lt-2000d-rglt2000d-109",
+      "sku": "RGLT2000D",
+      "manufacturer_sku": null
+    },
+    {
+      "id": "daiwa-regal-lt-2500d-xh-rglt2500d-xh-110",
+      "sku": "RGLT2500D-XH",
+      "manufacturer_sku": null
+    },
+    {
+      "id": "daiwa-regal-lt-3000d-c-rglt3000d-c-111",
+      "sku": "RGLT3000D-C",
+      "manufacturer_sku": null
+    },
+    {
+      "id": "daiwa-regal-lt-4000d-c-rglt4000d-c-112",
+      "sku": "RGLT4000D-C",
+      "manufacturer_sku": null
+    },
+    {
+      "id": "daiwa-regal-lt-5000d-c-rglt5000d-c-113",
+      "sku": "RGLT5000D-C-B",
+      "manufacturer_sku": null
+    },
+    {
+      "id": "daiwa-regal-lt-6000d-rglt6000d-114",
+      "sku": "RGLT6000D-B",
+      "manufacturer_sku": null
+    },
+    {
+      "id": "daiwa-legalis-lt-1000d-leglt1000d-115",
+      "sku": "LEGLT1000D",
+      "manufacturer_sku": null
+    },
+    {
+      "id": "daiwa-legalis-lt-2000d-leglt2000d-116",
+      "sku": "LEGLT2000D",
+      "manufacturer_sku": null
+    },
+    {
+      "id": "daiwa-legalis-lt-2500d-xh-leglt2500d-xh-117",
+      "sku": "LEGLT2500D-XH",
+      "manufacturer_sku": null
+    },
+    {
+      "id": "daiwa-legalis-lt-3000d-c-leglt3000d-c-118",
+      "sku": "LEGLT3000D-C",
+      "manufacturer_sku": null
+    },
+    {
+      "id": "daiwa-legalis-lt-4000d-c-leglt4000d-c-119",
+      "sku": "LEGLT4000D-C",
+      "manufacturer_sku": null
+    },
+    {
+      "id": "daiwa-legalis-lt-5000d-c-leglt5000d-c-120",
+      "sku": "LEGLT5000D-C",
+      "manufacturer_sku": null
+    },
+    {
+      "id": "daiwa-legalis-lt-6000d-leglt6000d-121",
+      "sku": "LEGLT6000D",
+      "manufacturer_sku": null
+    },
+    {
+      "id": "daiwa-exceler-lt-1000d-exelt1000d-122",
+      "sku": "EXELT1000D",
+      "manufacturer_sku": null
+    },
+    {
+      "id": "daiwa-exceler-lt-2000d-exelt2000d-123",
+      "sku": "EXELT2000D",
+      "manufacturer_sku": null
+    },
+    {
+      "id": "daiwa-exceler-lt-2500d-xh-exelt2500d-xh-124",
+      "sku": "EXELT2500D-XH",
+      "manufacturer_sku": null
+    },
+    {
+      "id": "daiwa-exceler-lt-3000d-c-exelt3000d-c-125",
+      "sku": "EXELT3000D-C",
+      "manufacturer_sku": null
+    },
+    {
+      "id": "daiwa-exceler-lt-4000d-c-exelt4000d-c-126",
+      "sku": "EXELT4000D-C",
+      "manufacturer_sku": null
+    },
+    {
+      "id": "daiwa-exceler-lt-5000d-c-exelt5000d-c-127",
+      "sku": "EXELT5000D-C",
+      "manufacturer_sku": null
+    },
+    {
+      "id": "daiwa-exceler-lt-6000d-exelt6000d-128",
+      "sku": "EXELT6000D",
+      "manufacturer_sku": null
+    },
+    {
+      "id": "daiwa-fuego-lt-1000d-feglt1000d-129",
+      "sku": "FEGLT1000D",
+      "manufacturer_sku": null
+    },
+    {
+      "id": "daiwa-fuego-lt-2000d-feglt2000d-130",
+      "sku": "FEGLT2000D",
+      "manufacturer_sku": null
+    },
+    {
+      "id": "daiwa-fuego-lt-2500d-xh-feglt2500d-xh-131",
+      "sku": "FEGLT2500D-XH",
+      "manufacturer_sku": null
+    },
+    {
+      "id": "daiwa-fuego-lt-3000d-c-feglt3000d-c-132",
+      "sku": "FEGLT3000D-C",
+      "manufacturer_sku": null
+    },
+    {
+      "id": "daiwa-fuego-lt-4000d-c-feglt4000d-c-133",
+      "sku": "FEGLT4000D-C",
+      "manufacturer_sku": null
+    },
+    {
+      "id": "daiwa-fuego-lt-5000d-c-feglt5000d-c-134",
+      "sku": "FEGLT5000D-C",
+      "manufacturer_sku": null
+    },
+    {
+      "id": "daiwa-fuego-lt-6000d-feglt6000d-135",
+      "sku": "FEGLT6000D",
+      "manufacturer_sku": null
+    },
+    {
+      "id": "daiwa-tatula-mq-lt-1000d-xh-talt1000d-xh-136",
+      "sku": "TALT1000D-XH",
+      "manufacturer_sku": null
+    },
+    {
+      "id": "daiwa-tatula-mq-lt-2000d-xh-talt2000d-xh-137",
+      "sku": "TALT2000D-XH",
+      "manufacturer_sku": null
+    },
+    {
+      "id": "daiwa-tatula-mq-lt-2500d-xh-talt2500d-xh-138",
+      "sku": "TALT2500D-XH",
+      "manufacturer_sku": null
+    },
+    {
+      "id": "daiwa-tatula-mq-lt-3000d-cxh-talt3000d-cxh-139",
+      "sku": "TALT3000D-CXH",
+      "manufacturer_sku": null
+    },
+    {
+      "id": "daiwa-tatula-mq-lt-4000d-cxh-talt4000d-cxh-140",
+      "sku": "TALT4000D-CXH",
+      "manufacturer_sku": null
+    },
+    {
+      "id": "daiwa-tatula-elite-spinning-2500d-xh-tael2500d-xh-141",
+      "sku": "TATUEL2500D-XH",
+      "manufacturer_sku": null
+    },
+    {
+      "id": "daiwa-tatula-elite-spinning-3000d-cxh-tael3000d-cxh-142",
+      "sku": "TATUEL3000D-CXH",
+      "manufacturer_sku": null
+    },
+    {
+      "id": "daiwa-tatula-elite-spinning-4000d-cxh-tael4000d-cxh-143",
+      "sku": "TATUEL4000D-CXH",
+      "manufacturer_sku": null
+    },
+    {
+      "id": "daiwa-procyon-mq-lt-1000d-xh-pcnmqlt1000d-xh-144",
+      "sku": "PCNMQLT1000D-XH",
+      "manufacturer_sku": null
+    },
+    {
+      "id": "daiwa-procyon-mq-lt-2000d-xh-pcnmqlt2000d-xh-145",
+      "sku": "PCNMQLT2000D-XH",
+      "manufacturer_sku": null
+    },
+    {
+      "id": "daiwa-procyon-mq-lt-2500d-xh-pcnmqlt2500d-xh-146",
+      "sku": "PCNMQLT2500D-XH",
+      "manufacturer_sku": null
+    },
+    {
+      "id": "daiwa-procyon-mq-lt-3000d-cxh-pcnmqlt3000d-cxh-147",
+      "sku": "PCNMQLT3000D-CXH",
+      "manufacturer_sku": null
+    },
+    {
+      "id": "daiwa-procyon-mq-lt-4000d-cxh-pcnmqlt4000d-cxh-148",
+      "sku": "PCNMQLT4000D-CXH",
+      "manufacturer_sku": null
+    },
+    {
+      "id": "daiwa-procyon-mq-lt-5000d-cxh-pcnmqlt5000d-cxh-149",
+      "sku": "PCNMQLT5000D-CXH",
+      "manufacturer_sku": null
+    },
+    {
+      "id": "daiwa-ballistic-mq-lt-1000d-xh-balmqlt1000d-xh-150",
+      "sku": "BALMQLT1000D-XH",
+      "manufacturer_sku": null
+    },
+    {
+      "id": "daiwa-ballistic-mq-lt-2000d-xh-balmqlt2000d-xh-151",
+      "sku": "BALMQLT2000D-XH",
+      "manufacturer_sku": null
+    },
+    {
+      "id": "daiwa-ballistic-mq-lt-2500d-xh-balmqlt2500d-xh-152",
+      "sku": "BALMQLT2500D-XH",
+      "manufacturer_sku": null
+    },
+    {
+      "id": "daiwa-ballistic-mq-lt-3000d-cxh-balmqlt3000d-cxh-153",
+      "sku": "BALMQLT3000D-CXH",
+      "manufacturer_sku": null
+    },
+    {
+      "id": "daiwa-ballistic-mq-lt-4000d-cxh-balmqlt4000d-cxh-154",
+      "sku": "BALMQLT4000D-CXH",
+      "manufacturer_sku": null
+    },
+    {
+      "id": "daiwa-ballistic-mq-lt-5000d-cxh-balmqlt5000d-cxh-155",
+      "sku": "BALMQLT5000D-CXH",
+      "manufacturer_sku": null
+    },
+    {
+      "id": "daiwa-sol-mq-1000d-xh-solmqlt1000d-xh-156",
+      "sku": "SOLMQLT1000D-XH",
+      "manufacturer_sku": null
+    },
+    {
+      "id": "daiwa-sol-mq-2000d-xh-solmqlt2000d-xh-157",
+      "sku": "SOLMQLT2000D-XH",
+      "manufacturer_sku": null
+    },
+    {
+      "id": "daiwa-sol-mq-2500d-xh-solmqlt2500d-xh-158",
+      "sku": "SOLMQLT2500D-XH",
+      "manufacturer_sku": null
+    },
+    {
+      "id": "daiwa-sol-mq-3000d-cxh-solmqlt3000d-cxh-159",
+      "sku": "SOLMQLT3000D-CXH",
+      "manufacturer_sku": null
+    },
+    {
+      "id": "daiwa-sol-mq-4000d-cxh-solmqlt4000d-cxh-160",
+      "sku": "SOLMQLT4000D-CXH",
+      "manufacturer_sku": null
+    },
+    {
+      "id": "daiwa-sol-mq-5000d-cxh-solmqlt5000d-cxh-161",
+      "sku": "SOLMQLT5000D-CXH",
+      "manufacturer_sku": null
+    },
+    {
+      "id": "daiwa-certate-1000d-xh-certlt1000d-xh-162",
+      "sku": "CERTLT1000D-XH",
+      "manufacturer_sku": null
+    },
+    {
+      "id": "daiwa-certate-2000d-xh-certlt2000d-xh-163",
+      "sku": "CERTLT2000D-XH",
+      "manufacturer_sku": null
+    },
+    {
+      "id": "daiwa-certate-2500d-xh-certlt2500d-xh-164",
+      "sku": "CERTLT2500D-XH",
+      "manufacturer_sku": null
+    },
+    {
+      "id": "daiwa-certate-3000d-cxh-certlt3000d-cxh-165",
+      "sku": "CERTLT3000D-CXH",
+      "manufacturer_sku": null
+    },
+    {
+      "id": "daiwa-certate-4000d-cxh-certlt4000d-cxh-166",
+      "sku": "CERTLT4000D-CXH",
+      "manufacturer_sku": null
+    },
+    {
+      "id": "daiwa-certate-5000d-cxh-certlt5000d-cxh-167",
+      "sku": "CERTLT5000D-CXH",
+      "manufacturer_sku": null
+    },
+    {
+      "id": "daiwa-luvias-st-1000d-xh-luvst1000d-xh-168",
+      "sku": "LUVST1000D-XH",
+      "manufacturer_sku": null
+    },
+    {
+      "id": "daiwa-luvias-st-2000d-xh-luvst2000d-xh-169",
+      "sku": "LUVST2000D-XH",
+      "manufacturer_sku": null
+    },
+    {
+      "id": "daiwa-luvias-st-2500d-xh-luvst2500d-xh-170",
+      "sku": "LUVST2500D-XH",
+      "manufacturer_sku": null
+    },
+    {
+      "id": "daiwa-exist-1000d-xh-exist1000d-xh-171",
+      "sku": "EXIST1000D-XH",
+      "manufacturer_sku": null
+    },
+    {
+      "id": "daiwa-exist-2000d-xh-exist2000d-xh-172",
+      "sku": "EXIST2000D-XH",
+      "manufacturer_sku": null
+    },
+    {
+      "id": "daiwa-exist-2500d-xh-exist2500d-xh-173",
+      "sku": "EXIST2500D-XH",
+      "manufacturer_sku": null
+    },
+    {
+      "id": "daiwa-exist-3000d-cxh-exist3000d-cxh-174",
+      "sku": "EXIST3000D-CXH",
+      "manufacturer_sku": null
+    },
+    {
+      "id": "daiwa-exist-4000d-cxh-exist4000d-cxh-175",
+      "sku": "EXIST4000D-CXH",
+      "manufacturer_sku": null
+    },
+    {
+      "id": "daiwa-kage-lt-1000d-xh-kglt1000d-xh-176",
+      "sku": "KGLT1000D-XH",
+      "manufacturer_sku": null
+    },
+    {
+      "id": "daiwa-kage-lt-2000d-xh-kglt2000d-xh-177",
+      "sku": "KGLT2000D-XH",
+      "manufacturer_sku": null
+    },
+    {
+      "id": "daiwa-kage-lt-2500d-xh-kglt2500d-xh-178",
+      "sku": "KGLT2500D-XH",
+      "manufacturer_sku": null
+    },
+    {
+      "id": "daiwa-qr-ultralight-750-qr750-179",
+      "sku": "QR750",
+      "manufacturer_sku": null
+    },
+    {
+      "id": "daiwa-qg-ultralight-750-qg750-180",
+      "sku": "QG750",
+      "manufacturer_sku": null
+    },
+    {
+      "id": "daiwa-qz-ultralight-750-qz750-181",
+      "sku": "QZ750",
+      "manufacturer_sku": null
+    },
+    {
+      "id": "daiwa-bg-1500-bg1500-182",
+      "sku": "BG1500",
+      "manufacturer_sku": null
+    },
+    {
+      "id": "daiwa-bg-2000-bg2000-183",
+      "sku": "BG2000",
+      "manufacturer_sku": null
+    },
+    {
+      "id": "daiwa-bg-2500-bg2500-184",
+      "sku": "BG2500",
+      "manufacturer_sku": null
+    },
+    {
+      "id": "daiwa-bg-3000-bg3000-185",
+      "sku": "BG3000",
+      "manufacturer_sku": null
+    },
+    {
+      "id": "daiwa-bg-3500-bg3500-186",
+      "sku": "BG3500",
+      "manufacturer_sku": null
+    },
+    {
+      "id": "daiwa-bg-4000-bg4000-187",
+      "sku": "BG4000",
+      "manufacturer_sku": null
+    },
+    {
+      "id": "daiwa-bg-4500-bg4500-188",
+      "sku": "BG4500",
+      "manufacturer_sku": null
+    },
+    {
+      "id": "daiwa-bg-5000-bg5000-189",
+      "sku": "BG5000",
+      "manufacturer_sku": null
+    },
+    {
+      "id": "daiwa-bg-6500-bg6500-190",
+      "sku": "BG6500",
+      "manufacturer_sku": null
+    },
+    {
+      "id": "daiwa-bg-8000-bg8000-191",
+      "sku": "BG8000",
+      "manufacturer_sku": null
+    },
+    {
+      "id": "daiwa-bg-mq-2500d-h-bgmq2500d-h-192",
+      "sku": "BGMQ2500D-H",
+      "manufacturer_sku": null
+    },
+    {
+      "id": "daiwa-bg-mq-3000d-xh-bgmq3000d-xh-193",
+      "sku": "BGMQ3000D-XH",
+      "manufacturer_sku": null
+    },
+    {
+      "id": "daiwa-bg-mq-4000d-xh-bgmq4000d-xh-194",
+      "sku": "BGMQ4000D-XH",
+      "manufacturer_sku": null
+    },
+    {
+      "id": "daiwa-bg-mq-5000d-cxh-bgmq5000d-cxh-195",
+      "sku": "BGMQ5000D-CXH",
+      "manufacturer_sku": null
+    },
+    {
+      "id": "daiwa-bg-mq-6000d-h-bgmq6000d-h-196",
+      "sku": "BGMQ6000D-H",
+      "manufacturer_sku": null
+    },
+    {
+      "id": "daiwa-bg-mq-8000-h-bgmq8000-h-197",
+      "sku": "BGMQ8000-H",
+      "manufacturer_sku": null
+    },
+    {
+      "id": "daiwa-bg-mq-10000-h-bgmq10000-h-198",
+      "sku": "BGMQ10000-H",
+      "manufacturer_sku": null
+    },
+    {
+      "id": "daiwa-bg-mq-14000-h-bgmq14000-h-199",
+      "sku": "BGMQ14000-H",
+      "manufacturer_sku": null
+    },
+    {
+      "id": "daiwa-bg-mq-20000-h-bgmq20000-h-200",
+      "sku": "BGMQ20000-H",
+      "manufacturer_sku": null
+    },
+    {
+      "id": "daiwa-saltist-mq-2500d-xh-saltistmq2500d-xh-201",
+      "sku": "SALTISTMQ2500D-XH",
+      "manufacturer_sku": null
+    },
+    {
+      "id": "daiwa-saltist-mq-3000d-xh-saltistmq3000d-xh-202",
+      "sku": "SALTISTMQ3000D-XH",
+      "manufacturer_sku": null
+    },
+    {
+      "id": "daiwa-saltist-mq-4000d-xh-saltistmq4000d-xh-203",
+      "sku": "SALTISTMQ4000D-XH",
+      "manufacturer_sku": null
+    },
+    {
+      "id": "daiwa-saltist-mq-5000d-xh-saltistmq5000d-xh-204",
+      "sku": "SALTISTMQ5000D-XH",
+      "manufacturer_sku": null
+    },
+    {
+      "id": "daiwa-saltist-mq-6000d-h-saltistmq6000d-h-205",
+      "sku": "SALTISTMQ6000D-H",
+      "manufacturer_sku": null
+    },
+    {
+      "id": "daiwa-saltist-mq-8000-h-saltistmq8000-h-206",
+      "sku": "SALTISTMQ8000H",
+      "manufacturer_sku": null
+    },
+    {
+      "id": "daiwa-saltist-mq-10000-h-saltistmq10000-h-207",
+      "sku": "SALTISTMQ10000H",
+      "manufacturer_sku": null
+    },
+    {
+      "id": "daiwa-saltist-mq-14000-h-saltistmq14000-h-208",
+      "sku": "SALTISTMQ14000H",
+      "manufacturer_sku": null
+    },
+    {
+      "id": "daiwa-saltist-mq-20000-h-saltistmq20000-h-209",
+      "sku": "SALTISTMQ20000-H",
+      "manufacturer_sku": null
+    },
+    {
+      "id": "daiwa-saltist-back-bay-lt-3000-cxh-stblt3000-cxh-210",
+      "sku": "STBLT3000-CXH",
+      "manufacturer_sku": null
+    },
+    {
+      "id": "daiwa-saltist-back-bay-lt-4000-cxh-stblt4000-cxh-211",
+      "sku": "STBLT4000-CXH",
+      "manufacturer_sku": null
+    },
+    {
+      "id": "daiwa-eliminator-spinning-reel-2500-elt2500-212",
+      "sku": "ELT2500",
+      "manufacturer_sku": null
+    },
+    {
+      "id": "daiwa-eliminator-spinning-reel-3000-elt3000-213",
+      "sku": "ELT3000",
+      "manufacturer_sku": null
+    },
+    {
+      "id": "daiwa-eliminator-spinning-reel-4000-elt4000-214",
+      "sku": "ELT4000",
+      "manufacturer_sku": null
+    },
+    {
+      "id": "daiwa-eliminator-spinning-reel-4500-elt4500-215",
+      "sku": "ELT4500",
+      "manufacturer_sku": null
+    },
+    {
+      "id": "daiwa-eliminator-spinning-reel-5000-elt5000-216",
+      "sku": "ELT5000",
+      "manufacturer_sku": null
+    },
+    {
+      "id": "daiwa-eliminator-spinning-reel-6500-elt6500-217",
+      "sku": "ELT6500",
+      "manufacturer_sku": null
+    },
+    {
+      "id": "daiwa-eliminator-spinning-reel-8000-elt8000-218",
+      "sku": "ELT8000",
+      "manufacturer_sku": null
+    },
+    {
+      "id": "daiwa-free-swimmer-8000-frsw8000-219",
+      "sku": "FRSW8000",
+      "manufacturer_sku": null
+    },
+    {
+      "id": "daiwa-free-swimmer-10000-frsw10000-220",
+      "sku": "FRSW10000",
+      "manufacturer_sku": null
+    },
+    {
+      "id": "daiwa-df18000-18000-df18000-221",
+      "sku": "DF18000",
+      "manufacturer_sku": null
+    },
+    {
+      "id": "daiwa-certate-sw-5000-h-certsw5000-h-222",
+      "sku": "CERTSW5000-H",
+      "manufacturer_sku": null
+    },
+    {
+      "id": "daiwa-certate-sw-6000-h-certsw6000-h-223",
+      "sku": "CERTSW6000-H",
+      "manufacturer_sku": null
+    },
+    {
+      "id": "daiwa-certate-sw-8000-h-certsw8000-h-224",
+      "sku": "CERSW8000-H",
+      "manufacturer_sku": null
+    },
+    {
+      "id": "daiwa-certate-sw-10000-h-certsw10000-h-225",
+      "sku": "CERSW10000-H",
+      "manufacturer_sku": null
+    },
+    {
+      "id": "daiwa-certate-sw-14000-xh-certsw14000-xh-226",
+      "sku": "CERSW14000-XH",
+      "manufacturer_sku": null
+    },
+    {
+      "id": "daiwa-certate-sw-18000-h-certsw18000-h-227",
+      "sku": "CERSW18000-H",
+      "manufacturer_sku": null
+    },
+    {
+      "id": "daiwa-certate-sw-20000-h-certsw20000-h-228",
+      "sku": "CERSW20000-H",
+      "manufacturer_sku": null
+    },
+    {
+      "id": "daiwa-certate-hd-5000-h-certhd5000-h-229",
+      "sku": "CERTHD5000-H",
+      "manufacturer_sku": null
+    },
+    {
+      "id": "daiwa-certate-hd-6000-h-certhd6000-h-230",
+      "sku": "CERTHD6000-H",
+      "manufacturer_sku": null
+    },
+    {
+      "id": "daiwa-certate-hd-8000-h-certhd8000-h-231",
+      "sku": "CERTHD8000-H",
+      "manufacturer_sku": null
+    },
+    {
+      "id": "daiwa-certate-hd-10000-h-certhd10000-h-232",
+      "sku": "CERTHD10000-H",
+      "manufacturer_sku": null
+    },
+    {
+      "id": "daiwa-certate-hd-14000-xh-certhd14000-xh-233",
+      "sku": "CERTHD14000-XH",
+      "manufacturer_sku": null
+    },
+    {
+      "id": "daiwa-certate-hd-18000-h-certhd18000-h-234",
+      "sku": "CERTHD18000-H",
+      "manufacturer_sku": null
+    },
+    {
+      "id": "daiwa-certate-hd-20000-h-certhd20000-h-235",
+      "sku": "CERTHD20000-H",
+      "manufacturer_sku": null
+    },
+    {
+      "id": "daiwa-saltiga-sw-5000-h-saltiga5000-h-236",
+      "sku": "SALTIGA5000-H",
+      "manufacturer_sku": null
+    },
+    {
+      "id": "daiwa-saltiga-sw-6000-h-saltiga6000-h-237",
+      "sku": "SALTIGA6000-H",
+      "manufacturer_sku": null
+    },
+    {
+      "id": "daiwa-saltiga-sw-8000-h-saltiga8000-h-238",
+      "sku": "SALTIGA8000-H",
+      "manufacturer_sku": null
+    },
+    {
+      "id": "daiwa-saltiga-sw-10000-h-saltiga10000-h-239",
+      "sku": "SALTIGA10000-H",
+      "manufacturer_sku": null
+    },
+    {
+      "id": "daiwa-saltiga-sw-14000-xh-saltiga14000-xh-240",
+      "sku": "SALTIGA14000-XH",
+      "manufacturer_sku": null
+    },
+    {
+      "id": "daiwa-saltiga-sw-18000-h-saltiga18000-h-241",
+      "sku": "SALTIGA18000-H",
+      "manufacturer_sku": null
+    },
+    {
+      "id": "daiwa-saltiga-sw-20000-h-saltiga20000-h-242",
+      "sku": "SALTIGA20000-H",
+      "manufacturer_sku": null
+    },
+    {
+      "id": "daiwa-iprimi-lt-1000s",
+      "sku": "IPRIMILT1000S",
+      "manufacturer_sku": null
+    },
+    {
+      "id": "daiwa-iprimi-lt-2000s-xh",
+      "sku": "IPRIMILT2000S-XH",
+      "manufacturer_sku": null
+    },
+    {
+      "id": "daiwa-bg-lt-2500d-xh",
+      "sku": "BGLT2500D-XH",
+      "manufacturer_sku": null
+    },
+    {
+      "id": "daiwa-bg-lt-3000d-xh",
+      "sku": "BGLT3000D-XH",
+      "manufacturer_sku": null
+    },
+    {
+      "id": "daiwa-bg-lt-4000d-cxh",
+      "sku": "BGLT4000D-CXH",
+      "manufacturer_sku": null
+    },
+    {
+      "id": "daiwa-tatula-mq-2500-h",
+      "sku": "TTMQFC2500-H",
+      "manufacturer_sku": null
+    },
+    {
+      "id": "daiwa-tatula-mq-3000-xh",
+      "sku": "TTMQLT3000-XH",
+      "manufacturer_sku": null
+    },
+    {
+      "id": "daiwa-tatula-elite-mq-2500-h",
+      "sku": "TTELMQFC2500-H",
+      "manufacturer_sku": null
+    },
+    {
+      "id": "daiwa-tatula-elite-mq-3000-cxh",
+      "sku": "TTELMQLT3000-CXH",
+      "manufacturer_sku": null
+    },
+    {
+      "id": "daiwa-tatula-elite-mq-3000-xh",
+      "sku": "TTELMQLT3000-XH",
+      "manufacturer_sku": null
+    },
+    {
+      "id": "daiwa-tatula-elite-mq-4000-cxh",
+      "sku": "TTELMQLT4000-CXH",
+      "manufacturer_sku": null
+    },
+    {
+      "id": "daiwa-bg-sw-2026-5000-h-bgsw5000-h",
+      "sku": "BGSW5000-H",
+      "manufacturer_sku": null
+    },
+    {
+      "id": "daiwa-bg-sw-2026-6000-h-bgsw6000-h",
+      "sku": "BGSW6000-H",
+      "manufacturer_sku": null
+    },
+    {
+      "id": "daiwa-bg-sw-2026-8000-h-bgsw8000-h",
+      "sku": "BGSW8000-H",
+      "manufacturer_sku": null
+    },
+    {
+      "id": "daiwa-bg-sw-2026-10000-h-bgsw10000-h",
+      "sku": "BGSW10000-H",
+      "manufacturer_sku": null
+    },
+    {
+      "id": "daiwa-bg-sw-2026-14000-h-bgsw14000-h",
+      "sku": "BGSW14000-H",
+      "manufacturer_sku": null
+    },
+    {
+      "id": "daiwa-bg-sw-2026-18000-bgsw18000",
+      "sku": "BGSW18000",
+      "manufacturer_sku": null
+    },
+    {
+      "id": "daiwa-bg-sw-2026-20000-bgsw20000",
+      "sku": "BGSW20000",
+      "manufacturer_sku": null
+    },
+    {
+      "id": "daiwa-tatula-x-tatx100",
+      "sku": "TATX100",
+      "manufacturer_sku": null
+    },
+    {
+      "id": "daiwa-tatula-x-tatx100h",
+      "sku": "TATX100H",
+      "manufacturer_sku": null
+    },
+    {
+      "id": "daiwa-tatula-x-tatx100hl",
+      "sku": "TATX100HL",
+      "manufacturer_sku": null
+    },
+    {
+      "id": "daiwa-tatula-x-tatx100l",
+      "sku": "TATX100L",
+      "manufacturer_sku": null
+    },
+    {
+      "id": "daiwa-tatula-x-tatx100xh",
+      "sku": "TATX100XH",
+      "manufacturer_sku": null
+    },
+    {
+      "id": "daiwa-tatula-x-tatx100xhl",
+      "sku": "TATX100XHL",
+      "manufacturer_sku": null
+    },
+    {
+      "id": "daiwa-zillion-sv-tw-g-zlnsvg100",
+      "sku": "ZLNSVG100",
+      "manufacturer_sku": null
+    },
+    {
+      "id": "daiwa-zillion-sv-tw-g-zlnsvg100h",
+      "sku": "ZLNSVG100H",
+      "manufacturer_sku": null
+    },
+    {
+      "id": "daiwa-zillion-sv-tw-g-zlnsvg100hl",
+      "sku": "ZLNSVG100HL",
+      "manufacturer_sku": null
+    },
+    {
+      "id": "daiwa-zillion-sv-tw-g-zlnsvg100l",
+      "sku": "ZLNSVG100L",
+      "manufacturer_sku": null
+    },
+    {
+      "id": "daiwa-zillion-sv-tw-g-zlnsvg100xh",
+      "sku": "ZLNSVG100XH",
+      "manufacturer_sku": null
+    },
+    {
+      "id": "daiwa-zillion-sv-tw-g-zlnsvg100xhl",
+      "sku": "ZLNSVG100XHL",
+      "manufacturer_sku": null
+    },
+    {
+      "id": "daiwa-tatula-sv-tw-150-tatusv150",
+      "sku": "TATUSV150",
+      "manufacturer_sku": null
+    },
+    {
+      "id": "daiwa-tatula-sv-tw-150-tatusv150h",
+      "sku": "TATUSV150H",
+      "manufacturer_sku": null
+    },
+    {
+      "id": "daiwa-tatula-sv-tw-150-tatusv150hl",
+      "sku": "TATUSV150HL",
+      "manufacturer_sku": null
+    },
+    {
+      "id": "daiwa-tatula-sv-tw-150-tatusv150l",
+      "sku": "TATUSV150L",
+      "manufacturer_sku": null
+    },
+    {
+      "id": "daiwa-tatula-sv-tw-150-tatusv150xh",
+      "sku": "TATUSV150XH",
+      "manufacturer_sku": null
+    },
+    {
+      "id": "daiwa-tatula-sv-tw-150-tatusv150xhl",
+      "sku": "TATUSV150XHL",
+      "manufacturer_sku": null
+    },
+    {
+      "id": "daiwa-tatula-sv-100-tatusv100",
+      "sku": "TATUSV100",
+      "manufacturer_sku": null
+    },
+    {
+      "id": "daiwa-tatula-sv-100-tatusv100h",
+      "sku": "TATUSV100H",
+      "manufacturer_sku": null
+    },
+    {
+      "id": "daiwa-tatula-sv-100-tatusv100hl",
+      "sku": "TATUSV100HL",
+      "manufacturer_sku": null
+    },
+    {
+      "id": "daiwa-tatula-sv-100-tatusv100l",
+      "sku": "TATUSV100L",
+      "manufacturer_sku": null
+    },
+    {
+      "id": "daiwa-tatula-sv-100-tatusv100xh",
+      "sku": "TATUSV100XH",
+      "manufacturer_sku": null
+    },
+    {
+      "id": "daiwa-tatula-sv-100-tatusv100xhl",
+      "sku": "TATUSV100XHL",
+      "manufacturer_sku": null
+    },
+    {
+      "id": "daiwa-steez-a-100-stz100h",
+      "sku": "STZ100H",
+      "manufacturer_sku": null
+    },
+    {
+      "id": "daiwa-steez-a-100-stz100hl",
+      "sku": "STZ100HL",
+      "manufacturer_sku": null
+    },
+    {
+      "id": "daiwa-steez-a-100-stz100xh",
+      "sku": "STZ100XH",
+      "manufacturer_sku": null
+    },
+    {
+      "id": "daiwa-steez-a-100-stz100xhl",
+      "sku": "STZ100XHL",
+      "manufacturer_sku": null
+    },
+    {
+      "id": "daiwa-steez-sv-tw-stzsv100h",
+      "sku": "STZSV100H",
+      "manufacturer_sku": null
+    },
+    {
+      "id": "daiwa-steez-sv-tw-stzsv100hl",
+      "sku": "STZSV100HL",
+      "manufacturer_sku": null
+    },
+    {
+      "id": "daiwa-steez-sv-tw-stzsv100xh",
+      "sku": "STZSV100XH",
+      "manufacturer_sku": null
+    },
+    {
+      "id": "daiwa-steez-sv-tw-stzsv100xhl",
+      "sku": "STZSV100XHL",
+      "manufacturer_sku": null
+    },
+    {
+      "id": "daiwa-fuego-ct-fgct100h",
+      "sku": "FGCT100H",
+      "manufacturer_sku": null
+    },
+    {
+      "id": "daiwa-fuego-ct-fgct100hl",
+      "sku": "FGCT100HL",
+      "manufacturer_sku": null
+    },
+    {
+      "id": "daiwa-fuego-ct-fgct100hs",
+      "sku": "FGCT100HS",
+      "manufacturer_sku": null
+    },
+    {
+      "id": "daiwa-fuego-ct-fgct100hsl",
+      "sku": "FGCT100HSL",
+      "manufacturer_sku": null
+    },
+    {
+      "id": "daiwa-fuego-ct-fgct100xs",
+      "sku": "FGCT100XS",
+      "manufacturer_sku": null
+    },
+    {
+      "id": "daiwa-fuego-ct-fgct100xsl",
+      "sku": "FGCT100XSL",
+      "manufacturer_sku": null
+    },
+    {
+      "id": "daiwa-tatula-200-tatu200",
+      "sku": "TATU200",
+      "manufacturer_sku": null
+    },
+    {
+      "id": "daiwa-tatula-200-tatu200h",
+      "sku": "TATU200H",
+      "manufacturer_sku": null
+    },
+    {
+      "id": "daiwa-tatula-200-tatu200hl",
+      "sku": "TATU200HL",
+      "manufacturer_sku": null
+    },
+    {
+      "id": "daiwa-tatula-200-tatu200l",
+      "sku": "TATU200L",
+      "manufacturer_sku": null
+    },
+    {
+      "id": "daiwa-tatula-200-tatu200p",
+      "sku": "TATU200P",
+      "manufacturer_sku": null
+    },
+    {
+      "id": "daiwa-tatula-200-tatu200xh",
+      "sku": "TATU200XH",
+      "manufacturer_sku": null
+    },
+    {
+      "id": "daiwa-tatula-200-tatu200xhl",
+      "sku": "TATU200XHL",
+      "manufacturer_sku": null
+    },
+    {
+      "id": "daiwa-tatula-300-ttu300h",
+      "sku": "TTU300H",
+      "manufacturer_sku": null
+    },
+    {
+      "id": "daiwa-tatula-300-ttu300hl",
+      "sku": "TTU300HL",
+      "manufacturer_sku": null
+    },
+    {
+      "id": "daiwa-tatula-300-ttu300hs",
+      "sku": "TTU300HS",
+      "manufacturer_sku": null
+    },
+    {
+      "id": "daiwa-tatula-300-ttu300hsl",
+      "sku": "TTU300HSL",
+      "manufacturer_sku": null
+    },
+    {
+      "id": "daiwa-tatula-300-ttu300xs",
+      "sku": "TTU300XS",
+      "manufacturer_sku": null
+    },
+    {
+      "id": "daiwa-tatula-300-ttu300xsl",
+      "sku": "TTU300XSL",
+      "manufacturer_sku": null
+    },
+    {
+      "id": "daiwa-tatula-sv-tw-70-ttusv70",
+      "sku": "TTUSV70",
+      "manufacturer_sku": null
+    },
+    {
+      "id": "daiwa-tatula-sv-tw-70-ttusv70h",
+      "sku": "TTUSV70H",
+      "manufacturer_sku": null
+    },
+    {
+      "id": "daiwa-tatula-sv-tw-70-ttusv70hl",
+      "sku": "TTUSV70HL",
+      "manufacturer_sku": null
+    },
+    {
+      "id": "daiwa-tatula-sv-tw-70-ttusv70l",
+      "sku": "TTUSV70L",
+      "manufacturer_sku": null
+    },
+    {
+      "id": "daiwa-tatula-sv-tw-70-ttusv70xh",
+      "sku": "TTUSV70XH",
+      "manufacturer_sku": null
+    },
+    {
+      "id": "daiwa-tatula-sv-tw-70-ttusv70xhl",
+      "sku": "TTUSV70XHL",
+      "manufacturer_sku": null
+    },
+    {
+      "id": "daiwa-tatula-150-tatu150",
+      "sku": "TATU150",
+      "manufacturer_sku": null
+    },
+    {
+      "id": "daiwa-tatula-150-tatu150h",
+      "sku": "TATU150H",
+      "manufacturer_sku": null
+    },
+    {
+      "id": "daiwa-tatula-150-tatu150hl",
+      "sku": "TATU150HL",
+      "manufacturer_sku": null
+    },
+    {
+      "id": "daiwa-tatula-150-tatu150l",
+      "sku": "TATU150L",
+      "manufacturer_sku": null
+    },
+    {
+      "id": "daiwa-tatula-150-tatu150p",
+      "sku": "TATU150P",
+      "manufacturer_sku": null
+    },
+    {
+      "id": "daiwa-tatula-150-tatu150xh",
+      "sku": "TATU150XH",
+      "manufacturer_sku": null
+    },
+    {
+      "id": "daiwa-tatula-elite-tw-100-ttel100",
+      "sku": "TTEL100",
+      "manufacturer_sku": null
+    },
+    {
+      "id": "daiwa-tatula-elite-tw-100-ttel100h",
+      "sku": "TTEL100H",
+      "manufacturer_sku": null
+    },
+    {
+      "id": "daiwa-tatula-elite-tw-100-ttel100hl",
+      "sku": "TTEL100HL",
+      "manufacturer_sku": null
+    },
+    {
+      "id": "daiwa-tatula-elite-tw-100-ttel100l",
+      "sku": "TTEL100L",
+      "manufacturer_sku": null
+    },
+    {
+      "id": "daiwa-tatula-elite-tw-100-ttel100xh",
+      "sku": "TTEL100XH",
+      "manufacturer_sku": null
+    },
+    {
+      "id": "daiwa-tatula-elite-tw-100-ttel100xhl",
+      "sku": "TTEL100XHL",
+      "manufacturer_sku": null
+    },
+    {
+      "id": "daiwa-aird-80-air80h",
+      "sku": "AIR80H",
+      "manufacturer_sku": null
+    },
+    {
+      "id": "daiwa-aird-80-air80hl",
+      "sku": "AIR80HL",
+      "manufacturer_sku": null
+    },
+    {
+      "id": "daiwa-lexa-300-lx300",
+      "sku": "LX300",
+      "manufacturer_sku": null
+    },
+    {
+      "id": "daiwa-lexa-300-lx300h",
+      "sku": "LX300H",
+      "manufacturer_sku": null
+    },
+    {
+      "id": "daiwa-lexa-300-lx300hl",
+      "sku": "LX300HL",
+      "manufacturer_sku": null
+    },
+    {
+      "id": "daiwa-lexa-300-hd-lx-hd300h-p",
+      "sku": "LX-HD300H-P",
+      "manufacturer_sku": null
+    },
+    {
+      "id": "daiwa-lexa-300-hd-lx-hd300hs-p",
+      "sku": "LX-HD300HS-P",
+      "manufacturer_sku": null
+    },
+    {
+      "id": "daiwa-lexa-300-hd-lx-hd300hsl-p",
+      "sku": "LX-HD300HSL-P",
+      "manufacturer_sku": null
+    },
+    {
+      "id": "daiwa-lexa-300-hd-lx-hd300xs-p",
+      "sku": "LX-HD300XS-P",
+      "manufacturer_sku": null
+    },
+    {
+      "id": "daiwa-lexa-500-type-hd-lx-hd500-p",
+      "sku": "LX-HD500-P",
+      "manufacturer_sku": null
+    },
+    {
+      "id": "daiwa-lexa-500-type-hd-lx-hd500h-p",
+      "sku": "LX-HD500H-P",
+      "manufacturer_sku": null
+    },
+    {
+      "id": "daiwa-lexa-500-type-hd-lx-hd500hl-p",
+      "sku": "LX-HD500HL-P",
+      "manufacturer_sku": null
+    },
+    {
+      "id": "daiwa-lexa-500-type-hd-lx-hd500xh-p",
+      "sku": "LX-HD500XH-P",
+      "manufacturer_sku": null
+    },
+    {
+      "id": "daiwa-lexa-tws-300-lx-tw300-p",
+      "sku": "LX-TW300-P",
+      "manufacturer_sku": null
+    },
+    {
+      "id": "daiwa-lexa-tws-300-lx-tw300h-p",
+      "sku": "LX-TW300H-P",
+      "manufacturer_sku": null
+    },
+    {
+      "id": "daiwa-lexa-tws-300-lx-tw300hl-p",
+      "sku": "LX-TW300HL-P",
+      "manufacturer_sku": null
+    },
+    {
+      "id": "daiwa-lexa-tws-300-lx-tw300xh-p",
+      "sku": "LX-TW300XH-P",
+      "manufacturer_sku": null
+    },
+    {
+      "id": "daiwa-ryoga-150-ryg150h",
+      "sku": "RYG150H",
+      "manufacturer_sku": null
+    },
+    {
+      "id": "daiwa-ryoga-150-ryg150hl",
+      "sku": "RYG150HL",
+      "manufacturer_sku": null
+    },
+    {
+      "id": "daiwa-tatula-sv-tw-60th-anniversary-tatusv100h60",
+      "sku": "TATUSV100H60",
+      "manufacturer_sku": null
+    },
+    {
+      "id": "daiwa-tatula-sv-tw-60th-anniversary-tatusv100hl60",
+      "sku": "TATUSV100HL60",
+      "manufacturer_sku": null
+    },
+    {
+      "id": "daiwa-ca-80-ca80xsl",
+      "sku": "CA80XSL",
+      "manufacturer_sku": null
+    },
+    {
+      "id": "daiwa-tatula-80-ttu80xhl",
+      "sku": "TTU80XHL",
+      "manufacturer_sku": null
+    },
+    {
+      "id": "daiwa-coastal-tw-200-cstw200h",
+      "sku": "CSTW200H",
+      "manufacturer_sku": null
+    },
+    {
+      "id": "daiwa-coastal-tw-200-cstw200hl",
+      "sku": "CSTW200HL",
+      "manufacturer_sku": null
+    },
+    {
+      "id": "daiwa-steez-70-ct-sv-tw-stzctsv70hl",
+      "sku": "STZCTSV70HL",
+      "manufacturer_sku": null
+    },
+    {
+      "id": "daiwa-steez-70-ct-sv-tw-stzctsv70xhl",
+      "sku": "STZCTSV70XHL",
+      "manufacturer_sku": null
+    },
+    {
+      "id": "daiwa-kage-sv-150-kagsv150h",
+      "sku": "KAGSV150H",
+      "manufacturer_sku": null
+    },
+    {
+      "id": "daiwa-kage-sv-150-kagsv150hl",
+      "sku": "KAGSV150HL",
+      "manufacturer_sku": null
+    },
+    {
+      "id": "daiwa-kage-sv-150-kagsv150xh",
+      "sku": "KAGSV150XH",
+      "manufacturer_sku": null
+    },
+    {
+      "id": "daiwa-kage-sv-150-kagsv150xhl",
+      "sku": "KAGSV150XHL",
+      "manufacturer_sku": null
+    },
+    {
+      "id": "daiwa-millionaire-classic-utd-300-round-m-cutd300",
+      "sku": "M-CUTD300",
+      "manufacturer_sku": null
+    },
+    {
+      "id": "daiwa-millionaire-classic-utd-300-round-m-cutd300l",
+      "sku": "M-CUTD300L",
+      "manufacturer_sku": null
+    },
+    {
+      "id": "daiwa-lexa-500-lx500h-p",
+      "sku": "LX500H-P",
+      "manufacturer_sku": null
+    },
+    {
+      "id": "daiwa-lexa-500-lx500hl-p",
+      "sku": "LX500HL-P",
+      "manufacturer_sku": null
+    },
+    {
+      "id": "daiwa-zillion-tw-150-zlntw150",
+      "sku": "ZLNTW150",
+      "manufacturer_sku": null
+    },
+    {
+      "id": "daiwa-zillion-tw-150-zlntw150h",
+      "sku": "ZLNTW150H",
+      "manufacturer_sku": null
+    },
+    {
+      "id": "daiwa-zillion-tw-150-zlntw150hl",
+      "sku": "ZLNTW150HL",
+      "manufacturer_sku": null
+    },
+    {
+      "id": "daiwa-zillion-tw-150-zlntw150l",
+      "sku": "ZLNTW150L",
+      "manufacturer_sku": null
+    },
+    {
+      "id": "daiwa-zillion-tw-150-zlntw150xh",
+      "sku": "ZLNTW150XH",
+      "manufacturer_sku": null
+    },
+    {
+      "id": "daiwa-zillion-tw-150-zlntw150xhl",
+      "sku": "ZLNTW150XHL",
+      "manufacturer_sku": null
+    },
+    {
+      "id": "daiwa-coastal-80-cltw80h",
+      "sku": "CLTW80H",
+      "manufacturer_sku": null
+    },
+    {
+      "id": "daiwa-coastal-80-cltw80hl",
+      "sku": "CLTW80HL",
+      "manufacturer_sku": null
+    },
+    {
+      "id": "daiwa-lexa-300-power-handle-lx300h-p",
+      "sku": "LX300H-P",
+      "manufacturer_sku": null
+    },
+    {
+      "id": "daiwa-lexa-300-power-handle-lx300hl-p",
+      "sku": "LX300HL-P",
+      "manufacturer_sku": null
+    },
+    {
+      "id": "daiwa-lexa-400-hd-lx-hd400h-p",
+      "sku": "LX-HD400H-P",
+      "manufacturer_sku": null
+    },
+    {
+      "id": "daiwa-lexa-400-hd-lx-hd400hs-p",
+      "sku": "LX-HD400HS-P",
+      "manufacturer_sku": null
+    },
+    {
+      "id": "daiwa-lexa-400-hd-lx-hd400hsl-p",
+      "sku": "LX-HD400HSL-P",
+      "manufacturer_sku": null
+    },
+    {
+      "id": "daiwa-lexa-400-hd-lx-hd400xs-p",
+      "sku": "LX-HD400XS-P",
+      "manufacturer_sku": null
+    },
+    {
+      "id": "daiwa-lexa-tws-400-lx-tw400-p",
+      "sku": "LX-TW400-P",
+      "manufacturer_sku": null
+    },
+    {
+      "id": "daiwa-lexa-tws-400-lx-tw400h-p",
+      "sku": "LX-TW400H-P",
+      "manufacturer_sku": null
+    },
+    {
+      "id": "daiwa-lexa-tws-400-lx-tw400hl-p",
+      "sku": "LX-TW400HL-P",
+      "manufacturer_sku": null
+    },
+    {
+      "id": "daiwa-lexa-tws-400-lx-tw400xh-p",
+      "sku": "LX-TW400XH-P",
+      "manufacturer_sku": null
+    },
+    {
+      "id": "daiwa-millionaire-classic-utd-250-round-m-cutd250",
+      "sku": "M-CUTD250",
+      "manufacturer_sku": null
+    },
+    {
+      "id": "daiwa-millionaire-classic-utd-250-round-m-cutd250l",
+      "sku": "M-CUTD250L",
+      "manufacturer_sku": null
+    },
+    {
+      "id": "daiwa-prorex-tws-prx400h-p",
+      "sku": "PRX400H-P",
+      "manufacturer_sku": null
+    },
+    {
+      "id": "daiwa-prorex-tws-prx400hl-p",
+      "sku": "PRX400HL-P",
+      "manufacturer_sku": null
+    },
+    {
+      "id": "daiwa-prorex-tws-prx400p-p",
+      "sku": "PRX400P-P",
+      "manufacturer_sku": null
+    },
+    {
+      "id": "daiwa-prorex-tws-prx400xh-p",
+      "sku": "PRX400XH-P",
+      "manufacturer_sku": null
+    },
+    {
+      "id": "daiwa-prorex-tws-prx400xhl-p",
+      "sku": "PRX400XHL-P",
+      "manufacturer_sku": null
+    },
+    {
+      "id": "daiwa-ryoga-sv-100-rygsv100",
+      "sku": "RYGSV100",
+      "manufacturer_sku": null
+    },
+    {
+      "id": "daiwa-ryoga-sv-100-rygsv100l",
+      "sku": "RYGSV100L",
+      "manufacturer_sku": null
+    },
+    {
+      "id": "daiwa-steez-sv-light-tw-100-stzsvlt100h",
+      "sku": "STZSVLT100H",
+      "manufacturer_sku": null
+    },
+    {
+      "id": "daiwa-steez-sv-light-tw-100-stzsvlt100hl",
+      "sku": "STZSVLT100HL",
+      "manufacturer_sku": null
+    },
+    {
+      "id": "daiwa-steez-sv-light-tw-100-stzsvlt100xxh",
+      "sku": "STZSVLT100XXH",
+      "manufacturer_sku": null
+    },
+    {
+      "id": "daiwa-steez-sv-light-tw-100-stzsvlt100xxhl",
+      "sku": "STZSVLT100XXHL",
+      "manufacturer_sku": null
+    },
+    {
+      "id": "daiwa-tatula-elite-tw-pitch-flip-100-ttelpf100h",
+      "sku": "TTELPF100H",
+      "manufacturer_sku": null
+    },
+    {
+      "id": "daiwa-tatula-elite-tw-pitch-flip-100-ttelpf100hl",
+      "sku": "TTELPF100HL",
+      "manufacturer_sku": null
+    },
+    {
+      "id": "daiwa-tatula-elite-tw-pitch-flip-100-ttelpf100xh",
+      "sku": "TTELPF100XH",
+      "manufacturer_sku": null
+    },
+    {
+      "id": "daiwa-tatula-elite-tw-pitch-flip-100-ttelpf100xhl",
+      "sku": "TTELPF100XHL",
+      "manufacturer_sku": null
+    },
+    {
+      "id": "daiwa-jdm-21-zillion-sv-tw-1000-1000p-4550133072512",
+      "sku": "4550133072512",
+      "manufacturer_sku": null
+    },
+    {
+      "id": "daiwa-jdm-21-zillion-sv-tw-1000-1000pl-4550133072529",
+      "sku": "4550133072529",
+      "manufacturer_sku": null
+    },
+    {
+      "id": "daiwa-jdm-21-zillion-sv-tw-1000-1000-4550133072536",
+      "sku": "4550133072536",
+      "manufacturer_sku": null
+    },
+    {
+      "id": "daiwa-jdm-21-zillion-sv-tw-1000-1000l-4550133072543",
+      "sku": "4550133072543",
+      "manufacturer_sku": null
+    },
+    {
+      "id": "daiwa-jdm-21-zillion-sv-tw-1000-1000h-4550133072550",
+      "sku": "4550133072550",
+      "manufacturer_sku": null
+    },
+    {
+      "id": "daiwa-jdm-21-zillion-sv-tw-1000-1000hl-4550133072567",
+      "sku": "4550133072567",
+      "manufacturer_sku": null
+    },
+    {
+      "id": "daiwa-jdm-21-zillion-sv-tw-1000-1000xh-4550133072574",
+      "sku": "4550133072574",
+      "manufacturer_sku": null
+    },
+    {
+      "id": "daiwa-jdm-21-zillion-sv-tw-1000-1000xhl-4550133072581",
+      "sku": "4550133072581",
+      "manufacturer_sku": null
+    },
+    {
+      "id": "daiwa-jdm-22-zillion-tw-hd-1000-1000h-4550133215643",
+      "sku": "4550133215643",
+      "manufacturer_sku": null
+    },
+    {
+      "id": "daiwa-jdm-22-zillion-tw-hd-1000-1000hl-4550133215650",
+      "sku": "4550133215650",
+      "manufacturer_sku": null
+    },
+    {
+      "id": "daiwa-jdm-22-zillion-tw-hd-1000-1000xh-4550133215667",
+      "sku": "4550133215667",
+      "manufacturer_sku": null
+    },
+    {
+      "id": "daiwa-jdm-22-zillion-tw-hd-1000-1000xhl-4550133215674",
+      "sku": "4550133215674",
+      "manufacturer_sku": null
+    },
+    {
+      "id": "daiwa-jdm-24-steez-sv-tw-100-100-4550133344299",
+      "sku": "4550133344299",
+      "manufacturer_sku": null
+    },
+    {
+      "id": "daiwa-jdm-24-steez-sv-tw-100-100l-4550133344305",
+      "sku": "4550133344305",
+      "manufacturer_sku": null
+    },
+    {
+      "id": "daiwa-jdm-24-steez-sv-tw-100-100h-4550133344312",
+      "sku": "4550133344312",
+      "manufacturer_sku": null
+    },
+    {
+      "id": "daiwa-jdm-24-steez-sv-tw-100-100hl-4550133344329",
+      "sku": "4550133344329",
+      "manufacturer_sku": null
+    },
+    {
+      "id": "daiwa-jdm-24-steez-sv-tw-100-100xh-4550133344336",
+      "sku": "4550133344336",
+      "manufacturer_sku": null
+    },
+    {
+      "id": "daiwa-jdm-24-steez-sv-tw-100-100xhl-4550133344343",
+      "sku": "4550133344343",
+      "manufacturer_sku": null
+    },
+    {
+      "id": "daiwa-jdm-25-alphas-bf-tw-6-3r-4550133256400",
+      "sku": "4550133256400",
+      "manufacturer_sku": null
+    },
+    {
+      "id": "daiwa-jdm-25-alphas-bf-tw-6-3l-4550133256417",
+      "sku": "4550133256417",
+      "manufacturer_sku": null
+    },
+    {
+      "id": "daiwa-jdm-25-alphas-bf-tw-8-5r-4550133256424",
+      "sku": "4550133256424",
+      "manufacturer_sku": null
+    },
+    {
+      "id": "daiwa-jdm-25-alphas-bf-tw-8-5l-4550133256431",
+      "sku": "4550133256431",
+      "manufacturer_sku": null
+    },
+    {
+      "id": "daiwa-jdm-26-ryoga-sv-100p-4550133217210",
+      "sku": "4550133217210",
+      "manufacturer_sku": null
+    },
+    {
+      "id": "daiwa-jdm-26-ryoga-sv-100pl-4550133217227",
+      "sku": "4550133217227",
+      "manufacturer_sku": null
+    },
+    {
+      "id": "daiwa-jdm-26-ryoga-sv-100-4550133217234",
+      "sku": "4550133217234",
+      "manufacturer_sku": null
+    },
+    {
+      "id": "daiwa-jdm-26-ryoga-sv-100l-4550133217241",
+      "sku": "4550133217241",
+      "manufacturer_sku": null
+    },
+    {
+      "id": "daiwa-jdm-26-ryoga-150p-4550133217258",
+      "sku": "4550133217258",
+      "manufacturer_sku": null
+    },
+    {
+      "id": "daiwa-jdm-26-ryoga-150pl-4550133217265",
+      "sku": "4550133217265",
+      "manufacturer_sku": null
+    },
+    {
+      "id": "daiwa-jdm-26-ryoga-150h-4550133217272",
+      "sku": "4550133217272",
+      "manufacturer_sku": null
+    },
+    {
+      "id": "daiwa-jdm-26-ryoga-150hl-4550133217289",
+      "sku": "4550133217289",
+      "manufacturer_sku": null
+    },
+    {
+      "id": "daiwa-rs-500-rs500",
+      "sku": "RS500",
+      "manufacturer_sku": null
+    },
+    {
+      "id": "daiwa-ballistic-lt-1000d-blslt1000d",
+      "sku": "BLSLT1000D",
+      "manufacturer_sku": null
+    },
+    {
+      "id": "daiwa-ballistic-lt-2500d-blslt2500d",
+      "sku": "BLSLT2500D",
+      "manufacturer_sku": null
+    },
+    {
+      "id": "daiwa-ballistic-lt-2500d-xh-blslt2500d-xh",
+      "sku": "BLSLT2500D-XH",
+      "manufacturer_sku": null
+    },
+    {
+      "id": "daiwa-ballistic-lt-3000d-c-blslt3000d-c",
+      "sku": "BLSLT3000D-C",
+      "manufacturer_sku": null
+    },
+    {
+      "id": "daiwa-ballistic-lt-4000d-c-blslt4000d-c",
+      "sku": "BLSLT4000D-C",
+      "manufacturer_sku": null
+    },
+    {
+      "id": "daiwa-ballistic-lt-5000d-c-blslt5000d-c",
+      "sku": "BLSLT5000D-C",
+      "manufacturer_sku": null
+    },
+    {
+      "id": "daiwa-emcast-br-lt-2500-ecltbr2500",
+      "sku": "ECLTBR2500",
+      "manufacturer_sku": null
+    },
+    {
+      "id": "daiwa-emcast-br-lt-3000-ecltbr3000",
+      "sku": "ECLTBR3000",
+      "manufacturer_sku": null
+    },
+    {
+      "id": "daiwa-emcast-br-lt-4000-c-ecltbr4000-c",
+      "sku": "ECLTBR4000-C",
+      "manufacturer_sku": null
+    },
+    {
+      "id": "daiwa-emcast-br-lt-5000-c-ecltbr5000-c",
+      "sku": "ECLTBR5000-C",
+      "manufacturer_sku": null
+    },
+    {
+      "id": "daiwa-caldia-lt-2025-fc-lt1000s-4550133442414",
+      "sku": "4550133442414",
+      "manufacturer_sku": null
+    },
+    {
+      "id": "daiwa-caldia-lt-2025-fc-lt2000s-4550133442421",
+      "sku": "4550133442421",
+      "manufacturer_sku": null
+    },
+    {
+      "id": "daiwa-caldia-lt-2025-fc-lt2000s-h-4550133442438",
+      "sku": "4550133442438",
+      "manufacturer_sku": null
+    },
+    {
+      "id": "daiwa-caldia-lt-2025-fc-lt2500s-4550133442445",
+      "sku": "4550133442445",
+      "manufacturer_sku": null
+    },
+    {
+      "id": "daiwa-caldia-lt-2025-fc-lt2500s-h-4550133442452",
+      "sku": "4550133442452",
+      "manufacturer_sku": null
+    },
+    {
+      "id": "daiwa-caldia-lt-2025-lt2500-4550133442469",
+      "sku": "4550133442469",
+      "manufacturer_sku": null
+    },
+    {
+      "id": "daiwa-caldia-lt-2025-lt2500s-4550133442476",
+      "sku": "4550133442476",
+      "manufacturer_sku": null
+    },
+    {
+      "id": "daiwa-caldia-lt-2025-lt2500s-xh-4550133442483",
+      "sku": "4550133442483",
+      "manufacturer_sku": null
+    },
+    {
+      "id": "daiwa-caldia-lt-2025-lt3000s-cxh-4550133442490",
+      "sku": "4550133442490",
+      "manufacturer_sku": null
+    },
+    {
+      "id": "daiwa-caldia-lt-2025-lt3000-4550133442506",
+      "sku": "4550133442506",
+      "manufacturer_sku": null
+    },
+    {
+      "id": "daiwa-caldia-lt-2025-lt3000-xh-4550133442513",
+      "sku": "4550133442513",
+      "manufacturer_sku": null
+    },
+    {
+      "id": "daiwa-caldia-lt-2025-lt4000-c-4550133442520",
+      "sku": "4550133442520",
+      "manufacturer_sku": null
+    },
+    {
+      "id": "daiwa-caldia-lt-2025-lt4000-cxh-4550133442537",
+      "sku": "4550133442537",
+      "manufacturer_sku": null
+    },
+    {
+      "id": "daiwa-caldia-lt-2025-lt5000-c-4550133442544",
+      "sku": "4550133442544",
+      "manufacturer_sku": null
+    },
+    {
+      "id": "daiwa-caldia-lt-2025-lt5000-cxh-4550133458927",
+      "sku": "4550133458927",
+      "manufacturer_sku": null
+    },
+    {
+      "id": "daiwa-freams-lt-2026-lt1000s-p-4550133541810",
+      "sku": "4550133541810",
+      "manufacturer_sku": null
+    },
+    {
+      "id": "daiwa-freams-lt-2026-lt2000s-p-4550133541841",
+      "sku": "4550133541841",
+      "manufacturer_sku": null
+    },
+    {
+      "id": "daiwa-freams-lt-2026-lt2000s-xh-4550133541872",
+      "sku": "4550133541872",
+      "manufacturer_sku": null
+    },
+    {
+      "id": "daiwa-freams-lt-2026-lt2500d-4550133541889",
+      "sku": "4550133541889",
+      "manufacturer_sku": null
+    },
+    {
+      "id": "daiwa-freams-lt-2026-lt2500-4550133541896",
+      "sku": "4550133541896",
+      "manufacturer_sku": null
+    },
+    {
+      "id": "daiwa-freams-lt-2026-lt2500s-xh-4550133541926",
+      "sku": "4550133541926",
+      "manufacturer_sku": null
+    },
+    {
+      "id": "daiwa-freams-lt-2026-lt3000d-c-4550133541933",
+      "sku": "4550133541933",
+      "manufacturer_sku": null
+    },
+    {
+      "id": "daiwa-freams-lt-2026-lt3000-cxh-4550133541957",
+      "sku": "4550133541957",
+      "manufacturer_sku": null
+    },
+    {
+      "id": "daiwa-freams-lt-2026-lt4000-c-4550133541988",
+      "sku": "4550133541988",
+      "manufacturer_sku": null
+    },
+    {
+      "id": "daiwa-freams-lt-2026-lt4000-cxh-4550133542008",
+      "sku": "4550133542008",
+      "manufacturer_sku": null
+    },
+    {
+      "id": "daiwa-freams-lt-2026-lt5000d-cxh-4550133542039",
+      "sku": "4550133542039",
+      "manufacturer_sku": null
+    },
+    {
+      "id": "daiwa-freams-lt-2026-lt6000d-h-4550133542060",
+      "sku": "4550133542060",
+      "manufacturer_sku": null
+    },
+    {
+      "id": "daiwa-zillion-10-0-sv-tw-zlntw1016exxh-zlntw1016exxh",
+      "sku": "ZLNTW1016EXXH",
+      "manufacturer_sku": "ZLNTW1016EXXH"
+    },
+    {
+      "id": "daiwa-zillion-10-0-sv-tw-zlntw1016exxhl-zlntw1016exxhl",
+      "sku": "ZLNTW1016EXXHL",
+      "manufacturer_sku": "ZLNTW1016EXXHL"
+    },
+    {
+      "id": "daiwa-cc80-cc80hs-cc80hs",
+      "sku": "CC80HS",
+      "manufacturer_sku": "CC80HS"
+    },
+    {
+      "id": "daiwa-cc80-cc80hsl-cc80hsl",
+      "sku": "CC80HSL",
+      "manufacturer_sku": "CC80HSL"
+    },
+    {
+      "id": "daiwa-sweepfire-2b-1000-swf1000-2b",
+      "sku": "SWF1000-2B",
+      "manufacturer_sku": "SWF1000-2B"
+    },
+    {
+      "id": "daiwa-sweepfire-2b-1500-swf1500-2b",
+      "sku": "SWF1500-2B",
+      "manufacturer_sku": "SWF1500-2B"
+    },
+    {
+      "id": "daiwa-sweepfire-2b-2000-swf2000-2b",
+      "sku": "SWF2000-2B",
+      "manufacturer_sku": "SWF2000-2B"
+    },
+    {
+      "id": "daiwa-sweepfire-2b-2500-swf2500-2b",
+      "sku": "SWF2500-2B",
+      "manufacturer_sku": "SWF2500-2B"
+    },
+    {
+      "id": "daiwa-sweepfire-2b-3000-swf3000-2b",
+      "sku": "SWF3000-2B",
+      "manufacturer_sku": "SWF3000-2B"
+    },
+    {
+      "id": "daiwa-sweepfire-2b-3500-swf3500-2b",
+      "sku": "SWF3500-2B",
+      "manufacturer_sku": "SWF3500-2B"
+    },
+    {
+      "id": "daiwa-sweepfire-2b-4000-swf4000-2b",
+      "sku": "SWF4000-2B",
+      "manufacturer_sku": "SWF4000-2B"
+    },
+    {
+      "id": "daiwa-sweepfire-2b-4500-swf4500-2b",
+      "sku": "SWF4500-2B",
+      "manufacturer_sku": "SWF4500-2B"
+    },
+    {
+      "id": "daiwa-sweepfire-2b-5000-swf5000-2b",
+      "sku": "SWF5000-2B",
+      "manufacturer_sku": "SWF5000-2B"
+    },
+    {
+      "id": "daiwa-strikeforce-b-1000-sf1000-b",
+      "sku": "SF1000-B",
+      "manufacturer_sku": "SF1000-B"
+    },
+    {
+      "id": "daiwa-strikeforce-b-2000-sf2000-b",
+      "sku": "SF2000-B",
+      "manufacturer_sku": "SF2000-B"
+    },
+    {
+      "id": "daiwa-strikeforce-b-2500-sf2500-b",
+      "sku": "SF2500-B",
+      "manufacturer_sku": "SF2500-B"
+    },
+    {
+      "id": "daiwa-strikeforce-b-4000-sf4000-b",
+      "sku": "SF4000-B",
+      "manufacturer_sku": "SF4000-B"
+    },
+    {
+      "id": "daiwa-24-coastal-sv-tw-150-clsvtw150h-b-clsvtw150h-b",
+      "sku": "CLSVTW150H-B",
+      "manufacturer_sku": "CLSVTW150H-B"
+    },
+    {
+      "id": "daiwa-24-coastal-sv-tw-150-clsvtw150hl-b-clsvtw150hl-b",
+      "sku": "CLSVTW150HL-B",
+      "manufacturer_sku": "CLSVTW150HL-B"
+    },
+    {
+      "id": "daiwa-24-coastal-sv-tw-150-clsvtw150xh-b-clsvtw150xh-b",
+      "sku": "CLSVTW150XH-B",
+      "manufacturer_sku": "CLSVTW150XH-B"
+    },
+    {
+      "id": "daiwa-24-coastal-sv-tw-150-clsvtw150xhl-b-clsvtw150xhl-b",
+      "sku": "CLSVTW150XHL-B",
+      "manufacturer_sku": "CLSVTW150XHL-B"
+    },
+    {
+      "id": "daiwa-23-airity-lt2000s-p-4550133110566",
+      "sku": "4550133110566",
+      "manufacturer_sku": "4550133110566"
+    },
+    {
+      "id": "daiwa-23-airity-lt2000s-h-4550133110573",
+      "sku": "4550133110573",
+      "manufacturer_sku": "4550133110573"
+    },
+    {
+      "id": "daiwa-23-airity-lt2500s-4550133110580",
+      "sku": "4550133110580",
+      "manufacturer_sku": "4550133110580"
+    },
+    {
+      "id": "daiwa-23-airity-lt2500s-dh-4550133110597",
+      "sku": "4550133110597",
+      "manufacturer_sku": "4550133110597"
+    },
+    {
+      "id": "daiwa-23-airity-lt2500s-xh-4550133110603",
+      "sku": "4550133110603",
+      "manufacturer_sku": "4550133110603"
+    },
+    {
+      "id": "daiwa-23-airity-pc-lt2500-4550133110610",
+      "sku": "4550133110610",
+      "manufacturer_sku": "4550133110610"
+    },
+    {
+      "id": "daiwa-23-airity-pc-lt2500-h-4550133328367",
+      "sku": "4550133328367",
+      "manufacturer_sku": "4550133328367"
+    },
+    {
+      "id": "daiwa-23-airity-lt3000-h-4550133328374",
+      "sku": "4550133328374",
+      "manufacturer_sku": "4550133328374"
+    },
+    {
+      "id": "daiwa-23-airity-pc-lt3000-4550133110641",
+      "sku": "4550133110641",
+      "manufacturer_sku": "4550133110641"
+    },
+    {
+      "id": "daiwa-23-airity-pc-lt3000-xh-4550133259234",
+      "sku": "4550133259234",
+      "manufacturer_sku": "4550133259234"
+    },
+    {
+      "id": "daiwa-23-airity-lt4000-xh-4550133259241",
+      "sku": "4550133259241",
+      "manufacturer_sku": "4550133259241"
+    },
+    {
+      "id": "daiwa-23-airity-lt5000d-cxh-4550133259258",
+      "sku": "4550133259258",
+      "manufacturer_sku": "4550133259258"
+    },
+    {
+      "id": "daiwa-23-airity-sf1000s-p-4550133110511",
+      "sku": "4550133110511",
+      "manufacturer_sku": "4550133110511"
+    },
+    {
+      "id": "daiwa-23-airity-sf2000ss-h-4550133110535",
+      "sku": "4550133110535",
+      "manufacturer_sku": "4550133110535"
+    },
+    {
+      "id": "daiwa-23-airity-sf2000ss-p-4550133110528",
+      "sku": "4550133110528",
+      "manufacturer_sku": "4550133110528"
+    },
+    {
+      "id": "daiwa-23-airity-sf2500ss-4550133110542",
+      "sku": "4550133110542",
+      "manufacturer_sku": "4550133110542"
+    },
+    {
+      "id": "daiwa-23-airity-sf2500ss-h-qd-4550133110559",
+      "sku": "4550133110559",
+      "manufacturer_sku": "4550133110559"
+    },
+    {
+      "id": "daiwa-24-luvias-lt2000s-p-4550133388958",
+      "sku": "4550133388958",
+      "manufacturer_sku": "4550133388958"
+    },
+    {
+      "id": "daiwa-24-luvias-lt2000s-h-4550133388965",
+      "sku": "4550133388965",
+      "manufacturer_sku": "4550133388965"
+    },
+    {
+      "id": "daiwa-24-luvias-lt2500s-4550133388972",
+      "sku": "4550133388972",
+      "manufacturer_sku": "4550133388972"
+    },
+    {
+      "id": "daiwa-24-luvias-lt2500s-dh-4550133388989",
+      "sku": "4550133388989",
+      "manufacturer_sku": "4550133388989"
+    },
+    {
+      "id": "daiwa-24-luvias-lt2500s-xh-4550133388996",
+      "sku": "4550133388996",
+      "manufacturer_sku": "4550133388996"
+    },
+    {
+      "id": "daiwa-24-luvias-pc-lt2500-4550133389009",
+      "sku": "4550133389009",
+      "manufacturer_sku": "4550133389009"
+    },
+    {
+      "id": "daiwa-24-luvias-pc-lt2500-h-4550133389016",
+      "sku": "4550133389016",
+      "manufacturer_sku": "4550133389016"
+    },
+    {
+      "id": "daiwa-24-luvias-lt3000-h-4550133389023",
+      "sku": "4550133389023",
+      "manufacturer_sku": "4550133389023"
+    },
+    {
+      "id": "daiwa-24-luvias-pc-lt3000-4550133389030",
+      "sku": "4550133389030",
+      "manufacturer_sku": "4550133389030"
+    },
+    {
+      "id": "daiwa-24-luvias-pc-lt3000-xh-4550133389047",
+      "sku": "4550133389047",
+      "manufacturer_sku": "4550133389047"
+    },
+    {
+      "id": "daiwa-24-luvias-lt4000-xh-4550133389054",
+      "sku": "4550133389054",
+      "manufacturer_sku": "4550133389054"
+    },
+    {
+      "id": "daiwa-24-luvias-lt5000d-cxh-4550133389061",
+      "sku": "4550133389061",
+      "manufacturer_sku": "4550133389061"
+    },
+    {
+      "id": "daiwa-24-luvias-sf2000ss-p-4550133389207",
+      "sku": "4550133389207",
+      "manufacturer_sku": "4550133389207"
+    },
+    {
+      "id": "daiwa-24-luvias-sf2000ss-h-4550133389214",
+      "sku": "4550133389214",
+      "manufacturer_sku": "4550133389214"
+    },
+    {
+      "id": "daiwa-24-luvias-sf2500ss-4550133389221",
+      "sku": "4550133389221",
+      "manufacturer_sku": "4550133389221"
+    },
+    {
+      "id": "daiwa-24-luvias-sf2500ss-h-4550133389238",
+      "sku": "4550133389238",
+      "manufacturer_sku": "4550133389238"
+    },
+    {
+      "id": "daiwa-alphas-sv-tw-800h-4550133072598",
+      "sku": "4550133072598",
+      "manufacturer_sku": "4550133072598"
+    },
+    {
+      "id": "daiwa-alphas-sv-tw-800hl-4550133072604",
+      "sku": "4550133072604",
+      "manufacturer_sku": "4550133072604"
+    },
+    {
+      "id": "daiwa-alphas-sv-tw-800xh-4550133072611",
+      "sku": "4550133072611",
+      "manufacturer_sku": "4550133072611"
+    },
+    {
+      "id": "daiwa-alphas-sv-tw-800xhl-4550133072628",
+      "sku": "4550133072628",
+      "manufacturer_sku": "4550133072628"
+    },
+    {
+      "id": "daiwa-alphas-sv-tw-800s-h-4550133289439",
+      "sku": "4550133289439",
+      "manufacturer_sku": "4550133289439"
+    },
+    {
+      "id": "daiwa-alphas-sv-tw-800s-hl-4550133289446",
+      "sku": "4550133289446",
+      "manufacturer_sku": "4550133289446"
+    },
+    {
+      "id": "daiwa-alphas-sv-tw-800s-xh-4550133289453",
+      "sku": "4550133289453",
+      "manufacturer_sku": "4550133289453"
+    },
+    {
+      "id": "daiwa-alphas-sv-tw-800s-xhl-4550133289460",
+      "sku": "4550133289460",
+      "manufacturer_sku": "4550133289460"
+    },
+    {
+      "id": "daiwa-silver-creek-air-tw-stream-custom-8-5r-4550133157776",
+      "sku": "4550133157776",
+      "manufacturer_sku": "4550133157776"
+    },
+    {
+      "id": "daiwa-silver-creek-air-tw-stream-custom-8-5l-4550133157783",
+      "sku": "4550133157783",
+      "manufacturer_sku": "4550133157783"
+    },
+    {
+      "id": "daiwa-26-tatula-bf-tw-8-1r-4550133223105",
+      "sku": "4550133223105",
+      "manufacturer_sku": "4550133223105"
+    },
+    {
+      "id": "daiwa-26-tatula-bf-tw-8-1l-4550133223112",
+      "sku": "4550133223112",
+      "manufacturer_sku": "4550133223112"
+    }
+  ],
+  "admitted_duplicates": []
+}

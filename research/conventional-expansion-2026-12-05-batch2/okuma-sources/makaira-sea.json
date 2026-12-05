@@ -1,0 +1,401 @@
+{
+  "productType": "Lever Drag Reel",
+  "config": {
+    "variantOptions": [
+      {
+        "label": "Size",
+        "metafield": "variant_size",
+        "display": "pills",
+        "tooltip": "Reel size designation (e.g. 5, 12, 15, 130, 2000)"
+      },
+      {
+        "label": "Speed",
+        "metafield": "reel_speed",
+        "display": "pills",
+        "tooltip": "Single-speed or two-speed gearing"
+      },
+      {
+        "label": "Width",
+        "metafield": "reel_width",
+        "display": "pills",
+        "tooltip": "Narrow or standard spool width"
+      },
+      {
+        "label": "Retrieve",
+        "metafield": "retrieve",
+        "display": "pills",
+        "tooltip": "Left or right hand retrieve orientation"
+      }
+    ],
+    "specColumns": [
+      {
+        "label": "Size",
+        "metafield": "variant_size"
+      },
+      {
+        "label": "Speed",
+        "metafield": "reel_speed"
+      },
+      {
+        "label": "Width",
+        "metafield": "reel_width"
+      },
+      {
+        "label": "Gear Ratio",
+        "metafield": "gear_ratio"
+      },
+      {
+        "label": "Retrieve",
+        "metafield": "retrieve"
+      },
+      {
+        "label": "Weight (oz)",
+        "metafield": "weight_oz"
+      },
+      {
+        "label": "Max Drag",
+        "metafield": "max_drag_pressure"
+      },
+      {
+        "label": "Line Capacity",
+        "metafield": "line_capacity"
+      }
+    ],
+    "variantMetafields": [
+      {
+        "key": "variant_size",
+        "label": "Size"
+      },
+      {
+        "key": "reel_speed",
+        "label": "Speed"
+      },
+      {
+        "key": "reel_width",
+        "label": "Width"
+      },
+      {
+        "key": "gear_ratio",
+        "label": "Gear Ratio"
+      },
+      {
+        "key": "retrieve",
+        "label": "Retrieve"
+      },
+      {
+        "key": "weight_oz",
+        "label": "Weight (oz)"
+      },
+      {
+        "key": "bearings",
+        "label": "Bearings"
+      },
+      {
+        "key": "max_drag_pressure",
+        "label": "Max Drag"
+      },
+      {
+        "key": "line_capacity",
+        "label": "Line Capacity"
+      },
+      {
+        "key": "braid_line_capacity",
+        "label": "Braid Line Capacity"
+      },
+      {
+        "key": "bearings",
+        "label": "Bearings"
+      },
+      {
+        "key": "line_retrieve",
+        "label": "Line Retrieve"
+      },
+      {
+        "key": "max_drag_at_strike",
+        "label": "Max Drag at Strike"
+      },
+      {
+        "key": "detail",
+        "label": "Detail"
+      }
+    ]
+  },
+  "product": {
+    "id": 1303909924906,
+    "title": "Makaira SEa",
+    "url": "/products/makaira-sea",
+    "description": "<p>Introducing the Okuma Makaira SEA Edition Reels – the pinnacle of offshore fishing excellence. Crafted with precision engineering and packed with cutting-edge features, these reels are designed to tackle the toughest challenges of big game fishing with ease.</p>\n<p>Built for durability and performance, the Okuma Makaira SEA Edition Reels boast a robust construction with a precision machined aluminum frame and side plates, ensuring maximum strength and stability in any fishing conditions. The dual force drag system delivers smooth and reliable performance, allowing anglers to battle trophy-sized gamefish with confidence.</p>\n<p>Equipped with a precision machined stainless steel main gear and pinion gear, as well as 17-4 grade stainless steel bearings, these reels offer unmatched durability and smoothness with every cast and retrieve. Plus, with a 2-speed gearing system, anglers can easily adjust their retrieve speed to match their fishing style and target species.</p>\n<p>Featuring Okuma's patented T-Bar handle design and a comfortable ergonomic grip, the Makaira SEA Edition Reels provide anglers with ultimate control and comfort during long battles with powerful fish. The adjustable harness lugs allow for easy attachment of a fighting belt, further enhancing the angler's leverage and control.</p>\n<p>Backed by Okuma's reputation for quality and reliability, the Makaira SEA Edition Reels are the perfect choice for serious offshore anglers who demand nothing but the best. Elevate your fishing game and experience the thrill of big game fishing like never before with the Okuma Makaira SEA Edition Reels.</p>\n<p> </p>\n<p><span>*Not Available for Online Purchase</span></p>"
+  },
+  "variants": [
+    {
+      "id": 42033214587125,
+      "title": "MK-10IISEa",
+      "sku": "MK-10IISEa",
+      "price": 59999,
+      "compareAtPrice": null,
+      "available": true,
+      "featuredImage": "//okumafishingusa.com/cdn/shop/products/MK-16IISEA.01.01.jpg?v=1777392745",
+      "inventoryQuantity": 0,
+      "inventoryPolicy": "continue",
+      "inventoryManagement": "shopify",
+      "metafields": {
+        "variant_size": "10",
+        "reel_speed": null,
+        "reel_width": null,
+        "gear_ratio": "4.7:1 & 2.1:1",
+        "retrieve": "Right",
+        "weight_oz": "26.1",
+        "bearings": "4BB + 1TB",
+        "max_drag_pressure": "34-lbs",
+        "line_capacity": "460/15 (0.37), 380/20 (0.42), 280/25 (0.48)",
+        "braid_line_capacity": "350-yds of 50-lb",
+        "line_retrieve": "33.5\" & 15.0\"",
+        "max_drag_at_strike": "27-lbs",
+        "detail": null
+      }
+    },
+    {
+      "id": 42033216848117,
+      "title": "MK-15TIISEa",
+      "sku": "MK-15TIISEa",
+      "price": 64999,
+      "compareAtPrice": null,
+      "available": true,
+      "featuredImage": "//okumafishingusa.com/cdn/shop/products/MK-16IISEA.01.01.jpg?v=1777392745",
+      "inventoryQuantity": 0,
+      "inventoryPolicy": "continue",
+      "inventoryManagement": "shopify",
+      "metafields": {
+        "variant_size": "15",
+        "reel_speed": null,
+        "reel_width": null,
+        "gear_ratio": "4.7:1 & 2.1:1",
+        "retrieve": "Right",
+        "weight_oz": "29",
+        "bearings": "4BB + 1TB",
+        "max_drag_pressure": "40-lbs",
+        "line_capacity": "575/20 (0.42), 425/25 (0.48), 325/30 (0.55)",
+        "braid_line_capacity": "500-yds of 60-lb",
+        "line_retrieve": "38.9\" & 17.1\"",
+        "max_drag_at_strike": "32-lbs",
+        "detail": null
+      }
+    },
+    {
+      "id": 42033218027765,
+      "title": "MK-16IISEa",
+      "sku": "MK-16IISEa",
+      "price": 67999,
+      "compareAtPrice": null,
+      "available": true,
+      "featuredImage": "//okumafishingusa.com/cdn/shop/products/MK-50IISEA.01.01.jpg?v=1777392914",
+      "inventoryQuantity": 0,
+      "inventoryPolicy": "continue",
+      "inventoryManagement": "shopify",
+      "metafields": {
+        "variant_size": "16",
+        "reel_speed": null,
+        "reel_width": null,
+        "gear_ratio": "4.3:1 & 1.3:1",
+        "retrieve": "Right",
+        "weight_oz": "40",
+        "bearings": "4BB + 1TB",
+        "max_drag_pressure": "48-lbs",
+        "line_capacity": "870/20 (0.42), 650/25 (0.48), 500/30 (0.55)",
+        "braid_line_capacity": "600-yds of 80-lbs",
+        "line_retrieve": "39.2\" & 11.8\"",
+        "max_drag_at_strike": "34-lbs",
+        "detail": null
+      }
+    },
+    {
+      "id": 42033219240181,
+      "title": "MK-20IISEA",
+      "sku": "MK-20IISEA",
+      "price": 69999,
+      "compareAtPrice": null,
+      "available": true,
+      "featuredImage": "//okumafishingusa.com/cdn/shop/products/MK-50IISEA.01.01.jpg?v=1777392914",
+      "inventoryQuantity": 0,
+      "inventoryPolicy": "continue",
+      "inventoryManagement": "shopify",
+      "metafields": {
+        "variant_size": "20",
+        "reel_speed": null,
+        "reel_width": null,
+        "gear_ratio": "3.8:1 & 1.3:1",
+        "retrieve": "Right",
+        "weight_oz": "45.8",
+        "bearings": "4BB + 1TB",
+        "max_drag_pressure": "55-lbs",
+        "line_capacity": "870/25 (0.48), 660/30 (0.55), 530/40 (0.60)",
+        "braid_line_capacity": "600-yds of 100-lbs",
+        "line_retrieve": "39.4\" & 13.2\"",
+        "max_drag_at_strike": "37-lbs",
+        "detail": null
+      }
+    },
+    {
+      "id": 42033221665013,
+      "title": "MK-30IISEA",
+      "sku": "MK-30IISEA",
+      "price": 72999,
+      "compareAtPrice": null,
+      "available": true,
+      "featuredImage": "//okumafishingusa.com/cdn/shop/products/MK-50WIISEA.01.01.jpg?v=1777392914",
+      "inventoryQuantity": 0,
+      "inventoryPolicy": "continue",
+      "inventoryManagement": "shopify",
+      "metafields": {
+        "variant_size": "30",
+        "reel_speed": null,
+        "reel_width": null,
+        "gear_ratio": "3.8:1 & 1.3:1",
+        "retrieve": "Right",
+        "weight_oz": "50",
+        "bearings": "4BB + 1TB",
+        "max_drag_pressure": "55-lbs",
+        "line_capacity": "850/30 (0.55), 700/40 (0.60), 550/50 (0.70)",
+        "braid_line_capacity": "650-yds of 130-lbs",
+        "line_retrieve": "39.4\" & 13.2\"",
+        "max_drag_at_strike": "37-lbs",
+        "detail": null
+      }
+    },
+    {
+      "id": 42033227170037,
+      "title": "MK-50IISEA",
+      "sku": "MK-50IISEA",
+      "price": 79999,
+      "compareAtPrice": null,
+      "available": true,
+      "featuredImage": "//okumafishingusa.com/cdn/shop/products/MK-50WIISEA.01.01.jpg?v=1777392914",
+      "inventoryQuantity": 0,
+      "inventoryPolicy": "continue",
+      "inventoryManagement": "shopify",
+      "metafields": {
+        "variant_size": "50",
+        "reel_speed": null,
+        "reel_width": null,
+        "gear_ratio": "3.2:1 & 1.0:1",
+        "retrieve": "Right",
+        "weight_oz": "61.4",
+        "bearings": "4BB + 1TB",
+        "max_drag_pressure": "85-lbs",
+        "line_capacity": "1000/30 (0.55), 650/50 (0.70), 400/80 (0.90)",
+        "braid_line_capacity": "700-yds of 130-lbs",
+        "line_retrieve": "37.8\" & 11.9\"",
+        "max_drag_at_strike": "60-lbs",
+        "detail": null
+      }
+    },
+    {
+      "id": 42033234444533,
+      "title": "MK-50WIISEA",
+      "sku": "MK-50WIISEA",
+      "price": 81499,
+      "compareAtPrice": null,
+      "available": true,
+      "featuredImage": "//okumafishingusa.com/cdn/shop/products/MK-50WIISEA.01.01.jpg?v=1777392914",
+      "inventoryQuantity": 0,
+      "inventoryPolicy": "continue",
+      "inventoryManagement": "shopify",
+      "metafields": {
+        "variant_size": "50W",
+        "reel_speed": null,
+        "reel_width": null,
+        "gear_ratio": "3.2:1 & 1.0:1",
+        "retrieve": "Right",
+        "weight_oz": "65",
+        "bearings": "4BB + 1TB",
+        "max_drag_pressure": "85-lbs",
+        "line_capacity": "900/50 (0.70), 780/60 (0.75), 560/80 (0.90)",
+        "braid_line_capacity": "1,000-yds of 130-lbs",
+        "line_retrieve": "37.8\" & 11.9\"",
+        "max_drag_at_strike": "60-lbs",
+        "detail": null
+      }
+    },
+    {
+      "id": 45357340492021,
+      "title": "MK-80IISEA",
+      "sku": "MK-80IISEA",
+      "price": 104999,
+      "compareAtPrice": null,
+      "available": true,
+      "featuredImage": "//okumafishingusa.com/cdn/shop/products/MK-16IISEA.01.01.jpg?v=1777392745",
+      "inventoryQuantity": 0,
+      "inventoryPolicy": "continue",
+      "inventoryManagement": "shopify",
+      "metafields": {
+        "variant_size": "80",
+        "reel_speed": null,
+        "reel_width": null,
+        "gear_ratio": "3.1:1 & 1.2:1",
+        "retrieve": "Right",
+        "weight_oz": "112.1",
+        "bearings": "6BB + 1TB",
+        "max_drag_pressure": "100-lbs",
+        "line_capacity": "570/80, 460/100, 360/130",
+        "braid_line_capacity": "1000-yds / 200-lbs",
+        "line_retrieve": "45.7\"/20.5\"",
+        "max_drag_at_strike": "70-lbs",
+        "detail": null
+      }
+    },
+    {
+      "id": 42033236803829,
+      "title": "MK-80WIISEA",
+      "sku": "MK-80WIISEA",
+      "price": 104999,
+      "compareAtPrice": null,
+      "available": true,
+      "featuredImage": "//okumafishingusa.com/cdn/shop/products/MK-50WIISEA.01.01.jpg?v=1777392914",
+      "inventoryQuantity": 0,
+      "inventoryPolicy": "continue",
+      "inventoryManagement": "shopify",
+      "metafields": {
+        "variant_size": "80W",
+        "reel_speed": null,
+        "reel_width": null,
+        "gear_ratio": "3.1:1 & 1.2:1",
+        "retrieve": "Right",
+        "weight_oz": "116",
+        "bearings": "6BB + 1TB",
+        "max_drag_pressure": "100-lbs",
+        "line_capacity": "1000/80 (0.90), 850/100 (1.0), 660/130 (1.12)",
+        "braid_line_capacity": "1,200-yds of 200-lbs",
+        "line_retrieve": "45.7\" & 20.5\"",
+        "max_drag_at_strike": "70-lbs",
+        "detail": null
+      }
+    },
+    {
+      "id": 42033215832309,
+      "title": "MK-130IISEA",
+      "sku": "MK-130IISEA",
+      "price": 144999,
+      "compareAtPrice": null,
+      "available": true,
+      "featuredImage": "//okumafishingusa.com/cdn/shop/products/MK-80WIISEA.01.01.jpg?v=1777392914",
+      "inventoryQuantity": 0,
+      "inventoryPolicy": "continue",
+      "inventoryManagement": "shopify",
+      "metafields": {
+        "variant_size": "130",
+        "reel_speed": null,
+        "reel_width": null,
+        "gear_ratio": "2.2:1 & 1.2:1",
+        "retrieve": "Right",
+        "weight_oz": "167",
+        "bearings": "6BB + 1TB",
+        "max_drag_pressure": "100-lbs",
+        "line_capacity": "1570/80 (0.90), 1270/100 (1.0), 1000/130 (1.12)",
+        "braid_line_capacity": "1,300-yds of 200-lbs",
+        "line_retrieve": "39.7\" & 21.7\"",
+        "max_drag_at_strike": "75-lbs",
+        "detail": null
+      }
+    }
+  ]
+}

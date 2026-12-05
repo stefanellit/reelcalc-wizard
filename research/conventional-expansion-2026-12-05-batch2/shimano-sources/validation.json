@@ -1,0 +1,67 @@
+{
+  "dateChecked": "2026-12-05",
+  "catalogs": [
+    {
+      "file": "data/conventional-guide-reels.json",
+      "count": 41,
+      "sha256": "37c96d119eac2215c15e673a15c8f3ca29bb16c582c8af5ac83d955d946e6812"
+    },
+    {
+      "file": "data/reels.json",
+      "count": 1726,
+      "sha256": "2a4ca7e8e82854c8cd2ba5ddfaa54d738a266df87eaa7425c03cae57dd206cbc"
+    }
+  ],
+  "admitted": 47,
+  "held_exact_us_skus": 8,
+  "excluded_existing": 16,
+  "unique_skus": 47,
+  "diameter_records": [
+    "TAC25IIA",
+    "TAC40IIA",
+    "TAC50IIA",
+    "TEK301HGLCA"
+  ],
+  "diameter_ratings": 7,
+  "mono_ratings": 127,
+  "braid_ratings": 133,
+  "two_speed": 18,
+  "complete_gear_retrieve": 16,
+  "null_fields": {
+    "retrieve_hand": [
+      "TAC50II",
+      "TEK501HGA",
+      "TI16",
+      "TOR30HGAL",
+      "TOR40HGA",
+      "TOR40PGA"
+    ],
+    "weight_oz": [
+      "TEK501HGLCA",
+      "TOR16PGA"
+    ],
+    "max_drag_lb": [],
+    "bearings": [],
+    "gear_ratio": [
+      "TR2000LD"
+    ]
+  },
+  "no_braid": [
+    "TAC20BFC",
+    "TEK500HGLCMA",
+    "TEK600HGLCMA"
+  ],
+  "families": {
+    "Charter Special": 1,
+    "Talica": 7,
+    "Talica BFC": 1,
+    "Talica II A": 3,
+    "Tekota A": 15,
+    "Tiagra": 6,
+    "TLD II A": 4,
+    "Torium A": 8,
+    "Tyrnos II": 2
+  },
+  "no_production_writes": true,
+  "capacity_conversion_policy": "None. Native US/UK pound-test yards and UK millimeter/meters preserved separately. No PE conversions, derived diameters, spool-space values, shipping weights or gear-derived retrieve."
+}

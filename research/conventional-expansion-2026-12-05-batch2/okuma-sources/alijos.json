@@ -1,0 +1,347 @@
+{
+  "productType": "Lever Drag Reel",
+  "config": {
+    "variantOptions": [
+      {
+        "label": "Size",
+        "metafield": "variant_size",
+        "display": "pills",
+        "tooltip": "Reel size designation (e.g. 5, 12, 15, 130, 2000)"
+      },
+      {
+        "label": "Speed",
+        "metafield": "reel_speed",
+        "display": "pills",
+        "tooltip": "Single-speed or two-speed gearing"
+      },
+      {
+        "label": "Width",
+        "metafield": "reel_width",
+        "display": "pills",
+        "tooltip": "Narrow or standard spool width"
+      },
+      {
+        "label": "Retrieve",
+        "metafield": "retrieve",
+        "display": "pills",
+        "tooltip": "Left or right hand retrieve orientation"
+      }
+    ],
+    "specColumns": [
+      {
+        "label": "Size",
+        "metafield": "variant_size"
+      },
+      {
+        "label": "Speed",
+        "metafield": "reel_speed"
+      },
+      {
+        "label": "Width",
+        "metafield": "reel_width"
+      },
+      {
+        "label": "Gear Ratio",
+        "metafield": "gear_ratio"
+      },
+      {
+        "label": "Retrieve",
+        "metafield": "retrieve"
+      },
+      {
+        "label": "Weight (oz)",
+        "metafield": "weight_oz"
+      },
+      {
+        "label": "Max Drag",
+        "metafield": "max_drag_pressure"
+      },
+      {
+        "label": "Line Capacity",
+        "metafield": "line_capacity"
+      }
+    ],
+    "variantMetafields": [
+      {
+        "key": "variant_size",
+        "label": "Size"
+      },
+      {
+        "key": "reel_speed",
+        "label": "Speed"
+      },
+      {
+        "key": "reel_width",
+        "label": "Width"
+      },
+      {
+        "key": "gear_ratio",
+        "label": "Gear Ratio"
+      },
+      {
+        "key": "retrieve",
+        "label": "Retrieve"
+      },
+      {
+        "key": "weight_oz",
+        "label": "Weight (oz)"
+      },
+      {
+        "key": "bearings",
+        "label": "Bearings"
+      },
+      {
+        "key": "max_drag_pressure",
+        "label": "Max Drag"
+      },
+      {
+        "key": "line_capacity",
+        "label": "Line Capacity"
+      },
+      {
+        "key": "braid_line_capacity",
+        "label": "Braid Line Capacity"
+      },
+      {
+        "key": "bearings",
+        "label": "Bearings"
+      },
+      {
+        "key": "line_retrieve",
+        "label": "Line Retrieve"
+      },
+      {
+        "key": "max_drag_at_strike",
+        "label": "Max Drag at Strike"
+      },
+      {
+        "key": "detail",
+        "label": "Detail"
+      }
+    ]
+  },
+  "product": {
+    "id": 4379755479082,
+    "title": "Alijos Lever Drag Reels | 2-Speed and Single Speed",
+    "url": "/products/alijos-2-speed-lever-drag-reels",
+    "description": "<h2>Okuma Alijos Lever Drag Reels</h2>\n<p>With the addition of the Makaira Thrust bearing, the re-designed Alijos 2-Speed Lever Drag reels now reduce side load at heavy drag settings, remaining lightweight, compact-bodied, big fish-stopping machines. Built with 6061-T6 machined aluminum for the ultimate in strength.  The 1-piece frame continues around to the non-handle side, the side plate which has a cast control system for precision spool control. The spool bearings are bathed in TSI oil giving it the ultimate in castability and frees spool. The Alijos reels feature a longer 90mm handle harm and oversized T-bar handle knob for great torque and comfort.  The clicker mechanism has been reworked to give a louder clicking sound for trolling or dead stick applications.  The new 2-speed shifting mechanism has been completely reworked by Okuma giving it the ultimate in shifting.  The DFD: Dual Force Drag puts out tremendous drag pressure with its 100% larger drag plates.</p>\n<p>The SSE Version are the Alijos Sailfish/Kingfish Reels.  They are a single speed, high speed reel that feature 6.4:1 gear ratio and are meant to fish a consistent light drag.  With a 5.7lb at strike and 10lb max drag, they are designed for that specific fishery. </p>\n<p><strong><em>*Not Available for Online Purchase</em></strong></p>"
+  },
+  "variants": [
+    {
+      "id": 31340427411498,
+      "title": "AJ-5NII",
+      "sku": "AJ-5NII",
+      "price": 39999,
+      "compareAtPrice": null,
+      "available": true,
+      "featuredImage": "//okumafishingusa.com/cdn/shop/products/AJ-12NSII.01.01.jpg?v=1777392946",
+      "inventoryQuantity": 0,
+      "inventoryPolicy": "continue",
+      "inventoryManagement": "shopify",
+      "metafields": {
+        "variant_size": "5N",
+        "reel_speed": null,
+        "reel_width": null,
+        "gear_ratio": "6.4:1 & 3.8:1",
+        "retrieve": "Right",
+        "weight_oz": "19.4",
+        "bearings": "6BB + 1TB",
+        "max_drag_pressure": "24-lbs / 15-lbs",
+        "line_capacity": "420/12,  300/15, 250/20",
+        "braid_line_capacity": "425/40, 350/50",
+        "line_retrieve": "42.1\" / 24.8\"",
+        "max_drag_at_strike": null,
+        "detail": null
+      }
+    },
+    {
+      "id": 31340427771946,
+      "title": "AJ-5II",
+      "sku": "AJ-5II",
+      "price": 42999,
+      "compareAtPrice": null,
+      "available": true,
+      "featuredImage": "//okumafishingusa.com/cdn/shop/products/AJ-12SSE.01.01.jpg?v=1777392946",
+      "inventoryQuantity": 0,
+      "inventoryPolicy": "continue",
+      "inventoryManagement": "shopify",
+      "metafields": {
+        "variant_size": "5",
+        "reel_speed": null,
+        "reel_width": null,
+        "gear_ratio": "6.4:1 & 3.8:1",
+        "retrieve": "Right",
+        "weight_oz": "19.8",
+        "bearings": "6BB + 1TB",
+        "max_drag_pressure": "24-lbs / 15-lbs",
+        "line_capacity": "620/12,  430/15, 340/20",
+        "braid_line_capacity": "475/50, 310/65",
+        "line_retrieve": "42.1\" / 24.8\"",
+        "max_drag_at_strike": null,
+        "detail": null
+      }
+    },
+    {
+      "id": 31340434456618,
+      "title": "AJ-12II",
+      "sku": "AJ-12II",
+      "price": 49999,
+      "compareAtPrice": null,
+      "available": true,
+      "featuredImage": "//okumafishingusa.com/cdn/shop/products/AJ-12SSE.01.01.jpg?v=1777392946",
+      "inventoryQuantity": 0,
+      "inventoryPolicy": "continue",
+      "inventoryManagement": "shopify",
+      "metafields": {
+        "variant_size": "12",
+        "reel_speed": null,
+        "reel_width": null,
+        "gear_ratio": "4.7:1 & 2.1:1",
+        "retrieve": "Right",
+        "weight_oz": "28.6",
+        "bearings": "6BB + 1TB",
+        "max_drag_pressure": "34-lbs / 27-lbs",
+        "line_capacity": "560/20, 420/25, 320/30",
+        "braid_line_capacity": "460/65, 400/80",
+        "line_retrieve": "35.4\" / 15.7\"",
+        "max_drag_at_strike": null,
+        "detail": null
+      }
+    },
+    {
+      "id": 31340428001322,
+      "title": "AJ-16II",
+      "sku": "AJ-16II",
+      "price": 54999,
+      "compareAtPrice": null,
+      "available": true,
+      "featuredImage": "//okumafishingusa.com/cdn/shop/products/AJ-16II.01.01.jpg?v=1777392946",
+      "inventoryQuantity": 0,
+      "inventoryPolicy": "continue",
+      "inventoryManagement": "shopify",
+      "metafields": {
+        "variant_size": "16",
+        "reel_speed": null,
+        "reel_width": null,
+        "gear_ratio": "4.3:1 & 1.3:1",
+        "retrieve": "Right",
+        "weight_oz": "36.3",
+        "bearings": "6BB + 1TB",
+        "max_drag_pressure": "48-lbs / 34-lbs",
+        "line_capacity": "870/20, 650/25, 500/30",
+        "braid_line_capacity": "870/ 65, 750/80",
+        "line_retrieve": "39.4\" / 11.8\"",
+        "max_drag_at_strike": null,
+        "detail": null
+      }
+    },
+    {
+      "id": 39622106120366,
+      "title": "AJ-12SII",
+      "sku": "AJ-12SII",
+      "price": 49999,
+      "compareAtPrice": null,
+      "available": true,
+      "featuredImage": "//okumafishingusa.com/cdn/shop/products/AJ-12SSE.01.01.jpg?v=1777392946",
+      "inventoryQuantity": 0,
+      "inventoryPolicy": "continue",
+      "inventoryManagement": "shopify",
+      "metafields": {
+        "variant_size": "12S",
+        "reel_speed": null,
+        "reel_width": null,
+        "gear_ratio": "6.4:1 & 2.1:1",
+        "retrieve": "Right",
+        "weight_oz": "28.9",
+        "bearings": "6BB + 1TB",
+        "max_drag_pressure": "34-lbs / 27-lbs",
+        "line_capacity": "560/20, 420/25, 320/30",
+        "braid_line_capacity": "460/65, 400/80",
+        "line_retrieve": "48.4\" / 15.7\"",
+        "max_drag_at_strike": null,
+        "detail": null
+      }
+    },
+    {
+      "id": 39622114082990,
+      "title": "AJ-12NSII",
+      "sku": "AJ-12NSII",
+      "price": 46999,
+      "compareAtPrice": null,
+      "available": true,
+      "featuredImage": "//okumafishingusa.com/cdn/shop/products/AJ-12NSII.01.01.jpg?v=1777392946",
+      "inventoryQuantity": 0,
+      "inventoryPolicy": "continue",
+      "inventoryManagement": "shopify",
+      "metafields": {
+        "variant_size": "12NS",
+        "reel_speed": null,
+        "reel_width": null,
+        "gear_ratio": "6.4:1 & 2.1:1",
+        "retrieve": "Right",
+        "weight_oz": "27.5",
+        "bearings": "6BB + 1TB",
+        "max_drag_pressure": "34-lbs / 27-lbs",
+        "line_capacity": "350/20, 250/25, 200/30",
+        "braid_line_capacity": "525/50, 345/65",
+        "line_retrieve": "48.4\" / 15.7\"",
+        "max_drag_at_strike": null,
+        "detail": null
+      }
+    },
+    {
+      "id": 39622117163182,
+      "title": "AJ-12S SE",
+      "sku": "AJ-12S SE",
+      "price": 39999,
+      "compareAtPrice": null,
+      "available": true,
+      "featuredImage": "//okumafishingusa.com/cdn/shop/products/AJ-12SSE.01.01.jpg?v=1777392946",
+      "inventoryQuantity": 0,
+      "inventoryPolicy": "continue",
+      "inventoryManagement": "shopify",
+      "metafields": {
+        "variant_size": "12S SE",
+        "reel_speed": null,
+        "reel_width": null,
+        "gear_ratio": "6.4:1",
+        "retrieve": "Right",
+        "weight_oz": "25.4",
+        "bearings": "6BB + 1RB",
+        "max_drag_pressure": "10-lbs",
+        "line_capacity": "560/20, 420/25, 320/30",
+        "braid_line_capacity": "460/65, 400/80, 340/100",
+        "line_retrieve": "48.4\"",
+        "max_drag_at_strike": null,
+        "detail": null
+      }
+    },
+    {
+      "id": 39622119194798,
+      "title": "AJ-16S SE",
+      "sku": "AJ-16S SE",
+      "price": 41999,
+      "compareAtPrice": null,
+      "available": true,
+      "featuredImage": "//okumafishingusa.com/cdn/shop/products/AJ-16SSE.01.01.jpg?v=1777392946",
+      "inventoryQuantity": 0,
+      "inventoryPolicy": "continue",
+      "inventoryManagement": "shopify",
+      "metafields": {
+        "variant_size": "16S SE",
+        "reel_speed": null,
+        "reel_width": null,
+        "gear_ratio": "6.4:1",
+        "retrieve": "Right",
+        "weight_oz": "31.4",
+        "bearings": "6BB + 1RB",
+        "max_drag_pressure": "10-lbs",
+        "line_capacity": "870/20, 650/25, 500/30",
+        "braid_line_capacity": "870/65, 750/80",
+        "line_retrieve": "58.5\"",
+        "max_drag_at_strike": null,
+        "detail": null
+      }
+    }
+  ]
+}

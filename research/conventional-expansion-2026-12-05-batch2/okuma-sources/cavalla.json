@@ -1,0 +1,320 @@
+{
+  "productType": "Lever Drag Reel",
+  "config": {
+    "variantOptions": [
+      {
+        "label": "Size",
+        "metafield": "variant_size",
+        "display": "pills",
+        "tooltip": "Reel size designation (e.g. 5, 12, 15, 130, 2000)"
+      },
+      {
+        "label": "Speed",
+        "metafield": "reel_speed",
+        "display": "pills",
+        "tooltip": "Single-speed or two-speed gearing"
+      },
+      {
+        "label": "Width",
+        "metafield": "reel_width",
+        "display": "pills",
+        "tooltip": "Narrow or standard spool width"
+      },
+      {
+        "label": "Retrieve",
+        "metafield": "retrieve",
+        "display": "pills",
+        "tooltip": "Left or right hand retrieve orientation"
+      }
+    ],
+    "specColumns": [
+      {
+        "label": "Size",
+        "metafield": "variant_size"
+      },
+      {
+        "label": "Speed",
+        "metafield": "reel_speed"
+      },
+      {
+        "label": "Width",
+        "metafield": "reel_width"
+      },
+      {
+        "label": "Gear Ratio",
+        "metafield": "gear_ratio"
+      },
+      {
+        "label": "Retrieve",
+        "metafield": "retrieve"
+      },
+      {
+        "label": "Weight (oz)",
+        "metafield": "weight_oz"
+      },
+      {
+        "label": "Max Drag",
+        "metafield": "max_drag_pressure"
+      },
+      {
+        "label": "Line Capacity",
+        "metafield": "line_capacity"
+      }
+    ],
+    "variantMetafields": [
+      {
+        "key": "variant_size",
+        "label": "Size"
+      },
+      {
+        "key": "reel_speed",
+        "label": "Speed"
+      },
+      {
+        "key": "reel_width",
+        "label": "Width"
+      },
+      {
+        "key": "gear_ratio",
+        "label": "Gear Ratio"
+      },
+      {
+        "key": "retrieve",
+        "label": "Retrieve"
+      },
+      {
+        "key": "weight_oz",
+        "label": "Weight (oz)"
+      },
+      {
+        "key": "bearings",
+        "label": "Bearings"
+      },
+      {
+        "key": "max_drag_pressure",
+        "label": "Max Drag"
+      },
+      {
+        "key": "line_capacity",
+        "label": "Line Capacity"
+      },
+      {
+        "key": "braid_line_capacity",
+        "label": "Braid Line Capacity"
+      },
+      {
+        "key": "bearings",
+        "label": "Bearings"
+      },
+      {
+        "key": "line_retrieve",
+        "label": "Line Retrieve"
+      },
+      {
+        "key": "max_drag_at_strike",
+        "label": "Max Drag at Strike"
+      },
+      {
+        "key": "detail",
+        "label": "Detail"
+      }
+    ]
+  },
+  "product": {
+    "id": 3926948839466,
+    "title": "Cavalla 2-Speed Lever Drag Reels",
+    "url": "/products/cavalla-lever-drag-reels",
+    "description": "<h2>Okuma Cavalla Lever Drag Reels</h2>\n<p>The Cavalla 2-Speed Lever Drag Reels are a compact-bodied machine built to handle the toughest of conditions. This reel is built with 6061-T6 machined aluminum frame and side plates. The rigid 1 piece frame continues around to the non-handle side plate. This rigid frame combined with a cold forged, type-II anodized machined aluminum spool gives you a sleek and rugged weapon.</p>\n<p>The Cavalla reels feature a battle-proven carbonite drag system with Cal’s drag grease that puts out 24 to 34 pounds of drag at full. The 17.4-grade stainless steel main and pinion gear as well as the CRC: Corrosion Resistance Coating process make this reel virtually corrosion resistant. Add to that 4 corrosion-resistant stainless steel bearings and a silent retrieve system for completely smooth operation. The Cavalla 2-speed reels feature a 6.4:1 and 3.8:1 gear ratio on the 5-size reels and a 4.7:1 and 2.1:1 gear ratio on the 12-size. Both the 5 and 12-size reels come in left and right-hand retrieves and feature an on/off bait clicker. This reel is compact and comfortable and features an Ergo Grip handle knob and anodized aluminum handle arm.<br><br>TB - Single Speed Jigging Model</p>"
+  },
+  "variants": [
+    {
+      "id": 29391482191914,
+      "title": "CAV-5NII",
+      "sku": "CAV-5NII",
+      "price": 28999,
+      "compareAtPrice": null,
+      "available": true,
+      "featuredImage": "//okumafishingusa.com/cdn/shop/products/CAV-5NII-01.jpg?v=1777392659",
+      "inventoryQuantity": 57,
+      "inventoryPolicy": "deny",
+      "inventoryManagement": "shopify",
+      "metafields": {
+        "variant_size": "5N",
+        "reel_speed": null,
+        "reel_width": null,
+        "gear_ratio": "6.4:1 & 3.8:1",
+        "retrieve": "Right",
+        "weight_oz": "16.2",
+        "bearings": "4HPB",
+        "max_drag_pressure": "15-lbs & 24-lbs",
+        "line_capacity": "420/12 (0.32), 300/15 (0.37), 250/20 (0.42)",
+        "braid_line_capacity": "425/40, 350/50",
+        "line_retrieve": "42.1\" & 24.8\"",
+        "max_drag_at_strike": null,
+        "detail": null
+      }
+    },
+    {
+      "id": 29391589670954,
+      "title": "CAV-5II",
+      "sku": "CAV-5II",
+      "price": 28999,
+      "compareAtPrice": null,
+      "available": true,
+      "featuredImage": "//okumafishingusa.com/cdn/shop/products/CAV-5II-01.jpg?v=1777392653",
+      "inventoryQuantity": 65,
+      "inventoryPolicy": "deny",
+      "inventoryManagement": "shopify",
+      "metafields": {
+        "variant_size": "5",
+        "reel_speed": null,
+        "reel_width": null,
+        "gear_ratio": "6.4:1 & 3.8:1",
+        "retrieve": "Right",
+        "weight_oz": "17.1",
+        "bearings": "4HPB",
+        "max_drag_pressure": "15-lbs & 24-lbs",
+        "line_capacity": "620/12 (0.32), 430/15 (0.37), 340/20 (0.42)",
+        "braid_line_capacity": "475/50, 310/65",
+        "line_retrieve": "42.1\" & 24.8\"",
+        "max_drag_at_strike": null,
+        "detail": null
+      }
+    },
+    {
+      "id": 29391590424618,
+      "title": "CAV-12NII",
+      "sku": "CAV-12NII",
+      "price": 37999,
+      "compareAtPrice": null,
+      "available": true,
+      "featuredImage": "//okumafishingusa.com/cdn/shop/products/CAV-12NII-01.jpg?v=1777392659",
+      "inventoryQuantity": 73,
+      "inventoryPolicy": "deny",
+      "inventoryManagement": "shopify",
+      "metafields": {
+        "variant_size": "12N",
+        "reel_speed": null,
+        "reel_width": null,
+        "gear_ratio": "4.7:1 & 2.1:1",
+        "retrieve": "Right",
+        "weight_oz": "23.8",
+        "bearings": "4HPB",
+        "max_drag_pressure": "27-lbs & 34-lbs",
+        "line_capacity": "350/20 (0.42), 250/25 (0.48), 200/30 (0.55)",
+        "braid_line_capacity": "525/50, 345/65",
+        "line_retrieve": "35.4\" & 15.7\"",
+        "max_drag_at_strike": null,
+        "detail": null
+      }
+    },
+    {
+      "id": 29391591473194,
+      "title": "CAV-12II",
+      "sku": "CAV-12II",
+      "price": 37999,
+      "compareAtPrice": null,
+      "available": true,
+      "featuredImage": "//okumafishingusa.com/cdn/shop/products/CAV-12II-01.jpg?v=1777392659",
+      "inventoryQuantity": 74,
+      "inventoryPolicy": "deny",
+      "inventoryManagement": "shopify",
+      "metafields": {
+        "variant_size": "12",
+        "reel_speed": null,
+        "reel_width": null,
+        "gear_ratio": "4.7:1 & 2.1:1",
+        "retrieve": "Right",
+        "weight_oz": "24.9",
+        "bearings": "4HPB",
+        "max_drag_pressure": "27-lbs & 34-lbs",
+        "line_capacity": "560/20 (0.42), 420/25 (0.48), 320/30 (0.55)",
+        "braid_line_capacity": "460/65, 400/80",
+        "line_retrieve": "35.4\" & 15.7\"",
+        "max_drag_at_strike": null,
+        "detail": null
+      }
+    },
+    {
+      "id": 29391591702570,
+      "title": "CAV-5IILX",
+      "sku": "CAV-5IILX",
+      "price": 29999,
+      "compareAtPrice": null,
+      "available": true,
+      "featuredImage": "//okumafishingusa.com/cdn/shop/products/CAV-5II-02.jpg?v=1777392653",
+      "inventoryQuantity": 92,
+      "inventoryPolicy": "deny",
+      "inventoryManagement": "shopify",
+      "metafields": {
+        "variant_size": "5",
+        "reel_speed": null,
+        "reel_width": null,
+        "gear_ratio": "6.4:1 & 3.8:1",
+        "retrieve": "Left",
+        "weight_oz": "17.1",
+        "bearings": "4HPB",
+        "max_drag_pressure": "15-lbs & 24-lbs",
+        "line_capacity": "620/12 (0.32), 430/15 (0.37), 340/20 (0.42)",
+        "braid_line_capacity": "475/50, 310/65",
+        "line_retrieve": "42.1\" & 24.8\"",
+        "max_drag_at_strike": null,
+        "detail": null
+      }
+    },
+    {
+      "id": 29391591800874,
+      "title": "CAV-12IILX",
+      "sku": "CAV-12IILX",
+      "price": 38999,
+      "compareAtPrice": null,
+      "available": true,
+      "featuredImage": "//okumafishingusa.com/cdn/shop/products/CAV-5II-02.jpg?v=1777392653",
+      "inventoryQuantity": 157,
+      "inventoryPolicy": "deny",
+      "inventoryManagement": "shopify",
+      "metafields": {
+        "variant_size": "12",
+        "reel_speed": null,
+        "reel_width": null,
+        "gear_ratio": "4.7:1 & 2.1:1",
+        "retrieve": "Left",
+        "weight_oz": "24.9",
+        "bearings": "4HPB",
+        "max_drag_pressure": "27-lbs & 34-lbs",
+        "line_capacity": "560/20 (0.42), 420/25 (0.48), 320/30 (0.55)",
+        "braid_line_capacity": "460/65, 400/80",
+        "line_retrieve": "35.4\" & 15.7\"",
+        "max_drag_at_strike": null,
+        "detail": null
+      }
+    },
+    {
+      "id": 42989722075381,
+      "title": "CAV-5NS-TB",
+      "sku": "CAV-5NS-TB",
+      "price": 26999,
+      "compareAtPrice": null,
+      "available": false,
+      "featuredImage": "//okumafishingusa.com/cdn/shop/files/CAV-5NS-TB.01.02.jpg?v=1785259739",
+      "inventoryQuantity": 0,
+      "inventoryPolicy": "deny",
+      "inventoryManagement": "shopify",
+      "metafields": {
+        "variant_size": "5NS-TB",
+        "reel_speed": null,
+        "reel_width": null,
+        "gear_ratio": "6.4:1",
+        "retrieve": "Right",
+        "weight_oz": "16.4",
+        "bearings": "4BB",
+        "max_drag_pressure": "15-lbs / 24-lbs",
+        "line_capacity": "420/12, 300/15, 250/20",
+        "braid_line_capacity": "425/40, 350/50",
+        "line_retrieve": "42.1\"",
+        "max_drag_at_strike": null,
+        "detail": null
+      }
+    }
+  ]
+}

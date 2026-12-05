@@ -1,0 +1,140 @@
+{
+  "productType": "Star Drag Reel",
+  "config": {
+    "variantOptions": [
+      {
+        "label": "Size",
+        "metafield": "variant_size",
+        "display": "pills",
+        "tooltip": "Reel size designation (e.g. 12, 55)"
+      },
+      {
+        "label": "Retrieve",
+        "metafield": "retrieve",
+        "display": "pills",
+        "tooltip": "Left or right hand retrieve orientation"
+      },
+      {
+        "label": "Line Counter",
+        "metafield": "line_counter",
+        "display": "pills",
+        "tooltip": "Line counter or non-line counter model"
+      },
+      {
+        "label": "Gear Ratio",
+        "metafield": "gear_ratio",
+        "display": "pills",
+        "tooltip": "Spool rotations per handle turn — higher means faster retrieve"
+      }
+    ],
+    "specColumns": [
+      {
+        "label": "Size",
+        "metafield": "variant_size"
+      },
+      {
+        "label": "Retrieve",
+        "metafield": "retrieve"
+      },
+      {
+        "label": "Line Counter",
+        "metafield": "line_counter"
+      },
+      {
+        "label": "Gear Ratio",
+        "metafield": "gear_ratio"
+      },
+      {
+        "label": "Weight (oz)",
+        "metafield": "weight_oz"
+      },
+      {
+        "label": "Max Drag",
+        "metafield": "max_drag_pressure"
+      },
+      {
+        "label": "Line Capacity",
+        "metafield": "line_capacity"
+      }
+    ],
+    "variantMetafields": [
+      {
+        "key": "variant_size",
+        "label": "Size"
+      },
+      {
+        "key": "retrieve",
+        "label": "Retrieve"
+      },
+      {
+        "key": "line_counter",
+        "label": "Line Counter"
+      },
+      {
+        "key": "gear_ratio",
+        "label": "Gear Ratio"
+      },
+      {
+        "key": "weight_oz",
+        "label": "Weight (oz)"
+      },
+      {
+        "key": "max_drag_pressure",
+        "label": "Max Drag"
+      },
+      {
+        "key": "line_capacity",
+        "label": "Line Capacity"
+      },
+      {
+        "key": "bearings",
+        "label": "Bearings"
+      },
+      {
+        "key": "braid_line_capacity",
+        "label": "Braid Line Capacity"
+      },
+      {
+        "key": "line_retrieve",
+        "label": "Line Retrieve"
+      },
+      {
+        "key": "detail",
+        "label": "Detail"
+      }
+    ]
+  },
+  "product": {
+    "id": 8570571915509,
+    "title": "Cold Water \"A\" Wire Line",
+    "url": "/products/cold-water-a-wire-line",
+    "description": "<p>Introducing the new Okuma Cold Water \"A\" Wire Line Reel – the ultimate solution for anglers seeking precision and durability when trolling with wire line setups. Crafted with precision engineering and packed with innovative features, these reels are designed to take your trolling game to the next level.</p>\n<p>Built for reliability and performance, the Cold Water \"A\" Wire Line Reel features a lightweight corrosion-resistant frame and sideplates, ensuring long-lasting durability in harsh saltwater environments. The multi-disc Carbonite drag system delivers smooth and consistent performance, while the aluminum handle arm with Ergo grip handle knobs provides comfort and control during extended fishing sessions.</p>\n<p>Equipped with 3BB + 1RB stainless steel ball bearings and a Quick-set anti-reverse roller bearing, these reels offer ultimate smoothness and solid hook sets. The Gear Stabilizing System (GSS) ensures increased durability and prevents gear misalignment, even when battling aggressive fish.</p>\n<p>Featuring an oversized machine-cut High-Speed brass XL drive gear and a self-lubricating gearing system, these reels are built to withstand the rigors of heavy use. The machined aluminum, two-tone anodized spool provides smooth line release, while the dual anti-reverse system (mechanical &amp; roller bearing) offers added security.</p>\n<p>Incorporating an aluminum ratcheting drag star for precision drag settings and a Wide Mouth levelwind for clearance with copper lines, these reels offer unmatched versatility and performance. Plus, with a 1-year limited warranty, you can fish with confidence knowing your Cold Water Wire Line Reel is backed by Okuma's commitment to quality and reliability.</p>"
+  },
+  "variants": [
+    {
+      "id": 45356310200565,
+      "title": "CWL-55HA",
+      "sku": "CWL-55HA",
+      "price": 22999,
+      "compareAtPrice": null,
+      "available": true,
+      "featuredImage": "",
+      "inventoryQuantity": 40,
+      "inventoryPolicy": "deny",
+      "inventoryManagement": "shopify",
+      "metafields": {
+        "variant_size": "55",
+        "retrieve": "Right",
+        "line_counter": null,
+        "gear_ratio": "4.7:1",
+        "weight_oz": "31.4",
+        "max_drag_pressure": "22-lbs",
+        "line_capacity": "680/25 (0.48), 520/30 (0.55), 440/40 (0.60)",
+        "bearings": "2BB + 1RB",
+        "braid_line_capacity": "930/65, 850/80",
+        "line_retrieve": "40.7''",
+        "detail": null
+      }
+    }
+  ]
+}

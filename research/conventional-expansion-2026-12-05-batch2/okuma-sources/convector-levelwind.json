@@ -1,0 +1,215 @@
+{
+  "productType": "Star Drag Reel",
+  "config": {
+    "variantOptions": [
+      {
+        "label": "Size",
+        "metafield": "variant_size",
+        "display": "pills",
+        "tooltip": "Reel size designation (e.g. 12, 55)"
+      },
+      {
+        "label": "Retrieve",
+        "metafield": "retrieve",
+        "display": "pills",
+        "tooltip": "Left or right hand retrieve orientation"
+      },
+      {
+        "label": "Line Counter",
+        "metafield": "line_counter",
+        "display": "pills",
+        "tooltip": "Line counter or non-line counter model"
+      },
+      {
+        "label": "Gear Ratio",
+        "metafield": "gear_ratio",
+        "display": "pills",
+        "tooltip": "Spool rotations per handle turn — higher means faster retrieve"
+      }
+    ],
+    "specColumns": [
+      {
+        "label": "Size",
+        "metafield": "variant_size"
+      },
+      {
+        "label": "Retrieve",
+        "metafield": "retrieve"
+      },
+      {
+        "label": "Line Counter",
+        "metafield": "line_counter"
+      },
+      {
+        "label": "Gear Ratio",
+        "metafield": "gear_ratio"
+      },
+      {
+        "label": "Weight (oz)",
+        "metafield": "weight_oz"
+      },
+      {
+        "label": "Max Drag",
+        "metafield": "max_drag_pressure"
+      },
+      {
+        "label": "Line Capacity",
+        "metafield": "line_capacity"
+      }
+    ],
+    "variantMetafields": [
+      {
+        "key": "variant_size",
+        "label": "Size"
+      },
+      {
+        "key": "retrieve",
+        "label": "Retrieve"
+      },
+      {
+        "key": "line_counter",
+        "label": "Line Counter"
+      },
+      {
+        "key": "gear_ratio",
+        "label": "Gear Ratio"
+      },
+      {
+        "key": "weight_oz",
+        "label": "Weight (oz)"
+      },
+      {
+        "key": "max_drag_pressure",
+        "label": "Max Drag"
+      },
+      {
+        "key": "line_capacity",
+        "label": "Line Capacity"
+      },
+      {
+        "key": "bearings",
+        "label": "Bearings"
+      },
+      {
+        "key": "braid_line_capacity",
+        "label": "Braid Line Capacity"
+      },
+      {
+        "key": "line_retrieve",
+        "label": "Line Retrieve"
+      },
+      {
+        "key": "detail",
+        "label": "Detail"
+      }
+    ]
+  },
+  "product": {
+    "id": 9172279951605,
+    "title": "Convector \"B\" Levelwind Reels",
+    "url": "/products/convector-levelwind-reels",
+    "description": "<p>The Okuma Convector B Series has long been the go-to reel for serious freshwater and saltwater trolling anglers. Built to handle the demands of big-water fishing, it delivers the strength, control, and precision needed to stay in command.</p>\n<p>Featuring a corrosion-resistant frame, oversized brass gearing, and a powerful Carbonite drag system, the Convector B offers smooth, consistent performance under heavy loads. A machined aluminum spool and self-lubricating gear system ensure long-term reliability in the harshest conditions.</p>\n<p>Line counter models are equipped with CVT Clear View Technology for accurate, fog-free depth tracking in all weather. The wide-mouth levelwind is designed for copper and heavy braided lines, making it ideal for targeting deep-water species like salmon and lake trout. With dual anti-reverse systems and ergonomic handle knobs, every retrieve feels solid and controlled.</p>\n<p>Built for anglers who demand performance day in and day out, the Convector B Series continues to set the standard in precision trolling.</p>"
+  },
+  "variants": [
+    {
+      "id": 46772871463157,
+      "title": "CVL-20B",
+      "sku": "CVL-20B",
+      "price": 12499,
+      "compareAtPrice": null,
+      "available": true,
+      "featuredImage": "",
+      "inventoryQuantity": 254,
+      "inventoryPolicy": "deny",
+      "inventoryManagement": "shopify",
+      "metafields": {
+        "variant_size": "20",
+        "retrieve": null,
+        "line_counter": null,
+        "gear_ratio": "5.1:1",
+        "weight_oz": "14.3oz",
+        "max_drag_pressure": "18-lbs",
+        "line_capacity": "290/14, 230/18, 210/20",
+        "bearings": "2BB + 1RB",
+        "braid_line_capacity": "175/65 , 160/80",
+        "line_retrieve": "24.8\"",
+        "detail": null
+      }
+    },
+    {
+      "id": 46772871495925,
+      "title": "CVL-30B",
+      "sku": "CVL-30B",
+      "price": 12999,
+      "compareAtPrice": null,
+      "available": true,
+      "featuredImage": "",
+      "inventoryQuantity": 286,
+      "inventoryPolicy": "deny",
+      "inventoryManagement": "shopify",
+      "metafields": {
+        "variant_size": "30",
+        "retrieve": null,
+        "line_counter": null,
+        "gear_ratio": "4.0:1",
+        "weight_oz": "20.1oz",
+        "max_drag_pressure": "20-lbs",
+        "line_capacity": "510/15, 420/20, 310/25",
+        "bearings": "2BB + 1RB",
+        "braid_line_capacity": "220/65 , 200/80",
+        "line_retrieve": "25.2\"",
+        "detail": null
+      }
+    },
+    {
+      "id": 46772871528693,
+      "title": "CVL-45B",
+      "sku": "CVL-45B",
+      "price": 13499,
+      "compareAtPrice": null,
+      "available": true,
+      "featuredImage": "",
+      "inventoryQuantity": 501,
+      "inventoryPolicy": "deny",
+      "inventoryManagement": "shopify",
+      "metafields": {
+        "variant_size": "45",
+        "retrieve": null,
+        "line_counter": null,
+        "gear_ratio": "4.0:1",
+        "weight_oz": "21.7oz",
+        "max_drag_pressure": "20-lbs",
+        "line_capacity": "580/20), 430/25, 330/30",
+        "bearings": "2BB + 1RB",
+        "braid_line_capacity": "425/65 , 400/80",
+        "line_retrieve": "28.3\"",
+        "detail": null
+      }
+    },
+    {
+      "id": 46772871561461,
+      "title": "CVL-55B",
+      "sku": "CVL-55B",
+      "price": 16499,
+      "compareAtPrice": null,
+      "available": false,
+      "featuredImage": "",
+      "inventoryQuantity": 0,
+      "inventoryPolicy": "deny",
+      "inventoryManagement": "shopify",
+      "metafields": {
+        "variant_size": "55",
+        "retrieve": null,
+        "line_counter": null,
+        "gear_ratio": "4.0:1",
+        "weight_oz": "31.9oz",
+        "max_drag_pressure": "22-lbs",
+        "line_capacity": "680/25, 520/30, 440/40",
+        "bearings": "2BB + 1RB",
+        "braid_line_capacity": "590/65, 550/80",
+        "line_retrieve": "35.0\"",
+        "detail": null
+      }
+    }
+  ]
+}

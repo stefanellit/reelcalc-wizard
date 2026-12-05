@@ -9,7 +9,7 @@
     ? script.dataset.wizardUrl
     : "https://stefanellit.github.io/reelcalc-wizard/";
   var wizardUrl = new URL(baseUrl, window.location.href);
-  wizardUrl.searchParams.set("v", "manual-units-20261205");
+  wizardUrl.searchParams.set("v", "conventional-batch2-20261205");
   var pageParams = new URLSearchParams(window.location.search);
   var forwardedParams = [
     "reel",

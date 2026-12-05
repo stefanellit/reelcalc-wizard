@@ -1,0 +1,122 @@
+{
+  "dateChecked": "2026-12-05",
+  "admitted": 109,
+  "held": 35,
+  "existingExcluded": 20,
+  "families": {
+    "Fathom II Level Wind": 11,
+    "Fathom II Lever Drag 2-Speed": 7,
+    "Fathom II Lever Drag": 5,
+    "Fathom II Star Drag Casting Special": 1,
+    "Fathom II Star Drag": 3,
+    "Fathom Lever Drag 2-Speed": 3,
+    "General Purpose Level Wind": 4,
+    "International VI": 4,
+    "International VIS": 4,
+    "International VISW": 4,
+    "International VISX": 6,
+    "Rival II Level Wind": 12,
+    "Rival Level Wind": 3,
+    "Special Senator": 3,
+    "Squall II Level Wind": 5,
+    "Squall II Lever Drag": 4,
+    "Squall II Star Drag": 5,
+    "Squall Lever Drag 2-Speed": 2,
+    "Torque Lever Drag 2-Speed": 7,
+    "US Senator": 3,
+    "Warfare II Level Wind": 12,
+    "Warfare II Star Drag": 1
+  },
+  "diameterCovered": 70,
+  "diameterRows": 270,
+  "monoPoundTest": 102,
+  "diameterOnly": 7,
+  "leftHand": 24,
+  "missingWeight": 97,
+  "missingDrag": 3,
+  "missingGear": 3,
+  "missingBearings": 2,
+  "verifiedSingleSpeedRetrieve": 9,
+  "twoSpeed": 33,
+  "verifiedTwoSpeedRetrieve": 1,
+  "unitConversions": [
+    {
+      "sku": "FTHII30LWLCLH",
+      "field": "max_drag_lb",
+      "original": "13.6kg",
+      "from_unit": "kg",
+      "to_unit": "lb",
+      "factor": 2.2046226218487757,
+      "rounding": "4 decimal places",
+      "source_url": "https://www.pennfishing.eu/products/fathom-ii-level-wind-conventional-reel-1454459?variant=48259984752832"
+    },
+    {
+      "sku": "FTHII30LWLH",
+      "field": "max_drag_lb",
+      "original": "13.6kg",
+      "from_unit": "kg",
+      "to_unit": "lb",
+      "factor": 2.2046226218487757,
+      "rounding": "4 decimal places",
+      "source_url": "https://www.pennfishing.eu/products/fathom-ii-level-wind-conventional-reel-1454459?variant=48259984916672"
+    },
+    {
+      "sku": "FTHII20LWLCLH",
+      "field": "max_drag_lb",
+      "original": "13.6kg",
+      "from_unit": "kg",
+      "to_unit": "lb",
+      "factor": 2.2046226218487757,
+      "rounding": "4 decimal places",
+      "source_url": "https://www.pennfishing.eu/products/fathom-ii-level-wind-conventional-reel-1454459?variant=48259984949440"
+    },
+    {
+      "sku": "SQLII25NSD",
+      "field": "max_drag_lb",
+      "original": "11.3kg",
+      "from_unit": "kg",
+      "to_unit": "lb",
+      "factor": 2.2046226218487757,
+      "rounding": "4 decimal places",
+      "source_url": "https://www.pennfishing.eu/products/squall-ii-star-drag-conventional-reel-1523134?variant=48259987243200"
+    },
+    {
+      "sku": "SQLII30SDLH",
+      "field": "max_drag_lb",
+      "original": "11.3kg",
+      "from_unit": "kg",
+      "to_unit": "lb",
+      "factor": 2.2046226218487757,
+      "rounding": "4 decimal places",
+      "source_url": "https://www.pennfishing.eu/products/squall-ii-star-drag-conventional-reel-1523134?variant=48259987275968"
+    },
+    {
+      "sku": "SQLII25NSDLH",
+      "field": "max_drag_lb",
+      "original": "11.3kg",
+      "from_unit": "kg",
+      "to_unit": "lb",
+      "factor": 2.2046226218487757,
+      "rounding": "4 decimal places",
+      "source_url": "https://www.pennfishing.eu/products/squall-ii-star-drag-conventional-reel-1523134?variant=48259987308736"
+    },
+    {
+      "sku": "WARII30SD",
+      "field": "max_drag_lb",
+      "original": "7kg",
+      "from_unit": "kg",
+      "to_unit": "lb",
+      "factor": 2.2046226218487757,
+      "rounding": "4 decimal places",
+      "source_url": "https://www.pennfishing.eu/products/warfare-ii-star-drag-conventional-reel-1641635?variant=48259983278272"
+    }
+  ],
+  "checks": [
+    "No duplicate IDs, normalized SKU keys or display names",
+    "No SKU overlap with either live catalog or prior PENN research",
+    "Every admitted reel has mono pound-test capacity or explicit exact-SKU mono diameter",
+    "No inferred diameters or spool-space normalization",
+    "All two-speed combined retrieve fields null",
+    "Manufacturer evidence archived and exact SKU joins retained"
+  ]
+}

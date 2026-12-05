@@ -1,0 +1,265 @@
+{
+  "productType": "Star Drag Reel",
+  "config": {
+    "variantOptions": [
+      {
+        "label": "Size",
+        "metafield": "variant_size",
+        "display": "pills",
+        "tooltip": "Reel size designation (e.g. 12, 55)"
+      },
+      {
+        "label": "Retrieve",
+        "metafield": "retrieve",
+        "display": "pills",
+        "tooltip": "Left or right hand retrieve orientation"
+      },
+      {
+        "label": "Line Counter",
+        "metafield": "line_counter",
+        "display": "pills",
+        "tooltip": "Line counter or non-line counter model"
+      },
+      {
+        "label": "Gear Ratio",
+        "metafield": "gear_ratio",
+        "display": "pills",
+        "tooltip": "Spool rotations per handle turn — higher means faster retrieve"
+      }
+    ],
+    "specColumns": [
+      {
+        "label": "Size",
+        "metafield": "variant_size"
+      },
+      {
+        "label": "Retrieve",
+        "metafield": "retrieve"
+      },
+      {
+        "label": "Line Counter",
+        "metafield": "line_counter"
+      },
+      {
+        "label": "Gear Ratio",
+        "metafield": "gear_ratio"
+      },
+      {
+        "label": "Weight (oz)",
+        "metafield": "weight_oz"
+      },
+      {
+        "label": "Max Drag",
+        "metafield": "max_drag_pressure"
+      },
+      {
+        "label": "Line Capacity",
+        "metafield": "line_capacity"
+      }
+    ],
+    "variantMetafields": [
+      {
+        "key": "variant_size",
+        "label": "Size"
+      },
+      {
+        "key": "retrieve",
+        "label": "Retrieve"
+      },
+      {
+        "key": "line_counter",
+        "label": "Line Counter"
+      },
+      {
+        "key": "gear_ratio",
+        "label": "Gear Ratio"
+      },
+      {
+        "key": "weight_oz",
+        "label": "Weight (oz)"
+      },
+      {
+        "key": "max_drag_pressure",
+        "label": "Max Drag"
+      },
+      {
+        "key": "line_capacity",
+        "label": "Line Capacity"
+      },
+      {
+        "key": "bearings",
+        "label": "Bearings"
+      },
+      {
+        "key": "braid_line_capacity",
+        "label": "Braid Line Capacity"
+      },
+      {
+        "key": "line_retrieve",
+        "label": "Line Retrieve"
+      },
+      {
+        "key": "detail",
+        "label": "Detail"
+      }
+    ]
+  },
+  "product": {
+    "id": 1303937646634,
+    "title": "Magda Pro DXT Linecounter",
+    "url": "/products/magda-pro-dxt-linecounter",
+    "description": "<p>Looking for a reliable, low-cost reel for your next trolling adventure? Look no further than the Okuma Magda Pro Line Counter Reel. Featuring a lightweight, corrosion-resistant frame and side plates, this reel is built to last. The mechanical line counter functions accurately measures your line in feet, while the multi-disc carbonite drag system ensures smooth performance as fish take line. Plus, with 2 stainless steel ball bearings keeping things running smoothly, you can focus on what's important - landing that big catch!</p>"
+  },
+  "variants": [
+    {
+      "id": 12128821837866,
+      "title": "MA-15DXT-T",
+      "sku": "MA-15DXT-T",
+      "price": 8049,
+      "compareAtPrice": null,
+      "available": true,
+      "featuredImage": "",
+      "inventoryQuantity": 140,
+      "inventoryPolicy": "deny",
+      "inventoryManagement": "shopify",
+      "metafields": {
+        "variant_size": "15",
+        "retrieve": "Right",
+        "line_counter": null,
+        "gear_ratio": "5.1:1",
+        "weight_oz": "12.6",
+        "max_drag_pressure": "15-lbs",
+        "line_capacity": "330/10 (0.30), 290/12 (0.32), 240/14 (0.35)",
+        "bearings": "2BB",
+        "braid_line_capacity": null,
+        "line_retrieve": "23\"",
+        "detail": null
+      }
+    },
+    {
+      "id": 12128821968938,
+      "title": "MA-20DLXT",
+      "sku": "MA-20DLXT",
+      "price": 8049,
+      "compareAtPrice": null,
+      "available": true,
+      "featuredImage": "",
+      "inventoryQuantity": 366,
+      "inventoryPolicy": "deny",
+      "inventoryManagement": "shopify",
+      "metafields": {
+        "variant_size": "20",
+        "retrieve": "Left",
+        "line_counter": null,
+        "gear_ratio": "5.1:1",
+        "weight_oz": "13.2",
+        "max_drag_pressure": "15-lbs",
+        "line_capacity": "290/14 (0.35), 230/18 (0.40), 210/20 (0.42)",
+        "bearings": "2BB",
+        "braid_line_capacity": null,
+        "line_retrieve": "23\"",
+        "detail": null
+      }
+    },
+    {
+      "id": 12128821870634,
+      "title": "MA-20DXT",
+      "sku": "MA-20DXT",
+      "price": 8049,
+      "compareAtPrice": null,
+      "available": true,
+      "featuredImage": "",
+      "inventoryQuantity": 278,
+      "inventoryPolicy": "deny",
+      "inventoryManagement": "shopify",
+      "metafields": {
+        "variant_size": "20",
+        "retrieve": "Right",
+        "line_counter": null,
+        "gear_ratio": "5.1:1",
+        "weight_oz": "13.8",
+        "max_drag_pressure": "15-lbs",
+        "line_capacity": "290/14 (0.35), 230/18 (0.40), 210/20 (0.42)",
+        "bearings": "2BB",
+        "braid_line_capacity": null,
+        "line_retrieve": "23\"",
+        "detail": null
+      }
+    },
+    {
+      "id": 12128822034474,
+      "title": "MA-30DLXT",
+      "sku": "MA-30DLXT",
+      "price": 8649,
+      "compareAtPrice": null,
+      "available": true,
+      "featuredImage": "",
+      "inventoryQuantity": 125,
+      "inventoryPolicy": "deny",
+      "inventoryManagement": "shopify",
+      "metafields": {
+        "variant_size": "30",
+        "retrieve": "Left",
+        "line_counter": null,
+        "gear_ratio": "4.0:1",
+        "weight_oz": "16.5",
+        "max_drag_pressure": "17-lbs",
+        "line_capacity": "510/15 (0.37), 420/20 (0.42), 310/25 (0.48)",
+        "bearings": "2BB",
+        "braid_line_capacity": null,
+        "line_retrieve": "24\"",
+        "detail": null
+      }
+    },
+    {
+      "id": 12128821903402,
+      "title": "MA-30DXT",
+      "sku": "MA-30DXT",
+      "price": 8649,
+      "compareAtPrice": null,
+      "available": true,
+      "featuredImage": "",
+      "inventoryQuantity": 1103,
+      "inventoryPolicy": "deny",
+      "inventoryManagement": "shopify",
+      "metafields": {
+        "variant_size": "30",
+        "retrieve": "Right",
+        "line_counter": null,
+        "gear_ratio": "4.0:1",
+        "weight_oz": "16.4",
+        "max_drag_pressure": "17-lbs",
+        "line_capacity": "510/15 (0.37), 420/20 (0.42), 310/25 (0.48)",
+        "bearings": "2BB",
+        "braid_line_capacity": null,
+        "line_retrieve": "24\"",
+        "detail": null
+      }
+    },
+    {
+      "id": 12128821936170,
+      "title": "MA-45DXT",
+      "sku": "MA-45DXT",
+      "price": 8649,
+      "compareAtPrice": null,
+      "available": true,
+      "featuredImage": "",
+      "inventoryQuantity": 478,
+      "inventoryPolicy": "deny",
+      "inventoryManagement": "shopify",
+      "metafields": {
+        "variant_size": "45",
+        "retrieve": "Right",
+        "line_counter": null,
+        "gear_ratio": "4.0:1",
+        "weight_oz": "17.4",
+        "max_drag_pressure": "18-lbs",
+        "line_capacity": "580/20 (0.42), 430/25 (0.48), 330/30 (0.55)",
+        "bearings": "2BB",
+        "braid_line_capacity": null,
+        "line_retrieve": "26\"",
+        "detail": null
+      }
+    }
+  ]
+}

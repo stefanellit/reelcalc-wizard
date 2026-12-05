@@ -1,9 +1,9 @@
 const DATA_PATHS = {
   reels: "data/reels.json?v=11",
-  conventional: "data/conventional-guide-reels.json?v=conventional-20261205",
+  conventional: "data/conventional-guide-reels.json?v=conventional-batch2-20261205",
   lines: "data/lines.json",
   quality: "data/data-quality-report.json?v=2",
-  reelAffiliates: "data/reel-affiliates.json?v=conventional-20261205"
+  reelAffiliates: "data/reel-affiliates.json?v=conventional-batch2-20261205"
 };
 
 const {
