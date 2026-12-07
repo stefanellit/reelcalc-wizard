@@ -326,15 +326,27 @@
 
   function publishedBraidCapacityOptions(reel) {
     var note = String(reel && reel.braid_capacity_note || "").trim();
-    if (!note || /^(unknown|tbd)$/i.test(note)) return [];
-    // PE numbers are Japanese diameter classes, not pound-test strengths.
-    // Exact-line PE calibration is handled separately by publishedPeCapacityAnchors.
-    if (/\bPE\b/i.test(note)) return [];
-
     var options = [];
+    // PENN's conventional tables use yd/lb. Prefer the already verified, unit-tagged rows over parsing that display text.
+    if (String(reel && reel.brand || "").toLowerCase() === "penn" &&
+        /conventional|overhead/i.test(String(reel.reel_type || reel.reel_category || "")) &&
+        Array.isArray(reel.published_capacity_ratings)) {
+      options = reel.published_capacity_ratings.filter(function(row) {
+        return row && row.material === "braid" && (row.unit === "yd" || row.unit === "m");
+      }).map(function(row) {
+        return { lb: Number(row.strengthLb), yards: row.unit === "m" ? metersToYards(Number(row.length)) : Number(row.length) };
+      }).filter(function(row) {
+        return Number.isFinite(row.lb) && Number.isFinite(row.yards) && row.lb > 0 && row.lb <= 200 && row.yards >= 20 && row.yards <= 10000;
+      });
+    }
+    if (!options.length && (!note || /^(unknown|tbd)$/i.test(note))) return [];
+    // PE numbers are diameter classes, not pound-test strengths; their calibration is handled separately.
+    if (!options.length && /\bPE\b/i.test(note)) return [];
+
     var pairPattern = /(\d+(?:\.\d+)?)\s*([\/-])\s*(\d+(?:\.\d+)?)/g;
     var match;
-    while ((match = pairPattern.exec(note))) {
+    var useDisplayText = !options.length;
+    while (useDisplayText && (match = pairPattern.exec(note))) {
       var first = Number(match[1]);
       var separator = match[2];
       var second = Number(match[3]);
@@ -353,6 +365,36 @@
     return Array.from(byStrength.values()).sort(function(a, b) {
       return a.lb - b.lb;
     });
+  }
+
+  function assessConventionalShoppingRisk(reel, line) {
+    if (!reel || !line || !/conventional|overhead/i.test(String(reel.reel_type || reel.reel_category || "")) ||
+        reel.id === "manual-reel" || reel.manualRating || reel.manual_reel_entry_mode ||
+        line.brand !== "PowerPro" || line.model !== "Spectra" || line.type !== "Braid" ||
+        line.custom_line || line.generic_recommendation ||
+        (line.diameter_source && line.diameter_source !== "manufacturer") || manufacturerDiameterBasis(reel, line)) return null;
+    var cases = {
+      "shimano-tiagra-80wa-ti80wa": { lb: 100, yards: 2445, brand: "Shimano", name: "Tiagra 80WA", family: "Tiagra", source: "https://fish.shimano.com/en-US/product/reels/conventional/leverdrag/a071000000e4muhaaq.html" },
+      "shimano-tiagra-130a-ti130a": { lb: 150, yards: 3315, brand: "Shimano", name: "Tiagra 130A", family: "Tiagra", source: "https://fish.shimano.com/en-US/product/reels/conventional/leverdrag/a071000000e4muhaaq.html" },
+      "shimano-charter-special-2000ld-tr2000ld": { lb: 40, yards: 555, brand: "Shimano", name: "Charter Special 2000LD", family: "Charter Special", source: "https://fishshop.shimano.com/products/charter-special" },
+      "penn-international-visw-50-int50visw": { lb: 100, yards: 1810, brand: "PENN", name: "International VISW 50", family: "International VISW", source: "https://www.pennfishing.com/products/international-visw-2-speed-wide-conventional-reel-1447409" },
+      "penn-international-visw-80-int80visw": { lb: 100, yards: 3640, brand: "PENN", name: "International VISW 80", family: "International VISW", source: "https://www.pennfishing.com/products/international-visw-2-speed-wide-conventional-reel-1447409" },
+      "penn-international-visx-50-int50visx": { lb: 100, yards: 1330, brand: "PENN", name: "International VISX 50", family: "International VISX", source: "https://www.pennfishing.com/products/international-visx-extreme-conventional-reel-1447410" }
+    };
+    var reference = cases[reel.id];
+    if (!reference || line.id !== "powerpro-spectra-braid-" + reference.lb || Number(line.lb) !== reference.lb ||
+        !publishedBraidCapacityOptions(reel).some(function(row) { return row.lb === reference.lb && row.yards === reference.yards; })) return null;
+    var brandNamed = reference.brand === "Shimano";
+    return {
+      warning: true, shoppingHold: true, title: "This estimate may be too high", reference: reference,
+      referenceMessage: reference.brand + " lists " + reference.yards.toLocaleString("en-US") + " yd of " + reference.lb + " lb " +
+        (brandNamed ? "PowerPro" : "braid") + " for the " + reference.name +
+        (brandNamed ? ", but does not name the exact PowerPro version or diameter." : ", but does not identify the exact braid or its diameter."),
+      message: "ReelCalc estimates those missing diameters using other braids in its database. Those assumptions give conflicting capacities from the reel's different ratings, so this result is not reliable enough to plan your spool fill.",
+      shoppingMessage: "Spool-size shopping suggestions are paused for this setup. Do not use the capacity or backing estimate to decide how much line to buy until the reference is verified.",
+      sourceUrl: reference.source, sourceLabel: "Check " + reference.brand + "'s " + reference.family + " specifications",
+      limitation: "The exact manufacturer reference line is unconfirmed; this is not a measured overfill result."
+    };
   }
 
   function clamp(value, min, max) {
@@ -1137,6 +1179,7 @@
     calculateActualLineBraidCapacityRange: calculateActualLineBraidCapacityRange,
     assessReelCapacityRatings: assessReelCapacityRatings,
     assessLineCapacityRatings: assessLineCapacityRatings,
+    assessConventionalShoppingRisk: assessConventionalShoppingRisk,
     capacityBasisForLine: capacityBasisForLine,
     capacityBasisForActualLine: capacityBasisForActualLine,
     calculateCalibratedBacking: calculateCalibratedBacking,

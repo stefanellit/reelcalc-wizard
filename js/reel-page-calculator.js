@@ -534,6 +534,7 @@
     }
 
     function affiliateCard(line, requiredYards, role, planningYards) {
+      if (core.assessConventionalShoppingRisk(reel, currentLine("main"))) return "";
       if (line && line.diameter_source === "line_laboratory") return "";
       var purchaseYards = Number(planningYards) > Number(requiredYards)
         ? Number(planningYards)
@@ -569,6 +570,15 @@
         '<a class="affiliate-link" href="' + escapeHtml(offer.url) + '" target="_blank" rel="sponsored nofollow noopener" data-affiliate-role="' + role + '" data-retailer="' + escapeHtml(offer.retailerId) + '" data-line-id="' + escapeHtml(line.id || "") + '" data-required-yards="' + escapeHtml(requiredYards.toFixed(1)) + '" data-planning-yards="' + escapeHtml(purchaseYards.toFixed(1)) + '" data-spool-yards="' + escapeHtml(offer.suggestedSpoolYards) + '">' + escapeHtml(offer.label) + "</a>" +
         '<p>' + escapeHtml(offer.reminder) + '</p>' +
         '<span class="disclosure">' + escapeHtml(offer.disclosure) + "</span></div>";
+    }
+
+    function conventionalShoppingWarning(mainLine) {
+      var risk = core.assessConventionalShoppingRisk(reel, mainLine);
+      if (!risk) return "";
+      return '<div class="practical-warning" data-conventional-shopping-hold role="note"><strong>' + escapeHtml(risk.title) + '</strong>' +
+        '<p>' + escapeHtml(risk.referenceMessage) + '</p><p>' + escapeHtml(risk.message) + '</p>' +
+        '<p>' + escapeHtml(risk.shoppingMessage) + '</p><p>' + escapeHtml(risk.limitation) + '</p>' +
+        '<p><a href="' + escapeHtml(risk.sourceUrl) + '" target="_blank" rel="noopener">' + escapeHtml(risk.sourceLabel) + '</a></p></div>';
     }
 
     function savingsHtml(mainLine, mainYards, backingYards, fullCapacity) {
@@ -665,7 +675,7 @@
       var resolved = mainLine && pages && pages.resolve('reel_page', {reel:reel, line:mainLine, mode:state.mode});
       if (resolved) {
         var view = pages.present(resolved, {unit:state.unit});
-        output.innerHTML = pages.html(resolved, {unit:state.unit}) +
+        output.innerHTML = conventionalShoppingWarning(mainLine) + pages.html(resolved, {unit:state.unit}) +
           (view.numeric_available ? handleTurnsHtml(resolved.capacity_yards, null) : "") +
           (view.affiliate_capacity_eligible ? '<div class="affiliate-grid">' + affiliateCard(mainLine, resolved.capacity_yards, "main", resolved.capacity_yards) + '</div>' : "");
         pages.record('reel_page', resolved, mainLine, {onNumericComplete:function() {
@@ -692,7 +702,7 @@
       var braidRange = core.calculateActualLineBraidCapacityRange(reel, mainLine, preparedLines);
       var warningLines = [{ line: mainLine, role: "Main line" }];
       if (state.mode === "backing") warningLines.push({ line: backingLine, role: "Backing line" });
-      var ratingWarning = warningLines.map(function(entry) {
+      var ratingWarning = conventionalShoppingWarning(mainLine) + warningLines.map(function(entry) {
         var assessment = core.assessLineCapacityRatings ? core.assessLineCapacityRatings(reel, entry.line, preparedLines) : null;
         var backingMode = state.mode === "backing";
         return assessment && assessment.warning
@@ -1000,7 +1010,7 @@
     // Auto-start and the page loader can both call initialize before data is ready.
     mount.dataset.reelcalcLoading = "true";
     Promise.all([
-      loadScript("js/calculator-core.js?v=11", "ReelCalcCore"),
+      loadScript("js/calculator-core.js?v=conventional-safeguards-20261206", "ReelCalcCore"),
       loadScript("js/line-selector.js", "ReelCalcLineSelector"),
       loadScript("js/affiliate-links.js?v=3", "ReelCalcAffiliateLinks"),
       loadJson(reelsUrl),

@@ -1835,27 +1835,23 @@ function formatRetailSpoolLength(yards) {
   return formatNumber(value, 0) + " yd";
 }
 
-function hasTiagra80waShoppingHold(reel, line) {
-  // Shopping-only hold: Shimano's PowerPro rating does not identify a variant or diameter.
-  return !state.useManualReel && !state.useManualLine && state.lineSource === "manufacturer" &&
-    !!reel && reel.id === "shimano-tiagra-80wa-ti80wa" &&
-    !!line && line.id === "powerpro-spectra-braid-100" &&
-    line.brand === "PowerPro" && line.model === "Spectra" && line.type === "Braid" && Number(line.lb) === 100 &&
-    !line.custom_line && !line.generic_recommendation &&
-    (!line.diameter_source || line.diameter_source === "manufacturer");
+function conventionalShoppingRisk(reel, line) {
+  if (state.useManualReel || state.useManualLine || state.lineSource !== "manufacturer") return null;
+  return window.ReelCalcCore.assessConventionalShoppingRisk(reel, line);
 }
 
-function tiagra80waShoppingWarningHtml(reel, line) {
-  if (!hasTiagra80waShoppingHold(reel, line)) return "";
-  return '<div class="empty-state warning-box" data-tiagra-shopping-hold role="note"><strong>This estimate may be too high</strong>' +
-    '<p>Shimano lists 2,445 yd of 100 lb PowerPro for the Tiagra 80WA, but does not name the exact PowerPro version or diameter.</p>' +
-    '<p>ReelCalc estimates those missing diameters using other braids in its database. Those assumptions give conflicting capacities from the reel\'s different ratings, so this result is not reliable enough to plan your spool fill.</p>' +
-    '<p>Spool-size shopping suggestions are paused for this setup. Do not use the capacity or backing estimate to decide how much line to buy until the reference is verified.</p>' +
-    '<p><a href="https://fish.shimano.com/en-US/product/reels/conventional/leverdrag/a071000000e4muhaaq.html" target="_blank" rel="noopener">Check Shimano\'s Tiagra specifications</a></p></div>';
+function conventionalShoppingWarningHtml(reel, line) {
+  var risk = conventionalShoppingRisk(reel, line);
+  if (!risk) return "";
+  var legacyMarker = reel.id === "shimano-tiagra-80wa-ti80wa" ? " data-tiagra-shopping-hold" : "";
+  return '<div class="empty-state warning-box"' + legacyMarker + ' data-conventional-shopping-hold role="note"><strong>' + escapeHtml(risk.title) + '</strong>' +
+    '<p>' + escapeHtml(risk.referenceMessage) + '</p><p>' + escapeHtml(risk.message) + '</p>' +
+    '<p>' + escapeHtml(risk.shoppingMessage) + '</p><p>' + escapeHtml(risk.limitation) + '</p>' +
+    '<p><a href="' + escapeHtml(risk.sourceUrl) + '" target="_blank" rel="noopener">' + escapeHtml(risk.sourceLabel) + '</a></p></div>';
 }
 
 function recommendationAffiliateHtml(line, fullCapacity, capacityRange) {
-  if (hasTiagra80waShoppingHold(getActiveReel(), line)) return "";
+  if (conventionalShoppingRisk(getActiveReel(), line)) return "";
   if (line && line.diameter_source === "line_laboratory") return "";
   if ((!isConventionalSelection() && (state.path !== "recommend" || !state.selectedSetup)) || !line ||
       !window.ReelCalcAffiliateLinks || !state.affiliateData) return "";
@@ -1916,7 +1912,7 @@ function renderCapacityResult() {
     var pages = window.ReelCalcCapacityPages;
     var view = pages.present(resolved, {unit:state.unitSystem});
     el.capacityResult.className = "";
-    el.capacityResult.innerHTML = tiagra80waShoppingWarningHtml(reel, line) + pages.html(resolved, {unit:state.unitSystem}) +
+    el.capacityResult.innerHTML = conventionalShoppingWarningHtml(reel, line) + pages.html(resolved, {unit:state.unitSystem}) +
       (view.numeric_available ? handleTurnEstimateHtml([{kind:"main-line", label:formatActiveLineShort(line), yards:resolved.capacity_yards}]) : "") +
       (view.affiliate_capacity_eligible ? recommendationAffiliateHtml(line, resolved.capacity_yards, null) : "");
     pages.record('wizard', resolved, line);
@@ -1959,7 +1955,7 @@ function renderCapacityResult() {
     ? manufacturerBasis.label + ". Scaled to your chosen line diameter."
     : "Rated at " + formatReelRating(reel) + " line.");
   var html = "<div id=\"reelcalc-main-result\" class=\"result-box capacity-result\">";
-  html += tiagra80waShoppingWarningHtml(reel, line);
+  html += conventionalShoppingWarningHtml(reel, line);
   html += capacityRatingWarningHtml(reel, line);
   html += "<div class=\"capacity-hero\">";
   html += "<div><span class=\"eyebrow\">" + (capacityRange ? "Best full-spool estimate" : "Estimated full-spool capacity") + "</span><strong class=\"capacity-number\">" + formatNumber(yardsToDisplayLength(capacityRange ? capacityRange.centerYards : capacity), capacityRange ? 0 : 1) + "</strong><p>" + lengthUnitLong() + " of " + escapeHtml(lineLabel) + "</p>" + (capacityRange ? "<p class=\"capacity-range-note\"><strong>Expected real-world range:</strong> " + formatCapacityRange(capacityRange, true) + "</p>" : "") + "</div>";
@@ -1986,7 +1982,7 @@ function renderBackingResult() {
   var resolved = wizardCapacity(reel, line);
   if (resolved) {
     el.backingResult.className = "";
-    el.backingResult.innerHTML = tiagra80waShoppingWarningHtml(reel, line) + window.ReelCalcCapacityPages.html(resolved, {unit:state.unitSystem});
+    el.backingResult.innerHTML = conventionalShoppingWarningHtml(reel, line) + window.ReelCalcCapacityPages.html(resolved, {unit:state.unitSystem});
     return;
   }
   if (state.useManualReel && !state.manualReel) {
@@ -2004,7 +2000,7 @@ function renderBackingResult() {
   updateSliderBounds(fullCapacity);
   if (state.backingMode !== "yes") {
     el.backingResult.className = "";
-    el.backingResult.innerHTML = "<div class=\"result-box\">" + tiagra80waShoppingWarningHtml(reel, line) + "<p><strong>No backing:</strong> best estimate " + formatLength(fullCapacityRange ? fullCapacityRange.centerYards : fullCapacity, fullCapacityRange ? 0 : 1, true) + " of " + escapeHtml(formatActiveLineShort(line)) + ".</p>" + (fullCapacityRange ? "<p><strong>Expected real-world range:</strong> " + formatCapacityRange(fullCapacityRange, true) + ".</p>" : "") + spoolBar(0, 100) + "<p class=\"tiny-note\">" + (fullCapacityRange ? "Start near the low end, wind under firm even tension, and stop at the reel's recommended fill level. The upper end is an allowance, not an amount that must fit." : "This is the estimated full-spool capacity of the selected main line.") + "</p></div>";
+    el.backingResult.innerHTML = "<div class=\"result-box\">" + conventionalShoppingWarningHtml(reel, line) + "<p><strong>No backing:</strong> best estimate " + formatLength(fullCapacityRange ? fullCapacityRange.centerYards : fullCapacity, fullCapacityRange ? 0 : 1, true) + " of " + escapeHtml(formatActiveLineShort(line)) + ".</p>" + (fullCapacityRange ? "<p><strong>Expected real-world range:</strong> " + formatCapacityRange(fullCapacityRange, true) + ".</p>" : "") + spoolBar(0, 100) + "<p class=\"tiny-note\">" + (fullCapacityRange ? "Start near the low end, wind under firm even tension, and stop at the reel's recommended fill level. The upper end is an allowance, not an amount that must fit." : "This is the estimated full-spool capacity of the selected main line.") + "</p></div>";
     return;
   }
   if (!(Number(state.desiredMainYards) > 0)) {
@@ -2030,7 +2026,7 @@ function renderBackingResult() {
     return;
   }
   var html = "<div class=\"result-box" + (result.overCapacity ? " error-box" : "") + "\">";
-  html += tiagra80waShoppingWarningHtml(reel, line);
+  html += conventionalShoppingWarningHtml(reel, line);
   html += capacityRatingWarningHtml(reel, line, "Main line") + capacityRatingWarningHtml(reel, backing, "Backing line");
   if (result.overCapacity) {
     html += "<p><strong>That is more line than this reel is estimated to hold.</strong> Use less main line or a thinner line.</p>";

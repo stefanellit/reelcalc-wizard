@@ -108,7 +108,7 @@ for (const [name, overrides, held] of cases) {
     assert.deepEqual(current.capacity, previous.capacity, `${name}: capacity changed`);
     assert.deepEqual(current.range, previous.range, `${name}: range changed`);
     assert.deepEqual(current.backing, previous.backing, `${name}: backing changed`);
-    assert.equal(vm.runInContext('hasTiagra80waShoppingHold(getActiveReel(), getActiveMainLine())', after), held, name);
+    assert.equal(vm.runInContext('!!conventionalShoppingRisk(getActiveReel(), getActiveMainLine())', after), held, name);
     if (held) {
       assert.match(current.capacityHtml, /data-tiagra-shopping-hold/, name);
       assert.match(current.capacityHtml, /2,445 yd/);
@@ -150,7 +150,8 @@ for (const scenario of [base, {...base, selectedLine:backing}, base, {...base, l
   assert.equal(result.capacityHtml.includes('data-tiagra-shopping-hold'), held);
 }
 
-const protectedFiles = ['js/calculator-core.js', 'js/recommendation-engine.js', 'js/affiliate-links.js',
+// The shared core's PENN reader and targeted guards are covered by test-conventional-capacity-safeguards.mjs.
+const protectedFiles = ['js/recommendation-engine.js', 'js/affiliate-links.js',
   'js/analytics.js', 'js/line-sources.js', 'js/capacity-page-bridge.js', 'wizard.css',
   'data/lines.json', 'data/reels.json', 'data/reel-diameter-evidence.json', 'data/conventional-guide-reels.json', 'data/reel-affiliates.json'];
 for (const file of protectedFiles) assert.equal(read(file).replace(/\r\n/g, '\n'), original(file).replace(/\r\n/g, '\n'), `${file} must not change`);
@@ -159,7 +160,8 @@ for (const file of ['data/lines.json', 'data/reels.json', 'data/reel-diameter-ev
   if (fs.existsSync(backup)) assert.deepEqual(fs.readFileSync(path.join(root, file)), fs.readFileSync(backup), `${file}: dirty bytes changed`);
 }
 for (const file of ['index.html', 'js/wizard-embed-loader.js']) {
-  assert.equal(read(file).replace('tiagra-shopping-hold-20261206', 'conventional-batch2-20261205').replace(/\r\n/g, '\n'),
+  assert.equal(read(file).replace('js/calculator-core.js?v=conventional-safeguards-20261206', 'js/calculator-core.js?v=11')
+      .replace('conventional-safeguards-20261206', 'conventional-batch2-20261205').replace(/\r\n/g, '\n'),
     original(file).replace(/\r\n/g, '\n'), `Only the Wizard release token may change in ${file}`);
 }
 

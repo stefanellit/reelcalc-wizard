@@ -9,7 +9,7 @@
     ? script.dataset.wizardUrl
     : "https://stefanellit.github.io/reelcalc-wizard/";
   var wizardUrl = new URL(baseUrl, window.location.href);
-  wizardUrl.searchParams.set("v", "tiagra-shopping-hold-20261206");
+  wizardUrl.searchParams.set("v", "conventional-safeguards-20261206");
   var pageParams = new URLSearchParams(window.location.search);
   var forwardedParams = [
     "reel",

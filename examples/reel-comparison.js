@@ -1025,6 +1025,14 @@
       if (!secondLine) { elements.lineFitComparison.innerHTML = ""; elements.lineFitSummary.textContent = "Choose a tested line for the second reel."; return; }
     }
     var fitB = lineFitForReel(state.reelB, secondLine, backingLine, desiredYards);
+    var shoppingWarnings = [{ reel: state.reelA, line: mainLine }, { reel: state.reelB, line: secondLine }].map(function(entry) {
+      var risk = window.ReelCalcCore.assessConventionalShoppingRisk(entry.reel, entry.line);
+      if (!risk) return "";
+      return '<div class="rc-rating-warning" data-conventional-shopping-hold role="note"><strong>' + escapeHtml(displayName(entry.reel)) + ': ' + escapeHtml(risk.title) + '</strong>' +
+        '<p>' + escapeHtml(risk.referenceMessage) + '</p><p>' + escapeHtml(risk.message) + '</p>' +
+        '<p>Do not use this capacity or backing estimate to decide how much line to buy until the reference is verified.</p>' +
+        '<p>' + escapeHtml(risk.limitation) + '</p><p><a href="' + escapeHtml(risk.sourceUrl) + '" target="_blank" rel="noopener">' + escapeHtml(risk.sourceLabel) + '</a></p></div>';
+    }).join("");
     var ratingWarnings = [{ reel: state.reelA, line: mainLine, fit: fitA }, { reel: state.reelB, line: secondLine, fit: fitB }].map(function(entry) {
       if (entry.fit.capacityResult) return "";
       var warningLines = [{ line: entry.line, role: "Main line" }];
@@ -1044,7 +1052,7 @@
         ? "Capacity estimates for each reel and its selected line."
         : "Comparing a full spool of <strong>" + escapeHtml(lineLabel(mainLine)) + "</strong> with no backing.";
     var capacityRows = fitA.capacityResult || fitB.capacityResult ? [{label:"Selected main line", a:textValue(lineLabel(mainLine)), b:textValue(lineLabel(secondLine))}] : [];
-    elements.lineFitComparison.innerHTML = ratingWarnings + comparisonTable(capacityRows.concat([
+    elements.lineFitComparison.innerHTML = shoppingWarnings + ratingWarnings + comparisonTable(capacityRows.concat([
       { label: "Full spool estimate", a: capacityFitHtml(fitA), b: capacityFitHtml(fitB) },
       { label: topshot ? "Braid backing needed" : "Backing needed", a: backingFitHtml(fitA, desiredYards), b: backingFitHtml(fitB, desiredYards) },
       { label: "Main-line handle turns", a: mainTurnsHtml(fitA), b: mainTurnsHtml(fitB) },

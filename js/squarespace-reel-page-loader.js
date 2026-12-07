@@ -741,7 +741,7 @@
         });
 
         return Promise.all([
-          loadScript(conventional ? "js/reel-page-calculator.js?v=conventional-pages-20261205" : "js/reel-page-calculator.js?v=17", "ReelCalcReelPageCalculator"),
+          loadScript(conventional ? "js/reel-page-calculator.js?v=conventional-safeguards-20261206" : "js/reel-page-calculator.js?v=17", "ReelCalcReelPageCalculator"),
           loadScript(conventional ? "js/reel-page-runtime.js?v=conventional-pages-20261205" : "js/reel-page-runtime.js?v=4", "ReelCalcReelPageRuntime")
         ]).then(function(services) {
           if (services[0] && services[0].initialize) services[0].initialize();
