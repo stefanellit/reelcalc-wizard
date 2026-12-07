@@ -127,8 +127,8 @@ try {
         const guide = await context.newPage();
         try {
           assert.equal((await guide.goto(site + entry.page.path, { waitUntil: 'domcontentloaded' })).status(), 200);
-          const mount = guide.locator('[data-reelcalc-calculator]');
-          await guide.locator('[data-reelcalc-ready="true"]').waitFor();
+          const mount = guide.locator('[data-reelcalc-calculator]:visible');
+          await guide.locator('[data-reelcalc-ready="true"]:visible').waitFor();
           await mount.locator('[data-action="mode"][data-mode="capacity"]').click();
           await selectPageLine(guide, mount, 'main', line);
           await mount.locator('[data-action="calculate"]').click();
