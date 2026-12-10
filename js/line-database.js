@@ -72,7 +72,8 @@
       var term = state.search.trim().toLowerCase();
 
       return lines.filter(function (line) {
-        var searchText = [line.brand, line.model, line.type, line.lb, line.dia_in, line.dia_mm]
+        var searchText = [line.brand, line.model, line.type, line.lb, line.dia_in, line.dia_mm,
+          line.search_text, line.source_scope_label]
           .join(" ")
           .toLowerCase();
 

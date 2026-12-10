@@ -15,6 +15,8 @@ function nodeText(node) {
   return node.nodeName === "#text" ? node.value : (node.childNodes || []).map(nodeText).join("");
 }
 
+const nodes = node => [node, ...(node.childNodes || []).flatMap(nodes)];
+
 function nodeById(node, id) {
   if (node.attrs?.some(attr => attr.name === "id" && attr.value === id)) return node;
   for (const child of node.childNodes || []) {
@@ -205,11 +207,14 @@ for (const productId of Object.keys(products)) {
   assert.equal(blocks.length, 1, `${productId} should contain one JSON-LD graph.`);
   JSON.parse(blocks[0][1]);
   if (products[productId].presentation === "gold") {
-    assert(html.includes('class="rc-line-page rc-line-gold"'), "Gold layout must be opt-in.");
+    const document = parse(html);
+    const mount = nodes(document).find(node => node.attrs?.some(attr => attr.name === "data-reelcalc-line-page"));
+    const classes = new Set(mount?.attrs.find(attr => attr.name === "class")?.value.split(/\s+/));
+    assert(classes.has("rc-line-page") && classes.has("rc-line-gold"), "Gold layout must be opt-in.");
     assert(html.includes('css/line-page-gold.css'), "Gold layout is missing its scoped stylesheet.");
     const product = products[productId];
     const shortName = product.shortName || product.brand;
-    const heading = nodeById(parse(html), "line-tool-title");
+    const heading = nodeById(document, "line-tool-title");
     assert(heading, `${productId} needs a calculator heading.`);
     assert.equal(nodeText(heading).trim(), `How much ${shortName} will fit?`, `${productId} needs a product-specific heading.`);
     for (const entry of product.exampleSetups) findReel(entry.reelId);
@@ -224,6 +229,23 @@ for (const productId of Object.keys(products)) {
     assert(!html.includes('js/recommendation-engine.js'), "The simplified guide must not load the unused recommendation engine.");
     assert(html.includes('data-example-mode="capacity"'), "Gold-page reel examples must use the currently selected line's capacity.");
     assert(!html.includes('Three reel-and-line plans'), "Gold-page examples must not describe fixed backing plans.");
+    if (product.offshore) {
+      assert(classes.has("rc-hollow-core"), `${productId} needs its scoped hollow-core layout.`);
+      assert.equal(product.defaultSpoolYards, null, "Hollow-core retail packages require explicit selection.");
+      assert.equal(product.defaultReelType, "conventional");
+      assert.equal(product.offshore.automaticBulkQuantity, false);
+      assert(!html.includes("Want a guided recommendation?"), "Specialist hollow-core pages must not imply a generic strength recommendation.");
+      const chartRows = nodes(nodeById(document, "diameter-chart")).filter(node => node.attrs?.some(attr => attr.name === "data-chart-line"));
+      assert.deepEqual(chartRows.map(node => node.attrs.find(attr => attr.name === "data-chart-line").value), product.offshore.verifiedLineIds);
+      for (const row of chartRows) {
+        const line = findLine(row.attrs.find(attr => attr.name === "data-chart-line").value);
+        const cells = row.childNodes.filter(node => node.tagName === "td").map(nodeText);
+        assert.equal(cells[0], line.published_diameter.inches ?? `${line.dia_in} (converted)`);
+        assert.equal(cells[1], line.published_diameter.millimeters ?? `${line.dia_mm} (converted)`);
+      }
+      assert(nodeById(document, "verified-packages"), "Exact strength/color/package evidence must survive a native rebuild.");
+      if (!product.exampleSetups.length) assert(nodeById(document, "rcExamples").parentNode.parentNode.attrs.some(attr => attr.name === "hidden"), "Do not show an empty or invented hollow-core pairing section.");
+    }
   }
 }
 

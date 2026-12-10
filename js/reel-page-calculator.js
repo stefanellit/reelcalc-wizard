@@ -534,7 +534,10 @@
     }
 
     function affiliateCard(line, requiredYards, role, planningYards) {
-      if (core.assessConventionalShoppingRisk(reel, currentLine("main"))) return "";
+      var mainLine = currentLine("main");
+      if (conventionalShoppingRisk(mainLine)) return "";
+      // Backing quantity inherits the uncertainty of the hollow mainline's packing.
+      if (role === "backing" && mainLine && mainLine.construction === "hollow-core") return "";
       if (line && line.diameter_source === "line_laboratory") return "";
       var purchaseYards = Number(planningYards) > Number(requiredYards)
         ? Number(planningYards)
@@ -572,8 +575,13 @@
         '<span class="disclosure">' + escapeHtml(offer.disclosure) + "</span></div>";
     }
 
+    function conventionalShoppingRisk(mainLine) {
+      return core.assessConventionalShoppingRisk(reel, mainLine) ||
+        (state.mode === "backing" ? core.assessConventionalShoppingRisk(reel, currentLine("backing")) : null);
+    }
+
     function conventionalShoppingWarning(mainLine) {
-      var risk = core.assessConventionalShoppingRisk(reel, mainLine);
+      var risk = conventionalShoppingRisk(mainLine);
       if (!risk) return "";
       return '<div class="practical-warning" data-conventional-shopping-hold role="note"><strong>' + escapeHtml(risk.title) + '</strong>' +
         '<p>' + escapeHtml(risk.referenceMessage) + '</p><p>' + escapeHtml(risk.message) + '</p>' +
@@ -639,6 +647,23 @@
       };
     }
 
+    function renderHollowCoreWarnings() {
+      ["main", "backing"].forEach(function(role) {
+        var host = q(role + "-detail");
+        var notice = host.parentNode.querySelector('[data-hollow-core-warning="' + role + '"]');
+        var message = core.hollowCoreWarning(role === "backing" && state.mode !== "backing" ? null : currentLine(role));
+        if (!message) { if (notice) notice.remove(); return; }
+        if (!notice) {
+          notice = document.createElement("p");
+          notice.className = "practical-warning";
+          notice.dataset.hollowCoreWarning = role;
+          notice.setAttribute("role", "note");
+          host.after(notice);
+        }
+        notice.textContent = message;
+      });
+    }
+
     function updateSuggestedSummary() {
       if (conventional) { updateConventionalLabels(); return; }
       var setup = state.suggestedSetup;
@@ -661,6 +686,7 @@
     }
 
     function calculateIfReady(interactionSource) {
+      renderHollowCoreWarnings();
       var main = currentLine("main");
       var backing = state.mode === "backing" ? currentLine("backing") : true;
       if (main && backing) calculate(interactionSource, false);
@@ -668,6 +694,7 @@
     }
 
     function calculate(interactionSource, userInitiated) {
+      renderHollowCoreWarnings();
       var mainLine = currentLine("main");
       var backingLine = state.mode === "backing" ? currentLine("backing") : null;
       var output = q("output");
@@ -1004,15 +1031,15 @@
     var reelsUrl = new URL(mount.dataset.reelsUrl || assetUrl("data/reels.json"), document.baseURI);
     reelsUrl.searchParams.set("v", "10");
     reelsUrl = reelsUrl.href;
-    var linesUrl = mount.dataset.linesUrl ? new URL(mount.dataset.linesUrl, document.baseURI).href : assetUrl("data/lines.json");
+    var linesUrl = mount.dataset.linesUrl ? new URL(mount.dataset.linesUrl, document.baseURI).href : assetUrl("data/lines.json?v=hollow-core-20261210");
     var affiliatesUrl = mount.dataset.affiliatesUrl ? new URL(mount.dataset.affiliatesUrl, document.baseURI).href : assetUrl("data/reel-affiliates.json");
 
     // Auto-start and the page loader can both call initialize before data is ready.
     mount.dataset.reelcalcLoading = "true";
     Promise.all([
-      loadScript("js/calculator-core.js?v=conventional-safeguards-20261206", "ReelCalcCore"),
+      loadScript("js/calculator-core.js?v=hollow-core-20261210", "ReelCalcCore"),
       loadScript("js/line-selector.js", "ReelCalcLineSelector"),
-      loadScript("js/affiliate-links.js?v=3", "ReelCalcAffiliateLinks"),
+      loadScript("js/affiliate-links.js?v=hollow-core-20261210", "ReelCalcAffiliateLinks"),
       loadJson(reelsUrl),
       loadJson(linesUrl),
       loadJson(affiliatesUrl)

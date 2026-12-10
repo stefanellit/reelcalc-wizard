@@ -190,3 +190,7 @@
   .rc-line-gold .rc-leader-controls { grid-template-columns: minmax(0, 1fr); }
 }
 .rc-line-gold .rc-product-figure figcaption { margin-top: 8px; font-size: 12px; line-height: 1.5; color: var(--rc-muted); }
+.rc-line-gold.rc-hollow-core .rc-package-group { padding: 14px 0; border-bottom: 1px solid var(--rc-border); }
+.rc-line-gold.rc-hollow-core .rc-package-group summary { cursor: pointer; font-weight: 700; }
+.rc-line-gold.rc-hollow-core .rc-package-group li { margin: 14px 0; overflow-wrap: anywhere; }
+.rc-line-gold.rc-hollow-core .rc-table td, .rc-line-gold.rc-hollow-core .rc-table th { overflow-wrap: anywhere; }

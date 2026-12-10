@@ -1,0 +1,450 @@
+{
+  "checkedAt": "2026-12-10",
+  "status": "verified-draft-not-published",
+  "scope": "C16 White only; the supplied prompt ends after this candidate.",
+  "sourceUrl": "https://www.cortlandline.com/products/c-16-super-braid-white",
+  "sourceJsonUrl": "https://www.cortlandline.com/products/c-16-super-braid-white.json",
+  "manufacturerProductId": "9465691591",
+  "evidenceFiles": [
+    {
+      "url": "https://www.cortlandline.com/products/c-16-super-braid-white",
+      "file": "research/offshore-hollow-core-2026-12-10/sources/cortland-white.html",
+      "checkedAt": "2026-12-10",
+      "bytes": 447170,
+      "sha256": "2e50e4c5c9ca695ff3946aa83735af715b933aded0c1c05614d9862019a27a49",
+      "status": "saved"
+    },
+    {
+      "url": "https://www.cortlandline.com/products/c-16-super-braid-white.json",
+      "file": "research/offshore-hollow-core-2026-12-10/sources/cortland-white.json",
+      "checkedAt": "2026-12-10",
+      "bytes": 21519,
+      "sha256": "cb5f1b8e8f0421a519c1f6ae82a51ec94931b5c364c2da039987fb82ecfcbd74",
+      "status": "saved"
+    }
+  ],
+  "supplementaryCatalog": {
+    "url": "https://www.poseidonflyfishing.nl/wp-content/uploads/2025/05/2025_CortlandLineProductGuideFinalVersioncompressed.pdf",
+    "printedPages": [
+      79,
+      80
+    ],
+    "pdfPages": [
+      82,
+      83
+    ],
+    "access": "Indexed text reviewed; direct download returned HTTP 403 and PDF screenshots were unavailable. Admission relies on the saved current manufacturer chart and variant records, not the inaccessible PDF.",
+    "findings": "Indexed White SKU matrix agrees with all 24 current main-line variants. The 100-foot wind-on leader products are separate and excluded."
+  },
+  "policy": {
+    "diameters": "Retain both printed values. Use published inches for calculations, following the existing published-pair policy. Differences of at most 0.0004 mm here are decimal rounding, not conflicting specifications.",
+    "construction": "Keep material Braid; mark hollow-core construction and 16 strands separately. No PE classification or packing multiplier inferred.",
+    "genericRecommendations": "Exact selection only for this specialist product. Existing recommendation_eligible=false excludes these records from generic recommendation candidates and diameter medians.",
+    "referenceCalibration": "Proposed opt-out prevents the new specialist catalog entries from recalibrating estimates for every existing braid. The selected C16 diameter still goes into the unchanged capacity formulas.",
+    "packages": "White variants only. All 24 have exact manufacturer variant IDs and SKUs. No claim of verified Amazon availability. Never mix the separate 100-foot wind-on leader material into main-line spools."
+  },
+  "rows": [
+    {
+      "id": "cortland-c16-super-braid-braid-40",
+      "brand": "Cortland",
+      "model": "C16 Super Braid",
+      "type": "Braid",
+      "lb": 40,
+      "dia_in": 0.011,
+      "dia_mm": 0.279,
+      "diameter_basis": "published-pair",
+      "published_diameter": {
+        "inches": ".011",
+        "millimeters": ".279"
+      },
+      "diameter_source": "manufacturer",
+      "construction": "hollow-core",
+      "strands": 16,
+      "role": "mainline",
+      "source_scope_label": "White; hollow-core",
+      "source_note": "Checked 2026-12-10 against Cortland's C16 White chart and exact manufacturer variants. Both printed diameters retained; calculations use published inches. Manufacturer-listed, not independently measured. No PE diameter inferred. Package lengths are listed configurations, not a stock guarantee.",
+      "search_text": "cortland c16 c-16 super braid hollow core white 40 lb",
+      "spool_sizes_yd": [
+        600,
+        1500,
+        3500,
+        5000
+      ],
+      "retail_packages": [
+        {
+          "yards": 600,
+          "color": "White",
+          "sku": "162853",
+          "variant_id": "31458072100928",
+          "source_url": "https://www.cortlandline.com/products/c-16-super-braid-white?variant=31458072100928"
+        },
+        {
+          "yards": 1500,
+          "color": "White",
+          "sku": "162860",
+          "variant_id": "31458072395840",
+          "source_url": "https://www.cortlandline.com/products/c-16-super-braid-white?variant=31458072395840"
+        },
+        {
+          "yards": 3500,
+          "color": "White",
+          "sku": "162877",
+          "variant_id": "43760079732952",
+          "source_url": "https://www.cortlandline.com/products/c-16-super-braid-white?variant=43760079732952"
+        },
+        {
+          "yards": 5000,
+          "color": "White",
+          "sku": "163171",
+          "variant_id": "45125798232280",
+          "source_url": "https://www.cortlandline.com/products/c-16-super-braid-white?variant=45125798232280"
+        }
+      ],
+      "retail_spools_verified": true,
+      "product_source_url": "https://www.cortlandline.com/products/c-16-super-braid-white",
+      "diameter_source_url": "https://www.cortlandline.com/products/c-16-super-braid-white",
+      "recommendation_eligible": false,
+      "reference_calibration_eligible": false
+    },
+    {
+      "id": "cortland-c16-super-braid-braid-60",
+      "brand": "Cortland",
+      "model": "C16 Super Braid",
+      "type": "Braid",
+      "lb": 60,
+      "dia_in": 0.014,
+      "dia_mm": 0.356,
+      "diameter_basis": "published-pair",
+      "published_diameter": {
+        "inches": ".014",
+        "millimeters": ".356"
+      },
+      "diameter_source": "manufacturer",
+      "construction": "hollow-core",
+      "strands": 16,
+      "role": "mainline",
+      "source_scope_label": "White; hollow-core",
+      "source_note": "Checked 2026-12-10 against Cortland's C16 White chart and exact manufacturer variants. Both printed diameters retained; calculations use published inches. Manufacturer-listed, not independently measured. No PE diameter inferred. Package lengths are listed configurations, not a stock guarantee.",
+      "search_text": "cortland c16 c-16 super braid hollow core white 60 lb",
+      "spool_sizes_yd": [
+        600,
+        1500,
+        3500,
+        5000
+      ],
+      "retail_packages": [
+        {
+          "yards": 600,
+          "color": "White",
+          "sku": "162372",
+          "variant_id": "29047908401175",
+          "source_url": "https://www.cortlandline.com/products/c-16-super-braid-white?variant=29047908401175"
+        },
+        {
+          "yards": 1500,
+          "color": "White",
+          "sku": "162495",
+          "variant_id": "29047909154839",
+          "source_url": "https://www.cortlandline.com/products/c-16-super-braid-white?variant=29047909154839"
+        },
+        {
+          "yards": 3500,
+          "color": "White",
+          "sku": "162655",
+          "variant_id": "43760082026712",
+          "source_url": "https://www.cortlandline.com/products/c-16-super-braid-white?variant=43760082026712"
+        },
+        {
+          "yards": 5000,
+          "color": "White",
+          "sku": "162129",
+          "variant_id": "45125798265048",
+          "source_url": "https://www.cortlandline.com/products/c-16-super-braid-white?variant=45125798265048"
+        }
+      ],
+      "retail_spools_verified": true,
+      "product_source_url": "https://www.cortlandline.com/products/c-16-super-braid-white",
+      "diameter_source_url": "https://www.cortlandline.com/products/c-16-super-braid-white",
+      "recommendation_eligible": false,
+      "reference_calibration_eligible": false
+    },
+    {
+      "id": "cortland-c16-super-braid-braid-80",
+      "brand": "Cortland",
+      "model": "C16 Super Braid",
+      "type": "Braid",
+      "lb": 80,
+      "dia_in": 0.016,
+      "dia_mm": 0.406,
+      "diameter_basis": "published-pair",
+      "published_diameter": {
+        "inches": ".016",
+        "millimeters": ".406"
+      },
+      "diameter_source": "manufacturer",
+      "construction": "hollow-core",
+      "strands": 16,
+      "role": "mainline",
+      "source_scope_label": "White; hollow-core",
+      "source_note": "Checked 2026-12-10 against Cortland's C16 White chart and exact manufacturer variants. Both printed diameters retained; calculations use published inches. Manufacturer-listed, not independently measured. No PE diameter inferred. Package lengths are listed configurations, not a stock guarantee.",
+      "search_text": "cortland c16 c-16 super braid hollow core white 80 lb",
+      "spool_sizes_yd": [
+        600,
+        1500,
+        3500,
+        5000
+      ],
+      "retail_packages": [
+        {
+          "yards": 600,
+          "color": "White",
+          "sku": "158009",
+          "variant_id": "34676314567",
+          "source_url": "https://www.cortlandline.com/products/c-16-super-braid-white?variant=34676314567"
+        },
+        {
+          "yards": 1500,
+          "color": "White",
+          "sku": "162501",
+          "variant_id": "34676534791",
+          "source_url": "https://www.cortlandline.com/products/c-16-super-braid-white?variant=34676534791"
+        },
+        {
+          "yards": 3500,
+          "color": "White",
+          "sku": "162662",
+          "variant_id": "43760082878680",
+          "source_url": "https://www.cortlandline.com/products/c-16-super-braid-white?variant=43760082878680"
+        },
+        {
+          "yards": 5000,
+          "color": "White",
+          "sku": "162136",
+          "variant_id": "45125798297816",
+          "source_url": "https://www.cortlandline.com/products/c-16-super-braid-white?variant=45125798297816"
+        }
+      ],
+      "retail_spools_verified": true,
+      "product_source_url": "https://www.cortlandline.com/products/c-16-super-braid-white",
+      "diameter_source_url": "https://www.cortlandline.com/products/c-16-super-braid-white",
+      "recommendation_eligible": false,
+      "reference_calibration_eligible": false
+    },
+    {
+      "id": "cortland-c16-super-braid-braid-100",
+      "brand": "Cortland",
+      "model": "C16 Super Braid",
+      "type": "Braid",
+      "lb": 100,
+      "dia_in": 0.018,
+      "dia_mm": 0.457,
+      "diameter_basis": "published-pair",
+      "published_diameter": {
+        "inches": ".018",
+        "millimeters": ".457"
+      },
+      "diameter_source": "manufacturer",
+      "construction": "hollow-core",
+      "strands": 16,
+      "role": "mainline",
+      "source_scope_label": "White; hollow-core",
+      "source_note": "Checked 2026-12-10 against Cortland's C16 White chart and exact manufacturer variants. Both printed diameters retained; calculations use published inches. Manufacturer-listed, not independently measured. No PE diameter inferred. Package lengths are listed configurations, not a stock guarantee.",
+      "search_text": "cortland c16 c-16 super braid hollow core white 100 lb",
+      "spool_sizes_yd": [
+        600,
+        1500,
+        3500,
+        5000
+      ],
+      "retail_packages": [
+        {
+          "yards": 600,
+          "color": "White",
+          "sku": "158016",
+          "variant_id": "34676534599",
+          "source_url": "https://www.cortlandline.com/products/c-16-super-braid-white?variant=34676534599"
+        },
+        {
+          "yards": 1500,
+          "color": "White",
+          "sku": "162518",
+          "variant_id": "34676534855",
+          "source_url": "https://www.cortlandline.com/products/c-16-super-braid-white?variant=34676534855"
+        },
+        {
+          "yards": 3500,
+          "color": "White",
+          "sku": "162679",
+          "variant_id": "43760085532888",
+          "source_url": "https://www.cortlandline.com/products/c-16-super-braid-white?variant=43760085532888"
+        },
+        {
+          "yards": 5000,
+          "color": "White",
+          "sku": "162143",
+          "variant_id": "45125798330584",
+          "source_url": "https://www.cortlandline.com/products/c-16-super-braid-white?variant=45125798330584"
+        }
+      ],
+      "retail_spools_verified": true,
+      "product_source_url": "https://www.cortlandline.com/products/c-16-super-braid-white",
+      "diameter_source_url": "https://www.cortlandline.com/products/c-16-super-braid-white",
+      "recommendation_eligible": false,
+      "reference_calibration_eligible": false
+    },
+    {
+      "id": "cortland-c16-super-braid-braid-130",
+      "brand": "Cortland",
+      "model": "C16 Super Braid",
+      "type": "Braid",
+      "lb": 130,
+      "dia_in": 0.02,
+      "dia_mm": 0.508,
+      "diameter_basis": "published-pair",
+      "published_diameter": {
+        "inches": ".020",
+        "millimeters": ".508"
+      },
+      "diameter_source": "manufacturer",
+      "construction": "hollow-core",
+      "strands": 16,
+      "role": "mainline",
+      "source_scope_label": "White; hollow-core",
+      "source_note": "Checked 2026-12-10 against Cortland's C16 White chart and exact manufacturer variants. Both printed diameters retained; calculations use published inches. Manufacturer-listed, not independently measured. No PE diameter inferred. Package lengths are listed configurations, not a stock guarantee.",
+      "search_text": "cortland c16 c-16 super braid hollow core white 130 lb",
+      "spool_sizes_yd": [
+        600,
+        1500,
+        3500,
+        5000
+      ],
+      "retail_packages": [
+        {
+          "yards": 600,
+          "color": "White",
+          "sku": "158023",
+          "variant_id": "34676534663",
+          "source_url": "https://www.cortlandline.com/products/c-16-super-braid-white?variant=34676534663"
+        },
+        {
+          "yards": 1500,
+          "color": "White",
+          "sku": "162525",
+          "variant_id": "34676534919",
+          "source_url": "https://www.cortlandline.com/products/c-16-super-braid-white?variant=34676534919"
+        },
+        {
+          "yards": 3500,
+          "color": "White",
+          "sku": "162686",
+          "variant_id": "43760086024408",
+          "source_url": "https://www.cortlandline.com/products/c-16-super-braid-white?variant=43760086024408"
+        },
+        {
+          "yards": 5000,
+          "color": "White",
+          "sku": "162150",
+          "variant_id": "45125798363352",
+          "source_url": "https://www.cortlandline.com/products/c-16-super-braid-white?variant=45125798363352"
+        }
+      ],
+      "retail_spools_verified": true,
+      "product_source_url": "https://www.cortlandline.com/products/c-16-super-braid-white",
+      "diameter_source_url": "https://www.cortlandline.com/products/c-16-super-braid-white",
+      "recommendation_eligible": false,
+      "reference_calibration_eligible": false
+    },
+    {
+      "id": "cortland-c16-super-braid-braid-200",
+      "brand": "Cortland",
+      "model": "C16 Super Braid",
+      "type": "Braid",
+      "lb": 200,
+      "dia_in": 0.026,
+      "dia_mm": 0.66,
+      "diameter_basis": "published-pair",
+      "published_diameter": {
+        "inches": ".026",
+        "millimeters": ".660"
+      },
+      "diameter_source": "manufacturer",
+      "construction": "hollow-core",
+      "strands": 16,
+      "role": "mainline",
+      "source_scope_label": "White; hollow-core",
+      "source_note": "Checked 2026-12-10 against Cortland's C16 White chart and exact manufacturer variants. Both printed diameters retained; calculations use published inches. Manufacturer-listed, not independently measured. No PE diameter inferred. Package lengths are listed configurations, not a stock guarantee.",
+      "search_text": "cortland c16 c-16 super braid hollow core white 200 lb",
+      "spool_sizes_yd": [
+        600,
+        1200,
+        2500
+      ],
+      "retail_packages": [
+        {
+          "yards": 600,
+          "color": "White",
+          "sku": "158030",
+          "variant_id": "35362822979751",
+          "source_url": "https://www.cortlandline.com/products/c-16-super-braid-white?variant=35362822979751"
+        },
+        {
+          "yards": 1200,
+          "color": "White",
+          "sku": "158078",
+          "variant_id": "31412163575872",
+          "source_url": "https://www.cortlandline.com/products/c-16-super-braid-white?variant=31412163575872"
+        },
+        {
+          "yards": 2500,
+          "color": "White",
+          "sku": "158115",
+          "variant_id": "43913779216600",
+          "source_url": "https://www.cortlandline.com/products/c-16-super-braid-white?variant=43913779216600"
+        }
+      ],
+      "retail_spools_verified": true,
+      "product_source_url": "https://www.cortlandline.com/products/c-16-super-braid-white",
+      "diameter_source_url": "https://www.cortlandline.com/products/c-16-super-braid-white",
+      "recommendation_eligible": false,
+      "reference_calibration_eligible": false
+    },
+    {
+      "id": "cortland-c16-super-braid-braid-300",
+      "brand": "Cortland",
+      "model": "C16 Super Braid",
+      "type": "Braid",
+      "lb": 300,
+      "dia_in": 0.036,
+      "dia_mm": 0.914,
+      "diameter_basis": "published-pair",
+      "published_diameter": {
+        "inches": ".036",
+        "millimeters": ".914"
+      },
+      "diameter_source": "manufacturer",
+      "construction": "hollow-core",
+      "strands": 16,
+      "role": "mainline",
+      "source_scope_label": "White; hollow-core",
+      "source_note": "Checked 2026-12-10 against Cortland's C16 White chart and exact manufacturer variants. Both printed diameters retained; calculations use published inches. Manufacturer-listed, not independently measured. No PE diameter inferred. Package lengths are listed configurations, not a stock guarantee.",
+      "search_text": "cortland c16 c-16 super braid hollow core white 300 lb",
+      "spool_sizes_yd": [
+        2400
+      ],
+      "retail_packages": [
+        {
+          "yards": 2400,
+          "color": "White",
+          "sku": "163188",
+          "variant_id": "45125798428888",
+          "source_url": "https://www.cortlandline.com/products/c-16-super-braid-white?variant=45125798428888"
+        }
+      ],
+      "retail_spools_verified": true,
+      "product_source_url": "https://www.cortlandline.com/products/c-16-super-braid-white",
+      "diameter_source_url": "https://www.cortlandline.com/products/c-16-super-braid-white",
+      "recommendation_eligible": false,
+      "reference_calibration_eligible": false
+    }
+  ]
+}

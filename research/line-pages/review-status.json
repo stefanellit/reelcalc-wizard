@@ -4569,5 +4569,281 @@
         1280
       ]
     }
+  },
+  "cortland-c16": {
+    "status": "audited-awaiting-bulk-release",
+    "browserAudit": true,
+    "sourcePack": "research/line-pages/cortland-c16.json",
+    "sourcePackSha256": "b7b9b79fa028b4f54df8d54a1ad93a227c878190ec1b2cf819d7a7d841414fde",
+    "independentReview": "research/line-pages/reviews/cortland-c16-source-review.json",
+    "independentReviewSha256": "d4e897b2de0a328b408a51c9fc0227e19967857895c7ee338cec219bfd8106a8",
+    "earlierBrowserEvidence": {
+      "proof": "research/offshore-hollow-core-2026-12-10/page-review.json",
+      "proofSha256": "ca0d951c32538a0064c6908616cd0a7a48a968b55b392afa44b41163beb65c47",
+      "surfaces": [
+        "offline-static",
+        "offline-native"
+      ],
+      "viewportWidths": [
+        390,
+        1440
+      ]
+    },
+    "notes": [
+      "Approved for local production preparation and hidden user import only. Not deployed, imported or publicly listed.",
+      "Original raw diameters, exact packages, source boundaries and offshore editorial copy retained."
+    ],
+    "browserEvidence": {
+      "proof": "research/line-pages/reviews/offshore-hollow-core-production-hosted-browser.json",
+      "proofSha256": "accc4258c7200c52b6ab06b9c1d3a7722e9884109e1a226b2a20478da3750ef6",
+      "surfaces": [
+        "hosted-component"
+      ],
+      "viewportWidths": [
+        390,
+        1440
+      ]
+    },
+    "importedBrowserEvidence": {
+      "proof": "research/line-pages/reviews/offshore-hollow-core-production-imported-browser.json",
+      "proofSha256": "ca2a10f2ffba5bf8e813e3df1104804eb4aa1617280b8424540404cd1e47c695",
+      "surfaces": [
+        "native-import-fixture"
+      ],
+      "viewportWidths": [
+        390,
+        1440
+      ]
+    }
+  },
+  "cortland-c12": {
+    "status": "audited-awaiting-bulk-release",
+    "browserAudit": true,
+    "sourcePack": "research/line-pages/cortland-c12.json",
+    "sourcePackSha256": "9e78a9d004afc8eec39042926bd11d8fad5973a158d9e7dc2ce98e37382d070a",
+    "independentReview": "research/offshore-hollow-core-2026-12-10/assigned/cortland-fins.json",
+    "independentReviewSha256": "2e17ade63223c6a86bbf61601d3921d775dbcd6ac6517c7817e23503871ff587",
+    "earlierBrowserEvidence": {
+      "proof": "research/offshore-hollow-core-2026-12-10/page-review.json",
+      "proofSha256": "ca0d951c32538a0064c6908616cd0a7a48a968b55b392afa44b41163beb65c47",
+      "surfaces": [
+        "offline-static",
+        "offline-native"
+      ],
+      "viewportWidths": [
+        390,
+        1440
+      ]
+    },
+    "notes": [
+      "Approved for local production preparation and hidden user import only. Not deployed, imported or publicly listed.",
+      "Original raw diameters, exact packages, source boundaries and offshore editorial copy retained."
+    ],
+    "browserEvidence": {
+      "proof": "research/line-pages/reviews/offshore-hollow-core-production-hosted-browser.json",
+      "proofSha256": "accc4258c7200c52b6ab06b9c1d3a7722e9884109e1a226b2a20478da3750ef6",
+      "surfaces": [
+        "hosted-component"
+      ],
+      "viewportWidths": [
+        390,
+        1440
+      ]
+    },
+    "importedBrowserEvidence": {
+      "proof": "research/line-pages/reviews/offshore-hollow-core-production-imported-browser.json",
+      "proofSha256": "ca2a10f2ffba5bf8e813e3df1104804eb4aa1617280b8424540404cd1e47c695",
+      "surfaces": [
+        "native-import-fixture"
+      ],
+      "viewportWidths": [
+        390,
+        1440
+      ]
+    }
+  },
+  "seaguar-threadlock": {
+    "status": "audited-awaiting-bulk-release",
+    "browserAudit": true,
+    "sourcePack": "research/line-pages/seaguar-threadlock.json",
+    "sourcePackSha256": "1ff8975da2d20d9ab11b0b0b2ffa83530757c48ed3589bbd535039909e610c91",
+    "independentReview": "research/offshore-hollow-core-2026-12-10/assigned/seaguar-tufline.json",
+    "independentReviewSha256": "1942a3c606e9f6ee931db55d6c04a881f99a6d6178c1bf9acdb02aeaf3ba770f",
+    "earlierBrowserEvidence": {
+      "proof": "research/offshore-hollow-core-2026-12-10/page-review.json",
+      "proofSha256": "ca0d951c32538a0064c6908616cd0a7a48a968b55b392afa44b41163beb65c47",
+      "surfaces": [
+        "offline-static",
+        "offline-native"
+      ],
+      "viewportWidths": [
+        390,
+        1440
+      ]
+    },
+    "notes": [
+      "Approved for local production preparation and hidden user import only. Not deployed, imported or publicly listed.",
+      "Original raw diameters, exact packages, source boundaries and offshore editorial copy retained."
+    ],
+    "browserEvidence": {
+      "proof": "research/line-pages/reviews/offshore-hollow-core-production-hosted-browser.json",
+      "proofSha256": "accc4258c7200c52b6ab06b9c1d3a7722e9884109e1a226b2a20478da3750ef6",
+      "surfaces": [
+        "hosted-component"
+      ],
+      "viewportWidths": [
+        390,
+        1440
+      ]
+    },
+    "importedBrowserEvidence": {
+      "proof": "research/line-pages/reviews/offshore-hollow-core-production-imported-browser.json",
+      "proofSha256": "ca2a10f2ffba5bf8e813e3df1104804eb4aa1617280b8424540404cd1e47c695",
+      "surfaces": [
+        "native-import-fixture"
+      ],
+      "viewportWidths": [
+        390,
+        1440
+      ]
+    }
+  },
+  "diamond-generation-3-hollow-core": {
+    "status": "audited-awaiting-bulk-release",
+    "browserAudit": true,
+    "sourcePack": "research/line-pages/diamond-generation-3-hollow-core.json",
+    "sourcePackSha256": "c84042a5de3d12c100aa91940449562e97fec63efe27d66b6af0c77a3ade6523",
+    "independentReview": "research/offshore-hollow-core-2026-12-10/assigned/diamond-additional.json",
+    "independentReviewSha256": "3731e6566e4da188db9a96fcbe8e6fe7d82990d8ce849eda450d4368048ad0fa",
+    "earlierBrowserEvidence": {
+      "proof": "research/offshore-hollow-core-2026-12-10/page-review.json",
+      "proofSha256": "ca0d951c32538a0064c6908616cd0a7a48a968b55b392afa44b41163beb65c47",
+      "surfaces": [
+        "offline-static",
+        "offline-native"
+      ],
+      "viewportWidths": [
+        390,
+        1440
+      ]
+    },
+    "notes": [
+      "Approved for local production preparation and hidden user import only. Not deployed, imported or publicly listed.",
+      "Original raw diameters, exact packages, source boundaries and offshore editorial copy retained."
+    ],
+    "browserEvidence": {
+      "proof": "research/line-pages/reviews/offshore-hollow-core-production-hosted-browser.json",
+      "proofSha256": "accc4258c7200c52b6ab06b9c1d3a7722e9884109e1a226b2a20478da3750ef6",
+      "surfaces": [
+        "hosted-component"
+      ],
+      "viewportWidths": [
+        390,
+        1440
+      ]
+    },
+    "importedBrowserEvidence": {
+      "proof": "research/line-pages/reviews/offshore-hollow-core-production-imported-browser.json",
+      "proofSha256": "ca2a10f2ffba5bf8e813e3df1104804eb4aa1617280b8424540404cd1e47c695",
+      "surfaces": [
+        "native-import-fixture"
+      ],
+      "viewportWidths": [
+        390,
+        1440
+      ]
+    }
+  },
+  "fins-hollow-core": {
+    "status": "audited-awaiting-bulk-release",
+    "browserAudit": true,
+    "sourcePack": "research/line-pages/fins-hollow-core.json",
+    "sourcePackSha256": "024a5a12cf22d63f67f2baaca96f521feba6504b114a47d3dbefa737b7235381",
+    "independentReview": "research/offshore-hollow-core-2026-12-10/assigned/cortland-fins.json",
+    "independentReviewSha256": "2e17ade63223c6a86bbf61601d3921d775dbcd6ac6517c7817e23503871ff587",
+    "earlierBrowserEvidence": {
+      "proof": "research/offshore-hollow-core-2026-12-10/page-review.json",
+      "proofSha256": "ca0d951c32538a0064c6908616cd0a7a48a968b55b392afa44b41163beb65c47",
+      "surfaces": [
+        "offline-static",
+        "offline-native"
+      ],
+      "viewportWidths": [
+        390,
+        1440
+      ]
+    },
+    "notes": [
+      "Approved for local production preparation and hidden user import only. Not deployed, imported or publicly listed.",
+      "Original raw diameters, exact packages, source boundaries and offshore editorial copy retained."
+    ],
+    "browserEvidence": {
+      "proof": "research/line-pages/reviews/offshore-hollow-core-production-hosted-browser.json",
+      "proofSha256": "accc4258c7200c52b6ab06b9c1d3a7722e9884109e1a226b2a20478da3750ef6",
+      "surfaces": [
+        "hosted-component"
+      ],
+      "viewportWidths": [
+        390,
+        1440
+      ]
+    },
+    "importedBrowserEvidence": {
+      "proof": "research/line-pages/reviews/offshore-hollow-core-production-imported-browser.json",
+      "proofSha256": "ca2a10f2ffba5bf8e813e3df1104804eb4aa1617280b8424540404cd1e47c695",
+      "surfaces": [
+        "native-import-fixture"
+      ],
+      "viewportWidths": [
+        390,
+        1440
+      ]
+    }
+  },
+  "tuf-line-guides-choice-hollow": {
+    "status": "audited-awaiting-bulk-release",
+    "browserAudit": true,
+    "sourcePack": "research/line-pages/tuf-line-guides-choice-hollow.json",
+    "sourcePackSha256": "10758072b9931f4b3272f941b837912afb76fa42ed8108f22da61917075416b3",
+    "independentReview": "research/offshore-hollow-core-2026-12-10/assigned/seaguar-tufline.json",
+    "independentReviewSha256": "1942a3c606e9f6ee931db55d6c04a881f99a6d6178c1bf9acdb02aeaf3ba770f",
+    "earlierBrowserEvidence": {
+      "proof": "research/offshore-hollow-core-2026-12-10/page-review.json",
+      "proofSha256": "ca0d951c32538a0064c6908616cd0a7a48a968b55b392afa44b41163beb65c47",
+      "surfaces": [
+        "offline-static",
+        "offline-native"
+      ],
+      "viewportWidths": [
+        390,
+        1440
+      ]
+    },
+    "notes": [
+      "Approved for local production preparation and hidden user import only. Not deployed, imported or publicly listed.",
+      "Original raw diameters, exact packages, source boundaries and offshore editorial copy retained."
+    ],
+    "browserEvidence": {
+      "proof": "research/line-pages/reviews/offshore-hollow-core-production-hosted-browser.json",
+      "proofSha256": "accc4258c7200c52b6ab06b9c1d3a7722e9884109e1a226b2a20478da3750ef6",
+      "surfaces": [
+        "hosted-component"
+      ],
+      "viewportWidths": [
+        390,
+        1440
+      ]
+    },
+    "importedBrowserEvidence": {
+      "proof": "research/line-pages/reviews/offshore-hollow-core-production-imported-browser.json",
+      "proofSha256": "ca2a10f2ffba5bf8e813e3df1104804eb4aa1617280b8424540404cd1e47c695",
+      "surfaces": [
+        "native-import-fixture"
+      ],
+      "viewportWidths": [
+        390,
+        1440
+      ]
+    }
   }
 }

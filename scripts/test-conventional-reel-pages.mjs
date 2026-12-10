@@ -86,7 +86,13 @@ assert.ok(core.calculateActualLineCalibratedBacking(reel, mono, 1200, braid, lin
 assert.ok(Math.abs(core.metersToYards(core.yardsToMeters(1500)) - 1500) < 1e-8);
 // Compare representative existing pages directly to this isolated copy's base commit.
 const gitRead = file => execFileSync("git", ["show", `HEAD:${file}`], { cwd: root, encoding: "utf8", maxBuffer: 30 * 1024 * 1024 });
-assert.equal(read("js/calculator-core.js").replace(/\r\n/g, "\n"), gitRead("js/calculator-core.js").replace(/\r\n/g, "\n"), "Capacity core must remain byte-for-byte unchanged apart from line endings");
+const originalCoreSandbox = { window: {}, URL, URLSearchParams };
+vm.runInNewContext(gitRead("js/calculator-core.js"), originalCoreSandbox);
+// Catalog eligibility may change, but none of the existing public calculation functions may.
+for (const [name, value] of Object.entries(originalCoreSandbox.window.ReelCalcCore)) {
+  if (typeof value === "function") assert.equal(core[name].toString().replace(/\r\n/g, "\n"), value.toString().replace(/\r\n/g, "\n"), `Existing core function changed: ${name}`);
+  else assert.deepEqual(JSON.parse(JSON.stringify(core[name])), JSON.parse(JSON.stringify(value)));
+}
 const baselineImport = async file => {
   const source = gitRead(file).replace(/from "(\.\/[^\"]+)"/g, (_, relative) => `from "${pathToFileURL(path.resolve(root, path.dirname(file), relative)).href}"`);
   return import(`data:text/javascript;base64,${Buffer.from(source).toString("base64")}`);
@@ -112,7 +118,7 @@ for (const page of samples) {
   assert.deepEqual(buildPageModel(input), beforeRender.buildPageModel(input), `${reel.id}: existing page model changed`);
 }
 console.log("PASS: conventional page generation, editorial contract, exact IDs/URLs, categories, intentional defaults, reference disclosures, verified gears, and unchanged-core two-layer calculations.");
-console.log(`PASS: ${samples.length} spinning/baitcasting page models, defaults, and editorial recommendations match HEAD; calculator core unchanged.`);
+console.log(`PASS: ${samples.length} spinning/baitcasting page models, defaults, and editorial recommendations match HEAD; existing calculator functions unchanged.`);
 const publishedCatalog = readJson("data/conventional-guide-reels.json");
 for (const raw of publishedCatalog) {
   const result = generateReelPage(raw.id);

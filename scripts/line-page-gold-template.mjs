@@ -6,7 +6,7 @@ export function buildGoldLinePage(productId, product, records, helpers) {
   const chart = records.map(line => `<tr data-chart-line="${e(line.id)}">
     <th scope="row"><button type="button" class="rc-chart-pick" data-select-line="${e(line.id)}" aria-label="Use ${e(name)} ${e(line.lb)} lb" aria-pressed="false" disabled>${e(line.lb)} lb</button></th>
     <td>${Number(line.dia_in).toFixed(6).replace(/(\.\d{3,}?)0+$/, "$1")}</td><td>${Number(line.dia_mm).toFixed(4).replace(/(\.\d{3})0$/, "$1")}</td>
-    <td>${e((line.spool_sizes_yd || []).map(yards => { const pack = (line.retail_packages || []).find(p => p.yards === yards); return pack ? `${pack.meters} m (about ${yards} yd)` : yards; }).join(", "))}</td>
+    <td>${e((line.spool_sizes_yd || []).map(yards => { const pack = (line.retail_packages || []).find(p => p.yards === yards); return Number(pack?.meters) > 0 ? `${pack.meters} m (about ${yards} yd)` : yards; }).join(", "))}</td>
   </tr>`).join("\n");
   const notes = product.spoolingGuide.map(item => `<div><h3>${e(item.title)}</h3><p>${e(item.text)}</p>${item.url ? `<a href="${e(item.url)}" data-internal-destination="spooling_guide">${e(item.linkText)}</a>` : ""}</div>`).join("\n");
   const strengthGuide = product.strengthGuide.map(text => `<p>${e(text)}</p>`).join("\n");
@@ -44,7 +44,7 @@ export function buildGoldLinePage(productId, product, records, helpers) {
       <h1>${e(product.h1)}</h1>
       <p class="rc-product-subtitle">Diameter chart, reel capacity &amp; backing guide</p>
       <div class="rc-product-overview">
-        <figure class="rc-product-figure"><img src="../../${e(product.localImagePath)}" alt="${e(product.imageAlt)}" width="160" height="160" loading="eager">${product.imageCaption ? `<figcaption>${e(product.imageCaption)}</figcaption>` : ""}</figure>
+        <figure class="rc-product-figure"><img src="${product.localImagePath ? `../../${e(product.localImagePath)}` : e(product.imageUrl || '')}" alt="${e(product.imageAlt)}" width="160" height="160" loading="eager">${product.imageCaption ? `<figcaption>${e(product.imageCaption)}</figcaption>` : ""}</figure>
         <div><p class="rc-product-summary">${e(product.quickSummary)}</p><dl class="rc-product-specs"><div><dt>Construction</dt><dd>${e(product.construction)}</dd></div><div><dt>Listed strengths</dt><dd>${records.length === 1 ? e(records[0].lb) : `${e(records[0].lb)}-${e(records.at(-1).lb)}`} lb</dd></div><div><dt>Line type</dt><dd>${e(product.lineType)} main line</dd></div></dl></div>
       </div>
       <section class="rc-product-fit" aria-labelledby="product-fit-title"><h2 id="product-fit-title">${e(product.suitabilityTitle)}</h2><p>${e(product.suitabilitySummary)}</p></section>

@@ -134,7 +134,7 @@
     document.head.appendChild(link);
   }
   function catalog() {
-    if (!lineDataPromise) lineDataPromise = fetch(new URL("data/lines.json", assetBase).href, { credentials: "omit" })
+    if (!lineDataPromise) lineDataPromise = fetch(new URL("data/lines.json?v=hollow-core-20261210", assetBase).href, { credentials: "omit" })
       .then(function(response) { if (!response.ok) throw new Error("Line catalog unavailable"); return response.json(); })
       .then(function(data) { if (!Array.isArray(data)) throw new Error("Invalid line catalog"); return data; })
       .catch(function() { return []; });
@@ -275,20 +275,33 @@
       summary.appendChild(link);
     }
     (group.querySelector(".step-heading") || group.querySelector("h3")).after(summary);
+    var catalogLine = null;
     function guide() {
-      if (!global.ReelCalcLineGuides) return;
-      catalog().then(function(lines) {
-        if (!summary.isConnected) return;
-        var matches = lines.filter(function(line) {
-          return (!selection.lineId || line.id === selection.lineId) && nameOf(line) + scopeOf(line) === selection.name &&
-            Number(line.lb) === selection.lb && material(line.type) === selection.type &&
-            (selection.unit === "mm" ? format(line.dia_mm, 3) === format(selection.diameter, 3)
-              : format(line.dia_in, 4) === format(selection.diameter, 4));
-        });
-        global.ReelCalcLineGuides.showAfter(detail, matches.length === 1 ? matches[0] : null,
-          { source: usesPE ? "pe_calculator" : "homepage_calculator", role: "main" });
-      });
+      if (!summary.isConnected || !global.ReelCalcLineGuides) return;
+      global.ReelCalcLineGuides.showAfter(detail, catalogLine,
+        { source: usesPE ? "pe_calculator" : "homepage_calculator", role: "main" });
     }
+    // Resolve catalog metadata even when the optional guide-link script is unavailable.
+    catalog().then(function(lines) {
+      if (!summary.isConnected) return;
+      var matches = lines.filter(function(line) {
+        return (!selection.lineId || line.id === selection.lineId) && nameOf(line) + scopeOf(line) === selection.name &&
+          Number(line.lb) === selection.lb && material(line.type) === selection.type &&
+          (selection.unit === "mm" ? format(line.dia_mm, 3) === format(selection.diameter, 3)
+            : format(line.dia_in, 4) === format(selection.diameter, 4));
+      });
+      catalogLine = matches.length === 1 ? matches[0] : null;
+      var warning = !usesPE && global.ReelCalcCore && global.ReelCalcCore.hollowCoreWarning
+        ? global.ReelCalcCore.hollowCoreWarning(catalogLine) : "";
+      if (warning) {
+        var notice = document.createElement("p");
+        notice.className = "rc-line-note";
+        notice.dataset.hollowCoreWarning = "main";
+        notice.textContent = warning;
+        summary.appendChild(notice);
+      }
+      guide();
+    });
     guide();
     document.addEventListener("reelcalc:line-guides-ready", guide, { once: true });
     return summary;
@@ -307,7 +320,12 @@
     var group = diameter.closest(".calc-group");
     var summary = loadedSummary(group, selection, false);
     diameter.addEventListener("input", function() { summary.remove(); });
+    diameter.addEventListener("change", function() { summary.remove(); });
     root.querySelector("#workingTypeSegment").addEventListener("click", function() { summary.remove(); });
+    root.addEventListener("click", function(event) {
+      var suggestion = event.target.closest('[data-diameter-action="suggestion"]');
+      if (suggestion && suggestion.dataset.inputId === "mainDiameter") summary.remove();
+    });
     root.dataset.reelcalcLinePreloaded = "true";
     if (global.location.hash === "#reelcalc-homepage-calculator") root.scrollIntoView({ block: "start" });
     return true;

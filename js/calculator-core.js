@@ -560,6 +560,8 @@
     var byStrength = new Map();
     catalog.forEach(function(line) {
       if (!isBraidLine(line)) return;
+      // Specialist additions can be selectable without recalibrating unrelated braid ratings.
+      if (line.calibration_eligible === false || line.reference_calibration_eligible === false) return;
       var lb = Number(line.lb);
       var diameter = Number(line.dia_in);
       if (!(lb > 0) || !(diameter > 0)) return;
@@ -1145,7 +1147,14 @@
     };
   }
 
+  function hollowCoreWarning(line) {
+    return line && line.construction === "hollow-core"
+      ? "Hollow-core braid capacity is estimated using the manufacturer's published diameter. Actual capacity may vary with braid construction, spooling tension and compression. Confirm final spool fill before cutting line or purchasing bulk quantities." + (line.manufacturer_use_note ? " " + line.manufacturer_use_note : "")
+      : "";
+  }
+
   global.ReelCalcCore = {
+    hollowCoreWarning: hollowCoreWarning,
     ENGINE_VERSION: ENGINE_VERSION,
     YARDS_PER_METER: YARDS_PER_METER,
     MM_PER_INCH: MM_PER_INCH,

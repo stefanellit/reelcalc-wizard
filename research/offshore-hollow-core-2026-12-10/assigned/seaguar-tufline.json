@@ -1,0 +1,2493 @@
+{
+  "schema_version": 1,
+  "assignment": "A: Seaguar Threadlock; TUF-Line Guide's Choice; separate Mustad ML02 inspection",
+  "checkedAt": "2026-12-10",
+  "research_date": "2026-12-10",
+  "generated_at_utc": "2026-12-10T14:50:42.828Z",
+  "status": "verified-research-only-not-published",
+  "isolated_checkout": "C:\\Users\\Tyler\\Documents\\reelcalc WIZARD\\tmp\\offshore-hollow-core-2026-12-10",
+  "integration_note": "rows contains the final admitted records; held_rows must not be integrated. No production files are modified by this report builder.",
+  "summary": {
+    "admitted_strength_records": 10,
+    "admitted_exact_packages": 25,
+    "held_strength_records": 7,
+    "seaguar_200_status": "held",
+    "availability_is_guarantee": false
+  },
+  "policy": {
+    "diameters": "Keep manufacturer-printed inches and millimeters verbatim in published_diameter. dia_in and dia_mm are numeric parses of those same printed values, never conversions. Calculations prefer published inches.",
+    "pair_consistency": "Use overlap of rounding intervals at each source's displayed decimal precision; do not apply a tiny fixed absolute-difference threshold. This diagnostic cannot resolve a separate true conflicting chart or override an explicit hold.",
+    "provenance": "Manufacturer product pages, public manufacturer Shopify variant responses, and a Seaguar-authored catalog mirrored by Unilog. No retailer diameter is admitted. Cached web results are supplemental discovery only.",
+    "packages": "Exact strength/color/length/SKU/variant joins only. No family-level Cartesian expansion. A listed or available variant is not a stock, shipping, performance or future-availability guarantee.",
+    "inference_prohibited": "No PE/mono equivalents, measured-diameter claims, hollow-core packing factors, material substitutions or transfer of TP diameter values to ML02.",
+    "scope": "Research artifacts only inside assigned/. No publication, deploy, push, merge, Squarespace work, release pointer changes, main data edits or calculator edits."
+  },
+  "rows": [
+    {
+      "id": "seaguar-threadlock-braid-50",
+      "status": "admitted",
+      "brand": "Seaguar",
+      "model": "Threadlock",
+      "type": "Braid",
+      "lb": 50,
+      "dia_in": 0.015,
+      "dia_mm": 0.37,
+      "diameter_basis": "published-pair",
+      "diameter_source": "manufacturer",
+      "published_diameter": {
+        "inches": ".015",
+        "millimeters": ".370"
+      },
+      "calculation_unit_preference": "in",
+      "printed_pair_rounding_check": {
+        "method": "decimal-rounding-interval-overlap",
+        "inches_interval": [
+          0.0145,
+          0.0155
+        ],
+        "inches_interval_in_mm": [
+          0.3683,
+          0.3937
+        ],
+        "millimeters_interval": [
+          0.3695,
+          0.3705
+        ],
+        "intervals_overlap": true,
+        "note": "Intervals are a consistency diagnostic, not measured tolerances. Both printed values remain unchanged."
+      },
+      "construction": "hollow-core",
+      "strands": 16,
+      "role": "mainline",
+      "color_scope": [
+        "White",
+        "Blue"
+      ],
+      "source_scope_label": "White and Blue only; 16-strand hollow-core mainline",
+      "spool_sizes_yd": [
+        600,
+        2500
+      ],
+      "retail_packages": [
+        {
+          "yards": 600,
+          "length_unit": "yd",
+          "length_printed": "600 YDS",
+          "color": "White",
+          "sku": "50S16W600",
+          "variant_id": "42982634815707",
+          "manufacturer_product_id": "7701264203995",
+          "variant_title_printed": "White / 50LB .015 in. /.370 mm dia. / 600 YDS",
+          "source_url": "https://seaguar.com/products/threadlock?variant=42982634815707",
+          "source_json_url": "https://seaguar.com/products/threadlock.json",
+          "source_js_url": "https://seaguar.com/products/threadlock.js",
+          "evidence_files": [
+            "research/offshore-hollow-core-2026-12-10/assigned/seaguar-tufline-a-seaguar-product.json",
+            "research/offshore-hollow-core-2026-12-10/assigned/seaguar-tufline-a-seaguar-product.js",
+            "research/offshore-hollow-core-2026-12-10/assigned/seaguar-tufline-a-seaguar-page.html"
+          ],
+          "image_manufacturer_url": "https://cdn.shopify.com/s/files/1/0646/6548/5531/products/Seaguar_pkg_ThreadlockWhite-main.png?v=1655833401",
+          "image_scope": "Manufacturer product/color image, not proof of the pictured strength or spool length.",
+          "availability": {
+            "shopify_js_available": true,
+            "guarantee": false,
+            "checked_at": "2026-12-10"
+          },
+          "manufacturer_option_printed": "50LB .015 in. /.370 mm dia."
+        },
+        {
+          "yards": 2500,
+          "length_unit": "yd",
+          "length_printed": "2500 YDS",
+          "color": "White",
+          "sku": "50S16W2500",
+          "variant_id": "42982635208923",
+          "manufacturer_product_id": "7701264203995",
+          "variant_title_printed": "White / 50LB .015 in. /.370 mm dia. / 2500 YDS",
+          "source_url": "https://seaguar.com/products/threadlock?variant=42982635208923",
+          "source_json_url": "https://seaguar.com/products/threadlock.json",
+          "source_js_url": "https://seaguar.com/products/threadlock.js",
+          "evidence_files": [
+            "research/offshore-hollow-core-2026-12-10/assigned/seaguar-tufline-a-seaguar-product.json",
+            "research/offshore-hollow-core-2026-12-10/assigned/seaguar-tufline-a-seaguar-product.js",
+            "research/offshore-hollow-core-2026-12-10/assigned/seaguar-tufline-a-seaguar-page.html"
+          ],
+          "image_manufacturer_url": "https://cdn.shopify.com/s/files/1/0646/6548/5531/products/Seaguar_pkg_ThreadlockWhite-main.png?v=1655833401",
+          "image_scope": "Manufacturer product/color image, not proof of the pictured strength or spool length.",
+          "availability": {
+            "shopify_js_available": true,
+            "guarantee": false,
+            "checked_at": "2026-12-10"
+          },
+          "manufacturer_option_printed": "50LB .015 in. /.370 mm dia."
+        },
+        {
+          "yards": 600,
+          "length_unit": "yd",
+          "length_printed": "600 YDS",
+          "color": "Blue",
+          "sku": "50S16B600",
+          "variant_id": "42982635012315",
+          "manufacturer_product_id": "7701264203995",
+          "variant_title_printed": "Blue / 50LB .015 in. /.370 mm dia. / 600 YDS",
+          "source_url": "https://seaguar.com/products/threadlock?variant=42982635012315",
+          "source_json_url": "https://seaguar.com/products/threadlock.json",
+          "source_js_url": "https://seaguar.com/products/threadlock.js",
+          "evidence_files": [
+            "research/offshore-hollow-core-2026-12-10/assigned/seaguar-tufline-a-seaguar-product.json",
+            "research/offshore-hollow-core-2026-12-10/assigned/seaguar-tufline-a-seaguar-product.js",
+            "research/offshore-hollow-core-2026-12-10/assigned/seaguar-tufline-a-seaguar-page.html"
+          ],
+          "image_manufacturer_url": "https://cdn.shopify.com/s/files/1/0646/6548/5531/products/Seaguar_pkg_ThreadlockBlue-main.png?v=1655833401",
+          "image_scope": "Manufacturer product/color image, not proof of the pictured strength or spool length.",
+          "availability": {
+            "shopify_js_available": true,
+            "guarantee": false,
+            "checked_at": "2026-12-10"
+          },
+          "manufacturer_option_printed": "50LB .015 in. /.370 mm dia."
+        },
+        {
+          "yards": 2500,
+          "length_unit": "yd",
+          "length_printed": "2500 YDS",
+          "color": "Blue",
+          "sku": "50S16B2500",
+          "variant_id": "42982635405531",
+          "manufacturer_product_id": "7701264203995",
+          "variant_title_printed": "Blue / 50LB .015 in. /.370 mm dia. / 2500 YDS",
+          "source_url": "https://seaguar.com/products/threadlock?variant=42982635405531",
+          "source_json_url": "https://seaguar.com/products/threadlock.json",
+          "source_js_url": "https://seaguar.com/products/threadlock.js",
+          "evidence_files": [
+            "research/offshore-hollow-core-2026-12-10/assigned/seaguar-tufline-a-seaguar-product.json",
+            "research/offshore-hollow-core-2026-12-10/assigned/seaguar-tufline-a-seaguar-product.js",
+            "research/offshore-hollow-core-2026-12-10/assigned/seaguar-tufline-a-seaguar-page.html"
+          ],
+          "image_manufacturer_url": "https://cdn.shopify.com/s/files/1/0646/6548/5531/products/Seaguar_pkg_ThreadlockBlue-main.png?v=1655833401",
+          "image_scope": "Manufacturer product/color image, not proof of the pictured strength or spool length.",
+          "availability": {
+            "shopify_js_available": true,
+            "guarantee": false,
+            "checked_at": "2026-12-10"
+          },
+          "manufacturer_option_printed": "50LB .015 in. /.370 mm dia."
+        }
+      ],
+      "source_urls": [
+        "https://seaguar.com/products/threadlock",
+        "https://seaguar.com/products/threadlock.json",
+        "https://seaguar.com/products/threadlock.js",
+        "https://assets.unilogcorp.com/187/ITEM/DOC/SeaGuar_102802877_Catalog.pdf#page=8"
+      ],
+      "diameter_evidence_files": [
+        "research/offshore-hollow-core-2026-12-10/assigned/seaguar-tufline-a-seaguar-product.json",
+        "research/offshore-hollow-core-2026-12-10/assigned/seaguar-tufline-a-seaguar-catalog.pdf",
+        "research/offshore-hollow-core-2026-12-10/assigned/seaguar-tufline-a-catalog-page8.png"
+      ],
+      "catalog_locator": "PDF page 8 (zero-based page 7), printed page 15, Threadlock diameter/order-number table",
+      "image_manufacturer_url": "https://cdn.shopify.com/s/files/1/0646/6548/5531/products/Seaguar_pkg_ThreadlockWhite-main.png?v=1655833401",
+      "source_note": "Both current manufacturer option and manufacturer catalog agree. Preserve both printed diameters; use printed inches for calculations. White/Blue package combinations independently enumerated by SKU, not a Cartesian expansion. Manufacturer-listed, not measured. Availability is not a guarantee.",
+      "conflicts": []
+    },
+    {
+      "id": "seaguar-threadlock-braid-60",
+      "status": "admitted",
+      "brand": "Seaguar",
+      "model": "Threadlock",
+      "type": "Braid",
+      "lb": 60,
+      "dia_in": 0.016,
+      "dia_mm": 0.405,
+      "diameter_basis": "published-pair",
+      "diameter_source": "manufacturer",
+      "published_diameter": {
+        "inches": ".016",
+        "millimeters": ".405"
+      },
+      "calculation_unit_preference": "in",
+      "printed_pair_rounding_check": {
+        "method": "decimal-rounding-interval-overlap",
+        "inches_interval": [
+          0.0155,
+          0.0165
+        ],
+        "inches_interval_in_mm": [
+          0.3937,
+          0.4191
+        ],
+        "millimeters_interval": [
+          0.4045,
+          0.4055
+        ],
+        "intervals_overlap": true,
+        "note": "Intervals are a consistency diagnostic, not measured tolerances. Both printed values remain unchanged."
+      },
+      "construction": "hollow-core",
+      "strands": 16,
+      "role": "mainline",
+      "color_scope": [
+        "White",
+        "Blue"
+      ],
+      "source_scope_label": "White and Blue only; 16-strand hollow-core mainline",
+      "spool_sizes_yd": [
+        600,
+        2500
+      ],
+      "retail_packages": [
+        {
+          "yards": 600,
+          "length_unit": "yd",
+          "length_printed": "600 YDS",
+          "color": "White",
+          "sku": "60S16W600",
+          "variant_id": "42982634848475",
+          "manufacturer_product_id": "7701264203995",
+          "variant_title_printed": "White / 60LB .016 in. /.405 mm dia. / 600 YDS",
+          "source_url": "https://seaguar.com/products/threadlock?variant=42982634848475",
+          "source_json_url": "https://seaguar.com/products/threadlock.json",
+          "source_js_url": "https://seaguar.com/products/threadlock.js",
+          "evidence_files": [
+            "research/offshore-hollow-core-2026-12-10/assigned/seaguar-tufline-a-seaguar-product.json",
+            "research/offshore-hollow-core-2026-12-10/assigned/seaguar-tufline-a-seaguar-product.js",
+            "research/offshore-hollow-core-2026-12-10/assigned/seaguar-tufline-a-seaguar-page.html"
+          ],
+          "image_manufacturer_url": "https://cdn.shopify.com/s/files/1/0646/6548/5531/products/Seaguar_pkg_ThreadlockWhite-main.png?v=1655833401",
+          "image_scope": "Manufacturer product/color image, not proof of the pictured strength or spool length.",
+          "availability": {
+            "shopify_js_available": true,
+            "guarantee": false,
+            "checked_at": "2026-12-10"
+          },
+          "manufacturer_option_printed": "60LB .016 in. /.405 mm dia."
+        },
+        {
+          "yards": 2500,
+          "length_unit": "yd",
+          "length_printed": "2500 YDS",
+          "color": "White",
+          "sku": "60S16W2500",
+          "variant_id": "42982635241691",
+          "manufacturer_product_id": "7701264203995",
+          "variant_title_printed": "White / 60LB .016 in. /.405 mm dia. / 2500 YDS",
+          "source_url": "https://seaguar.com/products/threadlock?variant=42982635241691",
+          "source_json_url": "https://seaguar.com/products/threadlock.json",
+          "source_js_url": "https://seaguar.com/products/threadlock.js",
+          "evidence_files": [
+            "research/offshore-hollow-core-2026-12-10/assigned/seaguar-tufline-a-seaguar-product.json",
+            "research/offshore-hollow-core-2026-12-10/assigned/seaguar-tufline-a-seaguar-product.js",
+            "research/offshore-hollow-core-2026-12-10/assigned/seaguar-tufline-a-seaguar-page.html"
+          ],
+          "image_manufacturer_url": "https://cdn.shopify.com/s/files/1/0646/6548/5531/products/Seaguar_pkg_ThreadlockWhite-main.png?v=1655833401",
+          "image_scope": "Manufacturer product/color image, not proof of the pictured strength or spool length.",
+          "availability": {
+            "shopify_js_available": true,
+            "guarantee": false,
+            "checked_at": "2026-12-10"
+          },
+          "manufacturer_option_printed": "60LB .016 in. /.405 mm dia."
+        },
+        {
+          "yards": 600,
+          "length_unit": "yd",
+          "length_printed": "600 YDS",
+          "color": "Blue",
+          "sku": "60S16B600",
+          "variant_id": "42982635045083",
+          "manufacturer_product_id": "7701264203995",
+          "variant_title_printed": "Blue / 60LB .016 in. /.405 mm dia. / 600 YDS",
+          "source_url": "https://seaguar.com/products/threadlock?variant=42982635045083",
+          "source_json_url": "https://seaguar.com/products/threadlock.json",
+          "source_js_url": "https://seaguar.com/products/threadlock.js",
+          "evidence_files": [
+            "research/offshore-hollow-core-2026-12-10/assigned/seaguar-tufline-a-seaguar-product.json",
+            "research/offshore-hollow-core-2026-12-10/assigned/seaguar-tufline-a-seaguar-product.js",
+            "research/offshore-hollow-core-2026-12-10/assigned/seaguar-tufline-a-seaguar-page.html"
+          ],
+          "image_manufacturer_url": "https://cdn.shopify.com/s/files/1/0646/6548/5531/products/Seaguar_pkg_ThreadlockBlue-main.png?v=1655833401",
+          "image_scope": "Manufacturer product/color image, not proof of the pictured strength or spool length.",
+          "availability": {
+            "shopify_js_available": true,
+            "guarantee": false,
+            "checked_at": "2026-12-10"
+          },
+          "manufacturer_option_printed": "60LB .016 in. /.405 mm dia."
+        },
+        {
+          "yards": 2500,
+          "length_unit": "yd",
+          "length_printed": "2500 YDS",
+          "color": "Blue",
+          "sku": "60S16B2500",
+          "variant_id": "42982635438299",
+          "manufacturer_product_id": "7701264203995",
+          "variant_title_printed": "Blue / 60LB .016 in. /.405 mm dia. / 2500 YDS",
+          "source_url": "https://seaguar.com/products/threadlock?variant=42982635438299",
+          "source_json_url": "https://seaguar.com/products/threadlock.json",
+          "source_js_url": "https://seaguar.com/products/threadlock.js",
+          "evidence_files": [
+            "research/offshore-hollow-core-2026-12-10/assigned/seaguar-tufline-a-seaguar-product.json",
+            "research/offshore-hollow-core-2026-12-10/assigned/seaguar-tufline-a-seaguar-product.js",
+            "research/offshore-hollow-core-2026-12-10/assigned/seaguar-tufline-a-seaguar-page.html"
+          ],
+          "image_manufacturer_url": "https://cdn.shopify.com/s/files/1/0646/6548/5531/products/Seaguar_pkg_ThreadlockBlue-main.png?v=1655833401",
+          "image_scope": "Manufacturer product/color image, not proof of the pictured strength or spool length.",
+          "availability": {
+            "shopify_js_available": true,
+            "guarantee": false,
+            "checked_at": "2026-12-10"
+          },
+          "manufacturer_option_printed": "60LB .016 in. /.405 mm dia."
+        }
+      ],
+      "source_urls": [
+        "https://seaguar.com/products/threadlock",
+        "https://seaguar.com/products/threadlock.json",
+        "https://seaguar.com/products/threadlock.js",
+        "https://assets.unilogcorp.com/187/ITEM/DOC/SeaGuar_102802877_Catalog.pdf#page=8"
+      ],
+      "diameter_evidence_files": [
+        "research/offshore-hollow-core-2026-12-10/assigned/seaguar-tufline-a-seaguar-product.json",
+        "research/offshore-hollow-core-2026-12-10/assigned/seaguar-tufline-a-seaguar-catalog.pdf",
+        "research/offshore-hollow-core-2026-12-10/assigned/seaguar-tufline-a-catalog-page8.png"
+      ],
+      "catalog_locator": "PDF page 8 (zero-based page 7), printed page 15, Threadlock diameter/order-number table",
+      "image_manufacturer_url": "https://cdn.shopify.com/s/files/1/0646/6548/5531/products/Seaguar_pkg_ThreadlockWhite-main.png?v=1655833401",
+      "source_note": "Both current manufacturer option and manufacturer catalog agree. Preserve both printed diameters; use printed inches for calculations. White/Blue package combinations independently enumerated by SKU, not a Cartesian expansion. Manufacturer-listed, not measured. Availability is not a guarantee.",
+      "conflicts": []
+    },
+    {
+      "id": "seaguar-threadlock-braid-80",
+      "status": "admitted",
+      "brand": "Seaguar",
+      "model": "Threadlock",
+      "type": "Braid",
+      "lb": 80,
+      "dia_in": 0.019,
+      "dia_mm": 0.47,
+      "diameter_basis": "published-pair",
+      "diameter_source": "manufacturer",
+      "published_diameter": {
+        "inches": ".019",
+        "millimeters": ".470"
+      },
+      "calculation_unit_preference": "in",
+      "printed_pair_rounding_check": {
+        "method": "decimal-rounding-interval-overlap",
+        "inches_interval": [
+          0.0185,
+          0.0195
+        ],
+        "inches_interval_in_mm": [
+          0.4699,
+          0.4953
+        ],
+        "millimeters_interval": [
+          0.4695,
+          0.4705
+        ],
+        "intervals_overlap": true,
+        "note": "Intervals are a consistency diagnostic, not measured tolerances. Both printed values remain unchanged."
+      },
+      "construction": "hollow-core",
+      "strands": 16,
+      "role": "mainline",
+      "color_scope": [
+        "White",
+        "Blue"
+      ],
+      "source_scope_label": "White and Blue only; 16-strand hollow-core mainline",
+      "spool_sizes_yd": [
+        600,
+        2500
+      ],
+      "retail_packages": [
+        {
+          "yards": 600,
+          "length_unit": "yd",
+          "length_printed": "600 YDS",
+          "color": "White",
+          "sku": "80S16W600",
+          "variant_id": "42982634881243",
+          "manufacturer_product_id": "7701264203995",
+          "variant_title_printed": "White / 80LB .019 in. /.470 mm dia. / 600 YDS",
+          "source_url": "https://seaguar.com/products/threadlock?variant=42982634881243",
+          "source_json_url": "https://seaguar.com/products/threadlock.json",
+          "source_js_url": "https://seaguar.com/products/threadlock.js",
+          "evidence_files": [
+            "research/offshore-hollow-core-2026-12-10/assigned/seaguar-tufline-a-seaguar-product.json",
+            "research/offshore-hollow-core-2026-12-10/assigned/seaguar-tufline-a-seaguar-product.js",
+            "research/offshore-hollow-core-2026-12-10/assigned/seaguar-tufline-a-seaguar-page.html"
+          ],
+          "image_manufacturer_url": "https://cdn.shopify.com/s/files/1/0646/6548/5531/products/Seaguar_pkg_ThreadlockWhite-main.png?v=1655833401",
+          "image_scope": "Manufacturer product/color image, not proof of the pictured strength or spool length.",
+          "availability": {
+            "shopify_js_available": true,
+            "guarantee": false,
+            "checked_at": "2026-12-10"
+          },
+          "manufacturer_option_printed": "80LB .019 in. /.470 mm dia."
+        },
+        {
+          "yards": 2500,
+          "length_unit": "yd",
+          "length_printed": "2500 YDS",
+          "color": "White",
+          "sku": "80S16W2500",
+          "variant_id": "42982635274459",
+          "manufacturer_product_id": "7701264203995",
+          "variant_title_printed": "White / 80LB .019 in. /.470 mm dia. / 2500 YDS",
+          "source_url": "https://seaguar.com/products/threadlock?variant=42982635274459",
+          "source_json_url": "https://seaguar.com/products/threadlock.json",
+          "source_js_url": "https://seaguar.com/products/threadlock.js",
+          "evidence_files": [
+            "research/offshore-hollow-core-2026-12-10/assigned/seaguar-tufline-a-seaguar-product.json",
+            "research/offshore-hollow-core-2026-12-10/assigned/seaguar-tufline-a-seaguar-product.js",
+            "research/offshore-hollow-core-2026-12-10/assigned/seaguar-tufline-a-seaguar-page.html"
+          ],
+          "image_manufacturer_url": "https://cdn.shopify.com/s/files/1/0646/6548/5531/products/Seaguar_pkg_ThreadlockWhite-main.png?v=1655833401",
+          "image_scope": "Manufacturer product/color image, not proof of the pictured strength or spool length.",
+          "availability": {
+            "shopify_js_available": true,
+            "guarantee": false,
+            "checked_at": "2026-12-10"
+          },
+          "manufacturer_option_printed": "80LB .019 in. /.470 mm dia."
+        },
+        {
+          "yards": 600,
+          "length_unit": "yd",
+          "length_printed": "600 YDS",
+          "color": "Blue",
+          "sku": "80S16B600",
+          "variant_id": "42982635077851",
+          "manufacturer_product_id": "7701264203995",
+          "variant_title_printed": "Blue / 80LB .019 in. /.470 mm dia. / 600 YDS",
+          "source_url": "https://seaguar.com/products/threadlock?variant=42982635077851",
+          "source_json_url": "https://seaguar.com/products/threadlock.json",
+          "source_js_url": "https://seaguar.com/products/threadlock.js",
+          "evidence_files": [
+            "research/offshore-hollow-core-2026-12-10/assigned/seaguar-tufline-a-seaguar-product.json",
+            "research/offshore-hollow-core-2026-12-10/assigned/seaguar-tufline-a-seaguar-product.js",
+            "research/offshore-hollow-core-2026-12-10/assigned/seaguar-tufline-a-seaguar-page.html"
+          ],
+          "image_manufacturer_url": "https://cdn.shopify.com/s/files/1/0646/6548/5531/products/Seaguar_pkg_ThreadlockBlue-main.png?v=1655833401",
+          "image_scope": "Manufacturer product/color image, not proof of the pictured strength or spool length.",
+          "availability": {
+            "shopify_js_available": true,
+            "guarantee": false,
+            "checked_at": "2026-12-10"
+          },
+          "manufacturer_option_printed": "80LB .019 in. /.470 mm dia."
+        },
+        {
+          "yards": 2500,
+          "length_unit": "yd",
+          "length_printed": "2500 YDS",
+          "color": "Blue",
+          "sku": "80S16B2500",
+          "variant_id": "42982635471067",
+          "manufacturer_product_id": "7701264203995",
+          "variant_title_printed": "Blue / 80LB .019 in. /.470 mm dia. / 2500 YDS",
+          "source_url": "https://seaguar.com/products/threadlock?variant=42982635471067",
+          "source_json_url": "https://seaguar.com/products/threadlock.json",
+          "source_js_url": "https://seaguar.com/products/threadlock.js",
+          "evidence_files": [
+            "research/offshore-hollow-core-2026-12-10/assigned/seaguar-tufline-a-seaguar-product.json",
+            "research/offshore-hollow-core-2026-12-10/assigned/seaguar-tufline-a-seaguar-product.js",
+            "research/offshore-hollow-core-2026-12-10/assigned/seaguar-tufline-a-seaguar-page.html"
+          ],
+          "image_manufacturer_url": "https://cdn.shopify.com/s/files/1/0646/6548/5531/products/Seaguar_pkg_ThreadlockBlue-main.png?v=1655833401",
+          "image_scope": "Manufacturer product/color image, not proof of the pictured strength or spool length.",
+          "availability": {
+            "shopify_js_available": true,
+            "guarantee": false,
+            "checked_at": "2026-12-10"
+          },
+          "manufacturer_option_printed": "80LB .019 in. /.470 mm dia."
+        }
+      ],
+      "source_urls": [
+        "https://seaguar.com/products/threadlock",
+        "https://seaguar.com/products/threadlock.json",
+        "https://seaguar.com/products/threadlock.js",
+        "https://assets.unilogcorp.com/187/ITEM/DOC/SeaGuar_102802877_Catalog.pdf#page=8"
+      ],
+      "diameter_evidence_files": [
+        "research/offshore-hollow-core-2026-12-10/assigned/seaguar-tufline-a-seaguar-product.json",
+        "research/offshore-hollow-core-2026-12-10/assigned/seaguar-tufline-a-seaguar-catalog.pdf",
+        "research/offshore-hollow-core-2026-12-10/assigned/seaguar-tufline-a-catalog-page8.png"
+      ],
+      "catalog_locator": "PDF page 8 (zero-based page 7), printed page 15, Threadlock diameter/order-number table",
+      "image_manufacturer_url": "https://cdn.shopify.com/s/files/1/0646/6548/5531/products/Seaguar_pkg_ThreadlockWhite-main.png?v=1655833401",
+      "source_note": "Both current manufacturer option and manufacturer catalog agree. Preserve both printed diameters; use printed inches for calculations. White/Blue package combinations independently enumerated by SKU, not a Cartesian expansion. Manufacturer-listed, not measured. Availability is not a guarantee.",
+      "conflicts": []
+    },
+    {
+      "id": "seaguar-threadlock-braid-100",
+      "status": "admitted",
+      "brand": "Seaguar",
+      "model": "Threadlock",
+      "type": "Braid",
+      "lb": 100,
+      "dia_in": 0.02,
+      "dia_mm": 0.52,
+      "diameter_basis": "published-pair",
+      "diameter_source": "manufacturer",
+      "published_diameter": {
+        "inches": ".020",
+        "millimeters": ".520"
+      },
+      "calculation_unit_preference": "in",
+      "printed_pair_rounding_check": {
+        "method": "decimal-rounding-interval-overlap",
+        "inches_interval": [
+          0.0195,
+          0.0205
+        ],
+        "inches_interval_in_mm": [
+          0.4953,
+          0.5207
+        ],
+        "millimeters_interval": [
+          0.5195,
+          0.5205
+        ],
+        "intervals_overlap": true,
+        "note": "Intervals are a consistency diagnostic, not measured tolerances. Both printed values remain unchanged."
+      },
+      "construction": "hollow-core",
+      "strands": 16,
+      "role": "mainline",
+      "color_scope": [
+        "White",
+        "Blue"
+      ],
+      "source_scope_label": "White and Blue only; 16-strand hollow-core mainline",
+      "spool_sizes_yd": [
+        600,
+        2500
+      ],
+      "retail_packages": [
+        {
+          "yards": 600,
+          "length_unit": "yd",
+          "length_printed": "600 YDS",
+          "color": "White",
+          "sku": "100S16W600",
+          "variant_id": "42982634914011",
+          "manufacturer_product_id": "7701264203995",
+          "variant_title_printed": "White / 100LB .020 in. /.520 mm dia. / 600 YDS",
+          "source_url": "https://seaguar.com/products/threadlock?variant=42982634914011",
+          "source_json_url": "https://seaguar.com/products/threadlock.json",
+          "source_js_url": "https://seaguar.com/products/threadlock.js",
+          "evidence_files": [
+            "research/offshore-hollow-core-2026-12-10/assigned/seaguar-tufline-a-seaguar-product.json",
+            "research/offshore-hollow-core-2026-12-10/assigned/seaguar-tufline-a-seaguar-product.js",
+            "research/offshore-hollow-core-2026-12-10/assigned/seaguar-tufline-a-seaguar-page.html"
+          ],
+          "image_manufacturer_url": "https://cdn.shopify.com/s/files/1/0646/6548/5531/products/Seaguar_pkg_ThreadlockWhite-main.png?v=1655833401",
+          "image_scope": "Manufacturer product/color image, not proof of the pictured strength or spool length.",
+          "availability": {
+            "shopify_js_available": true,
+            "guarantee": false,
+            "checked_at": "2026-12-10"
+          },
+          "manufacturer_option_printed": "100LB .020 in. /.520 mm dia."
+        },
+        {
+          "yards": 2500,
+          "length_unit": "yd",
+          "length_printed": "2500 YDS",
+          "color": "White",
+          "sku": "100S16W2500",
+          "variant_id": "42982635307227",
+          "manufacturer_product_id": "7701264203995",
+          "variant_title_printed": "White / 100LB .020 in. /.520 mm dia. / 2500 YDS",
+          "source_url": "https://seaguar.com/products/threadlock?variant=42982635307227",
+          "source_json_url": "https://seaguar.com/products/threadlock.json",
+          "source_js_url": "https://seaguar.com/products/threadlock.js",
+          "evidence_files": [
+            "research/offshore-hollow-core-2026-12-10/assigned/seaguar-tufline-a-seaguar-product.json",
+            "research/offshore-hollow-core-2026-12-10/assigned/seaguar-tufline-a-seaguar-product.js",
+            "research/offshore-hollow-core-2026-12-10/assigned/seaguar-tufline-a-seaguar-page.html"
+          ],
+          "image_manufacturer_url": "https://cdn.shopify.com/s/files/1/0646/6548/5531/products/Seaguar_pkg_ThreadlockWhite-main.png?v=1655833401",
+          "image_scope": "Manufacturer product/color image, not proof of the pictured strength or spool length.",
+          "availability": {
+            "shopify_js_available": true,
+            "guarantee": false,
+            "checked_at": "2026-12-10"
+          },
+          "manufacturer_option_printed": "100LB .020 in. /.520 mm dia."
+        },
+        {
+          "yards": 600,
+          "length_unit": "yd",
+          "length_printed": "600 YDS",
+          "color": "Blue",
+          "sku": "100S16B600",
+          "variant_id": "42982635110619",
+          "manufacturer_product_id": "7701264203995",
+          "variant_title_printed": "Blue / 100LB .020 in. /.520 mm dia. / 600 YDS",
+          "source_url": "https://seaguar.com/products/threadlock?variant=42982635110619",
+          "source_json_url": "https://seaguar.com/products/threadlock.json",
+          "source_js_url": "https://seaguar.com/products/threadlock.js",
+          "evidence_files": [
+            "research/offshore-hollow-core-2026-12-10/assigned/seaguar-tufline-a-seaguar-product.json",
+            "research/offshore-hollow-core-2026-12-10/assigned/seaguar-tufline-a-seaguar-product.js",
+            "research/offshore-hollow-core-2026-12-10/assigned/seaguar-tufline-a-seaguar-page.html"
+          ],
+          "image_manufacturer_url": "https://cdn.shopify.com/s/files/1/0646/6548/5531/products/Seaguar_pkg_ThreadlockBlue-main.png?v=1655833401",
+          "image_scope": "Manufacturer product/color image, not proof of the pictured strength or spool length.",
+          "availability": {
+            "shopify_js_available": true,
+            "guarantee": false,
+            "checked_at": "2026-12-10"
+          },
+          "manufacturer_option_printed": "100LB .020 in. /.520 mm dia."
+        },
+        {
+          "yards": 2500,
+          "length_unit": "yd",
+          "length_printed": "2500 YDS",
+          "color": "Blue",
+          "sku": "100S16B2500",
+          "variant_id": "42982635503835",
+          "manufacturer_product_id": "7701264203995",
+          "variant_title_printed": "Blue / 100LB .020 in. /.520 mm dia. / 2500 YDS",
+          "source_url": "https://seaguar.com/products/threadlock?variant=42982635503835",
+          "source_json_url": "https://seaguar.com/products/threadlock.json",
+          "source_js_url": "https://seaguar.com/products/threadlock.js",
+          "evidence_files": [
+            "research/offshore-hollow-core-2026-12-10/assigned/seaguar-tufline-a-seaguar-product.json",
+            "research/offshore-hollow-core-2026-12-10/assigned/seaguar-tufline-a-seaguar-product.js",
+            "research/offshore-hollow-core-2026-12-10/assigned/seaguar-tufline-a-seaguar-page.html"
+          ],
+          "image_manufacturer_url": "https://cdn.shopify.com/s/files/1/0646/6548/5531/products/Seaguar_pkg_ThreadlockBlue-main.png?v=1655833401",
+          "image_scope": "Manufacturer product/color image, not proof of the pictured strength or spool length.",
+          "availability": {
+            "shopify_js_available": true,
+            "guarantee": false,
+            "checked_at": "2026-12-10"
+          },
+          "manufacturer_option_printed": "100LB .020 in. /.520 mm dia."
+        }
+      ],
+      "source_urls": [
+        "https://seaguar.com/products/threadlock",
+        "https://seaguar.com/products/threadlock.json",
+        "https://seaguar.com/products/threadlock.js",
+        "https://assets.unilogcorp.com/187/ITEM/DOC/SeaGuar_102802877_Catalog.pdf#page=8"
+      ],
+      "diameter_evidence_files": [
+        "research/offshore-hollow-core-2026-12-10/assigned/seaguar-tufline-a-seaguar-product.json",
+        "research/offshore-hollow-core-2026-12-10/assigned/seaguar-tufline-a-seaguar-catalog.pdf",
+        "research/offshore-hollow-core-2026-12-10/assigned/seaguar-tufline-a-catalog-page8.png"
+      ],
+      "catalog_locator": "PDF page 8 (zero-based page 7), printed page 15, Threadlock diameter/order-number table",
+      "image_manufacturer_url": "https://cdn.shopify.com/s/files/1/0646/6548/5531/products/Seaguar_pkg_ThreadlockWhite-main.png?v=1655833401",
+      "source_note": "Both current manufacturer option and manufacturer catalog agree. Preserve both printed diameters; use printed inches for calculations. White/Blue package combinations independently enumerated by SKU, not a Cartesian expansion. Manufacturer-listed, not measured. Availability is not a guarantee.",
+      "conflicts": []
+    },
+    {
+      "id": "seaguar-threadlock-braid-130",
+      "status": "admitted",
+      "brand": "Seaguar",
+      "model": "Threadlock",
+      "type": "Braid",
+      "lb": 130,
+      "dia_in": 0.022,
+      "dia_mm": 0.57,
+      "diameter_basis": "published-pair",
+      "diameter_source": "manufacturer",
+      "published_diameter": {
+        "inches": ".022",
+        "millimeters": ".570"
+      },
+      "calculation_unit_preference": "in",
+      "printed_pair_rounding_check": {
+        "method": "decimal-rounding-interval-overlap",
+        "inches_interval": [
+          0.0215,
+          0.0225
+        ],
+        "inches_interval_in_mm": [
+          0.5461,
+          0.5715
+        ],
+        "millimeters_interval": [
+          0.5695,
+          0.5705
+        ],
+        "intervals_overlap": true,
+        "note": "Intervals are a consistency diagnostic, not measured tolerances. Both printed values remain unchanged."
+      },
+      "construction": "hollow-core",
+      "strands": 16,
+      "role": "mainline",
+      "color_scope": [
+        "White",
+        "Blue"
+      ],
+      "source_scope_label": "White and Blue only; 16-strand hollow-core mainline",
+      "spool_sizes_yd": [
+        600,
+        2500
+      ],
+      "retail_packages": [
+        {
+          "yards": 600,
+          "length_unit": "yd",
+          "length_printed": "600 YDS",
+          "color": "White",
+          "sku": "130S16W600",
+          "variant_id": "42982634946779",
+          "manufacturer_product_id": "7701264203995",
+          "variant_title_printed": "White / 130LB .022 in. /.570 mm dia. / 600 YDS",
+          "source_url": "https://seaguar.com/products/threadlock?variant=42982634946779",
+          "source_json_url": "https://seaguar.com/products/threadlock.json",
+          "source_js_url": "https://seaguar.com/products/threadlock.js",
+          "evidence_files": [
+            "research/offshore-hollow-core-2026-12-10/assigned/seaguar-tufline-a-seaguar-product.json",
+            "research/offshore-hollow-core-2026-12-10/assigned/seaguar-tufline-a-seaguar-product.js",
+            "research/offshore-hollow-core-2026-12-10/assigned/seaguar-tufline-a-seaguar-page.html"
+          ],
+          "image_manufacturer_url": "https://cdn.shopify.com/s/files/1/0646/6548/5531/products/Seaguar_pkg_ThreadlockWhite-main.png?v=1655833401",
+          "image_scope": "Manufacturer product/color image, not proof of the pictured strength or spool length.",
+          "availability": {
+            "shopify_js_available": true,
+            "guarantee": false,
+            "checked_at": "2026-12-10"
+          },
+          "manufacturer_option_printed": "130LB .022 in. /.570 mm dia."
+        },
+        {
+          "yards": 2500,
+          "length_unit": "yd",
+          "length_printed": "2500 YDS",
+          "color": "White",
+          "sku": "130S16W2500",
+          "variant_id": "42982635339995",
+          "manufacturer_product_id": "7701264203995",
+          "variant_title_printed": "White / 130LB .022 in. /.570 mm dia. / 2500 YDS",
+          "source_url": "https://seaguar.com/products/threadlock?variant=42982635339995",
+          "source_json_url": "https://seaguar.com/products/threadlock.json",
+          "source_js_url": "https://seaguar.com/products/threadlock.js",
+          "evidence_files": [
+            "research/offshore-hollow-core-2026-12-10/assigned/seaguar-tufline-a-seaguar-product.json",
+            "research/offshore-hollow-core-2026-12-10/assigned/seaguar-tufline-a-seaguar-product.js",
+            "research/offshore-hollow-core-2026-12-10/assigned/seaguar-tufline-a-seaguar-page.html"
+          ],
+          "image_manufacturer_url": "https://cdn.shopify.com/s/files/1/0646/6548/5531/products/Seaguar_pkg_ThreadlockWhite-main.png?v=1655833401",
+          "image_scope": "Manufacturer product/color image, not proof of the pictured strength or spool length.",
+          "availability": {
+            "shopify_js_available": true,
+            "guarantee": false,
+            "checked_at": "2026-12-10"
+          },
+          "manufacturer_option_printed": "130LB .022 in. /.570 mm dia."
+        },
+        {
+          "yards": 600,
+          "length_unit": "yd",
+          "length_printed": "600 YDS",
+          "color": "Blue",
+          "sku": "130S16B600",
+          "variant_id": "42982635143387",
+          "manufacturer_product_id": "7701264203995",
+          "variant_title_printed": "Blue / 130LB .022 in. /.570 mm dia. / 600 YDS",
+          "source_url": "https://seaguar.com/products/threadlock?variant=42982635143387",
+          "source_json_url": "https://seaguar.com/products/threadlock.json",
+          "source_js_url": "https://seaguar.com/products/threadlock.js",
+          "evidence_files": [
+            "research/offshore-hollow-core-2026-12-10/assigned/seaguar-tufline-a-seaguar-product.json",
+            "research/offshore-hollow-core-2026-12-10/assigned/seaguar-tufline-a-seaguar-product.js",
+            "research/offshore-hollow-core-2026-12-10/assigned/seaguar-tufline-a-seaguar-page.html"
+          ],
+          "image_manufacturer_url": "https://cdn.shopify.com/s/files/1/0646/6548/5531/products/Seaguar_pkg_ThreadlockBlue-main.png?v=1655833401",
+          "image_scope": "Manufacturer product/color image, not proof of the pictured strength or spool length.",
+          "availability": {
+            "shopify_js_available": true,
+            "guarantee": false,
+            "checked_at": "2026-12-10"
+          },
+          "manufacturer_option_printed": "130LB .022 in. /.570 mm dia."
+        },
+        {
+          "yards": 2500,
+          "length_unit": "yd",
+          "length_printed": "2500 YDS",
+          "color": "Blue",
+          "sku": "130S16B2500",
+          "variant_id": "42982635536603",
+          "manufacturer_product_id": "7701264203995",
+          "variant_title_printed": "Blue / 130LB .022 in. /.570 mm dia. / 2500 YDS",
+          "source_url": "https://seaguar.com/products/threadlock?variant=42982635536603",
+          "source_json_url": "https://seaguar.com/products/threadlock.json",
+          "source_js_url": "https://seaguar.com/products/threadlock.js",
+          "evidence_files": [
+            "research/offshore-hollow-core-2026-12-10/assigned/seaguar-tufline-a-seaguar-product.json",
+            "research/offshore-hollow-core-2026-12-10/assigned/seaguar-tufline-a-seaguar-product.js",
+            "research/offshore-hollow-core-2026-12-10/assigned/seaguar-tufline-a-seaguar-page.html"
+          ],
+          "image_manufacturer_url": "https://cdn.shopify.com/s/files/1/0646/6548/5531/products/Seaguar_pkg_ThreadlockBlue-main.png?v=1655833401",
+          "image_scope": "Manufacturer product/color image, not proof of the pictured strength or spool length.",
+          "availability": {
+            "shopify_js_available": true,
+            "guarantee": false,
+            "checked_at": "2026-12-10"
+          },
+          "manufacturer_option_printed": "130LB .022 in. /.570 mm dia."
+        }
+      ],
+      "source_urls": [
+        "https://seaguar.com/products/threadlock",
+        "https://seaguar.com/products/threadlock.json",
+        "https://seaguar.com/products/threadlock.js",
+        "https://assets.unilogcorp.com/187/ITEM/DOC/SeaGuar_102802877_Catalog.pdf#page=8"
+      ],
+      "diameter_evidence_files": [
+        "research/offshore-hollow-core-2026-12-10/assigned/seaguar-tufline-a-seaguar-product.json",
+        "research/offshore-hollow-core-2026-12-10/assigned/seaguar-tufline-a-seaguar-catalog.pdf",
+        "research/offshore-hollow-core-2026-12-10/assigned/seaguar-tufline-a-catalog-page8.png"
+      ],
+      "catalog_locator": "PDF page 8 (zero-based page 7), printed page 15, Threadlock diameter/order-number table",
+      "image_manufacturer_url": "https://cdn.shopify.com/s/files/1/0646/6548/5531/products/Seaguar_pkg_ThreadlockWhite-main.png?v=1655833401",
+      "source_note": "Both current manufacturer option and manufacturer catalog agree. Preserve both printed diameters; use printed inches for calculations. White/Blue package combinations independently enumerated by SKU, not a Cartesian expansion. Manufacturer-listed, not measured. Availability is not a guarantee.",
+      "conflicts": []
+    },
+    {
+      "id": "tuf-line-guides-choice-hollow-braid-60",
+      "status": "admitted",
+      "brand": "TUF-Line",
+      "model": "Guide's Choice Hollow",
+      "manufacturer_product_name": "Guide's Choice",
+      "manufacturer_product_code": "TP",
+      "type": "Braid",
+      "lb": 60,
+      "dia_in": 0.016,
+      "dia_mm": 0.407,
+      "diameter_basis": "published-pair",
+      "diameter_source": "manufacturer",
+      "published_diameter": {
+        "inches": "0.016",
+        "millimeters": "0.407"
+      },
+      "manufacturer_diameter_string": "0.016in | 0.407mm",
+      "manufacturer_strength_string": "60lbs | 27.2kg",
+      "calculation_unit_preference": "in",
+      "printed_pair_rounding_check": {
+        "method": "decimal-rounding-interval-overlap",
+        "inches_interval": [
+          0.0155,
+          0.0165
+        ],
+        "inches_interval_in_mm": [
+          0.3937,
+          0.4191
+        ],
+        "millimeters_interval": [
+          0.4065,
+          0.4075
+        ],
+        "intervals_overlap": true,
+        "note": "Intervals are a consistency diagnostic, not measured tolerances. Both printed values remain unchanged."
+      },
+      "construction": "hollow-core",
+      "strands": null,
+      "role": "mainline/backing",
+      "color_scope": [
+        "Yellow"
+      ],
+      "source_scope_label": "Yellow only for this admitted package; US manufacturer evidence",
+      "spool_sizes_yd": [
+        2500
+      ],
+      "retail_packages": [
+        {
+          "yards": 2500,
+          "length_unit": "yd",
+          "length_printed": "2500yd | 2286m",
+          "color": "Yellow",
+          "sku": "TP602500YEH",
+          "variant_id": "44457335160895",
+          "manufacturer_product_id": "4675832905791",
+          "variant_title_printed": "Yellow / 60X2500 / 1",
+          "source_url": "https://mustad-fishing.com/tuf-line/us/products/tp",
+          "source_json_url": "https://mustad-fishing.myshopify.com/products/tp.json",
+          "source_js_url": "https://mustad-fishing.myshopify.com/products/tp.js",
+          "evidence_files": [
+            "research/offshore-hollow-core-2026-12-10/assigned/seaguar-tufline-a-tuf-shopify.json",
+            "research/offshore-hollow-core-2026-12-10/assigned/seaguar-tufline-a-tuf-shopify.js",
+            "research/offshore-hollow-core-2026-12-10/assigned/seaguar-tufline-a-tuf-us-page.html",
+            "research/offshore-hollow-core-2026-12-10/assigned/seaguar-tufline-a-extracted-evidence.json"
+          ],
+          "image_manufacturer_url": "https://cdn.shopify.com/s/files/1/3103/9224/products/9856.png?v=1709727203",
+          "image_scope": "Manufacturer product/color image, not proof of the pictured strength or spool length.",
+          "availability": {
+            "shopify_js_available": true,
+            "guarantee": false,
+            "checked_at": "2026-12-10",
+            "regional_page_available": false,
+            "note": "US page says currently unavailable and disables package increment controls; global Shopify .js says available=true. Channel disagreement unresolved; not a stock guarantee."
+          },
+          "length_secondary_printed": {
+            "value": "2286",
+            "unit": "m"
+          },
+          "evidence_locator": "Rendered SIZE CHART and Reference table, matched by exact SKU"
+        }
+      ],
+      "source_urls": [
+        "https://mustad-fishing.com/tuf-line/us/products/tp",
+        "https://mustad-fishing.myshopify.com/products/tp.json",
+        "https://mustad-fishing.myshopify.com/products/tp.js"
+      ],
+      "diameter_evidence_files": [
+        "research/offshore-hollow-core-2026-12-10/assigned/seaguar-tufline-a-tuf-us-page.html",
+        "research/offshore-hollow-core-2026-12-10/assigned/seaguar-tufline-a-extracted-evidence.json"
+      ],
+      "diameter_evidence_locator": "Rendered SIZE CHART and Reference table, matched by exact SKU",
+      "image_manufacturer_url": "https://cdn.shopify.com/s/files/1/3103/9224/products/9856.png?v=1709727203",
+      "source_note": "Exact US manufacturer SKU joins printed numeric diameter, strength, color, length and Shopify variant. No PE or mono-equivalent diameter inferred. Published pairs overlap at their displayed decimal precision; no fixed tiny-difference cutoff used. Other colors and regional variants are not silently added.",
+      "conflicts": [
+        "tuf-availability-channel-disagreement"
+      ]
+    },
+    {
+      "id": "tuf-line-guides-choice-hollow-braid-80",
+      "status": "admitted",
+      "brand": "TUF-Line",
+      "model": "Guide's Choice Hollow",
+      "manufacturer_product_name": "Guide's Choice",
+      "manufacturer_product_code": "TP",
+      "type": "Braid",
+      "lb": 80,
+      "dia_in": 0.019,
+      "dia_mm": 0.483,
+      "diameter_basis": "published-pair",
+      "diameter_source": "manufacturer",
+      "published_diameter": {
+        "inches": "0.019",
+        "millimeters": "0.483"
+      },
+      "manufacturer_diameter_string": "0.019in | 0.483mm",
+      "manufacturer_strength_string": "80lbs | 36.3kg",
+      "calculation_unit_preference": "in",
+      "printed_pair_rounding_check": {
+        "method": "decimal-rounding-interval-overlap",
+        "inches_interval": [
+          0.0185,
+          0.0195
+        ],
+        "inches_interval_in_mm": [
+          0.4699,
+          0.4953
+        ],
+        "millimeters_interval": [
+          0.4825,
+          0.4835
+        ],
+        "intervals_overlap": true,
+        "note": "Intervals are a consistency diagnostic, not measured tolerances. Both printed values remain unchanged."
+      },
+      "construction": "hollow-core",
+      "strands": null,
+      "role": "mainline/backing",
+      "color_scope": [
+        "Green"
+      ],
+      "source_scope_label": "Green only for this admitted package; US manufacturer evidence",
+      "spool_sizes_yd": [
+        2500
+      ],
+      "retail_packages": [
+        {
+          "yards": 2500,
+          "length_unit": "yd",
+          "length_printed": "2500yd | 2286m",
+          "color": "Green",
+          "sku": "TP802500GNH",
+          "variant_id": "44457335193663",
+          "manufacturer_product_id": "4675832905791",
+          "variant_title_printed": "Green / 80X2500 / 1",
+          "source_url": "https://mustad-fishing.com/tuf-line/us/products/tp",
+          "source_json_url": "https://mustad-fishing.myshopify.com/products/tp.json",
+          "source_js_url": "https://mustad-fishing.myshopify.com/products/tp.js",
+          "evidence_files": [
+            "research/offshore-hollow-core-2026-12-10/assigned/seaguar-tufline-a-tuf-shopify.json",
+            "research/offshore-hollow-core-2026-12-10/assigned/seaguar-tufline-a-tuf-shopify.js",
+            "research/offshore-hollow-core-2026-12-10/assigned/seaguar-tufline-a-tuf-us-page.html",
+            "research/offshore-hollow-core-2026-12-10/assigned/seaguar-tufline-a-extracted-evidence.json"
+          ],
+          "image_manufacturer_url": "https://cdn.shopify.com/s/files/1/3103/9224/products/9857.png?v=1709727203",
+          "image_scope": "Manufacturer product/color image, not proof of the pictured strength or spool length.",
+          "availability": {
+            "shopify_js_available": true,
+            "guarantee": false,
+            "checked_at": "2026-12-10",
+            "regional_page_available": false,
+            "note": "US page says currently unavailable and disables package increment controls; global Shopify .js says available=true. Channel disagreement unresolved; not a stock guarantee."
+          },
+          "length_secondary_printed": {
+            "value": "2286",
+            "unit": "m"
+          },
+          "evidence_locator": "Rendered SIZE CHART and Reference table, matched by exact SKU"
+        }
+      ],
+      "source_urls": [
+        "https://mustad-fishing.com/tuf-line/us/products/tp",
+        "https://mustad-fishing.myshopify.com/products/tp.json",
+        "https://mustad-fishing.myshopify.com/products/tp.js"
+      ],
+      "diameter_evidence_files": [
+        "research/offshore-hollow-core-2026-12-10/assigned/seaguar-tufline-a-tuf-us-page.html",
+        "research/offshore-hollow-core-2026-12-10/assigned/seaguar-tufline-a-extracted-evidence.json"
+      ],
+      "diameter_evidence_locator": "Rendered SIZE CHART and Reference table, matched by exact SKU",
+      "image_manufacturer_url": "https://cdn.shopify.com/s/files/1/3103/9224/products/9857.png?v=1709727203",
+      "source_note": "Exact US manufacturer SKU joins printed numeric diameter, strength, color, length and Shopify variant. No PE or mono-equivalent diameter inferred. Published pairs overlap at their displayed decimal precision; no fixed tiny-difference cutoff used. Other colors and regional variants are not silently added.",
+      "conflicts": [
+        "tuf-availability-channel-disagreement"
+      ]
+    },
+    {
+      "id": "tuf-line-guides-choice-hollow-braid-130",
+      "status": "admitted",
+      "brand": "TUF-Line",
+      "model": "Guide's Choice Hollow",
+      "manufacturer_product_name": "Guide's Choice",
+      "manufacturer_product_code": "TP",
+      "type": "Braid",
+      "lb": 130,
+      "dia_in": 0.024,
+      "dia_mm": 0.61,
+      "diameter_basis": "published-pair",
+      "diameter_source": "manufacturer",
+      "published_diameter": {
+        "inches": "0.024",
+        "millimeters": "0.61"
+      },
+      "manufacturer_diameter_string": "0.024in | 0.61mm",
+      "manufacturer_strength_string": "130lbs | 59kg",
+      "calculation_unit_preference": "in",
+      "printed_pair_rounding_check": {
+        "method": "decimal-rounding-interval-overlap",
+        "inches_interval": [
+          0.0235,
+          0.0245
+        ],
+        "inches_interval_in_mm": [
+          0.5969,
+          0.6223
+        ],
+        "millimeters_interval": [
+          0.605,
+          0.615
+        ],
+        "intervals_overlap": true,
+        "note": "Intervals are a consistency diagnostic, not measured tolerances. Both printed values remain unchanged."
+      },
+      "construction": "hollow-core",
+      "strands": null,
+      "role": "mainline/backing",
+      "color_scope": [
+        "Green"
+      ],
+      "source_scope_label": "Green only for this admitted package; US manufacturer evidence",
+      "spool_sizes_yd": [
+        2500
+      ],
+      "retail_packages": [
+        {
+          "yards": 2500,
+          "length_unit": "yd",
+          "length_printed": "2500yd | 2286m",
+          "color": "Green",
+          "sku": "TP1302500GNH",
+          "variant_id": "44457335095359",
+          "manufacturer_product_id": "4675832905791",
+          "variant_title_printed": "Green / 130X2500 / 1",
+          "source_url": "https://mustad-fishing.com/tuf-line/us/products/tp",
+          "source_json_url": "https://mustad-fishing.myshopify.com/products/tp.json",
+          "source_js_url": "https://mustad-fishing.myshopify.com/products/tp.js",
+          "evidence_files": [
+            "research/offshore-hollow-core-2026-12-10/assigned/seaguar-tufline-a-tuf-shopify.json",
+            "research/offshore-hollow-core-2026-12-10/assigned/seaguar-tufline-a-tuf-shopify.js",
+            "research/offshore-hollow-core-2026-12-10/assigned/seaguar-tufline-a-tuf-us-page.html",
+            "research/offshore-hollow-core-2026-12-10/assigned/seaguar-tufline-a-extracted-evidence.json"
+          ],
+          "image_manufacturer_url": "https://cdn.shopify.com/s/files/1/3103/9224/products/9857.png?v=1709727203",
+          "image_scope": "Manufacturer product/color image, not proof of the pictured strength or spool length.",
+          "availability": {
+            "shopify_js_available": true,
+            "guarantee": false,
+            "checked_at": "2026-12-10",
+            "regional_page_available": false,
+            "note": "US page says currently unavailable and disables package increment controls; global Shopify .js says available=true. Channel disagreement unresolved; not a stock guarantee."
+          },
+          "length_secondary_printed": {
+            "value": "2286",
+            "unit": "m"
+          },
+          "evidence_locator": "Rendered SIZE CHART and Reference table, matched by exact SKU"
+        }
+      ],
+      "source_urls": [
+        "https://mustad-fishing.com/tuf-line/us/products/tp",
+        "https://mustad-fishing.myshopify.com/products/tp.json",
+        "https://mustad-fishing.myshopify.com/products/tp.js"
+      ],
+      "diameter_evidence_files": [
+        "research/offshore-hollow-core-2026-12-10/assigned/seaguar-tufline-a-tuf-us-page.html",
+        "research/offshore-hollow-core-2026-12-10/assigned/seaguar-tufline-a-extracted-evidence.json"
+      ],
+      "diameter_evidence_locator": "Rendered SIZE CHART and Reference table, matched by exact SKU",
+      "image_manufacturer_url": "https://cdn.shopify.com/s/files/1/3103/9224/products/9857.png?v=1709727203",
+      "source_note": "Exact US manufacturer SKU joins printed numeric diameter, strength, color, length and Shopify variant. No PE or mono-equivalent diameter inferred. Published pairs overlap at their displayed decimal precision; no fixed tiny-difference cutoff used. Other colors and regional variants are not silently added.",
+      "conflicts": [
+        "tuf-availability-channel-disagreement"
+      ]
+    },
+    {
+      "id": "tuf-line-guides-choice-hollow-braid-150",
+      "status": "admitted",
+      "brand": "TUF-Line",
+      "model": "Guide's Choice Hollow",
+      "manufacturer_product_name": "Guide's Choice",
+      "manufacturer_product_code": "TP",
+      "type": "Braid",
+      "lb": 150,
+      "dia_in": 0.025,
+      "dia_mm": 0.636,
+      "diameter_basis": "published-pair",
+      "diameter_source": "manufacturer",
+      "published_diameter": {
+        "inches": "0.025",
+        "millimeters": "0.636"
+      },
+      "manufacturer_diameter_string": "0.025in | 0.636mm",
+      "manufacturer_strength_string": "150lbs | 68kg",
+      "calculation_unit_preference": "in",
+      "printed_pair_rounding_check": {
+        "method": "decimal-rounding-interval-overlap",
+        "inches_interval": [
+          0.0245,
+          0.0255
+        ],
+        "inches_interval_in_mm": [
+          0.6223,
+          0.6477
+        ],
+        "millimeters_interval": [
+          0.6355,
+          0.6365
+        ],
+        "intervals_overlap": true,
+        "note": "Intervals are a consistency diagnostic, not measured tolerances. Both printed values remain unchanged."
+      },
+      "construction": "hollow-core",
+      "strands": null,
+      "role": "mainline/backing",
+      "color_scope": [
+        "Blue"
+      ],
+      "source_scope_label": "Blue only for this admitted package; US manufacturer evidence",
+      "spool_sizes_yd": [
+        300
+      ],
+      "retail_packages": [
+        {
+          "yards": 300,
+          "length_unit": "yd",
+          "length_printed": "300yd | 274.3m",
+          "color": "Blue",
+          "sku": "TP150300BLH",
+          "variant_id": "32661865398335",
+          "manufacturer_product_id": "4675832905791",
+          "variant_title_printed": "Blue / 150X300 / 1",
+          "source_url": "https://mustad-fishing.com/tuf-line/us/products/tp?Color=Blue&Pack+Code=1&Size=150X300",
+          "source_json_url": "https://mustad-fishing.myshopify.com/products/tp.json",
+          "source_js_url": "https://mustad-fishing.myshopify.com/products/tp.js",
+          "evidence_files": [
+            "research/offshore-hollow-core-2026-12-10/assigned/seaguar-tufline-a-tuf-shopify.json",
+            "research/offshore-hollow-core-2026-12-10/assigned/seaguar-tufline-a-tuf-shopify.js",
+            "research/offshore-hollow-core-2026-12-10/assigned/seaguar-tufline-a-tuf-us-150-query.html",
+            "research/offshore-hollow-core-2026-12-10/assigned/seaguar-tufline-a-extracted-evidence.json"
+          ],
+          "image_manufacturer_url": "https://cdn.shopify.com/s/files/1/3103/9224/products/9855.png?v=1709727203",
+          "image_scope": "Manufacturer product/color image, not proof of the pictured strength or spool length.",
+          "availability": {
+            "shopify_js_available": false,
+            "guarantee": false,
+            "checked_at": "2026-12-10",
+            "regional_page_available": false,
+            "note": "US selected variant availableForSale=false and .js available=false. Exact listed package, not an in-stock claim."
+          },
+          "length_secondary_printed": {
+            "value": "274.3",
+            "unit": "m"
+          },
+          "evidence_locator": "Initial React Router serialized selected variant, exact SKU TP150300BLH; not present in the current four-row US table"
+        }
+      ],
+      "source_urls": [
+        "https://mustad-fishing.com/tuf-line/us/products/tp?Color=Blue&Pack+Code=1&Size=150X300",
+        "https://mustad-fishing.myshopify.com/products/tp.json",
+        "https://mustad-fishing.myshopify.com/products/tp.js"
+      ],
+      "diameter_evidence_files": [
+        "research/offshore-hollow-core-2026-12-10/assigned/seaguar-tufline-a-tuf-us-150-query.html",
+        "research/offshore-hollow-core-2026-12-10/assigned/seaguar-tufline-a-extracted-evidence.json"
+      ],
+      "diameter_evidence_locator": "Initial React Router serialized selected variant, exact SKU TP150300BLH; not present in the current four-row US table",
+      "image_manufacturer_url": "https://cdn.shopify.com/s/files/1/3103/9224/products/9855.png?v=1709727203",
+      "source_note": "Exact US manufacturer SKU joins printed numeric diameter, strength, color, length and Shopify variant. No PE or mono-equivalent diameter inferred. Published pairs overlap at their displayed decimal precision; no fixed tiny-difference cutoff used. Other colors and regional variants are not silently added.",
+      "conflicts": [
+        "tuf-150-table-vs-selected-variant"
+      ]
+    },
+    {
+      "id": "tuf-line-guides-choice-hollow-braid-200",
+      "status": "admitted",
+      "brand": "TUF-Line",
+      "model": "Guide's Choice Hollow",
+      "manufacturer_product_name": "Guide's Choice",
+      "manufacturer_product_code": "TP",
+      "type": "Braid",
+      "lb": 200,
+      "dia_in": 0.029,
+      "dia_mm": 0.737,
+      "diameter_basis": "published-pair",
+      "diameter_source": "manufacturer",
+      "published_diameter": {
+        "inches": "0.029",
+        "millimeters": "0.737"
+      },
+      "manufacturer_diameter_string": "0.029in | 0.737mm",
+      "manufacturer_strength_string": "200lbs | 90.7kg",
+      "calculation_unit_preference": "in",
+      "printed_pair_rounding_check": {
+        "method": "decimal-rounding-interval-overlap",
+        "inches_interval": [
+          0.0285,
+          0.0295
+        ],
+        "inches_interval_in_mm": [
+          0.7239,
+          0.7493
+        ],
+        "millimeters_interval": [
+          0.7365,
+          0.7375
+        ],
+        "intervals_overlap": true,
+        "note": "Intervals are a consistency diagnostic, not measured tolerances. Both printed values remain unchanged."
+      },
+      "construction": "hollow-core",
+      "strands": null,
+      "role": "mainline/backing",
+      "color_scope": [
+        "Green"
+      ],
+      "source_scope_label": "Green only for this admitted package; US manufacturer evidence",
+      "spool_sizes_yd": [
+        2500
+      ],
+      "retail_packages": [
+        {
+          "yards": 2500,
+          "length_unit": "yd",
+          "length_printed": "2500yd | 2286m",
+          "color": "Green",
+          "sku": "TP2002500GNH",
+          "variant_id": "44457335128127",
+          "manufacturer_product_id": "4675832905791",
+          "variant_title_printed": "Green / 200X2500 / 1",
+          "source_url": "https://mustad-fishing.com/tuf-line/us/products/tp",
+          "source_json_url": "https://mustad-fishing.myshopify.com/products/tp.json",
+          "source_js_url": "https://mustad-fishing.myshopify.com/products/tp.js",
+          "evidence_files": [
+            "research/offshore-hollow-core-2026-12-10/assigned/seaguar-tufline-a-tuf-shopify.json",
+            "research/offshore-hollow-core-2026-12-10/assigned/seaguar-tufline-a-tuf-shopify.js",
+            "research/offshore-hollow-core-2026-12-10/assigned/seaguar-tufline-a-tuf-us-page.html",
+            "research/offshore-hollow-core-2026-12-10/assigned/seaguar-tufline-a-extracted-evidence.json"
+          ],
+          "image_manufacturer_url": "https://cdn.shopify.com/s/files/1/3103/9224/products/9857.png?v=1709727203",
+          "image_scope": "Manufacturer product/color image, not proof of the pictured strength or spool length.",
+          "availability": {
+            "shopify_js_available": true,
+            "guarantee": false,
+            "checked_at": "2026-12-10",
+            "regional_page_available": false,
+            "note": "US page says currently unavailable and disables package increment controls; global Shopify .js says available=true. Channel disagreement unresolved; not a stock guarantee."
+          },
+          "length_secondary_printed": {
+            "value": "2286",
+            "unit": "m"
+          },
+          "evidence_locator": "Rendered SIZE CHART and Reference table, matched by exact SKU"
+        }
+      ],
+      "source_urls": [
+        "https://mustad-fishing.com/tuf-line/us/products/tp",
+        "https://mustad-fishing.myshopify.com/products/tp.json",
+        "https://mustad-fishing.myshopify.com/products/tp.js"
+      ],
+      "diameter_evidence_files": [
+        "research/offshore-hollow-core-2026-12-10/assigned/seaguar-tufline-a-tuf-us-page.html",
+        "research/offshore-hollow-core-2026-12-10/assigned/seaguar-tufline-a-extracted-evidence.json"
+      ],
+      "diameter_evidence_locator": "Rendered SIZE CHART and Reference table, matched by exact SKU",
+      "image_manufacturer_url": "https://cdn.shopify.com/s/files/1/3103/9224/products/9857.png?v=1709727203",
+      "source_note": "Exact US manufacturer SKU joins printed numeric diameter, strength, color, length and Shopify variant. No PE or mono-equivalent diameter inferred. Published pairs overlap at their displayed decimal precision; no fixed tiny-difference cutoff used. Other colors and regional variants are not silently added.",
+      "conflicts": [
+        "tuf-availability-channel-disagreement"
+      ]
+    }
+  ],
+  "held_rows": [
+    {
+      "id": "seaguar-threadlock-braid-200",
+      "status": "held",
+      "brand": "Seaguar",
+      "model": "Threadlock",
+      "type": "Braid",
+      "lb": 200,
+      "color_scope": [
+        "White",
+        "Blue"
+      ],
+      "diameter_source": "manufacturer",
+      "dia_in": null,
+      "dia_mm": null,
+      "reason_codes": [
+        "explicit-user-hold",
+        "manufacturer-chart-disagreement"
+      ],
+      "reason": "Keep held even though the current .029/.740 pair passes a rounding-interval check. The manufacturer catalog separately prints .030 inches. Do not choose a chart or resolve this cross-source discrepancy by conversion.",
+      "diameter_claims": [
+        {
+          "published_diameter": {
+            "inches": ".029",
+            "millimeters": ".740"
+          },
+          "source_url": "https://seaguar.com/products/threadlock.json",
+          "evidence_file": "research/offshore-hollow-core-2026-12-10/assigned/seaguar-tufline-a-seaguar-product.json"
+        },
+        {
+          "published_diameter": {
+            "inches": ".030",
+            "millimeters": ".740"
+          },
+          "source_url": "https://assets.unilogcorp.com/187/ITEM/DOC/SeaGuar_102802877_Catalog.pdf#page=8",
+          "evidence_file": "research/offshore-hollow-core-2026-12-10/assigned/seaguar-tufline-a-seaguar-catalog.pdf"
+        }
+      ],
+      "verified_packages_not_admitted": [
+        {
+          "yards": 600,
+          "length_unit": "yd",
+          "length_printed": "600 YDS",
+          "color": "White",
+          "sku": "200S16W600",
+          "variant_id": "42982634979547",
+          "manufacturer_product_id": "7701264203995",
+          "variant_title_printed": "White / 200LB .029 in. /.740 mm dia. / 600 YDS",
+          "source_url": "https://seaguar.com/products/threadlock?variant=42982634979547",
+          "source_json_url": "https://seaguar.com/products/threadlock.json",
+          "source_js_url": "https://seaguar.com/products/threadlock.js",
+          "evidence_files": [
+            "research/offshore-hollow-core-2026-12-10/assigned/seaguar-tufline-a-seaguar-product.json",
+            "research/offshore-hollow-core-2026-12-10/assigned/seaguar-tufline-a-seaguar-product.js",
+            "research/offshore-hollow-core-2026-12-10/assigned/seaguar-tufline-a-seaguar-page.html"
+          ],
+          "image_manufacturer_url": "https://cdn.shopify.com/s/files/1/0646/6548/5531/products/Seaguar_pkg_ThreadlockWhite-main.png?v=1655833401",
+          "image_scope": "Manufacturer product/color image, not proof of the pictured strength or spool length.",
+          "availability": {
+            "shopify_js_available": true,
+            "guarantee": false,
+            "checked_at": "2026-12-10"
+          },
+          "manufacturer_option_printed": "200LB .029 in. /.740 mm dia."
+        },
+        {
+          "yards": 600,
+          "length_unit": "yd",
+          "length_printed": "600 YDS",
+          "color": "Blue",
+          "sku": "200S16B600",
+          "variant_id": "42982635176155",
+          "manufacturer_product_id": "7701264203995",
+          "variant_title_printed": "Blue / 200LB .029 in. /.740 mm dia. / 600 YDS",
+          "source_url": "https://seaguar.com/products/threadlock?variant=42982635176155",
+          "source_json_url": "https://seaguar.com/products/threadlock.json",
+          "source_js_url": "https://seaguar.com/products/threadlock.js",
+          "evidence_files": [
+            "research/offshore-hollow-core-2026-12-10/assigned/seaguar-tufline-a-seaguar-product.json",
+            "research/offshore-hollow-core-2026-12-10/assigned/seaguar-tufline-a-seaguar-product.js",
+            "research/offshore-hollow-core-2026-12-10/assigned/seaguar-tufline-a-seaguar-page.html"
+          ],
+          "image_manufacturer_url": "https://cdn.shopify.com/s/files/1/0646/6548/5531/products/Seaguar_pkg_ThreadlockBlue-main.png?v=1655833401",
+          "image_scope": "Manufacturer product/color image, not proof of the pictured strength or spool length.",
+          "availability": {
+            "shopify_js_available": true,
+            "guarantee": false,
+            "checked_at": "2026-12-10"
+          },
+          "manufacturer_option_printed": "200LB .029 in. /.740 mm dia."
+        }
+      ],
+      "unsupported_placeholder_variants": [
+        {
+          "yards": 2500,
+          "length_unit": "yd",
+          "length_printed": "2500 YDS",
+          "color": "White",
+          "sku": "",
+          "variant_id": "42982635372763",
+          "manufacturer_product_id": "7701264203995",
+          "variant_title_printed": "White / 200LB .029 in. /.740 mm dia. / 2500 YDS",
+          "source_url": "https://seaguar.com/products/threadlock?variant=42982635372763",
+          "source_json_url": "https://seaguar.com/products/threadlock.json",
+          "source_js_url": "https://seaguar.com/products/threadlock.js",
+          "evidence_files": [
+            "research/offshore-hollow-core-2026-12-10/assigned/seaguar-tufline-a-seaguar-product.json",
+            "research/offshore-hollow-core-2026-12-10/assigned/seaguar-tufline-a-seaguar-product.js",
+            "research/offshore-hollow-core-2026-12-10/assigned/seaguar-tufline-a-seaguar-page.html"
+          ],
+          "image_manufacturer_url": "https://cdn.shopify.com/s/files/1/0646/6548/5531/products/Seaguar_pkg_ThreadlockWhite-main.png?v=1655833401",
+          "image_scope": "Manufacturer product/color image, not proof of the pictured strength or spool length.",
+          "availability": {
+            "shopify_js_available": false,
+            "guarantee": false,
+            "checked_at": "2026-12-10"
+          },
+          "manufacturer_option_printed": "200LB .029 in. /.740 mm dia.",
+          "status": "held",
+          "reason": "Blank SKU, unavailable .js variant; catalog has no 2500-yard order number. Not a verified retail package."
+        },
+        {
+          "yards": 2500,
+          "length_unit": "yd",
+          "length_printed": "2500 YDS",
+          "color": "Blue",
+          "sku": "",
+          "variant_id": "42982635569371",
+          "manufacturer_product_id": "7701264203995",
+          "variant_title_printed": "Blue / 200LB .029 in. /.740 mm dia. / 2500 YDS",
+          "source_url": "https://seaguar.com/products/threadlock?variant=42982635569371",
+          "source_json_url": "https://seaguar.com/products/threadlock.json",
+          "source_js_url": "https://seaguar.com/products/threadlock.js",
+          "evidence_files": [
+            "research/offshore-hollow-core-2026-12-10/assigned/seaguar-tufline-a-seaguar-product.json",
+            "research/offshore-hollow-core-2026-12-10/assigned/seaguar-tufline-a-seaguar-product.js",
+            "research/offshore-hollow-core-2026-12-10/assigned/seaguar-tufline-a-seaguar-page.html"
+          ],
+          "image_manufacturer_url": "https://cdn.shopify.com/s/files/1/0646/6548/5531/products/Seaguar_pkg_ThreadlockBlue-main.png?v=1655833401",
+          "image_scope": "Manufacturer product/color image, not proof of the pictured strength or spool length.",
+          "availability": {
+            "shopify_js_available": false,
+            "guarantee": false,
+            "checked_at": "2026-12-10"
+          },
+          "manufacturer_option_printed": "200LB .029 in. /.740 mm dia.",
+          "status": "held",
+          "reason": "Blank SKU, unavailable .js variant; catalog has no 2500-yard order number. Not a verified retail package."
+        }
+      ],
+      "conflicts": [
+        "seaguar-200-inch-chart-conflict",
+        "seaguar-200-2500-placeholder"
+      ]
+    },
+    {
+      "id": "mustad-hollow-core-ml02-braid-65",
+      "status": "held",
+      "brand": "Mustad Fishing",
+      "model": "Hollow Core Braid",
+      "manufacturer_product_code": "ML02",
+      "type": "Braid",
+      "lb": 65,
+      "dia_in": null,
+      "dia_mm": null,
+      "published_diameter": null,
+      "color_scope": [
+        "White"
+      ],
+      "construction": "hollow-core",
+      "role": "mainline/backing",
+      "spool_sizes_yd": [
+        500,
+        3000
+      ],
+      "verified_packages_not_admitted": [
+        {
+          "yards": 3000,
+          "length_unit": "yd",
+          "length_printed": "3000yd | 2743.2m",
+          "color": "White",
+          "sku": "ML02-HC65-3000-W",
+          "variant_id": "41286004670527",
+          "manufacturer_product_id": "7484726149183",
+          "variant_title_printed": "White / 65X3000 / 1",
+          "source_url": "https://mustad-fishing.com/us/products/ml02",
+          "source_json_url": "https://mustad-fishing.myshopify.com/products/ml02.json",
+          "source_js_url": "https://mustad-fishing.myshopify.com/products/ml02.js",
+          "evidence_files": [
+            "research/offshore-hollow-core-2026-12-10/assigned/seaguar-tufline-a-mustad-ml02-shopify.json",
+            "research/offshore-hollow-core-2026-12-10/assigned/seaguar-tufline-a-mustad-ml02-shopify.js",
+            "research/offshore-hollow-core-2026-12-10/assigned/seaguar-tufline-a-mustad-us-ml02.html"
+          ],
+          "image_manufacturer_url": "https://cdn.shopify.com/s/files/1/3103/9224/files/12709_8c47dbe9-1459-44f1-8edf-d4970de6d7eb.jpg?v=1758314648",
+          "image_scope": "Manufacturer product/color image, not proof of the pictured strength or spool length.",
+          "availability": {
+            "shopify_js_available": true,
+            "guarantee": false,
+            "checked_at": "2026-12-10"
+          },
+          "length_secondary_printed": {
+            "value": "2743.2",
+            "unit": "m"
+          },
+          "manufacturer_strength_string": "65lbs | 29.5kg"
+        },
+        {
+          "yards": 500,
+          "length_unit": "yd",
+          "length_printed": "500yd | 457.2m",
+          "color": "White",
+          "sku": "ML02-HC65-500-W",
+          "variant_id": "41286004703295",
+          "manufacturer_product_id": "7484726149183",
+          "variant_title_printed": "White / 65X500 / 1",
+          "source_url": "https://mustad-fishing.com/us/products/ml02",
+          "source_json_url": "https://mustad-fishing.myshopify.com/products/ml02.json",
+          "source_js_url": "https://mustad-fishing.myshopify.com/products/ml02.js",
+          "evidence_files": [
+            "research/offshore-hollow-core-2026-12-10/assigned/seaguar-tufline-a-mustad-ml02-shopify.json",
+            "research/offshore-hollow-core-2026-12-10/assigned/seaguar-tufline-a-mustad-ml02-shopify.js",
+            "research/offshore-hollow-core-2026-12-10/assigned/seaguar-tufline-a-mustad-us-ml02.html"
+          ],
+          "image_manufacturer_url": "https://cdn.shopify.com/s/files/1/3103/9224/files/12709_8c47dbe9-1459-44f1-8edf-d4970de6d7eb.jpg?v=1758314648",
+          "image_scope": "Manufacturer product/color image, not proof of the pictured strength or spool length.",
+          "availability": {
+            "shopify_js_available": true,
+            "guarantee": false,
+            "checked_at": "2026-12-10"
+          },
+          "length_secondary_printed": {
+            "value": "457.2",
+            "unit": "m"
+          },
+          "manufacturer_strength_string": "65lbs | 29.5kg"
+        }
+      ],
+      "image_manufacturer_url": "https://cdn.shopify.com/s/files/1/3103/9224/files/12709_8c47dbe9-1459-44f1-8edf-d4970de6d7eb.jpg?v=1758314648",
+      "reason_codes": [
+        "no-verified-numeric-manufacturer-diameter"
+      ],
+      "reason": "Genuine distinct manufacturer product and exact White retail packages verified. Page has no diameter column; inspected selected-variant diameter fields are null; Shopify options carry no diameter. Do not transfer Guide's Choice TP diameters to ML02 or infer from pounds, PE or mono equivalents.",
+      "source_urls": [
+        "https://mustad-fishing.com/us/products/ml02",
+        "https://mustad-fishing.myshopify.com/products/ml02.json",
+        "https://mustad-fishing.myshopify.com/products/ml02.js"
+      ],
+      "conflicts": []
+    },
+    {
+      "id": "mustad-hollow-core-ml02-braid-80",
+      "status": "held",
+      "brand": "Mustad Fishing",
+      "model": "Hollow Core Braid",
+      "manufacturer_product_code": "ML02",
+      "type": "Braid",
+      "lb": 80,
+      "dia_in": null,
+      "dia_mm": null,
+      "published_diameter": null,
+      "color_scope": [
+        "White"
+      ],
+      "construction": "hollow-core",
+      "role": "mainline/backing",
+      "spool_sizes_yd": [
+        500,
+        3000
+      ],
+      "verified_packages_not_admitted": [
+        {
+          "yards": 500,
+          "length_unit": "yd",
+          "length_printed": "500yd | 457.2m",
+          "color": "White",
+          "sku": "ML02-HC80-500-W",
+          "variant_id": "41286004736063",
+          "manufacturer_product_id": "7484726149183",
+          "variant_title_printed": "White / 80X500 / 1",
+          "source_url": "https://mustad-fishing.com/us/products/ml02",
+          "source_json_url": "https://mustad-fishing.myshopify.com/products/ml02.json",
+          "source_js_url": "https://mustad-fishing.myshopify.com/products/ml02.js",
+          "evidence_files": [
+            "research/offshore-hollow-core-2026-12-10/assigned/seaguar-tufline-a-mustad-ml02-shopify.json",
+            "research/offshore-hollow-core-2026-12-10/assigned/seaguar-tufline-a-mustad-ml02-shopify.js",
+            "research/offshore-hollow-core-2026-12-10/assigned/seaguar-tufline-a-mustad-us-ml02.html"
+          ],
+          "image_manufacturer_url": "https://cdn.shopify.com/s/files/1/3103/9224/files/12709_8c47dbe9-1459-44f1-8edf-d4970de6d7eb.jpg?v=1758314648",
+          "image_scope": "Manufacturer product/color image, not proof of the pictured strength or spool length.",
+          "availability": {
+            "shopify_js_available": true,
+            "guarantee": false,
+            "checked_at": "2026-12-10"
+          },
+          "length_secondary_printed": {
+            "value": "457.2",
+            "unit": "m"
+          },
+          "manufacturer_strength_string": "80lbs | 36.3kg"
+        },
+        {
+          "yards": 3000,
+          "length_unit": "yd",
+          "length_printed": "3000yd | 2743.2m",
+          "color": "White",
+          "sku": "ML02-HC80-3000-W",
+          "variant_id": "41286004768831",
+          "manufacturer_product_id": "7484726149183",
+          "variant_title_printed": "White / 80X3000 / 1",
+          "source_url": "https://mustad-fishing.com/us/products/ml02",
+          "source_json_url": "https://mustad-fishing.myshopify.com/products/ml02.json",
+          "source_js_url": "https://mustad-fishing.myshopify.com/products/ml02.js",
+          "evidence_files": [
+            "research/offshore-hollow-core-2026-12-10/assigned/seaguar-tufline-a-mustad-ml02-shopify.json",
+            "research/offshore-hollow-core-2026-12-10/assigned/seaguar-tufline-a-mustad-ml02-shopify.js",
+            "research/offshore-hollow-core-2026-12-10/assigned/seaguar-tufline-a-mustad-us-ml02.html"
+          ],
+          "image_manufacturer_url": "https://cdn.shopify.com/s/files/1/3103/9224/files/12709_8c47dbe9-1459-44f1-8edf-d4970de6d7eb.jpg?v=1758314648",
+          "image_scope": "Manufacturer product/color image, not proof of the pictured strength or spool length.",
+          "availability": {
+            "shopify_js_available": true,
+            "guarantee": false,
+            "checked_at": "2026-12-10"
+          },
+          "length_secondary_printed": {
+            "value": "2743.2",
+            "unit": "m"
+          },
+          "manufacturer_strength_string": "80lbs | 36.3kg"
+        }
+      ],
+      "image_manufacturer_url": "https://cdn.shopify.com/s/files/1/3103/9224/files/12709_8c47dbe9-1459-44f1-8edf-d4970de6d7eb.jpg?v=1758314648",
+      "reason_codes": [
+        "no-verified-numeric-manufacturer-diameter"
+      ],
+      "reason": "Genuine distinct manufacturer product and exact White retail packages verified. Page has no diameter column; inspected selected-variant diameter fields are null; Shopify options carry no diameter. Do not transfer Guide's Choice TP diameters to ML02 or infer from pounds, PE or mono equivalents.",
+      "source_urls": [
+        "https://mustad-fishing.com/us/products/ml02",
+        "https://mustad-fishing.myshopify.com/products/ml02.json",
+        "https://mustad-fishing.myshopify.com/products/ml02.js"
+      ],
+      "conflicts": []
+    },
+    {
+      "id": "mustad-hollow-core-ml02-braid-100",
+      "status": "held",
+      "brand": "Mustad Fishing",
+      "model": "Hollow Core Braid",
+      "manufacturer_product_code": "ML02",
+      "type": "Braid",
+      "lb": 100,
+      "dia_in": null,
+      "dia_mm": null,
+      "published_diameter": null,
+      "color_scope": [
+        "White"
+      ],
+      "construction": "hollow-core",
+      "role": "mainline/backing",
+      "spool_sizes_yd": [
+        500,
+        3000
+      ],
+      "verified_packages_not_admitted": [
+        {
+          "yards": 3000,
+          "length_unit": "yd",
+          "length_printed": "3000yd | 2743.2m",
+          "color": "White",
+          "sku": "ML02-HC100-3000-W",
+          "variant_id": "41286004408383",
+          "manufacturer_product_id": "7484726149183",
+          "variant_title_printed": "White / 100X3000 / 1",
+          "source_url": "https://mustad-fishing.com/us/products/ml02",
+          "source_json_url": "https://mustad-fishing.myshopify.com/products/ml02.json",
+          "source_js_url": "https://mustad-fishing.myshopify.com/products/ml02.js",
+          "evidence_files": [
+            "research/offshore-hollow-core-2026-12-10/assigned/seaguar-tufline-a-mustad-ml02-shopify.json",
+            "research/offshore-hollow-core-2026-12-10/assigned/seaguar-tufline-a-mustad-ml02-shopify.js",
+            "research/offshore-hollow-core-2026-12-10/assigned/seaguar-tufline-a-mustad-us-ml02.html"
+          ],
+          "image_manufacturer_url": "https://cdn.shopify.com/s/files/1/3103/9224/files/12709_8c47dbe9-1459-44f1-8edf-d4970de6d7eb.jpg?v=1758314648",
+          "image_scope": "Manufacturer product/color image, not proof of the pictured strength or spool length.",
+          "availability": {
+            "shopify_js_available": true,
+            "guarantee": false,
+            "checked_at": "2026-12-10"
+          },
+          "length_secondary_printed": {
+            "value": "2743.2",
+            "unit": "m"
+          },
+          "manufacturer_strength_string": "100lbs | 45.4kg"
+        },
+        {
+          "yards": 500,
+          "length_unit": "yd",
+          "length_printed": "500yd | 457.2m",
+          "color": "White",
+          "sku": "ML02-HC100-500-W",
+          "variant_id": "41286004539455",
+          "manufacturer_product_id": "7484726149183",
+          "variant_title_printed": "White / 100X500 / 1",
+          "source_url": "https://mustad-fishing.com/us/products/ml02",
+          "source_json_url": "https://mustad-fishing.myshopify.com/products/ml02.json",
+          "source_js_url": "https://mustad-fishing.myshopify.com/products/ml02.js",
+          "evidence_files": [
+            "research/offshore-hollow-core-2026-12-10/assigned/seaguar-tufline-a-mustad-ml02-shopify.json",
+            "research/offshore-hollow-core-2026-12-10/assigned/seaguar-tufline-a-mustad-ml02-shopify.js",
+            "research/offshore-hollow-core-2026-12-10/assigned/seaguar-tufline-a-mustad-us-ml02.html"
+          ],
+          "image_manufacturer_url": "https://cdn.shopify.com/s/files/1/3103/9224/files/12709_8c47dbe9-1459-44f1-8edf-d4970de6d7eb.jpg?v=1758314648",
+          "image_scope": "Manufacturer product/color image, not proof of the pictured strength or spool length.",
+          "availability": {
+            "shopify_js_available": true,
+            "guarantee": false,
+            "checked_at": "2026-12-10"
+          },
+          "length_secondary_printed": {
+            "value": "457.2",
+            "unit": "m"
+          },
+          "manufacturer_strength_string": "100lbs | 45.4kg"
+        }
+      ],
+      "image_manufacturer_url": "https://cdn.shopify.com/s/files/1/3103/9224/files/12709_8c47dbe9-1459-44f1-8edf-d4970de6d7eb.jpg?v=1758314648",
+      "reason_codes": [
+        "no-verified-numeric-manufacturer-diameter"
+      ],
+      "reason": "Genuine distinct manufacturer product and exact White retail packages verified. Page has no diameter column; inspected selected-variant diameter fields are null; Shopify options carry no diameter. Do not transfer Guide's Choice TP diameters to ML02 or infer from pounds, PE or mono equivalents.",
+      "source_urls": [
+        "https://mustad-fishing.com/us/products/ml02",
+        "https://mustad-fishing.myshopify.com/products/ml02.json",
+        "https://mustad-fishing.myshopify.com/products/ml02.js"
+      ],
+      "conflicts": []
+    },
+    {
+      "id": "mustad-hollow-core-ml02-braid-130",
+      "status": "held",
+      "brand": "Mustad Fishing",
+      "model": "Hollow Core Braid",
+      "manufacturer_product_code": "ML02",
+      "type": "Braid",
+      "lb": 130,
+      "dia_in": null,
+      "dia_mm": null,
+      "published_diameter": null,
+      "color_scope": [
+        "White"
+      ],
+      "construction": "hollow-core",
+      "role": "mainline/backing",
+      "spool_sizes_yd": [
+        500,
+        3000
+      ],
+      "verified_packages_not_admitted": [
+        {
+          "yards": 500,
+          "length_unit": "yd",
+          "length_printed": "500yd | 457.2m",
+          "color": "White",
+          "sku": "ML02-HC130-500-W",
+          "variant_id": "41286004441151",
+          "manufacturer_product_id": "7484726149183",
+          "variant_title_printed": "White / 130X500 / 1",
+          "source_url": "https://mustad-fishing.com/us/products/ml02",
+          "source_json_url": "https://mustad-fishing.myshopify.com/products/ml02.json",
+          "source_js_url": "https://mustad-fishing.myshopify.com/products/ml02.js",
+          "evidence_files": [
+            "research/offshore-hollow-core-2026-12-10/assigned/seaguar-tufline-a-mustad-ml02-shopify.json",
+            "research/offshore-hollow-core-2026-12-10/assigned/seaguar-tufline-a-mustad-ml02-shopify.js",
+            "research/offshore-hollow-core-2026-12-10/assigned/seaguar-tufline-a-mustad-us-ml02.html"
+          ],
+          "image_manufacturer_url": "https://cdn.shopify.com/s/files/1/3103/9224/files/12709_8c47dbe9-1459-44f1-8edf-d4970de6d7eb.jpg?v=1758314648",
+          "image_scope": "Manufacturer product/color image, not proof of the pictured strength or spool length.",
+          "availability": {
+            "shopify_js_available": true,
+            "guarantee": false,
+            "checked_at": "2026-12-10"
+          },
+          "length_secondary_printed": {
+            "value": "457.2",
+            "unit": "m"
+          },
+          "manufacturer_strength_string": "130lbs | 59kg"
+        },
+        {
+          "yards": 3000,
+          "length_unit": "yd",
+          "length_printed": "3000yd | 2743.2m",
+          "color": "White",
+          "sku": "ML02-HC130-3000-W",
+          "variant_id": "41286004506687",
+          "manufacturer_product_id": "7484726149183",
+          "variant_title_printed": "White / 130X3000 / 1",
+          "source_url": "https://mustad-fishing.com/us/products/ml02",
+          "source_json_url": "https://mustad-fishing.myshopify.com/products/ml02.json",
+          "source_js_url": "https://mustad-fishing.myshopify.com/products/ml02.js",
+          "evidence_files": [
+            "research/offshore-hollow-core-2026-12-10/assigned/seaguar-tufline-a-mustad-ml02-shopify.json",
+            "research/offshore-hollow-core-2026-12-10/assigned/seaguar-tufline-a-mustad-ml02-shopify.js",
+            "research/offshore-hollow-core-2026-12-10/assigned/seaguar-tufline-a-mustad-us-ml02.html"
+          ],
+          "image_manufacturer_url": "https://cdn.shopify.com/s/files/1/3103/9224/files/12709_8c47dbe9-1459-44f1-8edf-d4970de6d7eb.jpg?v=1758314648",
+          "image_scope": "Manufacturer product/color image, not proof of the pictured strength or spool length.",
+          "availability": {
+            "shopify_js_available": true,
+            "guarantee": false,
+            "checked_at": "2026-12-10"
+          },
+          "length_secondary_printed": {
+            "value": "2743.2",
+            "unit": "m"
+          },
+          "manufacturer_strength_string": "130lbs | 59kg"
+        }
+      ],
+      "image_manufacturer_url": "https://cdn.shopify.com/s/files/1/3103/9224/files/12709_8c47dbe9-1459-44f1-8edf-d4970de6d7eb.jpg?v=1758314648",
+      "reason_codes": [
+        "no-verified-numeric-manufacturer-diameter"
+      ],
+      "reason": "Genuine distinct manufacturer product and exact White retail packages verified. Page has no diameter column; inspected selected-variant diameter fields are null; Shopify options carry no diameter. Do not transfer Guide's Choice TP diameters to ML02 or infer from pounds, PE or mono equivalents.",
+      "source_urls": [
+        "https://mustad-fishing.com/us/products/ml02",
+        "https://mustad-fishing.myshopify.com/products/ml02.json",
+        "https://mustad-fishing.myshopify.com/products/ml02.js"
+      ],
+      "conflicts": []
+    },
+    {
+      "id": "mustad-hollow-core-ml02-braid-150",
+      "status": "held",
+      "brand": "Mustad Fishing",
+      "model": "Hollow Core Braid",
+      "manufacturer_product_code": "ML02",
+      "type": "Braid",
+      "lb": 150,
+      "dia_in": null,
+      "dia_mm": null,
+      "published_diameter": null,
+      "color_scope": [
+        "White"
+      ],
+      "construction": "hollow-core",
+      "role": "mainline/backing",
+      "spool_sizes_yd": [
+        500,
+        3000
+      ],
+      "verified_packages_not_admitted": [
+        {
+          "yards": 3000,
+          "length_unit": "yd",
+          "length_printed": "3000yd | 2743.2m",
+          "color": "White",
+          "sku": "ML02-HC150-3000-W",
+          "variant_id": "41286004473919",
+          "manufacturer_product_id": "7484726149183",
+          "variant_title_printed": "White / 150X3000 / 1",
+          "source_url": "https://mustad-fishing.com/us/products/ml02",
+          "source_json_url": "https://mustad-fishing.myshopify.com/products/ml02.json",
+          "source_js_url": "https://mustad-fishing.myshopify.com/products/ml02.js",
+          "evidence_files": [
+            "research/offshore-hollow-core-2026-12-10/assigned/seaguar-tufline-a-mustad-ml02-shopify.json",
+            "research/offshore-hollow-core-2026-12-10/assigned/seaguar-tufline-a-mustad-ml02-shopify.js",
+            "research/offshore-hollow-core-2026-12-10/assigned/seaguar-tufline-a-mustad-us-ml02.html"
+          ],
+          "image_manufacturer_url": "https://cdn.shopify.com/s/files/1/3103/9224/files/12709_8c47dbe9-1459-44f1-8edf-d4970de6d7eb.jpg?v=1758314648",
+          "image_scope": "Manufacturer product/color image, not proof of the pictured strength or spool length.",
+          "availability": {
+            "shopify_js_available": true,
+            "guarantee": false,
+            "checked_at": "2026-12-10"
+          },
+          "length_secondary_printed": {
+            "value": "2743.2",
+            "unit": "m"
+          },
+          "manufacturer_strength_string": "150lbs | 68kg"
+        },
+        {
+          "yards": 500,
+          "length_unit": "yd",
+          "length_printed": "500yd | 457.2m",
+          "color": "White",
+          "sku": "ML02-HC150-500-W",
+          "variant_id": "41286004637759",
+          "manufacturer_product_id": "7484726149183",
+          "variant_title_printed": "White / 150X500 / 1",
+          "source_url": "https://mustad-fishing.com/us/products/ml02",
+          "source_json_url": "https://mustad-fishing.myshopify.com/products/ml02.json",
+          "source_js_url": "https://mustad-fishing.myshopify.com/products/ml02.js",
+          "evidence_files": [
+            "research/offshore-hollow-core-2026-12-10/assigned/seaguar-tufline-a-mustad-ml02-shopify.json",
+            "research/offshore-hollow-core-2026-12-10/assigned/seaguar-tufline-a-mustad-ml02-shopify.js",
+            "research/offshore-hollow-core-2026-12-10/assigned/seaguar-tufline-a-mustad-us-ml02.html"
+          ],
+          "image_manufacturer_url": "https://cdn.shopify.com/s/files/1/3103/9224/files/12709_8c47dbe9-1459-44f1-8edf-d4970de6d7eb.jpg?v=1758314648",
+          "image_scope": "Manufacturer product/color image, not proof of the pictured strength or spool length.",
+          "availability": {
+            "shopify_js_available": true,
+            "guarantee": false,
+            "checked_at": "2026-12-10"
+          },
+          "length_secondary_printed": {
+            "value": "457.2",
+            "unit": "m"
+          },
+          "manufacturer_strength_string": "150lbs | 68kg"
+        }
+      ],
+      "image_manufacturer_url": "https://cdn.shopify.com/s/files/1/3103/9224/files/12709_8c47dbe9-1459-44f1-8edf-d4970de6d7eb.jpg?v=1758314648",
+      "reason_codes": [
+        "no-verified-numeric-manufacturer-diameter"
+      ],
+      "reason": "Genuine distinct manufacturer product and exact White retail packages verified. Page has no diameter column; inspected selected-variant diameter fields are null; Shopify options carry no diameter. Do not transfer Guide's Choice TP diameters to ML02 or infer from pounds, PE or mono equivalents.",
+      "source_urls": [
+        "https://mustad-fishing.com/us/products/ml02",
+        "https://mustad-fishing.myshopify.com/products/ml02.json",
+        "https://mustad-fishing.myshopify.com/products/ml02.js"
+      ],
+      "conflicts": []
+    },
+    {
+      "id": "mustad-hollow-core-ml02-braid-200",
+      "status": "held",
+      "brand": "Mustad Fishing",
+      "model": "Hollow Core Braid",
+      "manufacturer_product_code": "ML02",
+      "type": "Braid",
+      "lb": 200,
+      "dia_in": null,
+      "dia_mm": null,
+      "published_diameter": null,
+      "color_scope": [
+        "White"
+      ],
+      "construction": "hollow-core",
+      "role": "mainline/backing",
+      "spool_sizes_yd": [
+        500,
+        3000
+      ],
+      "verified_packages_not_admitted": [
+        {
+          "yards": 500,
+          "length_unit": "yd",
+          "length_printed": "500yd | 457.2m",
+          "color": "White",
+          "sku": "ML02-HC200-500-W",
+          "variant_id": "41286004572223",
+          "manufacturer_product_id": "7484726149183",
+          "variant_title_printed": "White / 200X500 / 1",
+          "source_url": "https://mustad-fishing.com/us/products/ml02",
+          "source_json_url": "https://mustad-fishing.myshopify.com/products/ml02.json",
+          "source_js_url": "https://mustad-fishing.myshopify.com/products/ml02.js",
+          "evidence_files": [
+            "research/offshore-hollow-core-2026-12-10/assigned/seaguar-tufline-a-mustad-ml02-shopify.json",
+            "research/offshore-hollow-core-2026-12-10/assigned/seaguar-tufline-a-mustad-ml02-shopify.js",
+            "research/offshore-hollow-core-2026-12-10/assigned/seaguar-tufline-a-mustad-us-ml02.html"
+          ],
+          "image_manufacturer_url": "https://cdn.shopify.com/s/files/1/3103/9224/files/12709_8c47dbe9-1459-44f1-8edf-d4970de6d7eb.jpg?v=1758314648",
+          "image_scope": "Manufacturer product/color image, not proof of the pictured strength or spool length.",
+          "availability": {
+            "shopify_js_available": true,
+            "guarantee": false,
+            "checked_at": "2026-12-10"
+          },
+          "length_secondary_printed": {
+            "value": "457.2",
+            "unit": "m"
+          },
+          "manufacturer_strength_string": "200lbs | 90.7kg"
+        },
+        {
+          "yards": 3000,
+          "length_unit": "yd",
+          "length_printed": "3000yd | 2743.2m",
+          "color": "White",
+          "sku": "ML02-HC200-3000-W",
+          "variant_id": "41286004604991",
+          "manufacturer_product_id": "7484726149183",
+          "variant_title_printed": "White / 200X3000 / 1",
+          "source_url": "https://mustad-fishing.com/us/products/ml02",
+          "source_json_url": "https://mustad-fishing.myshopify.com/products/ml02.json",
+          "source_js_url": "https://mustad-fishing.myshopify.com/products/ml02.js",
+          "evidence_files": [
+            "research/offshore-hollow-core-2026-12-10/assigned/seaguar-tufline-a-mustad-ml02-shopify.json",
+            "research/offshore-hollow-core-2026-12-10/assigned/seaguar-tufline-a-mustad-ml02-shopify.js",
+            "research/offshore-hollow-core-2026-12-10/assigned/seaguar-tufline-a-mustad-us-ml02.html"
+          ],
+          "image_manufacturer_url": "https://cdn.shopify.com/s/files/1/3103/9224/files/12709_8c47dbe9-1459-44f1-8edf-d4970de6d7eb.jpg?v=1758314648",
+          "image_scope": "Manufacturer product/color image, not proof of the pictured strength or spool length.",
+          "availability": {
+            "shopify_js_available": false,
+            "guarantee": false,
+            "checked_at": "2026-12-10"
+          },
+          "length_secondary_printed": {
+            "value": "2743.2",
+            "unit": "m"
+          },
+          "manufacturer_strength_string": "200lbs | 90.7kg"
+        }
+      ],
+      "image_manufacturer_url": "https://cdn.shopify.com/s/files/1/3103/9224/files/12709_8c47dbe9-1459-44f1-8edf-d4970de6d7eb.jpg?v=1758314648",
+      "reason_codes": [
+        "no-verified-numeric-manufacturer-diameter"
+      ],
+      "reason": "Genuine distinct manufacturer product and exact White retail packages verified. Page has no diameter column; inspected selected-variant diameter fields are null; Shopify options carry no diameter. Do not transfer Guide's Choice TP diameters to ML02 or infer from pounds, PE or mono equivalents.",
+      "source_urls": [
+        "https://mustad-fishing.com/us/products/ml02",
+        "https://mustad-fishing.myshopify.com/products/ml02.json",
+        "https://mustad-fishing.myshopify.com/products/ml02.js"
+      ],
+      "conflicts": []
+    }
+  ],
+  "supplemental_canadian_packages": [
+    {
+      "sku": "TP1002500BLH",
+      "variant_id": "32661865627711",
+      "color": "Blue",
+      "strength_printed": "100lbs | 45.4kg",
+      "diameter_printed": "0.021in | 0.534mm",
+      "length_printed": "2500yd | 2286m",
+      "source_url": "https://mustad-fishing.com/tuf-line/ca/products/tp",
+      "evidence_file": "research/offshore-hollow-core-2026-12-10/assigned/seaguar-tufline-a-tuf-ca-page.html",
+      "status": "supplemental-Canada-only-not-admitted-as-US",
+      "note": "Canadian regional listing is not proof of US retail availability or permission to expand admitted color scope."
+    },
+    {
+      "sku": "TP1002500GNH",
+      "variant_id": "32661865660479",
+      "color": "Green",
+      "strength_printed": "100lbs | 45.4kg",
+      "diameter_printed": "0.021in | 0.534mm",
+      "length_printed": "2500yd | 2286m",
+      "source_url": "https://mustad-fishing.com/tuf-line/ca/products/tp",
+      "evidence_file": "research/offshore-hollow-core-2026-12-10/assigned/seaguar-tufline-a-tuf-ca-page.html",
+      "status": "supplemental-Canada-only-not-admitted-as-US",
+      "note": "Canadian regional listing is not proof of US retail availability or permission to expand admitted color scope."
+    },
+    {
+      "sku": "TP1002500YEH",
+      "variant_id": "32661865693247",
+      "color": "Yellow",
+      "strength_printed": "100lbs | 45.4kg",
+      "diameter_printed": "0.021in | 0.534mm",
+      "length_printed": "2500yd | 2286m",
+      "source_url": "https://mustad-fishing.com/tuf-line/ca/products/tp",
+      "evidence_file": "research/offshore-hollow-core-2026-12-10/assigned/seaguar-tufline-a-tuf-ca-page.html",
+      "status": "supplemental-Canada-only-not-admitted-as-US",
+      "note": "Canadian regional listing is not proof of US retail availability or permission to expand admitted color scope."
+    },
+    {
+      "sku": "TP1302500BLH",
+      "variant_id": "32661865726015",
+      "color": "Blue",
+      "strength_printed": "130lbs | 59kg",
+      "diameter_printed": "0.024in | 0.61mm",
+      "length_printed": "2500yd | 2286m",
+      "source_url": "https://mustad-fishing.com/tuf-line/ca/products/tp",
+      "evidence_file": "research/offshore-hollow-core-2026-12-10/assigned/seaguar-tufline-a-tuf-ca-page.html",
+      "status": "supplemental-Canada-only-not-admitted-as-US",
+      "note": "Canadian regional listing is not proof of US retail availability or permission to expand admitted color scope."
+    },
+    {
+      "sku": "TP1302500GNH",
+      "variant_id": "44457335095359",
+      "color": "Green",
+      "strength_printed": "130lbs | 59kg",
+      "diameter_printed": "0.024in | 0.61mm",
+      "length_printed": "2500yd | 2286m",
+      "source_url": "https://mustad-fishing.com/tuf-line/ca/products/tp",
+      "evidence_file": "research/offshore-hollow-core-2026-12-10/assigned/seaguar-tufline-a-tuf-ca-page.html",
+      "status": "supplemental-Canada-only-not-admitted-as-US",
+      "note": "Canadian regional listing is not proof of US retail availability or permission to expand admitted color scope."
+    },
+    {
+      "sku": "TP1302500YEH",
+      "variant_id": "32661865791551",
+      "color": "Yellow",
+      "strength_printed": "130lbs | 59kg",
+      "diameter_printed": "0.024in | 0.61mm",
+      "length_printed": "2500yd | 2286m",
+      "source_url": "https://mustad-fishing.com/tuf-line/ca/products/tp",
+      "evidence_file": "research/offshore-hollow-core-2026-12-10/assigned/seaguar-tufline-a-tuf-ca-page.html",
+      "status": "supplemental-Canada-only-not-admitted-as-US",
+      "note": "Canadian regional listing is not proof of US retail availability or permission to expand admitted color scope."
+    },
+    {
+      "sku": "TP2002500BLH",
+      "variant_id": "32661865857087",
+      "color": "Blue",
+      "strength_printed": "200lbs | 90.7kg",
+      "diameter_printed": "0.029in | 0.737mm",
+      "length_printed": "2500yd | 2286m",
+      "source_url": "https://mustad-fishing.com/tuf-line/ca/products/tp",
+      "evidence_file": "research/offshore-hollow-core-2026-12-10/assigned/seaguar-tufline-a-tuf-ca-page.html",
+      "status": "supplemental-Canada-only-not-admitted-as-US",
+      "note": "Canadian regional listing is not proof of US retail availability or permission to expand admitted color scope."
+    },
+    {
+      "sku": "TP2002500GNH",
+      "variant_id": "44457335128127",
+      "color": "Green",
+      "strength_printed": "200lbs | 90.7kg",
+      "diameter_printed": "0.029in | 0.737mm",
+      "length_printed": "2500yd | 2286m",
+      "source_url": "https://mustad-fishing.com/tuf-line/ca/products/tp",
+      "evidence_file": "research/offshore-hollow-core-2026-12-10/assigned/seaguar-tufline-a-tuf-ca-page.html",
+      "status": "supplemental-Canada-only-not-admitted-as-US",
+      "note": "Canadian regional listing is not proof of US retail availability or permission to expand admitted color scope."
+    },
+    {
+      "sku": "TP602500H",
+      "variant_id": "32661865988159",
+      "color": "White",
+      "strength_printed": "60lbs | 27.2kg",
+      "diameter_printed": "0.016in | 0.407mm",
+      "length_printed": "2500yd | 2286m",
+      "source_url": "https://mustad-fishing.com/tuf-line/ca/products/tp",
+      "evidence_file": "research/offshore-hollow-core-2026-12-10/assigned/seaguar-tufline-a-tuf-ca-page.html",
+      "status": "supplemental-Canada-only-not-admitted-as-US",
+      "note": "Canadian regional listing is not proof of US retail availability or permission to expand admitted color scope."
+    },
+    {
+      "sku": "TP602500YEH",
+      "variant_id": "44457335160895",
+      "color": "Yellow",
+      "strength_printed": "60lbs | 27.2kg",
+      "diameter_printed": "0.016in | 0.407mm",
+      "length_printed": "2500yd | 2286m",
+      "source_url": "https://mustad-fishing.com/tuf-line/ca/products/tp",
+      "evidence_file": "research/offshore-hollow-core-2026-12-10/assigned/seaguar-tufline-a-tuf-ca-page.html",
+      "status": "supplemental-Canada-only-not-admitted-as-US",
+      "note": "Canadian regional listing is not proof of US retail availability or permission to expand admitted color scope."
+    },
+    {
+      "sku": "TP602500BLH",
+      "variant_id": "32661865955391",
+      "color": "Blue",
+      "strength_printed": "60lbs | 27.2kg",
+      "diameter_printed": "0.016in | 0.407mm",
+      "length_printed": "2500yd | 2286m",
+      "source_url": "https://mustad-fishing.com/tuf-line/ca/products/tp",
+      "evidence_file": "research/offshore-hollow-core-2026-12-10/assigned/seaguar-tufline-a-tuf-ca-page.html",
+      "status": "supplemental-Canada-only-not-admitted-as-US",
+      "note": "Canadian regional listing is not proof of US retail availability or permission to expand admitted color scope."
+    },
+    {
+      "sku": "TP2002500YEH",
+      "variant_id": "32661865922623",
+      "color": "Yellow",
+      "strength_printed": "200lbs | 90.7kg",
+      "diameter_printed": "0.029in | 0.737mm",
+      "length_printed": "2500yd | 2286m",
+      "source_url": "https://mustad-fishing.com/tuf-line/ca/products/tp",
+      "evidence_file": "research/offshore-hollow-core-2026-12-10/assigned/seaguar-tufline-a-tuf-ca-page.html",
+      "status": "supplemental-Canada-only-not-admitted-as-US",
+      "note": "Canadian regional listing is not proof of US retail availability or permission to expand admitted color scope."
+    },
+    {
+      "sku": "TP802500BLH",
+      "variant_id": "32661866053695",
+      "color": "Blue",
+      "strength_printed": "80lbs | 36.3kg",
+      "diameter_printed": "0.019in | 0.483mm",
+      "length_printed": "2500yd | 2286m",
+      "source_url": "https://mustad-fishing.com/tuf-line/ca/products/tp",
+      "evidence_file": "research/offshore-hollow-core-2026-12-10/assigned/seaguar-tufline-a-tuf-ca-page.html",
+      "status": "supplemental-Canada-only-not-admitted-as-US",
+      "note": "Canadian regional listing is not proof of US retail availability or permission to expand admitted color scope."
+    },
+    {
+      "sku": "TP802500GNH",
+      "variant_id": "44457335193663",
+      "color": "Green",
+      "strength_printed": "80lbs | 36.3kg",
+      "diameter_printed": "0.019in | 0.483mm",
+      "length_printed": "2500yd | 2286m",
+      "source_url": "https://mustad-fishing.com/tuf-line/ca/products/tp",
+      "evidence_file": "research/offshore-hollow-core-2026-12-10/assigned/seaguar-tufline-a-tuf-ca-page.html",
+      "status": "supplemental-Canada-only-not-admitted-as-US",
+      "note": "Canadian regional listing is not proof of US retail availability or permission to expand admitted color scope."
+    }
+  ],
+  "product_distinctions": [
+    {
+      "product": "Seaguar Threadlock",
+      "note": "Manufacturer describes a 16-strand hollow-core braid mainline that accepts a separate fluorocarbon leader. These are mainline spools, not a prebuilt wind-on leader or a fluorocarbon leader-material diameter.",
+      "source_url": "https://seaguar.com/products/threadlock"
+    },
+    {
+      "product": "TUF-Line Guide's Choice (TP)",
+      "note": "Hollow spliceable braid sold in bulk lengths for backing/top-shot use and for constructing wind-on leaders. The ability to make a wind-on leader does not turn these spool packages into completed wind-on leaders. Mono-size compatibility statements are not numeric braid-diameter evidence.",
+      "source_url": "https://mustad-fishing.com/tuf-line/us/products/tp"
+    },
+    {
+      "product": "Mustad Hollow Core Braid (ML02)",
+      "note": "Distinct brand/product code, product ID and SKUs from TP. White 500/3000-yard bulk braid, described for top shots and wind-on construction, not a completed wind-on leader. Similar descriptions do not establish equal diameters.",
+      "source_url": "https://mustad-fishing.com/us/products/ml02"
+    }
+  ],
+  "conflicts_and_limitations": [
+    {
+      "id": "seaguar-200-inch-chart-conflict",
+      "status": "unresolved-hold",
+      "values": [
+        "current option .029 in. / .740 mm",
+        "catalog .030 in. / .740 mm"
+      ],
+      "source_urls": [
+        "https://seaguar.com/products/threadlock.json",
+        "https://assets.unilogcorp.com/187/ITEM/DOC/SeaGuar_102802877_Catalog.pdf#page=8"
+      ]
+    },
+    {
+      "id": "seaguar-200-2500-placeholder",
+      "status": "not-admitted",
+      "note": "Both color 2500-YDS variants have blank SKUs and available=false; catalog prints dashes in both 2500-yard order columns.",
+      "source_urls": [
+        "https://seaguar.com/products/threadlock.js",
+        "https://assets.unilogcorp.com/187/ITEM/DOC/SeaGuar_102802877_Catalog.pdf#page=8"
+      ]
+    },
+    {
+      "id": "tuf-availability-channel-disagreement",
+      "status": "unresolved-stock-only",
+      "note": "Four admitted 2500-yard US SKUs are unavailable on the regional page but available=true in the global checkout .js feed. Package identities and numeric diameters remain evidenced; no availability guarantee.",
+      "source_urls": [
+        "https://mustad-fishing.com/tuf-line/us/products/tp",
+        "https://mustad-fishing.myshopify.com/products/tp.js"
+      ]
+    },
+    {
+      "id": "tuf-150-table-vs-selected-variant",
+      "status": "package-verified-unavailable",
+      "note": "TP150300BLH is absent from current US/CA rendered tables but resolves as a full exact selected variant in the live US query response, with .025/.636 numeric data, Blue, 300yd | 274.3m, and availableForSale=false. Shopify independently retains the matching ID/SKU and available=false. Admission is a listed package, not a live stock claim.",
+      "source_urls": [
+        "https://mustad-fishing.com/tuf-line/us/products/tp?Color=Blue&Pack+Code=1&Size=150X300",
+        "https://mustad-fishing.myshopify.com/products/tp.json",
+        "https://mustad-fishing.myshopify.com/products/tp.js"
+      ]
+    },
+    {
+      "id": "tuf-region-and-cache-scope",
+      "status": "scope-restricted",
+      "note": "Live US table has four rows; live CA table has fourteen. Web search cache exposes older sets including 150 lb. Global Shopify JSON contains 26 variants and is not by itself proof of regional availability. Only the five specifically joined US packages are admitted.",
+      "source_urls": [
+        "https://mustad-fishing.com/tuf-line/us/products/tp",
+        "https://mustad-fishing.com/tuf-line/ca/products/tp",
+        "https://mustad-fishing.myshopify.com/products/tp.json"
+      ]
+    },
+    {
+      "id": "tuf-precision-check",
+      "status": "no-true-numeric-conflict-found-in-retrieved-sources",
+      "note": "All five admitted numeric pairs have overlapping decimal-rounding intervals. Source prints 130 lb as 0.61mm, not 0.610mm; retain 0.61 verbatim. No claim that unequal converted central values are exact equivalents."
+    },
+    {
+      "id": "ml02-diameter-search-limit",
+      "status": "held-no-numeric-source",
+      "note": "Checked manufacturer US product page, variant JSON/JS, catalog index and targeted web searches. The manufacturer-linked 2026 Issuu catalog could not be opened by the web tool; its contents were not verified. No assertion that a numeric ML02 specification does not exist elsewhere.",
+      "catalog_index_url": "https://mustad-fishing.com/us/page/catalogs",
+      "catalog_url": "https://issuu.com/omustadson/docs/2026_mustad_americas_product_catalog",
+      "evidence_files": [
+        "research/offshore-hollow-core-2026-12-10/assigned/seaguar-tufline-a-mustad-catalogs.html",
+        "research/offshore-hollow-core-2026-12-10/assigned/seaguar-tufline-a-web-discovery.json"
+      ]
+    },
+    {
+      "id": "seaguar-catalog-age",
+      "status": "historical-cross-check",
+      "note": "Saved catalog response has Last-Modified 2020-07-29; this is not a newly issued 2026 catalog. Current manufacturer variants independently corroborate all admitted Seaguar values and packages. Research date is 2026-12-10, not the catalog publication date."
+    }
+  ],
+  "evidenceFiles": [
+    {
+      "url": "https://mustad-fishing.com/us/page/catalogs",
+      "final_url": "https://mustad-fishing.com/us/page/catalogs",
+      "file": "research/offshore-hollow-core-2026-12-10/assigned/seaguar-tufline-a-mustad-catalogs.html",
+      "metadata_file": "research/offshore-hollow-core-2026-12-10/assigned/seaguar-tufline-a-mustad-catalogs.html.meta.json",
+      "checkedAt": "2026-12-10",
+      "retrieved_at_utc": "2026-12-10T14:46:42.163Z",
+      "bytes": 115836,
+      "sha256": "7459768447b56114c5b5463dca527d5fe8bb8bde66b4e29ca11b001af5c599fa",
+      "http_status": 200
+    },
+    {
+      "url": "https://mustad-fishing.myshopify.com/products/ml02.js",
+      "final_url": "https://checkout.mustad-fishing.com/products/ml02.js",
+      "file": "research/offshore-hollow-core-2026-12-10/assigned/seaguar-tufline-a-mustad-ml02-shopify.js",
+      "metadata_file": "research/offshore-hollow-core-2026-12-10/assigned/seaguar-tufline-a-mustad-ml02-shopify.js.meta.json",
+      "checkedAt": "2026-12-10",
+      "retrieved_at_utc": "2026-12-10T14:47:01.185Z",
+      "bytes": 8980,
+      "sha256": "4159a134c5a7a58e2913016c567889bafcc5b537e3a8b629c32b9712a62dcc97",
+      "http_status": 200
+    },
+    {
+      "url": "https://mustad-fishing.myshopify.com/products/ml02.json",
+      "final_url": "https://mustad-fishing.myshopify.com/products/ml02.json",
+      "file": "research/offshore-hollow-core-2026-12-10/assigned/seaguar-tufline-a-mustad-ml02-shopify.json",
+      "metadata_file": "research/offshore-hollow-core-2026-12-10/assigned/seaguar-tufline-a-mustad-ml02-shopify.json.meta.json",
+      "checkedAt": "2026-12-10",
+      "retrieved_at_utc": "2026-12-10T14:44:24.645Z",
+      "bytes": 9400,
+      "sha256": "83187d4644891b1fa980fd3cb08bcdbb70f5555c08bfaec9fa0bae40af7e9fe9",
+      "http_status": 200
+    },
+    {
+      "url": "https://mustad-fishing.com/us/products/ml02",
+      "final_url": "https://mustad-fishing.com/us/products/ml02",
+      "file": "research/offshore-hollow-core-2026-12-10/assigned/seaguar-tufline-a-mustad-us-ml02.html",
+      "metadata_file": "research/offshore-hollow-core-2026-12-10/assigned/seaguar-tufline-a-mustad-us-ml02.html.meta.json",
+      "checkedAt": "2026-12-10",
+      "retrieved_at_utc": "2026-12-10T14:44:15.829Z",
+      "bytes": 300762,
+      "sha256": "c8976f587b1485c86be2b511c24b8629e7a41b74dcecf701699c5a4b75e2ed1e",
+      "http_status": 200
+    },
+    {
+      "url": "https://assets.unilogcorp.com/187/ITEM/DOC/SeaGuar_102802877_Catalog.pdf",
+      "final_url": "https://assets.unilogcorp.com/187/ITEM/DOC/SeaGuar_102802877_Catalog.pdf",
+      "file": "research/offshore-hollow-core-2026-12-10/assigned/seaguar-tufline-a-seaguar-catalog.pdf",
+      "metadata_file": "research/offshore-hollow-core-2026-12-10/assigned/seaguar-tufline-a-seaguar-catalog.pdf.meta.json",
+      "checkedAt": "2026-12-10",
+      "retrieved_at_utc": "2026-12-10T14:43:30.609Z",
+      "bytes": 5837125,
+      "sha256": "6e3ecb84408b6b0e2f2399bd00b5ffd8a4eb984a9d8bf90d25e74525e71ae203",
+      "http_status": 200
+    },
+    {
+      "url": "https://seaguar.com/products/threadlock",
+      "final_url": "https://seaguar.com/products/threadlock",
+      "file": "research/offshore-hollow-core-2026-12-10/assigned/seaguar-tufline-a-seaguar-page.html",
+      "metadata_file": "research/offshore-hollow-core-2026-12-10/assigned/seaguar-tufline-a-seaguar-page.html.meta.json",
+      "checkedAt": "2026-12-10",
+      "retrieved_at_utc": "2026-12-10T14:43:26.540Z",
+      "bytes": 273745,
+      "sha256": "f9bf7ebda18e34672d578ce853e60b99470229d1ede4616f81678c14ee546a81",
+      "http_status": 200
+    },
+    {
+      "url": "https://seaguar.com/products/threadlock.js",
+      "final_url": "https://seaguar.com/products/threadlock.js",
+      "file": "research/offshore-hollow-core-2026-12-10/assigned/seaguar-tufline-a-seaguar-product.js",
+      "metadata_file": "research/offshore-hollow-core-2026-12-10/assigned/seaguar-tufline-a-seaguar-product.js.meta.json",
+      "checkedAt": "2026-12-10",
+      "retrieved_at_utc": "2026-12-10T14:43:23.071Z",
+      "bytes": 41475,
+      "sha256": "8f49e2d5099c375a1ad9183c419bd5a367b049b7f82676d6d53bc038580e36fe",
+      "http_status": 200
+    },
+    {
+      "url": "https://seaguar.com/products/threadlock.json",
+      "final_url": "https://seaguar.com/products/threadlock.json",
+      "file": "research/offshore-hollow-core-2026-12-10/assigned/seaguar-tufline-a-seaguar-product.json",
+      "metadata_file": "research/offshore-hollow-core-2026-12-10/assigned/seaguar-tufline-a-seaguar-product.json.meta.json",
+      "checkedAt": "2026-12-10",
+      "retrieved_at_utc": "2026-12-10T14:43:07.295Z",
+      "bytes": 21168,
+      "sha256": "b1ced468a18f426493ca6580edab7f2e5ce6f1cbb5723e92c1698ef714a5002a",
+      "http_status": 200
+    },
+    {
+      "url": "https://b2b.mustad-fishing.com/tuf-line/us/products/tp",
+      "final_url": "https://b2b.mustad-fishing.com/tuf-line/us/products/tp",
+      "file": "research/offshore-hollow-core-2026-12-10/assigned/seaguar-tufline-a-tuf-b2b-us.html",
+      "metadata_file": "research/offshore-hollow-core-2026-12-10/assigned/seaguar-tufline-a-tuf-b2b-us.html.meta.json",
+      "checkedAt": "2026-12-10",
+      "retrieved_at_utc": "2026-12-10T14:45:34.595Z",
+      "bytes": 253252,
+      "sha256": "34172dcb8605e71a7cfef8e9b47ebe15f604ef3bdb197fb85901bff4f0f38006",
+      "http_status": 200
+    },
+    {
+      "url": "https://mustad-fishing.com/tuf-line/ca/products/tp",
+      "final_url": "https://mustad-fishing.com/tuf-line/ca/products/tp",
+      "file": "research/offshore-hollow-core-2026-12-10/assigned/seaguar-tufline-a-tuf-ca-page.html",
+      "metadata_file": "research/offshore-hollow-core-2026-12-10/assigned/seaguar-tufline-a-tuf-ca-page.html.meta.json",
+      "checkedAt": "2026-12-10",
+      "retrieved_at_utc": "2026-12-10T14:43:37.766Z",
+      "bytes": 302990,
+      "sha256": "e41fc2dff06301f161419bbd358abd0d82f759f7a965b9d4bf2f2070d71dec3c",
+      "http_status": 200
+    },
+    {
+      "url": "https://mustad-fishing.myshopify.com/products/tp.js",
+      "final_url": "https://checkout.mustad-fishing.com/products/tp.js",
+      "file": "research/offshore-hollow-core-2026-12-10/assigned/seaguar-tufline-a-tuf-shopify.js",
+      "metadata_file": "research/offshore-hollow-core-2026-12-10/assigned/seaguar-tufline-a-tuf-shopify.js.meta.json",
+      "checkedAt": "2026-12-10",
+      "retrieved_at_utc": "2026-12-10T14:44:21.380Z",
+      "bytes": 40262,
+      "sha256": "6e5094d5f5cee65cac34b5d04966e0374253e81d78a632b1a113d65d7f02d8f1",
+      "http_status": 200
+    },
+    {
+      "url": "https://mustad-fishing.myshopify.com/products/tp.json",
+      "final_url": "https://mustad-fishing.myshopify.com/products/tp.json",
+      "file": "research/offshore-hollow-core-2026-12-10/assigned/seaguar-tufline-a-tuf-shopify.json",
+      "metadata_file": "research/offshore-hollow-core-2026-12-10/assigned/seaguar-tufline-a-tuf-shopify.json.meta.json",
+      "checkedAt": "2026-12-10",
+      "retrieved_at_utc": "2026-12-10T14:44:18.875Z",
+      "bytes": 20711,
+      "sha256": "b2167fd2e8448a6dac3f275bfe13a15ba6969b0ec07be507287d85cced8a5392",
+      "http_status": 200
+    },
+    {
+      "url": "https://mustad-fishing.com/tuf-line/us/products/tp?Color=Blue&Pack+Code=1&Size=150X300",
+      "final_url": "https://mustad-fishing.com/tuf-line/us/products/tp?Color=Blue&Pack+Code=1&Size=150X300",
+      "file": "research/offshore-hollow-core-2026-12-10/assigned/seaguar-tufline-a-tuf-us-150-query.html",
+      "metadata_file": "research/offshore-hollow-core-2026-12-10/assigned/seaguar-tufline-a-tuf-us-150-query.html.meta.json",
+      "checkedAt": "2026-12-10",
+      "retrieved_at_utc": "2026-12-10T14:44:29.140Z",
+      "bytes": 277575,
+      "sha256": "664edc9fbc54133c05654934fbb19a4d69172af369e5d4f5ebdc98b38dbdab07",
+      "http_status": 200
+    },
+    {
+      "url": "https://mustad-fishing.com/tuf-line/us/products/tp",
+      "final_url": "https://mustad-fishing.com/tuf-line/us/products/tp",
+      "file": "research/offshore-hollow-core-2026-12-10/assigned/seaguar-tufline-a-tuf-us-page.html",
+      "metadata_file": "research/offshore-hollow-core-2026-12-10/assigned/seaguar-tufline-a-tuf-us-page.html.meta.json",
+      "checkedAt": "2026-12-10",
+      "retrieved_at_utc": "2026-12-10T14:43:34.393Z",
+      "bytes": 275986,
+      "sha256": "3f5f3738223c50804a0ce2d7f2d425e4559fae59102a99dc668df8c6698cb87d",
+      "http_status": 200
+    }
+  ],
+  "supplementary_evidence": [
+    "research/offshore-hollow-core-2026-12-10/assigned/seaguar-tufline-a-extracted-evidence.json",
+    "research/offshore-hollow-core-2026-12-10/assigned/seaguar-tufline-a-catalog-page8.png",
+    "research/offshore-hollow-core-2026-12-10/assigned/seaguar-tufline-a-web-discovery.json"
+  ]
+}

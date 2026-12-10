@@ -52,6 +52,10 @@ const hostile = { ...scoped[0], source_scope_label: '<img src=x onerror="alert(1
 let genericBackingCases = 0;
 for (const line of [...scoped, unscoped, hostile]) {
   const offer = page.backingLineOffer(backingResult(line));
+  if (line.construction === "hollow-core") {
+    assert.equal(offer, null, "Hollow-core backing estimates must not suggest a bulk purchase.");
+    continue;
+  }
   assert(offer, `No backing offer for ${line.id}`);
   const plain = `${line.brand} ${line.model} ${line.lb} lb`;
   const display = plain + (line.source_scope_label ? ` (${line.source_scope_label})` : "");

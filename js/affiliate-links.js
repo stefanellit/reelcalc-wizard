@@ -108,9 +108,21 @@
     var line = settings.line;
     var requiredYards = Number(settings.requiredYards);
     var selectedSpoolYards = Number(settings.spoolYards);
+    // A hollow-core estimate is not a verified bulk purchase requirement.
+    if (line && line.construction === "hollow-core" && !(selectedSpoolYards > 0)) return null;
     var spoolYards = selectedSpoolYards > 0 && selectedSpoolYards <= 100000
       ? Math.ceil(selectedSpoolYards)
       : recommendedSpoolYards(requiredYards);
+    if (line && line.retail_spools_verified === true) {
+      var verifiedSpools = (Array.isArray(line.spool_sizes_yd) ? line.spool_sizes_yd : []).map(Number)
+        .filter(function(yards) { return Number.isFinite(yards) && yards > 0 && yards <= 100000; })
+        .sort(function(a, b) { return a - b; });
+      // Do not turn a generic package size into a claim about this exact product.
+      spoolYards = selectedSpoolYards > 0
+        ? (verifiedSpools.indexOf(selectedSpoolYards) >= 0 ? selectedSpoolYards : null)
+        : (Number.isFinite(requiredYards) && requiredYards > 0
+          ? verifiedSpools.find(function(yards) { return yards >= requiredYards; }) : null);
+    }
     if (!data || !line || !(Number(line.lb) > 0) || !spoolYards) return null;
     var metricPackage = (Array.isArray(line.retail_packages) ? line.retail_packages : []).find(function(pack) {
       return Number(pack.meters) > 0 && Math.abs(Number(pack.yards) - selectedSpoolYards) < 0.000001;

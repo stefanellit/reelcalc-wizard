@@ -54,7 +54,7 @@ page.state.capacityOnly = true;
 page.updateCalculateState();
 assert.equal(page.el.fullSpoolAmount.textContent, "Enter reel specs", "Never retain a stale capacity after removing the reel.");
 
-let offerCases = 0;
+let offerCases = 0, hollowCoreUnselectedCases = 0;
 for (const [id, product] of Object.entries(products)) {
   if (product.role === "leader") continue;
   const html = read(`components/line-pages/${id}.html`);
@@ -66,7 +66,16 @@ for (const [id, product] of Object.entries(products)) {
   assert(html.includes("My reel isn&#39;t listed") || html.includes("My reel isn't listed"), id);
   assert(html.includes('id="rcFullSpoolAmount"'), id);
   assert(html.includes('id="rcSelectedLineOffer"'), id);
+  page.state.product = product;
   for (const line of lines.filter(l => l.brand === product.brand && l.model === product.model && l.type === product.lineType && !(product.excludedLineIds || []).includes(l.id) && l.dia_in > 0 && l.lb > 0)) {
+    if (line.construction === "hollow-core") {
+      assert.equal(product.defaultSpoolYards, null, id);
+      Object.assign(page.state, { selectedLine: line, selectedSpoolYards: 0 });
+      page.renderSelectedLineOffer();
+      assert.equal(offerBox.hidden, true, `${line.id}: no shopping offer before explicit package selection`);
+      assert.equal(offerBox.anchors.length, 0, `${line.id}: clear the previous selected package offer`);
+      hollowCoreUnselectedCases++;
+    }
     for (const yards of line.spool_sizes_yd || []) {
       Object.assign(page.state, { selectedLine: line, selectedSpoolYards: yards });
       page.renderSelectedLineOffer();
@@ -81,8 +90,13 @@ for (const [id, product] of Object.entries(products)) {
       if (url.pathname === "/s") {
         const query = url.searchParams.get("k");
         assert(query.includes(line.brand) && query.includes(line.model) && query.includes(`${line.lb} lb`), line.id);
-        const metric = (line.retail_packages || []).find(p => p.yards === yards);
+        const metric = (line.retail_packages || []).find(p => p.yards === yards && Number(p.meters) > 0);
         assert(query.includes(metric ? `${metric.meters} meter spool` : `${Math.ceil(yards)} yard spool`), line.id);
+        assert(!/undefined|NaN/.test(query), `${line.id}: package units must be explicit`);
+      }
+      if (line.construction === "hollow-core") {
+        assert.equal(url.pathname, "/s", "Hollow-core package offers remain searches, not unverified exact listings.");
+        assert(/hollow/i.test(offerBox.html), `${line.id}: identify the hollow family or construction in the shopping label`);
       }
       offerCases++;
     }
@@ -94,4 +108,4 @@ page.state.selectedLine = null;
 page.renderSelectedLineOffer();
 assert.equal(offerBox.hidden, true);
 assert.equal(offerBox.anchors.length, 0, "Clear a stale shopping link.");
-console.log(JSON.stringify({ passed: true, fullSpoolStates: 5, offerCases, affiliateTag: "reelcalc-20", shoppingClickWithoutReel: true }));
+console.log(JSON.stringify({ passed: true, fullSpoolStates: 5, offerCases, hollowCoreUnselectedCases, affiliateTag: "reelcalc-20", shoppingClickWithoutReel: true }));

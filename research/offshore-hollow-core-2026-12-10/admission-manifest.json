@@ -1,0 +1,3815 @@
+{
+  "date": "2026-12-10",
+  "productionApproved": false,
+  "evidence": [
+    {
+      "file": "research/offshore-hollow-core-2026-12-10/assigned/seaguar-tufline.json",
+      "sha256": "1942a3c606e9f6ee931db55d6c04a881f99a6d6178c1bf9acdb02aeaf3ba770f"
+    },
+    {
+      "file": "research/offshore-hollow-core-2026-12-10/assigned/diamond-additional.json",
+      "sha256": "3731e6566e4da188db9a96fcbe8e6fe7d82990d8ce849eda450d4368048ad0fa"
+    },
+    {
+      "file": "research/offshore-hollow-core-2026-12-10/assigned/cortland-fins.json",
+      "sha256": "2e17ade63223c6a86bbf61601d3921d775dbcd6ac6517c7817e23503871ff587"
+    }
+  ],
+  "baselineCount": 1276,
+  "addedRecords": 54,
+  "packageVariants": 527,
+  "families": [
+    "Cortland C16 Super Braid",
+    "Seaguar Threadlock",
+    "TUF-Line Guide's Choice Hollow",
+    "Diamond Generation 3 Hollow Core",
+    "Berkley ProSpec Chrome Premium Hollow Braid",
+    "Jerry Brown Line One Hollow",
+    "Tasline X12 Hollow Elite Braid",
+    "Cortland C12 Super Braid",
+    "FINS Hollow Core"
+  ],
+  "holds": [
+    {
+      "id": "seaguar-threadlock-braid-200",
+      "status": "held",
+      "brand": "Seaguar",
+      "model": "Threadlock",
+      "type": "Braid",
+      "lb": 200,
+      "color_scope": [
+        "White",
+        "Blue"
+      ],
+      "diameter_source": "manufacturer",
+      "dia_in": null,
+      "dia_mm": null,
+      "reason_codes": [
+        "explicit-user-hold",
+        "manufacturer-chart-disagreement"
+      ],
+      "reason": "Keep held even though the current .029/.740 pair passes a rounding-interval check. The manufacturer catalog separately prints .030 inches. Do not choose a chart or resolve this cross-source discrepancy by conversion.",
+      "diameter_claims": [
+        {
+          "published_diameter": {
+            "inches": ".029",
+            "millimeters": ".740"
+          },
+          "source_url": "https://seaguar.com/products/threadlock.json",
+          "evidence_file": "research/offshore-hollow-core-2026-12-10/assigned/seaguar-tufline-a-seaguar-product.json"
+        },
+        {
+          "published_diameter": {
+            "inches": ".030",
+            "millimeters": ".740"
+          },
+          "source_url": "https://assets.unilogcorp.com/187/ITEM/DOC/SeaGuar_102802877_Catalog.pdf#page=8",
+          "evidence_file": "research/offshore-hollow-core-2026-12-10/assigned/seaguar-tufline-a-seaguar-catalog.pdf"
+        }
+      ],
+      "verified_packages_not_admitted": [
+        {
+          "yards": 600,
+          "length_unit": "yd",
+          "length_printed": "600 YDS",
+          "color": "White",
+          "sku": "200S16W600",
+          "variant_id": "42982634979547",
+          "manufacturer_product_id": "7701264203995",
+          "variant_title_printed": "White / 200LB .029 in. /.740 mm dia. / 600 YDS",
+          "source_url": "https://seaguar.com/products/threadlock?variant=42982634979547",
+          "source_json_url": "https://seaguar.com/products/threadlock.json",
+          "source_js_url": "https://seaguar.com/products/threadlock.js",
+          "evidence_files": [
+            "research/offshore-hollow-core-2026-12-10/assigned/seaguar-tufline-a-seaguar-product.json",
+            "research/offshore-hollow-core-2026-12-10/assigned/seaguar-tufline-a-seaguar-product.js",
+            "research/offshore-hollow-core-2026-12-10/assigned/seaguar-tufline-a-seaguar-page.html"
+          ],
+          "image_manufacturer_url": "https://cdn.shopify.com/s/files/1/0646/6548/5531/products/Seaguar_pkg_ThreadlockWhite-main.png?v=1655833401",
+          "image_scope": "Manufacturer product/color image, not proof of the pictured strength or spool length.",
+          "availability": {
+            "shopify_js_available": true,
+            "guarantee": false,
+            "checked_at": "2026-12-10"
+          },
+          "manufacturer_option_printed": "200LB .029 in. /.740 mm dia."
+        },
+        {
+          "yards": 600,
+          "length_unit": "yd",
+          "length_printed": "600 YDS",
+          "color": "Blue",
+          "sku": "200S16B600",
+          "variant_id": "42982635176155",
+          "manufacturer_product_id": "7701264203995",
+          "variant_title_printed": "Blue / 200LB .029 in. /.740 mm dia. / 600 YDS",
+          "source_url": "https://seaguar.com/products/threadlock?variant=42982635176155",
+          "source_json_url": "https://seaguar.com/products/threadlock.json",
+          "source_js_url": "https://seaguar.com/products/threadlock.js",
+          "evidence_files": [
+            "research/offshore-hollow-core-2026-12-10/assigned/seaguar-tufline-a-seaguar-product.json",
+            "research/offshore-hollow-core-2026-12-10/assigned/seaguar-tufline-a-seaguar-product.js",
+            "research/offshore-hollow-core-2026-12-10/assigned/seaguar-tufline-a-seaguar-page.html"
+          ],
+          "image_manufacturer_url": "https://cdn.shopify.com/s/files/1/0646/6548/5531/products/Seaguar_pkg_ThreadlockBlue-main.png?v=1655833401",
+          "image_scope": "Manufacturer product/color image, not proof of the pictured strength or spool length.",
+          "availability": {
+            "shopify_js_available": true,
+            "guarantee": false,
+            "checked_at": "2026-12-10"
+          },
+          "manufacturer_option_printed": "200LB .029 in. /.740 mm dia."
+        }
+      ],
+      "unsupported_placeholder_variants": [
+        {
+          "yards": 2500,
+          "length_unit": "yd",
+          "length_printed": "2500 YDS",
+          "color": "White",
+          "sku": "",
+          "variant_id": "42982635372763",
+          "manufacturer_product_id": "7701264203995",
+          "variant_title_printed": "White / 200LB .029 in. /.740 mm dia. / 2500 YDS",
+          "source_url": "https://seaguar.com/products/threadlock?variant=42982635372763",
+          "source_json_url": "https://seaguar.com/products/threadlock.json",
+          "source_js_url": "https://seaguar.com/products/threadlock.js",
+          "evidence_files": [
+            "research/offshore-hollow-core-2026-12-10/assigned/seaguar-tufline-a-seaguar-product.json",
+            "research/offshore-hollow-core-2026-12-10/assigned/seaguar-tufline-a-seaguar-product.js",
+            "research/offshore-hollow-core-2026-12-10/assigned/seaguar-tufline-a-seaguar-page.html"
+          ],
+          "image_manufacturer_url": "https://cdn.shopify.com/s/files/1/0646/6548/5531/products/Seaguar_pkg_ThreadlockWhite-main.png?v=1655833401",
+          "image_scope": "Manufacturer product/color image, not proof of the pictured strength or spool length.",
+          "availability": {
+            "shopify_js_available": false,
+            "guarantee": false,
+            "checked_at": "2026-12-10"
+          },
+          "manufacturer_option_printed": "200LB .029 in. /.740 mm dia.",
+          "status": "held",
+          "reason": "Blank SKU, unavailable .js variant; catalog has no 2500-yard order number. Not a verified retail package."
+        },
+        {
+          "yards": 2500,
+          "length_unit": "yd",
+          "length_printed": "2500 YDS",
+          "color": "Blue",
+          "sku": "",
+          "variant_id": "42982635569371",
+          "manufacturer_product_id": "7701264203995",
+          "variant_title_printed": "Blue / 200LB .029 in. /.740 mm dia. / 2500 YDS",
+          "source_url": "https://seaguar.com/products/threadlock?variant=42982635569371",
+          "source_json_url": "https://seaguar.com/products/threadlock.json",
+          "source_js_url": "https://seaguar.com/products/threadlock.js",
+          "evidence_files": [
+            "research/offshore-hollow-core-2026-12-10/assigned/seaguar-tufline-a-seaguar-product.json",
+            "research/offshore-hollow-core-2026-12-10/assigned/seaguar-tufline-a-seaguar-product.js",
+            "research/offshore-hollow-core-2026-12-10/assigned/seaguar-tufline-a-seaguar-page.html"
+          ],
+          "image_manufacturer_url": "https://cdn.shopify.com/s/files/1/0646/6548/5531/products/Seaguar_pkg_ThreadlockBlue-main.png?v=1655833401",
+          "image_scope": "Manufacturer product/color image, not proof of the pictured strength or spool length.",
+          "availability": {
+            "shopify_js_available": false,
+            "guarantee": false,
+            "checked_at": "2026-12-10"
+          },
+          "manufacturer_option_printed": "200LB .029 in. /.740 mm dia.",
+          "status": "held",
+          "reason": "Blank SKU, unavailable .js variant; catalog has no 2500-yard order number. Not a verified retail package."
+        }
+      ],
+      "conflicts": [
+        "seaguar-200-inch-chart-conflict",
+        "seaguar-200-2500-placeholder"
+      ]
+    },
+    {
+      "id": "mustad-hollow-core-ml02-braid-65",
+      "status": "held",
+      "brand": "Mustad Fishing",
+      "model": "Hollow Core Braid",
+      "manufacturer_product_code": "ML02",
+      "type": "Braid",
+      "lb": 65,
+      "dia_in": null,
+      "dia_mm": null,
+      "published_diameter": null,
+      "color_scope": [
+        "White"
+      ],
+      "construction": "hollow-core",
+      "role": "mainline/backing",
+      "spool_sizes_yd": [
+        500,
+        3000
+      ],
+      "verified_packages_not_admitted": [
+        {
+          "yards": 3000,
+          "length_unit": "yd",
+          "length_printed": "3000yd | 2743.2m",
+          "color": "White",
+          "sku": "ML02-HC65-3000-W",
+          "variant_id": "41286004670527",
+          "manufacturer_product_id": "7484726149183",
+          "variant_title_printed": "White / 65X3000 / 1",
+          "source_url": "https://mustad-fishing.com/us/products/ml02",
+          "source_json_url": "https://mustad-fishing.myshopify.com/products/ml02.json",
+          "source_js_url": "https://mustad-fishing.myshopify.com/products/ml02.js",
+          "evidence_files": [
+            "research/offshore-hollow-core-2026-12-10/assigned/seaguar-tufline-a-mustad-ml02-shopify.json",
+            "research/offshore-hollow-core-2026-12-10/assigned/seaguar-tufline-a-mustad-ml02-shopify.js",
+            "research/offshore-hollow-core-2026-12-10/assigned/seaguar-tufline-a-mustad-us-ml02.html"
+          ],
+          "image_manufacturer_url": "https://cdn.shopify.com/s/files/1/3103/9224/files/12709_8c47dbe9-1459-44f1-8edf-d4970de6d7eb.jpg?v=1758314648",
+          "image_scope": "Manufacturer product/color image, not proof of the pictured strength or spool length.",
+          "availability": {
+            "shopify_js_available": true,
+            "guarantee": false,
+            "checked_at": "2026-12-10"
+          },
+          "length_secondary_printed": {
+            "value": "2743.2",
+            "unit": "m"
+          },
+          "manufacturer_strength_string": "65lbs | 29.5kg"
+        },
+        {
+          "yards": 500,
+          "length_unit": "yd",
+          "length_printed": "500yd | 457.2m",
+          "color": "White",
+          "sku": "ML02-HC65-500-W",
+          "variant_id": "41286004703295",
+          "manufacturer_product_id": "7484726149183",
+          "variant_title_printed": "White / 65X500 / 1",
+          "source_url": "https://mustad-fishing.com/us/products/ml02",
+          "source_json_url": "https://mustad-fishing.myshopify.com/products/ml02.json",
+          "source_js_url": "https://mustad-fishing.myshopify.com/products/ml02.js",
+          "evidence_files": [
+            "research/offshore-hollow-core-2026-12-10/assigned/seaguar-tufline-a-mustad-ml02-shopify.json",
+            "research/offshore-hollow-core-2026-12-10/assigned/seaguar-tufline-a-mustad-ml02-shopify.js",
+            "research/offshore-hollow-core-2026-12-10/assigned/seaguar-tufline-a-mustad-us-ml02.html"
+          ],
+          "image_manufacturer_url": "https://cdn.shopify.com/s/files/1/3103/9224/files/12709_8c47dbe9-1459-44f1-8edf-d4970de6d7eb.jpg?v=1758314648",
+          "image_scope": "Manufacturer product/color image, not proof of the pictured strength or spool length.",
+          "availability": {
+            "shopify_js_available": true,
+            "guarantee": false,
+            "checked_at": "2026-12-10"
+          },
+          "length_secondary_printed": {
+            "value": "457.2",
+            "unit": "m"
+          },
+          "manufacturer_strength_string": "65lbs | 29.5kg"
+        }
+      ],
+      "image_manufacturer_url": "https://cdn.shopify.com/s/files/1/3103/9224/files/12709_8c47dbe9-1459-44f1-8edf-d4970de6d7eb.jpg?v=1758314648",
+      "reason_codes": [
+        "no-verified-numeric-manufacturer-diameter"
+      ],
+      "reason": "Genuine distinct manufacturer product and exact White retail packages verified. Page has no diameter column; inspected selected-variant diameter fields are null; Shopify options carry no diameter. Do not transfer Guide's Choice TP diameters to ML02 or infer from pounds, PE or mono equivalents.",
+      "source_urls": [
+        "https://mustad-fishing.com/us/products/ml02",
+        "https://mustad-fishing.myshopify.com/products/ml02.json",
+        "https://mustad-fishing.myshopify.com/products/ml02.js"
+      ],
+      "conflicts": []
+    },
+    {
+      "id": "mustad-hollow-core-ml02-braid-80",
+      "status": "held",
+      "brand": "Mustad Fishing",
+      "model": "Hollow Core Braid",
+      "manufacturer_product_code": "ML02",
+      "type": "Braid",
+      "lb": 80,
+      "dia_in": null,
+      "dia_mm": null,
+      "published_diameter": null,
+      "color_scope": [
+        "White"
+      ],
+      "construction": "hollow-core",
+      "role": "mainline/backing",
+      "spool_sizes_yd": [
+        500,
+        3000
+      ],
+      "verified_packages_not_admitted": [
+        {
+          "yards": 500,
+          "length_unit": "yd",
+          "length_printed": "500yd | 457.2m",
+          "color": "White",
+          "sku": "ML02-HC80-500-W",
+          "variant_id": "41286004736063",
+          "manufacturer_product_id": "7484726149183",
+          "variant_title_printed": "White / 80X500 / 1",
+          "source_url": "https://mustad-fishing.com/us/products/ml02",
+          "source_json_url": "https://mustad-fishing.myshopify.com/products/ml02.json",
+          "source_js_url": "https://mustad-fishing.myshopify.com/products/ml02.js",
+          "evidence_files": [
+            "research/offshore-hollow-core-2026-12-10/assigned/seaguar-tufline-a-mustad-ml02-shopify.json",
+            "research/offshore-hollow-core-2026-12-10/assigned/seaguar-tufline-a-mustad-ml02-shopify.js",
+            "research/offshore-hollow-core-2026-12-10/assigned/seaguar-tufline-a-mustad-us-ml02.html"
+          ],
+          "image_manufacturer_url": "https://cdn.shopify.com/s/files/1/3103/9224/files/12709_8c47dbe9-1459-44f1-8edf-d4970de6d7eb.jpg?v=1758314648",
+          "image_scope": "Manufacturer product/color image, not proof of the pictured strength or spool length.",
+          "availability": {
+            "shopify_js_available": true,
+            "guarantee": false,
+            "checked_at": "2026-12-10"
+          },
+          "length_secondary_printed": {
+            "value": "457.2",
+            "unit": "m"
+          },
+          "manufacturer_strength_string": "80lbs | 36.3kg"
+        },
+        {
+          "yards": 3000,
+          "length_unit": "yd",
+          "length_printed": "3000yd | 2743.2m",
+          "color": "White",
+          "sku": "ML02-HC80-3000-W",
+          "variant_id": "41286004768831",
+          "manufacturer_product_id": "7484726149183",
+          "variant_title_printed": "White / 80X3000 / 1",
+          "source_url": "https://mustad-fishing.com/us/products/ml02",
+          "source_json_url": "https://mustad-fishing.myshopify.com/products/ml02.json",
+          "source_js_url": "https://mustad-fishing.myshopify.com/products/ml02.js",
+          "evidence_files": [
+            "research/offshore-hollow-core-2026-12-10/assigned/seaguar-tufline-a-mustad-ml02-shopify.json",
+            "research/offshore-hollow-core-2026-12-10/assigned/seaguar-tufline-a-mustad-ml02-shopify.js",
+            "research/offshore-hollow-core-2026-12-10/assigned/seaguar-tufline-a-mustad-us-ml02.html"
+          ],
+          "image_manufacturer_url": "https://cdn.shopify.com/s/files/1/3103/9224/files/12709_8c47dbe9-1459-44f1-8edf-d4970de6d7eb.jpg?v=1758314648",
+          "image_scope": "Manufacturer product/color image, not proof of the pictured strength or spool length.",
+          "availability": {
+            "shopify_js_available": true,
+            "guarantee": false,
+            "checked_at": "2026-12-10"
+          },
+          "length_secondary_printed": {
+            "value": "2743.2",
+            "unit": "m"
+          },
+          "manufacturer_strength_string": "80lbs | 36.3kg"
+        }
+      ],
+      "image_manufacturer_url": "https://cdn.shopify.com/s/files/1/3103/9224/files/12709_8c47dbe9-1459-44f1-8edf-d4970de6d7eb.jpg?v=1758314648",
+      "reason_codes": [
+        "no-verified-numeric-manufacturer-diameter"
+      ],
+      "reason": "Genuine distinct manufacturer product and exact White retail packages verified. Page has no diameter column; inspected selected-variant diameter fields are null; Shopify options carry no diameter. Do not transfer Guide's Choice TP diameters to ML02 or infer from pounds, PE or mono equivalents.",
+      "source_urls": [
+        "https://mustad-fishing.com/us/products/ml02",
+        "https://mustad-fishing.myshopify.com/products/ml02.json",
+        "https://mustad-fishing.myshopify.com/products/ml02.js"
+      ],
+      "conflicts": []
+    },
+    {
+      "id": "mustad-hollow-core-ml02-braid-100",
+      "status": "held",
+      "brand": "Mustad Fishing",
+      "model": "Hollow Core Braid",
+      "manufacturer_product_code": "ML02",
+      "type": "Braid",
+      "lb": 100,
+      "dia_in": null,
+      "dia_mm": null,
+      "published_diameter": null,
+      "color_scope": [
+        "White"
+      ],
+      "construction": "hollow-core",
+      "role": "mainline/backing",
+      "spool_sizes_yd": [
+        500,
+        3000
+      ],
+      "verified_packages_not_admitted": [
+        {
+          "yards": 3000,
+          "length_unit": "yd",
+          "length_printed": "3000yd | 2743.2m",
+          "color": "White",
+          "sku": "ML02-HC100-3000-W",
+          "variant_id": "41286004408383",
+          "manufacturer_product_id": "7484726149183",
+          "variant_title_printed": "White / 100X3000 / 1",
+          "source_url": "https://mustad-fishing.com/us/products/ml02",
+          "source_json_url": "https://mustad-fishing.myshopify.com/products/ml02.json",
+          "source_js_url": "https://mustad-fishing.myshopify.com/products/ml02.js",
+          "evidence_files": [
+            "research/offshore-hollow-core-2026-12-10/assigned/seaguar-tufline-a-mustad-ml02-shopify.json",
+            "research/offshore-hollow-core-2026-12-10/assigned/seaguar-tufline-a-mustad-ml02-shopify.js",
+            "research/offshore-hollow-core-2026-12-10/assigned/seaguar-tufline-a-mustad-us-ml02.html"
+          ],
+          "image_manufacturer_url": "https://cdn.shopify.com/s/files/1/3103/9224/files/12709_8c47dbe9-1459-44f1-8edf-d4970de6d7eb.jpg?v=1758314648",
+          "image_scope": "Manufacturer product/color image, not proof of the pictured strength or spool length.",
+          "availability": {
+            "shopify_js_available": true,
+            "guarantee": false,
+            "checked_at": "2026-12-10"
+          },
+          "length_secondary_printed": {
+            "value": "2743.2",
+            "unit": "m"
+          },
+          "manufacturer_strength_string": "100lbs | 45.4kg"
+        },
+        {
+          "yards": 500,
+          "length_unit": "yd",
+          "length_printed": "500yd | 457.2m",
+          "color": "White",
+          "sku": "ML02-HC100-500-W",
+          "variant_id": "41286004539455",
+          "manufacturer_product_id": "7484726149183",
+          "variant_title_printed": "White / 100X500 / 1",
+          "source_url": "https://mustad-fishing.com/us/products/ml02",
+          "source_json_url": "https://mustad-fishing.myshopify.com/products/ml02.json",
+          "source_js_url": "https://mustad-fishing.myshopify.com/products/ml02.js",
+          "evidence_files": [
+            "research/offshore-hollow-core-2026-12-10/assigned/seaguar-tufline-a-mustad-ml02-shopify.json",
+            "research/offshore-hollow-core-2026-12-10/assigned/seaguar-tufline-a-mustad-ml02-shopify.js",
+            "research/offshore-hollow-core-2026-12-10/assigned/seaguar-tufline-a-mustad-us-ml02.html"
+          ],
+          "image_manufacturer_url": "https://cdn.shopify.com/s/files/1/3103/9224/files/12709_8c47dbe9-1459-44f1-8edf-d4970de6d7eb.jpg?v=1758314648",
+          "image_scope": "Manufacturer product/color image, not proof of the pictured strength or spool length.",
+          "availability": {
+            "shopify_js_available": true,
+            "guarantee": false,
+            "checked_at": "2026-12-10"
+          },
+          "length_secondary_printed": {
+            "value": "457.2",
+            "unit": "m"
+          },
+          "manufacturer_strength_string": "100lbs | 45.4kg"
+        }
+      ],
+      "image_manufacturer_url": "https://cdn.shopify.com/s/files/1/3103/9224/files/12709_8c47dbe9-1459-44f1-8edf-d4970de6d7eb.jpg?v=1758314648",
+      "reason_codes": [
+        "no-verified-numeric-manufacturer-diameter"
+      ],
+      "reason": "Genuine distinct manufacturer product and exact White retail packages verified. Page has no diameter column; inspected selected-variant diameter fields are null; Shopify options carry no diameter. Do not transfer Guide's Choice TP diameters to ML02 or infer from pounds, PE or mono equivalents.",
+      "source_urls": [
+        "https://mustad-fishing.com/us/products/ml02",
+        "https://mustad-fishing.myshopify.com/products/ml02.json",
+        "https://mustad-fishing.myshopify.com/products/ml02.js"
+      ],
+      "conflicts": []
+    },
+    {
+      "id": "mustad-hollow-core-ml02-braid-130",
+      "status": "held",
+      "brand": "Mustad Fishing",
+      "model": "Hollow Core Braid",
+      "manufacturer_product_code": "ML02",
+      "type": "Braid",
+      "lb": 130,
+      "dia_in": null,
+      "dia_mm": null,
+      "published_diameter": null,
+      "color_scope": [
+        "White"
+      ],
+      "construction": "hollow-core",
+      "role": "mainline/backing",
+      "spool_sizes_yd": [
+        500,
+        3000
+      ],
+      "verified_packages_not_admitted": [
+        {
+          "yards": 500,
+          "length_unit": "yd",
+          "length_printed": "500yd | 457.2m",
+          "color": "White",
+          "sku": "ML02-HC130-500-W",
+          "variant_id": "41286004441151",
+          "manufacturer_product_id": "7484726149183",
+          "variant_title_printed": "White / 130X500 / 1",
+          "source_url": "https://mustad-fishing.com/us/products/ml02",
+          "source_json_url": "https://mustad-fishing.myshopify.com/products/ml02.json",
+          "source_js_url": "https://mustad-fishing.myshopify.com/products/ml02.js",
+          "evidence_files": [
+            "research/offshore-hollow-core-2026-12-10/assigned/seaguar-tufline-a-mustad-ml02-shopify.json",
+            "research/offshore-hollow-core-2026-12-10/assigned/seaguar-tufline-a-mustad-ml02-shopify.js",
+            "research/offshore-hollow-core-2026-12-10/assigned/seaguar-tufline-a-mustad-us-ml02.html"
+          ],
+          "image_manufacturer_url": "https://cdn.shopify.com/s/files/1/3103/9224/files/12709_8c47dbe9-1459-44f1-8edf-d4970de6d7eb.jpg?v=1758314648",
+          "image_scope": "Manufacturer product/color image, not proof of the pictured strength or spool length.",
+          "availability": {
+            "shopify_js_available": true,
+            "guarantee": false,
+            "checked_at": "2026-12-10"
+          },
+          "length_secondary_printed": {
+            "value": "457.2",
+            "unit": "m"
+          },
+          "manufacturer_strength_string": "130lbs | 59kg"
+        },
+        {
+          "yards": 3000,
+          "length_unit": "yd",
+          "length_printed": "3000yd | 2743.2m",
+          "color": "White",
+          "sku": "ML02-HC130-3000-W",
+          "variant_id": "41286004506687",
+          "manufacturer_product_id": "7484726149183",
+          "variant_title_printed": "White / 130X3000 / 1",
+          "source_url": "https://mustad-fishing.com/us/products/ml02",
+          "source_json_url": "https://mustad-fishing.myshopify.com/products/ml02.json",
+          "source_js_url": "https://mustad-fishing.myshopify.com/products/ml02.js",
+          "evidence_files": [
+            "research/offshore-hollow-core-2026-12-10/assigned/seaguar-tufline-a-mustad-ml02-shopify.json",
+            "research/offshore-hollow-core-2026-12-10/assigned/seaguar-tufline-a-mustad-ml02-shopify.js",
+            "research/offshore-hollow-core-2026-12-10/assigned/seaguar-tufline-a-mustad-us-ml02.html"
+          ],
+          "image_manufacturer_url": "https://cdn.shopify.com/s/files/1/3103/9224/files/12709_8c47dbe9-1459-44f1-8edf-d4970de6d7eb.jpg?v=1758314648",
+          "image_scope": "Manufacturer product/color image, not proof of the pictured strength or spool length.",
+          "availability": {
+            "shopify_js_available": true,
+            "guarantee": false,
+            "checked_at": "2026-12-10"
+          },
+          "length_secondary_printed": {
+            "value": "2743.2",
+            "unit": "m"
+          },
+          "manufacturer_strength_string": "130lbs | 59kg"
+        }
+      ],
+      "image_manufacturer_url": "https://cdn.shopify.com/s/files/1/3103/9224/files/12709_8c47dbe9-1459-44f1-8edf-d4970de6d7eb.jpg?v=1758314648",
+      "reason_codes": [
+        "no-verified-numeric-manufacturer-diameter"
+      ],
+      "reason": "Genuine distinct manufacturer product and exact White retail packages verified. Page has no diameter column; inspected selected-variant diameter fields are null; Shopify options carry no diameter. Do not transfer Guide's Choice TP diameters to ML02 or infer from pounds, PE or mono equivalents.",
+      "source_urls": [
+        "https://mustad-fishing.com/us/products/ml02",
+        "https://mustad-fishing.myshopify.com/products/ml02.json",
+        "https://mustad-fishing.myshopify.com/products/ml02.js"
+      ],
+      "conflicts": []
+    },
+    {
+      "id": "mustad-hollow-core-ml02-braid-150",
+      "status": "held",
+      "brand": "Mustad Fishing",
+      "model": "Hollow Core Braid",
+      "manufacturer_product_code": "ML02",
+      "type": "Braid",
+      "lb": 150,
+      "dia_in": null,
+      "dia_mm": null,
+      "published_diameter": null,
+      "color_scope": [
+        "White"
+      ],
+      "construction": "hollow-core",
+      "role": "mainline/backing",
+      "spool_sizes_yd": [
+        500,
+        3000
+      ],
+      "verified_packages_not_admitted": [
+        {
+          "yards": 3000,
+          "length_unit": "yd",
+          "length_printed": "3000yd | 2743.2m",
+          "color": "White",
+          "sku": "ML02-HC150-3000-W",
+          "variant_id": "41286004473919",
+          "manufacturer_product_id": "7484726149183",
+          "variant_title_printed": "White / 150X3000 / 1",
+          "source_url": "https://mustad-fishing.com/us/products/ml02",
+          "source_json_url": "https://mustad-fishing.myshopify.com/products/ml02.json",
+          "source_js_url": "https://mustad-fishing.myshopify.com/products/ml02.js",
+          "evidence_files": [
+            "research/offshore-hollow-core-2026-12-10/assigned/seaguar-tufline-a-mustad-ml02-shopify.json",
+            "research/offshore-hollow-core-2026-12-10/assigned/seaguar-tufline-a-mustad-ml02-shopify.js",
+            "research/offshore-hollow-core-2026-12-10/assigned/seaguar-tufline-a-mustad-us-ml02.html"
+          ],
+          "image_manufacturer_url": "https://cdn.shopify.com/s/files/1/3103/9224/files/12709_8c47dbe9-1459-44f1-8edf-d4970de6d7eb.jpg?v=1758314648",
+          "image_scope": "Manufacturer product/color image, not proof of the pictured strength or spool length.",
+          "availability": {
+            "shopify_js_available": true,
+            "guarantee": false,
+            "checked_at": "2026-12-10"
+          },
+          "length_secondary_printed": {
+            "value": "2743.2",
+            "unit": "m"
+          },
+          "manufacturer_strength_string": "150lbs | 68kg"
+        },
+        {
+          "yards": 500,
+          "length_unit": "yd",
+          "length_printed": "500yd | 457.2m",
+          "color": "White",
+          "sku": "ML02-HC150-500-W",
+          "variant_id": "41286004637759",
+          "manufacturer_product_id": "7484726149183",
+          "variant_title_printed": "White / 150X500 / 1",
+          "source_url": "https://mustad-fishing.com/us/products/ml02",
+          "source_json_url": "https://mustad-fishing.myshopify.com/products/ml02.json",
+          "source_js_url": "https://mustad-fishing.myshopify.com/products/ml02.js",
+          "evidence_files": [
+            "research/offshore-hollow-core-2026-12-10/assigned/seaguar-tufline-a-mustad-ml02-shopify.json",
+            "research/offshore-hollow-core-2026-12-10/assigned/seaguar-tufline-a-mustad-ml02-shopify.js",
+            "research/offshore-hollow-core-2026-12-10/assigned/seaguar-tufline-a-mustad-us-ml02.html"
+          ],
+          "image_manufacturer_url": "https://cdn.shopify.com/s/files/1/3103/9224/files/12709_8c47dbe9-1459-44f1-8edf-d4970de6d7eb.jpg?v=1758314648",
+          "image_scope": "Manufacturer product/color image, not proof of the pictured strength or spool length.",
+          "availability": {
+            "shopify_js_available": true,
+            "guarantee": false,
+            "checked_at": "2026-12-10"
+          },
+          "length_secondary_printed": {
+            "value": "457.2",
+            "unit": "m"
+          },
+          "manufacturer_strength_string": "150lbs | 68kg"
+        }
+      ],
+      "image_manufacturer_url": "https://cdn.shopify.com/s/files/1/3103/9224/files/12709_8c47dbe9-1459-44f1-8edf-d4970de6d7eb.jpg?v=1758314648",
+      "reason_codes": [
+        "no-verified-numeric-manufacturer-diameter"
+      ],
+      "reason": "Genuine distinct manufacturer product and exact White retail packages verified. Page has no diameter column; inspected selected-variant diameter fields are null; Shopify options carry no diameter. Do not transfer Guide's Choice TP diameters to ML02 or infer from pounds, PE or mono equivalents.",
+      "source_urls": [
+        "https://mustad-fishing.com/us/products/ml02",
+        "https://mustad-fishing.myshopify.com/products/ml02.json",
+        "https://mustad-fishing.myshopify.com/products/ml02.js"
+      ],
+      "conflicts": []
+    },
+    {
+      "id": "mustad-hollow-core-ml02-braid-200",
+      "status": "held",
+      "brand": "Mustad Fishing",
+      "model": "Hollow Core Braid",
+      "manufacturer_product_code": "ML02",
+      "type": "Braid",
+      "lb": 200,
+      "dia_in": null,
+      "dia_mm": null,
+      "published_diameter": null,
+      "color_scope": [
+        "White"
+      ],
+      "construction": "hollow-core",
+      "role": "mainline/backing",
+      "spool_sizes_yd": [
+        500,
+        3000
+      ],
+      "verified_packages_not_admitted": [
+        {
+          "yards": 500,
+          "length_unit": "yd",
+          "length_printed": "500yd | 457.2m",
+          "color": "White",
+          "sku": "ML02-HC200-500-W",
+          "variant_id": "41286004572223",
+          "manufacturer_product_id": "7484726149183",
+          "variant_title_printed": "White / 200X500 / 1",
+          "source_url": "https://mustad-fishing.com/us/products/ml02",
+          "source_json_url": "https://mustad-fishing.myshopify.com/products/ml02.json",
+          "source_js_url": "https://mustad-fishing.myshopify.com/products/ml02.js",
+          "evidence_files": [
+            "research/offshore-hollow-core-2026-12-10/assigned/seaguar-tufline-a-mustad-ml02-shopify.json",
+            "research/offshore-hollow-core-2026-12-10/assigned/seaguar-tufline-a-mustad-ml02-shopify.js",
+            "research/offshore-hollow-core-2026-12-10/assigned/seaguar-tufline-a-mustad-us-ml02.html"
+          ],
+          "image_manufacturer_url": "https://cdn.shopify.com/s/files/1/3103/9224/files/12709_8c47dbe9-1459-44f1-8edf-d4970de6d7eb.jpg?v=1758314648",
+          "image_scope": "Manufacturer product/color image, not proof of the pictured strength or spool length.",
+          "availability": {
+            "shopify_js_available": true,
+            "guarantee": false,
+            "checked_at": "2026-12-10"
+          },
+          "length_secondary_printed": {
+            "value": "457.2",
+            "unit": "m"
+          },
+          "manufacturer_strength_string": "200lbs | 90.7kg"
+        },
+        {
+          "yards": 3000,
+          "length_unit": "yd",
+          "length_printed": "3000yd | 2743.2m",
+          "color": "White",
+          "sku": "ML02-HC200-3000-W",
+          "variant_id": "41286004604991",
+          "manufacturer_product_id": "7484726149183",
+          "variant_title_printed": "White / 200X3000 / 1",
+          "source_url": "https://mustad-fishing.com/us/products/ml02",
+          "source_json_url": "https://mustad-fishing.myshopify.com/products/ml02.json",
+          "source_js_url": "https://mustad-fishing.myshopify.com/products/ml02.js",
+          "evidence_files": [
+            "research/offshore-hollow-core-2026-12-10/assigned/seaguar-tufline-a-mustad-ml02-shopify.json",
+            "research/offshore-hollow-core-2026-12-10/assigned/seaguar-tufline-a-mustad-ml02-shopify.js",
+            "research/offshore-hollow-core-2026-12-10/assigned/seaguar-tufline-a-mustad-us-ml02.html"
+          ],
+          "image_manufacturer_url": "https://cdn.shopify.com/s/files/1/3103/9224/files/12709_8c47dbe9-1459-44f1-8edf-d4970de6d7eb.jpg?v=1758314648",
+          "image_scope": "Manufacturer product/color image, not proof of the pictured strength or spool length.",
+          "availability": {
+            "shopify_js_available": false,
+            "guarantee": false,
+            "checked_at": "2026-12-10"
+          },
+          "length_secondary_printed": {
+            "value": "2743.2",
+            "unit": "m"
+          },
+          "manufacturer_strength_string": "200lbs | 90.7kg"
+        }
+      ],
+      "image_manufacturer_url": "https://cdn.shopify.com/s/files/1/3103/9224/files/12709_8c47dbe9-1459-44f1-8edf-d4970de6d7eb.jpg?v=1758314648",
+      "reason_codes": [
+        "no-verified-numeric-manufacturer-diameter"
+      ],
+      "reason": "Genuine distinct manufacturer product and exact White retail packages verified. Page has no diameter column; inspected selected-variant diameter fields are null; Shopify options carry no diameter. Do not transfer Guide's Choice TP diameters to ML02 or infer from pounds, PE or mono equivalents.",
+      "source_urls": [
+        "https://mustad-fishing.com/us/products/ml02",
+        "https://mustad-fishing.myshopify.com/products/ml02.json",
+        "https://mustad-fishing.myshopify.com/products/ml02.js"
+      ],
+      "conflicts": []
+    },
+    {
+      "row_id": "diamond-generation-3-hollow-core-500",
+      "brand": "Diamond Fishing Products",
+      "model": "Diamond Generation 3 Hollow Core Braid",
+      "status": "held",
+      "lb": 500,
+      "lb_printed": "500",
+      "manufacturer_url": "https://diamondfishing.com/products/diamond-braided-fishing-lines/diamond-generation-3-hollow-core-braid/",
+      "manufacturer_image_url": "https://diamondfishing.com/wp-content/uploads/2019/08/gen3HollowCoreBraidCatIMG.jpg",
+      "color_scope_printed": "Blue",
+      "manufacturer_spool_sizes_printed": "500",
+      "manufacturer_spool_unit_printed": "in yards",
+      "diameter": {
+        "dia_in_printed": null,
+        "dia_mm_printed": null,
+        "manufacturer_combined_printed": "–",
+        "dia_in": null,
+        "dia_mm": null,
+        "preferred_unit_for_parent": null,
+        "printed_pair_rounding_intervals_overlap": null,
+        "source_id": "c-evidence-diamond-manufacturer",
+        "source_locator": "table.specTables; 500 lb row",
+        "provenance": "Manufacturer-published product specification, not a measured diameter and not a claim that every physical label was inspected.",
+        "missing_unit_policy": "A null unit was not printed in the source used; no equivalent or conversion is presented as a printed value.",
+        "manufacturer_raw_html_printed": "&#8211;"
+      },
+      "retail_packages": [
+        {
+          "package_id": "diamond-fishermens-42695209844784",
+          "vendor": "Fishermen's Source",
+          "seller_role": "retailer",
+          "product_id": "7855227994160",
+          "variant_id": "42695209844784",
+          "variant_title_printed": "Blue / 500lb - 500yd",
+          "sku": "74550",
+          "barcode_printed": "695699745501",
+          "strength_printed": "500lb",
+          "lb": 500,
+          "color_printed": "Blue",
+          "length_printed": "500yd",
+          "length_value": 500,
+          "length_unit": "yd",
+          "url": "https://fishermenssource.com/products/momoi-diamond-braid-generation-iii-hollow-core-multiple-sizes-3-colors?variant=42695209844784",
+          "source_ids": [
+            "c-evidence-diamond-fishermens-multi-json",
+            "c-evidence-diamond-fishermens-multi-js"
+          ],
+          "source_locator": "product.variants[id=42695209844784] and public .js variants[id=42695209844784] where supplied",
+          "availability_observed": {
+            "available": true,
+            "basis": "public .js variant.available",
+            "guarantee": false
+          },
+          "manufacturer_image_url": "https://diamondfishing.com/wp-content/uploads/2019/08/gen3HollowCoreBraidCatIMG.jpg",
+          "retailer_image_url": "https://cdn.shopify.com/s/files/1/2301/4117/files/74550.jpg?v=1777981414",
+          "image_scope": "Manufacturer family image; retail variant image retained separately."
+        }
+      ],
+      "hold_reason": "Manufacturer prints a dash, not a numeric diameter. Retailer and competitor numbers cannot supply a manufacturer label diameter. Excluded from numeric admission despite package evidence.",
+      "rejected_diameter_source_urls": [
+        "https://www.pechextreme.com/en/fishing-braids-saltwater/6103-diamond-generation-3-hollow-core-braid.html",
+        "https://www.reelfill.com/lines/diamond-diamond-generation-3-hollow-core-braid"
+      ],
+      "source_ids": [
+        "c-evidence-diamond-manufacturer",
+        "c-web-discovery"
+      ]
+    },
+    {
+      "row_id": "diamond-generation-3-hollow-core-800",
+      "brand": "Diamond Fishing Products",
+      "model": "Diamond Generation 3 Hollow Core Braid",
+      "status": "held",
+      "lb": 800,
+      "lb_printed": "800",
+      "manufacturer_url": "https://diamondfishing.com/products/diamond-braided-fishing-lines/diamond-generation-3-hollow-core-braid/",
+      "manufacturer_image_url": "https://diamondfishing.com/wp-content/uploads/2019/08/gen3HollowCoreBraidCatIMG.jpg",
+      "color_scope_printed": "Blue",
+      "manufacturer_spool_sizes_printed": "500",
+      "manufacturer_spool_unit_printed": "in yards",
+      "diameter": {
+        "dia_in_printed": null,
+        "dia_mm_printed": null,
+        "manufacturer_combined_printed": "–",
+        "dia_in": null,
+        "dia_mm": null,
+        "preferred_unit_for_parent": null,
+        "printed_pair_rounding_intervals_overlap": null,
+        "source_id": "c-evidence-diamond-manufacturer",
+        "source_locator": "table.specTables; 800 lb row",
+        "provenance": "Manufacturer-published product specification, not a measured diameter and not a claim that every physical label was inspected.",
+        "missing_unit_policy": "A null unit was not printed in the source used; no equivalent or conversion is presented as a printed value.",
+        "manufacturer_raw_html_printed": "&#8211;"
+      },
+      "retail_packages": [],
+      "hold_reason": "Manufacturer prints a dash, not a numeric diameter. Retailer and competitor numbers cannot supply a manufacturer label diameter. Excluded from numeric admission despite package evidence.",
+      "rejected_diameter_source_urls": [
+        "https://www.pechextreme.com/en/fishing-braids-saltwater/6103-diamond-generation-3-hollow-core-braid.html",
+        "https://www.reelfill.com/lines/diamond-diamond-generation-3-hollow-core-braid"
+      ],
+      "source_ids": [
+        "c-evidence-diamond-manufacturer",
+        "c-web-discovery"
+      ]
+    },
+    {
+      "row_id": "powerpro-hollow-ace-40",
+      "brand": "PowerPro",
+      "model": "Hollow-Ace",
+      "status": "held",
+      "lb": 40,
+      "lb_printed": "40lb",
+      "manufacturer_url": "https://fishshop.shimano.com/products/hollowace",
+      "manufacturer_image_url": "https://cdn.shopify.com/s/files/1/0913/0383/8066/files/n8rsju0x3dcbm9wgw9yr.png?v=1793482758",
+      "color_scope_printed": [
+        "MARINE BLUE",
+        "WHITE",
+        "HIVIS YELLOW"
+      ],
+      "diameter": {
+        "dia_in_printed": null,
+        "dia_mm_printed": null,
+        "manufacturer_combined_printed": null,
+        "dia_in": null,
+        "dia_mm": null,
+        "preferred_unit_for_parent": null,
+        "printed_pair_rounding_intervals_overlap": null,
+        "source_id": "c-evidence-powerpro-shimano-html",
+        "source_locator": "Product page, product details and public product JSON/JS",
+        "provenance": "Manufacturer-published product specification, not a measured diameter and not a claim that every physical label was inspected.",
+        "missing_unit_policy": "A null unit was not printed in the source used; no equivalent or conversion is presented as a printed value."
+      },
+      "retail_packages": [
+        {
+          "package_id": "powerpro-62692107583858",
+          "vendor": "Shimano North America Fishing",
+          "seller_role": "manufacturer_direct_retail",
+          "product_id": "15276270879090",
+          "variant_id": "62692107583858",
+          "variant_title_printed": "40lb / 100yd/92m / MARINE BLUE",
+          "sku": "21100400100HLA",
+          "barcode_printed": "712649206278",
+          "strength_printed": "40lb",
+          "lb": 40,
+          "color_printed": "MARINE BLUE",
+          "length_printed": "100yd/92m",
+          "length_value": 100,
+          "length_unit": "yd",
+          "url": "https://fishshop.shimano.com/products/hollowace?variant=62692107583858",
+          "source_ids": [
+            "c-evidence-powerpro-shimano-json",
+            "c-evidence-powerpro-shimano-js"
+          ],
+          "source_locator": "product.variants[id=62692107583858] and public .js variants[id=62692107583858] where supplied",
+          "availability_observed": {
+            "available": true,
+            "basis": "public .js variant.available",
+            "guarantee": false
+          },
+          "manufacturer_image_url": "https://cdn.shopify.com/s/files/1/0913/0383/8066/files/n8rsju0x3dcbm9wgw9yr.png?v=1793482758",
+          "retailer_image_url": null,
+          "image_scope": "Image assigned to this variant by source; may be shared across variants, not proof of every physical label.",
+          "length_values_printed": {
+            "yd": "100",
+            "m": "92"
+          },
+          "usage_scope": "100-yard spool of Hollow-Ace; often sold for constructing wind-ons, not a finished mono/fluoro leader."
+        },
+        {
+          "package_id": "powerpro-62692107780466",
+          "vendor": "Shimano North America Fishing",
+          "seller_role": "manufacturer_direct_retail",
+          "product_id": "15276270879090",
+          "variant_id": "62692107780466",
+          "variant_title_printed": "40lb / 100yd/92m / WHITE",
+          "sku": "21100400100HLW",
+          "barcode_printed": "712649206193",
+          "strength_printed": "40lb",
+          "lb": 40,
+          "color_printed": "WHITE",
+          "length_printed": "100yd/92m",
+          "length_value": 100,
+          "length_unit": "yd",
+          "url": "https://fishshop.shimano.com/products/hollowace?variant=62692107780466",
+          "source_ids": [
+            "c-evidence-powerpro-shimano-json",
+            "c-evidence-powerpro-shimano-js"
+          ],
+          "source_locator": "product.variants[id=62692107780466] and public .js variants[id=62692107780466] where supplied",
+          "availability_observed": {
+            "available": true,
+            "basis": "public .js variant.available",
+            "guarantee": false
+          },
+          "manufacturer_image_url": "https://cdn.shopify.com/s/files/1/0913/0383/8066/files/vdvtmas5of8rmydu20r7.png?v=1793482758",
+          "retailer_image_url": null,
+          "image_scope": "Image assigned to this variant by source; may be shared across variants, not proof of every physical label.",
+          "length_values_printed": {
+            "yd": "100",
+            "m": "92"
+          },
+          "usage_scope": "100-yard spool of Hollow-Ace; often sold for constructing wind-ons, not a finished mono/fluoro leader."
+        },
+        {
+          "package_id": "powerpro-62692107813234",
+          "vendor": "Shimano North America Fishing",
+          "seller_role": "manufacturer_direct_retail",
+          "product_id": "15276270879090",
+          "variant_id": "62692107813234",
+          "variant_title_printed": "40lb / 500yd/455m / WHITE",
+          "sku": "21100400500HLW",
+          "barcode_printed": "712649206209",
+          "strength_printed": "40lb",
+          "lb": 40,
+          "color_printed": "WHITE",
+          "length_printed": "500yd/455m",
+          "length_value": 500,
+          "length_unit": "yd",
+          "url": "https://fishshop.shimano.com/products/hollowace?variant=62692107813234",
+          "source_ids": [
+            "c-evidence-powerpro-shimano-json",
+            "c-evidence-powerpro-shimano-js"
+          ],
+          "source_locator": "product.variants[id=62692107813234] and public .js variants[id=62692107813234] where supplied",
+          "availability_observed": {
+            "available": true,
+            "basis": "public .js variant.available",
+            "guarantee": false
+          },
+          "manufacturer_image_url": "https://cdn.shopify.com/s/files/1/0913/0383/8066/files/guccmtgpfryveoa4kuhx.png?v=1793482756",
+          "retailer_image_url": null,
+          "image_scope": "Image assigned to this variant by source; may be shared across variants, not proof of every physical label.",
+          "length_values_printed": {
+            "yd": "500",
+            "m": "455"
+          },
+          "usage_scope": "Bulk Hollow-Ace spool line, not a finished wind-on leader."
+        },
+        {
+          "package_id": "powerpro-62692108435826",
+          "vendor": "Shimano North America Fishing",
+          "seller_role": "manufacturer_direct_retail",
+          "product_id": "15276270879090",
+          "variant_id": "62692108435826",
+          "variant_title_printed": "40lb / 3000yd/2750m / HIVIS YELLOW",
+          "sku": "21100403000HLY",
+          "barcode_printed": "712649206261",
+          "strength_printed": "40lb",
+          "lb": 40,
+          "color_printed": "HIVIS YELLOW",
+          "length_printed": "3000yd/2750m",
+          "length_value": 3000,
+          "length_unit": "yd",
+          "url": "https://fishshop.shimano.com/products/hollowace?variant=62692108435826",
+          "source_ids": [
+            "c-evidence-powerpro-shimano-json",
+            "c-evidence-powerpro-shimano-js"
+          ],
+          "source_locator": "product.variants[id=62692108435826] and public .js variants[id=62692108435826] where supplied",
+          "availability_observed": {
+            "available": false,
+            "basis": "public .js variant.available",
+            "guarantee": false
+          },
+          "manufacturer_image_url": "https://cdn.shopify.com/s/files/1/0913/0383/8066/files/zfqbuwj1ojkgqohwk2am.png?v=1793482756",
+          "retailer_image_url": null,
+          "image_scope": "Image assigned to this variant by source; may be shared across variants, not proof of every physical label.",
+          "length_values_printed": {
+            "yd": "3000",
+            "m": "2750"
+          },
+          "usage_scope": "Bulk Hollow-Ace spool line, not a finished wind-on leader."
+        },
+        {
+          "package_id": "powerpro-62692108763506",
+          "vendor": "Shimano North America Fishing",
+          "seller_role": "manufacturer_direct_retail",
+          "product_id": "15276270879090",
+          "variant_id": "62692108763506",
+          "variant_title_printed": "40lb / 1500yd/1371m / MARINE BLUE",
+          "sku": "21100401500HLA",
+          "barcode_printed": "712649206292",
+          "strength_printed": "40lb",
+          "lb": 40,
+          "color_printed": "MARINE BLUE",
+          "length_printed": "1500yd/1371m",
+          "length_value": 1500,
+          "length_unit": "yd",
+          "url": "https://fishshop.shimano.com/products/hollowace?variant=62692108763506",
+          "source_ids": [
+            "c-evidence-powerpro-shimano-json",
+            "c-evidence-powerpro-shimano-js"
+          ],
+          "source_locator": "product.variants[id=62692108763506] and public .js variants[id=62692108763506] where supplied",
+          "availability_observed": {
+            "available": true,
+            "basis": "public .js variant.available",
+            "guarantee": false
+          },
+          "manufacturer_image_url": "https://cdn.shopify.com/s/files/1/0913/0383/8066/files/mggxxthqno3lvdnk7z8u.png?v=1793482756",
+          "retailer_image_url": null,
+          "image_scope": "Image assigned to this variant by source; may be shared across variants, not proof of every physical label.",
+          "length_values_printed": {
+            "yd": "1500",
+            "m": "1371"
+          },
+          "usage_scope": "Bulk Hollow-Ace spool line, not a finished wind-on leader."
+        },
+        {
+          "package_id": "powerpro-62692108861810",
+          "vendor": "Shimano North America Fishing",
+          "seller_role": "manufacturer_direct_retail",
+          "product_id": "15276270879090",
+          "variant_id": "62692108861810",
+          "variant_title_printed": "40lb / 100yd/92m / HIVIS YELLOW",
+          "sku": "21100400100HLY",
+          "barcode_printed": "712649206230",
+          "strength_printed": "40lb",
+          "lb": 40,
+          "color_printed": "HIVIS YELLOW",
+          "length_printed": "100yd/92m",
+          "length_value": 100,
+          "length_unit": "yd",
+          "url": "https://fishshop.shimano.com/products/hollowace?variant=62692108861810",
+          "source_ids": [
+            "c-evidence-powerpro-shimano-json",
+            "c-evidence-powerpro-shimano-js"
+          ],
+          "source_locator": "product.variants[id=62692108861810] and public .js variants[id=62692108861810] where supplied",
+          "availability_observed": {
+            "available": true,
+            "basis": "public .js variant.available",
+            "guarantee": false
+          },
+          "manufacturer_image_url": "https://cdn.shopify.com/s/files/1/0913/0383/8066/files/vosqswwjzb4yfskjypba.png?v=1793482757",
+          "retailer_image_url": null,
+          "image_scope": "Image assigned to this variant by source; may be shared across variants, not proof of every physical label.",
+          "length_values_printed": {
+            "yd": "100",
+            "m": "92"
+          },
+          "usage_scope": "100-yard spool of Hollow-Ace; often sold for constructing wind-ons, not a finished mono/fluoro leader."
+        },
+        {
+          "package_id": "powerpro-62692109222258",
+          "vendor": "Shimano North America Fishing",
+          "seller_role": "manufacturer_direct_retail",
+          "product_id": "15276270879090",
+          "variant_id": "62692109222258",
+          "variant_title_printed": "40lb / 500yd/455m / MARINE BLUE",
+          "sku": "21100400500HLA",
+          "barcode_printed": "712649206285",
+          "strength_printed": "40lb",
+          "lb": 40,
+          "color_printed": "MARINE BLUE",
+          "length_printed": "500yd/455m",
+          "length_value": 500,
+          "length_unit": "yd",
+          "url": "https://fishshop.shimano.com/products/hollowace?variant=62692109222258",
+          "source_ids": [
+            "c-evidence-powerpro-shimano-json",
+            "c-evidence-powerpro-shimano-js"
+          ],
+          "source_locator": "product.variants[id=62692109222258] and public .js variants[id=62692109222258] where supplied",
+          "availability_observed": {
+            "available": true,
+            "basis": "public .js variant.available",
+            "guarantee": false
+          },
+          "manufacturer_image_url": "https://cdn.shopify.com/s/files/1/0913/0383/8066/files/vxgvi3okiwwhl474j5nw.png?v=1793482756",
+          "retailer_image_url": null,
+          "image_scope": "Image assigned to this variant by source; may be shared across variants, not proof of every physical label.",
+          "length_values_printed": {
+            "yd": "500",
+            "m": "455"
+          },
+          "usage_scope": "Bulk Hollow-Ace spool line, not a finished wind-on leader."
+        },
+        {
+          "package_id": "powerpro-62692109287794",
+          "vendor": "Shimano North America Fishing",
+          "seller_role": "manufacturer_direct_retail",
+          "product_id": "15276270879090",
+          "variant_id": "62692109287794",
+          "variant_title_printed": "40lb / 500yd/455m / HIVIS YELLOW",
+          "sku": "21100400500HLY",
+          "barcode_printed": "712649206247",
+          "strength_printed": "40lb",
+          "lb": 40,
+          "color_printed": "HIVIS YELLOW",
+          "length_printed": "500yd/455m",
+          "length_value": 500,
+          "length_unit": "yd",
+          "url": "https://fishshop.shimano.com/products/hollowace?variant=62692109287794",
+          "source_ids": [
+            "c-evidence-powerpro-shimano-json",
+            "c-evidence-powerpro-shimano-js"
+          ],
+          "source_locator": "product.variants[id=62692109287794] and public .js variants[id=62692109287794] where supplied",
+          "availability_observed": {
+            "available": true,
+            "basis": "public .js variant.available",
+            "guarantee": false
+          },
+          "manufacturer_image_url": "https://cdn.shopify.com/s/files/1/0913/0383/8066/files/whe3m5rhsaou4ut9yroy_fcfeb10e-6b56-45f7-b568-d36b0bb9efc9.png?v=1793482756",
+          "retailer_image_url": null,
+          "image_scope": "Image assigned to this variant by source; may be shared across variants, not proof of every physical label.",
+          "length_values_printed": {
+            "yd": "500",
+            "m": "455"
+          },
+          "usage_scope": "Bulk Hollow-Ace spool line, not a finished wind-on leader."
+        }
+      ],
+      "hold_reason": "Exact manufacturer-store packages are verified, but no strength-specific numeric inch/mm manufacturer diameter was found. Current page has only qualitative strength-to-diameter text. Cached legacy manufacturer table exposes Line Comparable Mono Diameter (US) as Not Applicable, not a numeric diameter. Do not infer from mono equivalence or accept retailer/competitor estimates.",
+      "source_ids": [
+        "c-evidence-powerpro-shimano-html",
+        "c-evidence-powerpro-shimano-json",
+        "c-evidence-powerpro-shimano-js",
+        "c-evidence-powerpro-legacy",
+        "c-web-discovery"
+      ],
+      "searched_manufacturer_urls": [
+        "https://fishshop.shimano.com/products/hollowace",
+        "https://www.powerpro.com/content/powerpro/northamerica/us/en/homepage/PDP.P-HOLLOWACE.html",
+        "https://fish.shimano.com/en-AU/content/c/Articles/product-articles/fishing-line-guide.html"
+      ],
+      "rejected_diameter_source_urls": [
+        "https://www.tackletour.com/reviewpowerprohollowace.html",
+        "https://www.reelfill.com/lines/powerpro-hollow-ace-braid"
+      ]
+    },
+    {
+      "row_id": "powerpro-hollow-ace-60",
+      "brand": "PowerPro",
+      "model": "Hollow-Ace",
+      "status": "held",
+      "lb": 60,
+      "lb_printed": "60lb",
+      "manufacturer_url": "https://fishshop.shimano.com/products/hollowace",
+      "manufacturer_image_url": "https://cdn.shopify.com/s/files/1/0913/0383/8066/files/wtvr8p0wogogpdnvopzd.png?v=1793482756",
+      "color_scope_printed": [
+        "MARINE BLUE",
+        "WHITE",
+        "HIVIS YELLOW"
+      ],
+      "diameter": {
+        "dia_in_printed": null,
+        "dia_mm_printed": null,
+        "manufacturer_combined_printed": null,
+        "dia_in": null,
+        "dia_mm": null,
+        "preferred_unit_for_parent": null,
+        "printed_pair_rounding_intervals_overlap": null,
+        "source_id": "c-evidence-powerpro-shimano-html",
+        "source_locator": "Product page, product details and public product JSON/JS",
+        "provenance": "Manufacturer-published product specification, not a measured diameter and not a claim that every physical label was inspected.",
+        "missing_unit_policy": "A null unit was not printed in the source used; no equivalent or conversion is presented as a printed value."
+      },
+      "retail_packages": [
+        {
+          "package_id": "powerpro-62692107420018",
+          "vendor": "Shimano North America Fishing",
+          "seller_role": "manufacturer_direct_retail",
+          "product_id": "15276270879090",
+          "variant_id": "62692107420018",
+          "variant_title_printed": "60lb / 3000yd/2750m / MARINE BLUE",
+          "sku": "21100603000HLA",
+          "barcode_printed": "712649206421",
+          "strength_printed": "60lb",
+          "lb": 60,
+          "color_printed": "MARINE BLUE",
+          "length_printed": "3000yd/2750m",
+          "length_value": 3000,
+          "length_unit": "yd",
+          "url": "https://fishshop.shimano.com/products/hollowace?variant=62692107420018",
+          "source_ids": [
+            "c-evidence-powerpro-shimano-json",
+            "c-evidence-powerpro-shimano-js"
+          ],
+          "source_locator": "product.variants[id=62692107420018] and public .js variants[id=62692107420018] where supplied",
+          "availability_observed": {
+            "available": true,
+            "basis": "public .js variant.available",
+            "guarantee": false
+          },
+          "manufacturer_image_url": "https://cdn.shopify.com/s/files/1/0913/0383/8066/files/wtvr8p0wogogpdnvopzd.png?v=1793482756",
+          "retailer_image_url": null,
+          "image_scope": "Image assigned to this variant by source; may be shared across variants, not proof of every physical label.",
+          "length_values_printed": {
+            "yd": "3000",
+            "m": "2750"
+          },
+          "usage_scope": "Bulk Hollow-Ace spool line, not a finished wind-on leader."
+        },
+        {
+          "package_id": "powerpro-62692107485554",
+          "vendor": "Shimano North America Fishing",
+          "seller_role": "manufacturer_direct_retail",
+          "product_id": "15276270879090",
+          "variant_id": "62692107485554",
+          "variant_title_printed": "60lb / 500yd/455m / WHITE",
+          "sku": "21100600500HLW",
+          "barcode_printed": "712649206322",
+          "strength_printed": "60lb",
+          "lb": 60,
+          "color_printed": "WHITE",
+          "length_printed": "500yd/455m",
+          "length_value": 500,
+          "length_unit": "yd",
+          "url": "https://fishshop.shimano.com/products/hollowace?variant=62692107485554",
+          "source_ids": [
+            "c-evidence-powerpro-shimano-json",
+            "c-evidence-powerpro-shimano-js"
+          ],
+          "source_locator": "product.variants[id=62692107485554] and public .js variants[id=62692107485554] where supplied",
+          "availability_observed": {
+            "available": true,
+            "basis": "public .js variant.available",
+            "guarantee": false
+          },
+          "manufacturer_image_url": "https://cdn.shopify.com/s/files/1/0913/0383/8066/files/guccmtgpfryveoa4kuhx.png?v=1793482756",
+          "retailer_image_url": null,
+          "image_scope": "Image assigned to this variant by source; may be shared across variants, not proof of every physical label.",
+          "length_values_printed": {
+            "yd": "500",
+            "m": "455"
+          },
+          "usage_scope": "Bulk Hollow-Ace spool line, not a finished wind-on leader."
+        },
+        {
+          "package_id": "powerpro-62692107551090",
+          "vendor": "Shimano North America Fishing",
+          "seller_role": "manufacturer_direct_retail",
+          "product_id": "15276270879090",
+          "variant_id": "62692107551090",
+          "variant_title_printed": "60lb / 500yd/455m / MARINE BLUE",
+          "sku": "21100600500HLA",
+          "barcode_printed": "712649206407",
+          "strength_printed": "60lb",
+          "lb": 60,
+          "color_printed": "MARINE BLUE",
+          "length_printed": "500yd/455m",
+          "length_value": 500,
+          "length_unit": "yd",
+          "url": "https://fishshop.shimano.com/products/hollowace?variant=62692107551090",
+          "source_ids": [
+            "c-evidence-powerpro-shimano-json",
+            "c-evidence-powerpro-shimano-js"
+          ],
+          "source_locator": "product.variants[id=62692107551090] and public .js variants[id=62692107551090] where supplied",
+          "availability_observed": {
+            "available": true,
+            "basis": "public .js variant.available",
+            "guarantee": false
+          },
+          "manufacturer_image_url": "https://cdn.shopify.com/s/files/1/0913/0383/8066/files/vxgvi3okiwwhl474j5nw.png?v=1793482756",
+          "retailer_image_url": null,
+          "image_scope": "Image assigned to this variant by source; may be shared across variants, not proof of every physical label.",
+          "length_values_printed": {
+            "yd": "500",
+            "m": "455"
+          },
+          "usage_scope": "Bulk Hollow-Ace spool line, not a finished wind-on leader."
+        },
+        {
+          "package_id": "powerpro-62692107682162",
+          "vendor": "Shimano North America Fishing",
+          "seller_role": "manufacturer_direct_retail",
+          "product_id": "15276270879090",
+          "variant_id": "62692107682162",
+          "variant_title_printed": "60lb / 100yd/92m / HIVIS YELLOW",
+          "sku": "21100600100HLY",
+          "barcode_printed": "712649206353",
+          "strength_printed": "60lb",
+          "lb": 60,
+          "color_printed": "HIVIS YELLOW",
+          "length_printed": "100yd/92m",
+          "length_value": 100,
+          "length_unit": "yd",
+          "url": "https://fishshop.shimano.com/products/hollowace?variant=62692107682162",
+          "source_ids": [
+            "c-evidence-powerpro-shimano-json",
+            "c-evidence-powerpro-shimano-js"
+          ],
+          "source_locator": "product.variants[id=62692107682162] and public .js variants[id=62692107682162] where supplied",
+          "availability_observed": {
+            "available": true,
+            "basis": "public .js variant.available",
+            "guarantee": false
+          },
+          "manufacturer_image_url": "https://cdn.shopify.com/s/files/1/0913/0383/8066/files/vosqswwjzb4yfskjypba.png?v=1793482757",
+          "retailer_image_url": null,
+          "image_scope": "Image assigned to this variant by source; may be shared across variants, not proof of every physical label.",
+          "length_values_printed": {
+            "yd": "100",
+            "m": "92"
+          },
+          "usage_scope": "100-yard spool of Hollow-Ace; often sold for constructing wind-ons, not a finished mono/fluoro leader."
+        },
+        {
+          "package_id": "powerpro-62692107714930",
+          "vendor": "Shimano North America Fishing",
+          "seller_role": "manufacturer_direct_retail",
+          "product_id": "15276270879090",
+          "variant_id": "62692107714930",
+          "variant_title_printed": "60lb / 1500yd/1371m / HIVIS YELLOW",
+          "sku": "21100601500HLY",
+          "barcode_printed": "712649206377",
+          "strength_printed": "60lb",
+          "lb": 60,
+          "color_printed": "HIVIS YELLOW",
+          "length_printed": "1500yd/1371m",
+          "length_value": 1500,
+          "length_unit": "yd",
+          "url": "https://fishshop.shimano.com/products/hollowace?variant=62692107714930",
+          "source_ids": [
+            "c-evidence-powerpro-shimano-json",
+            "c-evidence-powerpro-shimano-js"
+          ],
+          "source_locator": "product.variants[id=62692107714930] and public .js variants[id=62692107714930] where supplied",
+          "availability_observed": {
+            "available": true,
+            "basis": "public .js variant.available",
+            "guarantee": false
+          },
+          "manufacturer_image_url": "https://cdn.shopify.com/s/files/1/0913/0383/8066/files/m6h2oeyai4zxuqvcjy7g.png?v=1793482756",
+          "retailer_image_url": null,
+          "image_scope": "Image assigned to this variant by source; may be shared across variants, not proof of every physical label.",
+          "length_values_printed": {
+            "yd": "1500",
+            "m": "1371"
+          },
+          "usage_scope": "Bulk Hollow-Ace spool line, not a finished wind-on leader."
+        },
+        {
+          "package_id": "powerpro-62692108370290",
+          "vendor": "Shimano North America Fishing",
+          "seller_role": "manufacturer_direct_retail",
+          "product_id": "15276270879090",
+          "variant_id": "62692108370290",
+          "variant_title_printed": "60lb / 100yd/92m / MARINE BLUE",
+          "sku": "21100600100HLA",
+          "barcode_printed": "712649206391",
+          "strength_printed": "60lb",
+          "lb": 60,
+          "color_printed": "MARINE BLUE",
+          "length_printed": "100yd/92m",
+          "length_value": 100,
+          "length_unit": "yd",
+          "url": "https://fishshop.shimano.com/products/hollowace?variant=62692108370290",
+          "source_ids": [
+            "c-evidence-powerpro-shimano-json",
+            "c-evidence-powerpro-shimano-js"
+          ],
+          "source_locator": "product.variants[id=62692108370290] and public .js variants[id=62692108370290] where supplied",
+          "availability_observed": {
+            "available": true,
+            "basis": "public .js variant.available",
+            "guarantee": false
+          },
+          "manufacturer_image_url": "https://cdn.shopify.com/s/files/1/0913/0383/8066/files/n8rsju0x3dcbm9wgw9yr.png?v=1793482758",
+          "retailer_image_url": null,
+          "image_scope": "Image assigned to this variant by source; may be shared across variants, not proof of every physical label.",
+          "length_values_printed": {
+            "yd": "100",
+            "m": "92"
+          },
+          "usage_scope": "100-yard spool of Hollow-Ace; often sold for constructing wind-ons, not a finished mono/fluoro leader."
+        },
+        {
+          "package_id": "powerpro-62692108501362",
+          "vendor": "Shimano North America Fishing",
+          "seller_role": "manufacturer_direct_retail",
+          "product_id": "15276270879090",
+          "variant_id": "62692108501362",
+          "variant_title_printed": "60lb / 100yd/92m / WHITE",
+          "sku": "21100600100HLW",
+          "barcode_printed": "712649206315",
+          "strength_printed": "60lb",
+          "lb": 60,
+          "color_printed": "WHITE",
+          "length_printed": "100yd/92m",
+          "length_value": 100,
+          "length_unit": "yd",
+          "url": "https://fishshop.shimano.com/products/hollowace?variant=62692108501362",
+          "source_ids": [
+            "c-evidence-powerpro-shimano-json",
+            "c-evidence-powerpro-shimano-js"
+          ],
+          "source_locator": "product.variants[id=62692108501362] and public .js variants[id=62692108501362] where supplied",
+          "availability_observed": {
+            "available": true,
+            "basis": "public .js variant.available",
+            "guarantee": false
+          },
+          "manufacturer_image_url": "https://cdn.shopify.com/s/files/1/0913/0383/8066/files/vdvtmas5of8rmydu20r7.png?v=1793482758",
+          "retailer_image_url": null,
+          "image_scope": "Image assigned to this variant by source; may be shared across variants, not proof of every physical label.",
+          "length_values_printed": {
+            "yd": "100",
+            "m": "92"
+          },
+          "usage_scope": "100-yard spool of Hollow-Ace; often sold for constructing wind-ons, not a finished mono/fluoro leader."
+        },
+        {
+          "package_id": "powerpro-62692108599666",
+          "vendor": "Shimano North America Fishing",
+          "seller_role": "manufacturer_direct_retail",
+          "product_id": "15276270879090",
+          "variant_id": "62692108599666",
+          "variant_title_printed": "60lb / 500yd/455m / HIVIS YELLOW",
+          "sku": "21100600500HLY",
+          "barcode_printed": "712649206360",
+          "strength_printed": "60lb",
+          "lb": 60,
+          "color_printed": "HIVIS YELLOW",
+          "length_printed": "500yd/455m",
+          "length_value": 500,
+          "length_unit": "yd",
+          "url": "https://fishshop.shimano.com/products/hollowace?variant=62692108599666",
+          "source_ids": [
+            "c-evidence-powerpro-shimano-json",
+            "c-evidence-powerpro-shimano-js"
+          ],
+          "source_locator": "product.variants[id=62692108599666] and public .js variants[id=62692108599666] where supplied",
+          "availability_observed": {
+            "available": true,
+            "basis": "public .js variant.available",
+            "guarantee": false
+          },
+          "manufacturer_image_url": "https://cdn.shopify.com/s/files/1/0913/0383/8066/files/whe3m5rhsaou4ut9yroy_fcfeb10e-6b56-45f7-b568-d36b0bb9efc9.png?v=1793482756",
+          "retailer_image_url": null,
+          "image_scope": "Image assigned to this variant by source; may be shared across variants, not proof of every physical label.",
+          "length_values_printed": {
+            "yd": "500",
+            "m": "455"
+          },
+          "usage_scope": "Bulk Hollow-Ace spool line, not a finished wind-on leader."
+        },
+        {
+          "package_id": "powerpro-62692108829042",
+          "vendor": "Shimano North America Fishing",
+          "seller_role": "manufacturer_direct_retail",
+          "product_id": "15276270879090",
+          "variant_id": "62692108829042",
+          "variant_title_printed": "60lb / 1500yd/1371m / MARINE BLUE",
+          "sku": "21100601500HLA",
+          "barcode_printed": "712649206414",
+          "strength_printed": "60lb",
+          "lb": 60,
+          "color_printed": "MARINE BLUE",
+          "length_printed": "1500yd/1371m",
+          "length_value": 1500,
+          "length_unit": "yd",
+          "url": "https://fishshop.shimano.com/products/hollowace?variant=62692108829042",
+          "source_ids": [
+            "c-evidence-powerpro-shimano-json",
+            "c-evidence-powerpro-shimano-js"
+          ],
+          "source_locator": "product.variants[id=62692108829042] and public .js variants[id=62692108829042] where supplied",
+          "availability_observed": {
+            "available": true,
+            "basis": "public .js variant.available",
+            "guarantee": false
+          },
+          "manufacturer_image_url": "https://cdn.shopify.com/s/files/1/0913/0383/8066/files/mggxxthqno3lvdnk7z8u.png?v=1793482756",
+          "retailer_image_url": null,
+          "image_scope": "Image assigned to this variant by source; may be shared across variants, not proof of every physical label.",
+          "length_values_printed": {
+            "yd": "1500",
+            "m": "1371"
+          },
+          "usage_scope": "Bulk Hollow-Ace spool line, not a finished wind-on leader."
+        },
+        {
+          "package_id": "powerpro-62692108894578",
+          "vendor": "Shimano North America Fishing",
+          "seller_role": "manufacturer_direct_retail",
+          "product_id": "15276270879090",
+          "variant_id": "62692108894578",
+          "variant_title_printed": "60lb / 3000yd/2750m / HIVIS YELLOW",
+          "sku": "21100603000HLY",
+          "barcode_printed": "712649206384",
+          "strength_printed": "60lb",
+          "lb": 60,
+          "color_printed": "HIVIS YELLOW",
+          "length_printed": "3000yd/2750m",
+          "length_value": 3000,
+          "length_unit": "yd",
+          "url": "https://fishshop.shimano.com/products/hollowace?variant=62692108894578",
+          "source_ids": [
+            "c-evidence-powerpro-shimano-json",
+            "c-evidence-powerpro-shimano-js"
+          ],
+          "source_locator": "product.variants[id=62692108894578] and public .js variants[id=62692108894578] where supplied",
+          "availability_observed": {
+            "available": true,
+            "basis": "public .js variant.available",
+            "guarantee": false
+          },
+          "manufacturer_image_url": "https://cdn.shopify.com/s/files/1/0913/0383/8066/files/zfqbuwj1ojkgqohwk2am.png?v=1793482756",
+          "retailer_image_url": null,
+          "image_scope": "Image assigned to this variant by source; may be shared across variants, not proof of every physical label.",
+          "length_values_printed": {
+            "yd": "3000",
+            "m": "2750"
+          },
+          "usage_scope": "Bulk Hollow-Ace spool line, not a finished wind-on leader."
+        },
+        {
+          "package_id": "powerpro-62692109189490",
+          "vendor": "Shimano North America Fishing",
+          "seller_role": "manufacturer_direct_retail",
+          "product_id": "15276270879090",
+          "variant_id": "62692109189490",
+          "variant_title_printed": "60lb / 1500yd/1371m / WHITE",
+          "sku": "21100601500HLW",
+          "barcode_printed": "712649206339",
+          "strength_printed": "60lb",
+          "lb": 60,
+          "color_printed": "WHITE",
+          "length_printed": "1500yd/1371m",
+          "length_value": 1500,
+          "length_unit": "yd",
+          "url": "https://fishshop.shimano.com/products/hollowace?variant=62692109189490",
+          "source_ids": [
+            "c-evidence-powerpro-shimano-json",
+            "c-evidence-powerpro-shimano-js"
+          ],
+          "source_locator": "product.variants[id=62692109189490] and public .js variants[id=62692109189490] where supplied",
+          "availability_observed": {
+            "available": true,
+            "basis": "public .js variant.available",
+            "guarantee": false
+          },
+          "manufacturer_image_url": "https://cdn.shopify.com/s/files/1/0913/0383/8066/files/y74auhdz1ziywspa6ap1.png?v=1793482756",
+          "retailer_image_url": null,
+          "image_scope": "Image assigned to this variant by source; may be shared across variants, not proof of every physical label.",
+          "length_values_printed": {
+            "yd": "1500",
+            "m": "1371"
+          },
+          "usage_scope": "Bulk Hollow-Ace spool line, not a finished wind-on leader."
+        },
+        {
+          "package_id": "powerpro-62692109353330",
+          "vendor": "Shimano North America Fishing",
+          "seller_role": "manufacturer_direct_retail",
+          "product_id": "15276270879090",
+          "variant_id": "62692109353330",
+          "variant_title_printed": "60lb / 3000yd/2750m / WHITE",
+          "sku": "21100603000HLW",
+          "barcode_printed": "712649206346",
+          "strength_printed": "60lb",
+          "lb": 60,
+          "color_printed": "WHITE",
+          "length_printed": "3000yd/2750m",
+          "length_value": 3000,
+          "length_unit": "yd",
+          "url": "https://fishshop.shimano.com/products/hollowace?variant=62692109353330",
+          "source_ids": [
+            "c-evidence-powerpro-shimano-json",
+            "c-evidence-powerpro-shimano-js"
+          ],
+          "source_locator": "product.variants[id=62692109353330] and public .js variants[id=62692109353330] where supplied",
+          "availability_observed": {
+            "available": true,
+            "basis": "public .js variant.available",
+            "guarantee": false
+          },
+          "manufacturer_image_url": "https://cdn.shopify.com/s/files/1/0913/0383/8066/files/byouvrblczkvpvvkuxaj.png?v=1793482756",
+          "retailer_image_url": null,
+          "image_scope": "Image assigned to this variant by source; may be shared across variants, not proof of every physical label.",
+          "length_values_printed": {
+            "yd": "3000",
+            "m": "2750"
+          },
+          "usage_scope": "Bulk Hollow-Ace spool line, not a finished wind-on leader."
+        }
+      ],
+      "hold_reason": "Exact manufacturer-store packages are verified, but no strength-specific numeric inch/mm manufacturer diameter was found. Current page has only qualitative strength-to-diameter text. Cached legacy manufacturer table exposes Line Comparable Mono Diameter (US) as Not Applicable, not a numeric diameter. Do not infer from mono equivalence or accept retailer/competitor estimates.",
+      "source_ids": [
+        "c-evidence-powerpro-shimano-html",
+        "c-evidence-powerpro-shimano-json",
+        "c-evidence-powerpro-shimano-js",
+        "c-evidence-powerpro-legacy",
+        "c-web-discovery"
+      ],
+      "searched_manufacturer_urls": [
+        "https://fishshop.shimano.com/products/hollowace",
+        "https://www.powerpro.com/content/powerpro/northamerica/us/en/homepage/PDP.P-HOLLOWACE.html",
+        "https://fish.shimano.com/en-AU/content/c/Articles/product-articles/fishing-line-guide.html"
+      ],
+      "rejected_diameter_source_urls": [
+        "https://www.tackletour.com/reviewpowerprohollowace.html",
+        "https://www.reelfill.com/lines/powerpro-hollow-ace-braid"
+      ]
+    },
+    {
+      "row_id": "powerpro-hollow-ace-80",
+      "brand": "PowerPro",
+      "model": "Hollow-Ace",
+      "status": "held",
+      "lb": 80,
+      "lb_printed": "80lb",
+      "manufacturer_url": "https://fishshop.shimano.com/products/hollowace",
+      "manufacturer_image_url": "https://cdn.shopify.com/s/files/1/0913/0383/8066/files/vosqswwjzb4yfskjypba.png?v=1793482757",
+      "color_scope_printed": [
+        "HIVIS YELLOW",
+        "WHITE",
+        "MARINE BLUE"
+      ],
+      "diameter": {
+        "dia_in_printed": null,
+        "dia_mm_printed": null,
+        "manufacturer_combined_printed": null,
+        "dia_in": null,
+        "dia_mm": null,
+        "preferred_unit_for_parent": null,
+        "printed_pair_rounding_intervals_overlap": null,
+        "source_id": "c-evidence-powerpro-shimano-html",
+        "source_locator": "Product page, product details and public product JSON/JS",
+        "provenance": "Manufacturer-published product specification, not a measured diameter and not a claim that every physical label was inspected.",
+        "missing_unit_policy": "A null unit was not printed in the source used; no equivalent or conversion is presented as a printed value."
+      },
+      "retail_packages": [
+        {
+          "package_id": "powerpro-62692107387250",
+          "vendor": "Shimano North America Fishing",
+          "seller_role": "manufacturer_direct_retail",
+          "product_id": "15276270879090",
+          "variant_id": "62692107387250",
+          "variant_title_printed": "80lb / 100yd/92m / HIVIS YELLOW",
+          "sku": "21100800100HLY",
+          "barcode_printed": "712649206476",
+          "strength_printed": "80lb",
+          "lb": 80,
+          "color_printed": "HIVIS YELLOW",
+          "length_printed": "100yd/92m",
+          "length_value": 100,
+          "length_unit": "yd",
+          "url": "https://fishshop.shimano.com/products/hollowace?variant=62692107387250",
+          "source_ids": [
+            "c-evidence-powerpro-shimano-json",
+            "c-evidence-powerpro-shimano-js"
+          ],
+          "source_locator": "product.variants[id=62692107387250] and public .js variants[id=62692107387250] where supplied",
+          "availability_observed": {
+            "available": true,
+            "basis": "public .js variant.available",
+            "guarantee": false
+          },
+          "manufacturer_image_url": "https://cdn.shopify.com/s/files/1/0913/0383/8066/files/vosqswwjzb4yfskjypba.png?v=1793482757",
+          "retailer_image_url": null,
+          "image_scope": "Image assigned to this variant by source; may be shared across variants, not proof of every physical label.",
+          "length_values_printed": {
+            "yd": "100",
+            "m": "92"
+          },
+          "usage_scope": "100-yard spool of Hollow-Ace; often sold for constructing wind-ons, not a finished mono/fluoro leader."
+        },
+        {
+          "package_id": "powerpro-62692107616626",
+          "vendor": "Shimano North America Fishing",
+          "seller_role": "manufacturer_direct_retail",
+          "product_id": "15276270879090",
+          "variant_id": "62692107616626",
+          "variant_title_printed": "80lb / 3000yd/2750m / WHITE",
+          "sku": "21100803000HLW",
+          "barcode_printed": "712649206469",
+          "strength_printed": "80lb",
+          "lb": 80,
+          "color_printed": "WHITE",
+          "length_printed": "3000yd/2750m",
+          "length_value": 3000,
+          "length_unit": "yd",
+          "url": "https://fishshop.shimano.com/products/hollowace?variant=62692107616626",
+          "source_ids": [
+            "c-evidence-powerpro-shimano-json",
+            "c-evidence-powerpro-shimano-js"
+          ],
+          "source_locator": "product.variants[id=62692107616626] and public .js variants[id=62692107616626] where supplied",
+          "availability_observed": {
+            "available": true,
+            "basis": "public .js variant.available",
+            "guarantee": false
+          },
+          "manufacturer_image_url": "https://cdn.shopify.com/s/files/1/0913/0383/8066/files/byouvrblczkvpvvkuxaj.png?v=1793482756",
+          "retailer_image_url": null,
+          "image_scope": "Image assigned to this variant by source; may be shared across variants, not proof of every physical label.",
+          "length_values_printed": {
+            "yd": "3000",
+            "m": "2750"
+          },
+          "usage_scope": "Bulk Hollow-Ace spool line, not a finished wind-on leader."
+        },
+        {
+          "package_id": "powerpro-62692107649394",
+          "vendor": "Shimano North America Fishing",
+          "seller_role": "manufacturer_direct_retail",
+          "product_id": "15276270879090",
+          "variant_id": "62692107649394",
+          "variant_title_printed": "80lb / 500yd/455m / MARINE BLUE",
+          "sku": "21100800500HLA",
+          "barcode_printed": "712649206520",
+          "strength_printed": "80lb",
+          "lb": 80,
+          "color_printed": "MARINE BLUE",
+          "length_printed": "500yd/455m",
+          "length_value": 500,
+          "length_unit": "yd",
+          "url": "https://fishshop.shimano.com/products/hollowace?variant=62692107649394",
+          "source_ids": [
+            "c-evidence-powerpro-shimano-json",
+            "c-evidence-powerpro-shimano-js"
+          ],
+          "source_locator": "product.variants[id=62692107649394] and public .js variants[id=62692107649394] where supplied",
+          "availability_observed": {
+            "available": true,
+            "basis": "public .js variant.available",
+            "guarantee": false
+          },
+          "manufacturer_image_url": "https://cdn.shopify.com/s/files/1/0913/0383/8066/files/vxgvi3okiwwhl474j5nw.png?v=1793482756",
+          "retailer_image_url": null,
+          "image_scope": "Image assigned to this variant by source; may be shared across variants, not proof of every physical label.",
+          "length_values_printed": {
+            "yd": "500",
+            "m": "455"
+          },
+          "usage_scope": "Bulk Hollow-Ace spool line, not a finished wind-on leader."
+        },
+        {
+          "package_id": "powerpro-62692107747698",
+          "vendor": "Shimano North America Fishing",
+          "seller_role": "manufacturer_direct_retail",
+          "product_id": "15276270879090",
+          "variant_id": "62692107747698",
+          "variant_title_printed": "80lb / 1500yd/1371m / WHITE",
+          "sku": "21100801500HLW",
+          "barcode_printed": "712649206452",
+          "strength_printed": "80lb",
+          "lb": 80,
+          "color_printed": "WHITE",
+          "length_printed": "1500yd/1371m",
+          "length_value": 1500,
+          "length_unit": "yd",
+          "url": "https://fishshop.shimano.com/products/hollowace?variant=62692107747698",
+          "source_ids": [
+            "c-evidence-powerpro-shimano-json",
+            "c-evidence-powerpro-shimano-js"
+          ],
+          "source_locator": "product.variants[id=62692107747698] and public .js variants[id=62692107747698] where supplied",
+          "availability_observed": {
+            "available": true,
+            "basis": "public .js variant.available",
+            "guarantee": false
+          },
+          "manufacturer_image_url": "https://cdn.shopify.com/s/files/1/0913/0383/8066/files/y74auhdz1ziywspa6ap1.png?v=1793482756",
+          "retailer_image_url": null,
+          "image_scope": "Image assigned to this variant by source; may be shared across variants, not proof of every physical label.",
+          "length_values_printed": {
+            "yd": "1500",
+            "m": "1371"
+          },
+          "usage_scope": "Bulk Hollow-Ace spool line, not a finished wind-on leader."
+        },
+        {
+          "package_id": "powerpro-62692108075378",
+          "vendor": "Shimano North America Fishing",
+          "seller_role": "manufacturer_direct_retail",
+          "product_id": "15276270879090",
+          "variant_id": "62692108075378",
+          "variant_title_printed": "80lb / 3000yd/2750m / HIVIS YELLOW",
+          "sku": "21100803000HLY",
+          "barcode_printed": "712649206506",
+          "strength_printed": "80lb",
+          "lb": 80,
+          "color_printed": "HIVIS YELLOW",
+          "length_printed": "3000yd/2750m",
+          "length_value": 3000,
+          "length_unit": "yd",
+          "url": "https://fishshop.shimano.com/products/hollowace?variant=62692108075378",
+          "source_ids": [
+            "c-evidence-powerpro-shimano-json",
+            "c-evidence-powerpro-shimano-js"
+          ],
+          "source_locator": "product.variants[id=62692108075378] and public .js variants[id=62692108075378] where supplied",
+          "availability_observed": {
+            "available": true,
+            "basis": "public .js variant.available",
+            "guarantee": false
+          },
+          "manufacturer_image_url": "https://cdn.shopify.com/s/files/1/0913/0383/8066/files/zfqbuwj1ojkgqohwk2am.png?v=1793482756",
+          "retailer_image_url": null,
+          "image_scope": "Image assigned to this variant by source; may be shared across variants, not proof of every physical label.",
+          "length_values_printed": {
+            "yd": "3000",
+            "m": "2750"
+          },
+          "usage_scope": "Bulk Hollow-Ace spool line, not a finished wind-on leader."
+        },
+        {
+          "package_id": "powerpro-62692108239218",
+          "vendor": "Shimano North America Fishing",
+          "seller_role": "manufacturer_direct_retail",
+          "product_id": "15276270879090",
+          "variant_id": "62692108239218",
+          "variant_title_printed": "80lb / 1500yd/1371m / MARINE BLUE",
+          "sku": "21100801500HLA",
+          "barcode_printed": "712649206537",
+          "strength_printed": "80lb",
+          "lb": 80,
+          "color_printed": "MARINE BLUE",
+          "length_printed": "1500yd/1371m",
+          "length_value": 1500,
+          "length_unit": "yd",
+          "url": "https://fishshop.shimano.com/products/hollowace?variant=62692108239218",
+          "source_ids": [
+            "c-evidence-powerpro-shimano-json",
+            "c-evidence-powerpro-shimano-js"
+          ],
+          "source_locator": "product.variants[id=62692108239218] and public .js variants[id=62692108239218] where supplied",
+          "availability_observed": {
+            "available": true,
+            "basis": "public .js variant.available",
+            "guarantee": false
+          },
+          "manufacturer_image_url": "https://cdn.shopify.com/s/files/1/0913/0383/8066/files/mggxxthqno3lvdnk7z8u.png?v=1793482756",
+          "retailer_image_url": null,
+          "image_scope": "Image assigned to this variant by source; may be shared across variants, not proof of every physical label.",
+          "length_values_printed": {
+            "yd": "1500",
+            "m": "1371"
+          },
+          "usage_scope": "Bulk Hollow-Ace spool line, not a finished wind-on leader."
+        },
+        {
+          "package_id": "powerpro-62692108304754",
+          "vendor": "Shimano North America Fishing",
+          "seller_role": "manufacturer_direct_retail",
+          "product_id": "15276270879090",
+          "variant_id": "62692108304754",
+          "variant_title_printed": "80lb / 100yd/92m / MARINE BLUE",
+          "sku": "21100800100HLA",
+          "barcode_printed": "712649206513",
+          "strength_printed": "80lb",
+          "lb": 80,
+          "color_printed": "MARINE BLUE",
+          "length_printed": "100yd/92m",
+          "length_value": 100,
+          "length_unit": "yd",
+          "url": "https://fishshop.shimano.com/products/hollowace?variant=62692108304754",
+          "source_ids": [
+            "c-evidence-powerpro-shimano-json",
+            "c-evidence-powerpro-shimano-js"
+          ],
+          "source_locator": "product.variants[id=62692108304754] and public .js variants[id=62692108304754] where supplied",
+          "availability_observed": {
+            "available": true,
+            "basis": "public .js variant.available",
+            "guarantee": false
+          },
+          "manufacturer_image_url": "https://cdn.shopify.com/s/files/1/0913/0383/8066/files/n8rsju0x3dcbm9wgw9yr.png?v=1793482758",
+          "retailer_image_url": null,
+          "image_scope": "Image assigned to this variant by source; may be shared across variants, not proof of every physical label.",
+          "length_values_printed": {
+            "yd": "100",
+            "m": "92"
+          },
+          "usage_scope": "100-yard spool of Hollow-Ace; often sold for constructing wind-ons, not a finished mono/fluoro leader."
+        },
+        {
+          "package_id": "powerpro-62692108468594",
+          "vendor": "Shimano North America Fishing",
+          "seller_role": "manufacturer_direct_retail",
+          "product_id": "15276270879090",
+          "variant_id": "62692108468594",
+          "variant_title_printed": "80lb / 3000yd/2750m / MARINE BLUE",
+          "sku": "21100803000HLA",
+          "barcode_printed": "712649206544",
+          "strength_printed": "80lb",
+          "lb": 80,
+          "color_printed": "MARINE BLUE",
+          "length_printed": "3000yd/2750m",
+          "length_value": 3000,
+          "length_unit": "yd",
+          "url": "https://fishshop.shimano.com/products/hollowace?variant=62692108468594",
+          "source_ids": [
+            "c-evidence-powerpro-shimano-json",
+            "c-evidence-powerpro-shimano-js"
+          ],
+          "source_locator": "product.variants[id=62692108468594] and public .js variants[id=62692108468594] where supplied",
+          "availability_observed": {
+            "available": true,
+            "basis": "public .js variant.available",
+            "guarantee": false
+          },
+          "manufacturer_image_url": "https://cdn.shopify.com/s/files/1/0913/0383/8066/files/wtvr8p0wogogpdnvopzd.png?v=1793482756",
+          "retailer_image_url": null,
+          "image_scope": "Image assigned to this variant by source; may be shared across variants, not proof of every physical label.",
+          "length_values_printed": {
+            "yd": "3000",
+            "m": "2750"
+          },
+          "usage_scope": "Bulk Hollow-Ace spool line, not a finished wind-on leader."
+        },
+        {
+          "package_id": "powerpro-62692108697970",
+          "vendor": "Shimano North America Fishing",
+          "seller_role": "manufacturer_direct_retail",
+          "product_id": "15276270879090",
+          "variant_id": "62692108697970",
+          "variant_title_printed": "80lb / 500yd/455m / WHITE",
+          "sku": "21100800500HLW",
+          "barcode_printed": "712649206445",
+          "strength_printed": "80lb",
+          "lb": 80,
+          "color_printed": "WHITE",
+          "length_printed": "500yd/455m",
+          "length_value": 500,
+          "length_unit": "yd",
+          "url": "https://fishshop.shimano.com/products/hollowace?variant=62692108697970",
+          "source_ids": [
+            "c-evidence-powerpro-shimano-json",
+            "c-evidence-powerpro-shimano-js"
+          ],
+          "source_locator": "product.variants[id=62692108697970] and public .js variants[id=62692108697970] where supplied",
+          "availability_observed": {
+            "available": true,
+            "basis": "public .js variant.available",
+            "guarantee": false
+          },
+          "manufacturer_image_url": "https://cdn.shopify.com/s/files/1/0913/0383/8066/files/guccmtgpfryveoa4kuhx.png?v=1793482756",
+          "retailer_image_url": null,
+          "image_scope": "Image assigned to this variant by source; may be shared across variants, not proof of every physical label.",
+          "length_values_printed": {
+            "yd": "500",
+            "m": "455"
+          },
+          "usage_scope": "Bulk Hollow-Ace spool line, not a finished wind-on leader."
+        },
+        {
+          "package_id": "powerpro-62692108992882",
+          "vendor": "Shimano North America Fishing",
+          "seller_role": "manufacturer_direct_retail",
+          "product_id": "15276270879090",
+          "variant_id": "62692108992882",
+          "variant_title_printed": "80lb / 500yd/455m / HIVIS YELLOW",
+          "sku": "21100800500HLY",
+          "barcode_printed": "712649206483",
+          "strength_printed": "80lb",
+          "lb": 80,
+          "color_printed": "HIVIS YELLOW",
+          "length_printed": "500yd/455m",
+          "length_value": 500,
+          "length_unit": "yd",
+          "url": "https://fishshop.shimano.com/products/hollowace?variant=62692108992882",
+          "source_ids": [
+            "c-evidence-powerpro-shimano-json",
+            "c-evidence-powerpro-shimano-js"
+          ],
+          "source_locator": "product.variants[id=62692108992882] and public .js variants[id=62692108992882] where supplied",
+          "availability_observed": {
+            "available": true,
+            "basis": "public .js variant.available",
+            "guarantee": false
+          },
+          "manufacturer_image_url": "https://cdn.shopify.com/s/files/1/0913/0383/8066/files/whe3m5rhsaou4ut9yroy_fcfeb10e-6b56-45f7-b568-d36b0bb9efc9.png?v=1793482756",
+          "retailer_image_url": null,
+          "image_scope": "Image assigned to this variant by source; may be shared across variants, not proof of every physical label.",
+          "length_values_printed": {
+            "yd": "500",
+            "m": "455"
+          },
+          "usage_scope": "Bulk Hollow-Ace spool line, not a finished wind-on leader."
+        },
+        {
+          "package_id": "powerpro-62692109091186",
+          "vendor": "Shimano North America Fishing",
+          "seller_role": "manufacturer_direct_retail",
+          "product_id": "15276270879090",
+          "variant_id": "62692109091186",
+          "variant_title_printed": "80lb / 100yd/92m / WHITE",
+          "sku": "21100800100HLW",
+          "barcode_printed": "712649206438",
+          "strength_printed": "80lb",
+          "lb": 80,
+          "color_printed": "WHITE",
+          "length_printed": "100yd/92m",
+          "length_value": 100,
+          "length_unit": "yd",
+          "url": "https://fishshop.shimano.com/products/hollowace?variant=62692109091186",
+          "source_ids": [
+            "c-evidence-powerpro-shimano-json",
+            "c-evidence-powerpro-shimano-js"
+          ],
+          "source_locator": "product.variants[id=62692109091186] and public .js variants[id=62692109091186] where supplied",
+          "availability_observed": {
+            "available": true,
+            "basis": "public .js variant.available",
+            "guarantee": false
+          },
+          "manufacturer_image_url": "https://cdn.shopify.com/s/files/1/0913/0383/8066/files/vdvtmas5of8rmydu20r7.png?v=1793482758",
+          "retailer_image_url": null,
+          "image_scope": "Image assigned to this variant by source; may be shared across variants, not proof of every physical label.",
+          "length_values_printed": {
+            "yd": "100",
+            "m": "92"
+          },
+          "usage_scope": "100-yard spool of Hollow-Ace; often sold for constructing wind-ons, not a finished mono/fluoro leader."
+        }
+      ],
+      "hold_reason": "Exact manufacturer-store packages are verified, but no strength-specific numeric inch/mm manufacturer diameter was found. Current page has only qualitative strength-to-diameter text. Cached legacy manufacturer table exposes Line Comparable Mono Diameter (US) as Not Applicable, not a numeric diameter. Do not infer from mono equivalence or accept retailer/competitor estimates.",
+      "source_ids": [
+        "c-evidence-powerpro-shimano-html",
+        "c-evidence-powerpro-shimano-json",
+        "c-evidence-powerpro-shimano-js",
+        "c-evidence-powerpro-legacy",
+        "c-web-discovery"
+      ],
+      "searched_manufacturer_urls": [
+        "https://fishshop.shimano.com/products/hollowace",
+        "https://www.powerpro.com/content/powerpro/northamerica/us/en/homepage/PDP.P-HOLLOWACE.html",
+        "https://fish.shimano.com/en-AU/content/c/Articles/product-articles/fishing-line-guide.html"
+      ],
+      "rejected_diameter_source_urls": [
+        "https://www.tackletour.com/reviewpowerprohollowace.html",
+        "https://www.reelfill.com/lines/powerpro-hollow-ace-braid"
+      ]
+    },
+    {
+      "row_id": "powerpro-hollow-ace-100",
+      "brand": "PowerPro",
+      "model": "Hollow-Ace",
+      "status": "held",
+      "lb": 100,
+      "lb_printed": "100lb",
+      "manufacturer_url": "https://fishshop.shimano.com/products/hollowace",
+      "manufacturer_image_url": "https://cdn.shopify.com/s/files/1/0913/0383/8066/files/whe3m5rhsaou4ut9yroy_fcfeb10e-6b56-45f7-b568-d36b0bb9efc9.png?v=1793482756",
+      "color_scope_printed": [
+        "HIVIS YELLOW",
+        "MARINE BLUE",
+        "WHITE"
+      ],
+      "diameter": {
+        "dia_in_printed": null,
+        "dia_mm_printed": null,
+        "manufacturer_combined_printed": null,
+        "dia_in": null,
+        "dia_mm": null,
+        "preferred_unit_for_parent": null,
+        "printed_pair_rounding_intervals_overlap": null,
+        "source_id": "c-evidence-powerpro-shimano-html",
+        "source_locator": "Product page, product details and public product JSON/JS",
+        "provenance": "Manufacturer-published product specification, not a measured diameter and not a claim that every physical label was inspected.",
+        "missing_unit_policy": "A null unit was not printed in the source used; no equivalent or conversion is presented as a printed value."
+      },
+      "retail_packages": [
+        {
+          "package_id": "powerpro-62692107223410",
+          "vendor": "Shimano North America Fishing",
+          "seller_role": "manufacturer_direct_retail",
+          "product_id": "15276270879090",
+          "variant_id": "62692107223410",
+          "variant_title_printed": "100lb / 500yd/455m / HIVIS YELLOW",
+          "sku": "21101000500HLY",
+          "barcode_printed": "712649206605",
+          "strength_printed": "100lb",
+          "lb": 100,
+          "color_printed": "HIVIS YELLOW",
+          "length_printed": "500yd/455m",
+          "length_value": 500,
+          "length_unit": "yd",
+          "url": "https://fishshop.shimano.com/products/hollowace?variant=62692107223410",
+          "source_ids": [
+            "c-evidence-powerpro-shimano-json",
+            "c-evidence-powerpro-shimano-js"
+          ],
+          "source_locator": "product.variants[id=62692107223410] and public .js variants[id=62692107223410] where supplied",
+          "availability_observed": {
+            "available": true,
+            "basis": "public .js variant.available",
+            "guarantee": false
+          },
+          "manufacturer_image_url": "https://cdn.shopify.com/s/files/1/0913/0383/8066/files/whe3m5rhsaou4ut9yroy_fcfeb10e-6b56-45f7-b568-d36b0bb9efc9.png?v=1793482756",
+          "retailer_image_url": null,
+          "image_scope": "Image assigned to this variant by source; may be shared across variants, not proof of every physical label.",
+          "length_values_printed": {
+            "yd": "500",
+            "m": "455"
+          },
+          "usage_scope": "Bulk Hollow-Ace spool line, not a finished wind-on leader."
+        },
+        {
+          "package_id": "powerpro-62692107878770",
+          "vendor": "Shimano North America Fishing",
+          "seller_role": "manufacturer_direct_retail",
+          "product_id": "15276270879090",
+          "variant_id": "62692107878770",
+          "variant_title_printed": "100lb / 3000yd/2750m / MARINE BLUE",
+          "sku": "21101003000HLA",
+          "barcode_printed": "712649206667",
+          "strength_printed": "100lb",
+          "lb": 100,
+          "color_printed": "MARINE BLUE",
+          "length_printed": "3000yd/2750m",
+          "length_value": 3000,
+          "length_unit": "yd",
+          "url": "https://fishshop.shimano.com/products/hollowace?variant=62692107878770",
+          "source_ids": [
+            "c-evidence-powerpro-shimano-json",
+            "c-evidence-powerpro-shimano-js"
+          ],
+          "source_locator": "product.variants[id=62692107878770] and public .js variants[id=62692107878770] where supplied",
+          "availability_observed": {
+            "available": true,
+            "basis": "public .js variant.available",
+            "guarantee": false
+          },
+          "manufacturer_image_url": "https://cdn.shopify.com/s/files/1/0913/0383/8066/files/wtvr8p0wogogpdnvopzd.png?v=1793482756",
+          "retailer_image_url": null,
+          "image_scope": "Image assigned to this variant by source; may be shared across variants, not proof of every physical label.",
+          "length_values_printed": {
+            "yd": "3000",
+            "m": "2750"
+          },
+          "usage_scope": "Bulk Hollow-Ace spool line, not a finished wind-on leader."
+        },
+        {
+          "package_id": "powerpro-62692107911538",
+          "vendor": "Shimano North America Fishing",
+          "seller_role": "manufacturer_direct_retail",
+          "product_id": "15276270879090",
+          "variant_id": "62692107911538",
+          "variant_title_printed": "100lb / 100yd/92m / MARINE BLUE",
+          "sku": "21101000100HLA",
+          "barcode_printed": "712649206636",
+          "strength_printed": "100lb",
+          "lb": 100,
+          "color_printed": "MARINE BLUE",
+          "length_printed": "100yd/92m",
+          "length_value": 100,
+          "length_unit": "yd",
+          "url": "https://fishshop.shimano.com/products/hollowace?variant=62692107911538",
+          "source_ids": [
+            "c-evidence-powerpro-shimano-json",
+            "c-evidence-powerpro-shimano-js"
+          ],
+          "source_locator": "product.variants[id=62692107911538] and public .js variants[id=62692107911538] where supplied",
+          "availability_observed": {
+            "available": true,
+            "basis": "public .js variant.available",
+            "guarantee": false
+          },
+          "manufacturer_image_url": "https://cdn.shopify.com/s/files/1/0913/0383/8066/files/n8rsju0x3dcbm9wgw9yr.png?v=1793482758",
+          "retailer_image_url": null,
+          "image_scope": "Image assigned to this variant by source; may be shared across variants, not proof of every physical label.",
+          "length_values_printed": {
+            "yd": "100",
+            "m": "92"
+          },
+          "usage_scope": "100-yard spool of Hollow-Ace; often sold for constructing wind-ons, not a finished mono/fluoro leader."
+        },
+        {
+          "package_id": "powerpro-62692108173682",
+          "vendor": "Shimano North America Fishing",
+          "seller_role": "manufacturer_direct_retail",
+          "product_id": "15276270879090",
+          "variant_id": "62692108173682",
+          "variant_title_printed": "100lb / 3000yd/2750m / WHITE",
+          "sku": "21101003000HLW",
+          "barcode_printed": "712649206582",
+          "strength_printed": "100lb",
+          "lb": 100,
+          "color_printed": "WHITE",
+          "length_printed": "3000yd/2750m",
+          "length_value": 3000,
+          "length_unit": "yd",
+          "url": "https://fishshop.shimano.com/products/hollowace?variant=62692108173682",
+          "source_ids": [
+            "c-evidence-powerpro-shimano-json",
+            "c-evidence-powerpro-shimano-js"
+          ],
+          "source_locator": "product.variants[id=62692108173682] and public .js variants[id=62692108173682] where supplied",
+          "availability_observed": {
+            "available": true,
+            "basis": "public .js variant.available",
+            "guarantee": false
+          },
+          "manufacturer_image_url": "https://cdn.shopify.com/s/files/1/0913/0383/8066/files/byouvrblczkvpvvkuxaj.png?v=1793482756",
+          "retailer_image_url": null,
+          "image_scope": "Image assigned to this variant by source; may be shared across variants, not proof of every physical label.",
+          "length_values_printed": {
+            "yd": "3000",
+            "m": "2750"
+          },
+          "usage_scope": "Bulk Hollow-Ace spool line, not a finished wind-on leader."
+        },
+        {
+          "package_id": "powerpro-62692108206450",
+          "vendor": "Shimano North America Fishing",
+          "seller_role": "manufacturer_direct_retail",
+          "product_id": "15276270879090",
+          "variant_id": "62692108206450",
+          "variant_title_printed": "100lb / 1500yd/1371m / MARINE BLUE",
+          "sku": "21101001500HLA",
+          "barcode_printed": "712649206650",
+          "strength_printed": "100lb",
+          "lb": 100,
+          "color_printed": "MARINE BLUE",
+          "length_printed": "1500yd/1371m",
+          "length_value": 1500,
+          "length_unit": "yd",
+          "url": "https://fishshop.shimano.com/products/hollowace?variant=62692108206450",
+          "source_ids": [
+            "c-evidence-powerpro-shimano-json",
+            "c-evidence-powerpro-shimano-js"
+          ],
+          "source_locator": "product.variants[id=62692108206450] and public .js variants[id=62692108206450] where supplied",
+          "availability_observed": {
+            "available": true,
+            "basis": "public .js variant.available",
+            "guarantee": false
+          },
+          "manufacturer_image_url": "https://cdn.shopify.com/s/files/1/0913/0383/8066/files/mggxxthqno3lvdnk7z8u.png?v=1793482756",
+          "retailer_image_url": null,
+          "image_scope": "Image assigned to this variant by source; may be shared across variants, not proof of every physical label.",
+          "length_values_printed": {
+            "yd": "1500",
+            "m": "1371"
+          },
+          "usage_scope": "Bulk Hollow-Ace spool line, not a finished wind-on leader."
+        },
+        {
+          "package_id": "powerpro-62692108534130",
+          "vendor": "Shimano North America Fishing",
+          "seller_role": "manufacturer_direct_retail",
+          "product_id": "15276270879090",
+          "variant_id": "62692108534130",
+          "variant_title_printed": "100lb / 500yd/455m / MARINE BLUE",
+          "sku": "21101000500HLA",
+          "barcode_printed": "712649206643",
+          "strength_printed": "100lb",
+          "lb": 100,
+          "color_printed": "MARINE BLUE",
+          "length_printed": "500yd/455m",
+          "length_value": 500,
+          "length_unit": "yd",
+          "url": "https://fishshop.shimano.com/products/hollowace?variant=62692108534130",
+          "source_ids": [
+            "c-evidence-powerpro-shimano-json",
+            "c-evidence-powerpro-shimano-js"
+          ],
+          "source_locator": "product.variants[id=62692108534130] and public .js variants[id=62692108534130] where supplied",
+          "availability_observed": {
+            "available": true,
+            "basis": "public .js variant.available",
+            "guarantee": false
+          },
+          "manufacturer_image_url": "https://cdn.shopify.com/s/files/1/0913/0383/8066/files/vxgvi3okiwwhl474j5nw.png?v=1793482756",
+          "retailer_image_url": null,
+          "image_scope": "Image assigned to this variant by source; may be shared across variants, not proof of every physical label.",
+          "length_values_printed": {
+            "yd": "500",
+            "m": "455"
+          },
+          "usage_scope": "Bulk Hollow-Ace spool line, not a finished wind-on leader."
+        },
+        {
+          "package_id": "powerpro-62692108927346",
+          "vendor": "Shimano North America Fishing",
+          "seller_role": "manufacturer_direct_retail",
+          "product_id": "15276270879090",
+          "variant_id": "62692108927346",
+          "variant_title_printed": "100lb / 100yd/92m / WHITE",
+          "sku": "21101000100HLW",
+          "barcode_printed": "712649206551",
+          "strength_printed": "100lb",
+          "lb": 100,
+          "color_printed": "WHITE",
+          "length_printed": "100yd/92m",
+          "length_value": 100,
+          "length_unit": "yd",
+          "url": "https://fishshop.shimano.com/products/hollowace?variant=62692108927346",
+          "source_ids": [
+            "c-evidence-powerpro-shimano-json",
+            "c-evidence-powerpro-shimano-js"
+          ],
+          "source_locator": "product.variants[id=62692108927346] and public .js variants[id=62692108927346] where supplied",
+          "availability_observed": {
+            "available": true,
+            "basis": "public .js variant.available",
+            "guarantee": false
+          },
+          "manufacturer_image_url": "https://cdn.shopify.com/s/files/1/0913/0383/8066/files/vdvtmas5of8rmydu20r7.png?v=1793482758",
+          "retailer_image_url": null,
+          "image_scope": "Image assigned to this variant by source; may be shared across variants, not proof of every physical label.",
+          "length_values_printed": {
+            "yd": "100",
+            "m": "92"
+          },
+          "usage_scope": "100-yard spool of Hollow-Ace; often sold for constructing wind-ons, not a finished mono/fluoro leader."
+        },
+        {
+          "package_id": "powerpro-62692109058418",
+          "vendor": "Shimano North America Fishing",
+          "seller_role": "manufacturer_direct_retail",
+          "product_id": "15276270879090",
+          "variant_id": "62692109058418",
+          "variant_title_printed": "100lb / 1500yd/1371m / WHITE",
+          "sku": "21101001500HLW",
+          "barcode_printed": "712649206575",
+          "strength_printed": "100lb",
+          "lb": 100,
+          "color_printed": "WHITE",
+          "length_printed": "1500yd/1371m",
+          "length_value": 1500,
+          "length_unit": "yd",
+          "url": "https://fishshop.shimano.com/products/hollowace?variant=62692109058418",
+          "source_ids": [
+            "c-evidence-powerpro-shimano-json",
+            "c-evidence-powerpro-shimano-js"
+          ],
+          "source_locator": "product.variants[id=62692109058418] and public .js variants[id=62692109058418] where supplied",
+          "availability_observed": {
+            "available": true,
+            "basis": "public .js variant.available",
+            "guarantee": false
+          },
+          "manufacturer_image_url": "https://cdn.shopify.com/s/files/1/0913/0383/8066/files/y74auhdz1ziywspa6ap1.png?v=1793482756",
+          "retailer_image_url": null,
+          "image_scope": "Image assigned to this variant by source; may be shared across variants, not proof of every physical label.",
+          "length_values_printed": {
+            "yd": "1500",
+            "m": "1371"
+          },
+          "usage_scope": "Bulk Hollow-Ace spool line, not a finished wind-on leader."
+        },
+        {
+          "package_id": "powerpro-62692109123954",
+          "vendor": "Shimano North America Fishing",
+          "seller_role": "manufacturer_direct_retail",
+          "product_id": "15276270879090",
+          "variant_id": "62692109123954",
+          "variant_title_printed": "100lb / 1500yd/1371m / HIVIS YELLOW",
+          "sku": "21101001500HLY",
+          "barcode_printed": "712649206612",
+          "strength_printed": "100lb",
+          "lb": 100,
+          "color_printed": "HIVIS YELLOW",
+          "length_printed": "1500yd/1371m",
+          "length_value": 1500,
+          "length_unit": "yd",
+          "url": "https://fishshop.shimano.com/products/hollowace?variant=62692109123954",
+          "source_ids": [
+            "c-evidence-powerpro-shimano-json",
+            "c-evidence-powerpro-shimano-js"
+          ],
+          "source_locator": "product.variants[id=62692109123954] and public .js variants[id=62692109123954] where supplied",
+          "availability_observed": {
+            "available": true,
+            "basis": "public .js variant.available",
+            "guarantee": false
+          },
+          "manufacturer_image_url": "https://cdn.shopify.com/s/files/1/0913/0383/8066/files/m6h2oeyai4zxuqvcjy7g.png?v=1793482756",
+          "retailer_image_url": null,
+          "image_scope": "Image assigned to this variant by source; may be shared across variants, not proof of every physical label.",
+          "length_values_printed": {
+            "yd": "1500",
+            "m": "1371"
+          },
+          "usage_scope": "Bulk Hollow-Ace spool line, not a finished wind-on leader."
+        },
+        {
+          "package_id": "powerpro-62692109320562",
+          "vendor": "Shimano North America Fishing",
+          "seller_role": "manufacturer_direct_retail",
+          "product_id": "15276270879090",
+          "variant_id": "62692109320562",
+          "variant_title_printed": "100lb / 500yd/455m / WHITE",
+          "sku": "21101000500HLW",
+          "barcode_printed": "712649206568",
+          "strength_printed": "100lb",
+          "lb": 100,
+          "color_printed": "WHITE",
+          "length_printed": "500yd/455m",
+          "length_value": 500,
+          "length_unit": "yd",
+          "url": "https://fishshop.shimano.com/products/hollowace?variant=62692109320562",
+          "source_ids": [
+            "c-evidence-powerpro-shimano-json",
+            "c-evidence-powerpro-shimano-js"
+          ],
+          "source_locator": "product.variants[id=62692109320562] and public .js variants[id=62692109320562] where supplied",
+          "availability_observed": {
+            "available": true,
+            "basis": "public .js variant.available",
+            "guarantee": false
+          },
+          "manufacturer_image_url": "https://cdn.shopify.com/s/files/1/0913/0383/8066/files/guccmtgpfryveoa4kuhx.png?v=1793482756",
+          "retailer_image_url": null,
+          "image_scope": "Image assigned to this variant by source; may be shared across variants, not proof of every physical label.",
+          "length_values_printed": {
+            "yd": "500",
+            "m": "455"
+          },
+          "usage_scope": "Bulk Hollow-Ace spool line, not a finished wind-on leader."
+        },
+        {
+          "package_id": "powerpro-62692109517170",
+          "vendor": "Shimano North America Fishing",
+          "seller_role": "manufacturer_direct_retail",
+          "product_id": "15276270879090",
+          "variant_id": "62692109517170",
+          "variant_title_printed": "100lb / 100yd/92m / HIVIS YELLOW",
+          "sku": "21101000100HLY",
+          "barcode_printed": "712649206599",
+          "strength_printed": "100lb",
+          "lb": 100,
+          "color_printed": "HIVIS YELLOW",
+          "length_printed": "100yd/92m",
+          "length_value": 100,
+          "length_unit": "yd",
+          "url": "https://fishshop.shimano.com/products/hollowace?variant=62692109517170",
+          "source_ids": [
+            "c-evidence-powerpro-shimano-json",
+            "c-evidence-powerpro-shimano-js"
+          ],
+          "source_locator": "product.variants[id=62692109517170] and public .js variants[id=62692109517170] where supplied",
+          "availability_observed": {
+            "available": true,
+            "basis": "public .js variant.available",
+            "guarantee": false
+          },
+          "manufacturer_image_url": "https://cdn.shopify.com/s/files/1/0913/0383/8066/files/vosqswwjzb4yfskjypba.png?v=1793482757",
+          "retailer_image_url": null,
+          "image_scope": "Image assigned to this variant by source; may be shared across variants, not proof of every physical label.",
+          "length_values_printed": {
+            "yd": "100",
+            "m": "92"
+          },
+          "usage_scope": "100-yard spool of Hollow-Ace; often sold for constructing wind-ons, not a finished mono/fluoro leader."
+        }
+      ],
+      "hold_reason": "Exact manufacturer-store packages are verified, but no strength-specific numeric inch/mm manufacturer diameter was found. Current page has only qualitative strength-to-diameter text. Cached legacy manufacturer table exposes Line Comparable Mono Diameter (US) as Not Applicable, not a numeric diameter. Do not infer from mono equivalence or accept retailer/competitor estimates.",
+      "source_ids": [
+        "c-evidence-powerpro-shimano-html",
+        "c-evidence-powerpro-shimano-json",
+        "c-evidence-powerpro-shimano-js",
+        "c-evidence-powerpro-legacy",
+        "c-web-discovery"
+      ],
+      "searched_manufacturer_urls": [
+        "https://fishshop.shimano.com/products/hollowace",
+        "https://www.powerpro.com/content/powerpro/northamerica/us/en/homepage/PDP.P-HOLLOWACE.html",
+        "https://fish.shimano.com/en-AU/content/c/Articles/product-articles/fishing-line-guide.html"
+      ],
+      "rejected_diameter_source_urls": [
+        "https://www.tackletour.com/reviewpowerprohollowace.html",
+        "https://www.reelfill.com/lines/powerpro-hollow-ace-braid"
+      ]
+    },
+    {
+      "row_id": "powerpro-hollow-ace-130",
+      "brand": "PowerPro",
+      "model": "Hollow-Ace",
+      "status": "held",
+      "lb": 130,
+      "lb_printed": "130lb",
+      "manufacturer_url": "https://fishshop.shimano.com/products/hollowace",
+      "manufacturer_image_url": "https://cdn.shopify.com/s/files/1/0913/0383/8066/files/whe3m5rhsaou4ut9yroy_fcfeb10e-6b56-45f7-b568-d36b0bb9efc9.png?v=1793482756",
+      "color_scope_printed": [
+        "HIVIS YELLOW",
+        "MARINE BLUE",
+        "WHITE"
+      ],
+      "diameter": {
+        "dia_in_printed": null,
+        "dia_mm_printed": null,
+        "manufacturer_combined_printed": null,
+        "dia_in": null,
+        "dia_mm": null,
+        "preferred_unit_for_parent": null,
+        "printed_pair_rounding_intervals_overlap": null,
+        "source_id": "c-evidence-powerpro-shimano-html",
+        "source_locator": "Product page, product details and public product JSON/JS",
+        "provenance": "Manufacturer-published product specification, not a measured diameter and not a claim that every physical label was inspected.",
+        "missing_unit_policy": "A null unit was not printed in the source used; no equivalent or conversion is presented as a printed value."
+      },
+      "retail_packages": [
+        {
+          "package_id": "powerpro-62692107321714",
+          "vendor": "Shimano North America Fishing",
+          "seller_role": "manufacturer_direct_retail",
+          "product_id": "15276270879090",
+          "variant_id": "62692107321714",
+          "variant_title_printed": "130lb / 500yd/455m / HIVIS YELLOW",
+          "sku": "21101300500HLY",
+          "barcode_printed": "712649206728",
+          "strength_printed": "130lb",
+          "lb": 130,
+          "color_printed": "HIVIS YELLOW",
+          "length_printed": "500yd/455m",
+          "length_value": 500,
+          "length_unit": "yd",
+          "url": "https://fishshop.shimano.com/products/hollowace?variant=62692107321714",
+          "source_ids": [
+            "c-evidence-powerpro-shimano-json",
+            "c-evidence-powerpro-shimano-js"
+          ],
+          "source_locator": "product.variants[id=62692107321714] and public .js variants[id=62692107321714] where supplied",
+          "availability_observed": {
+            "available": true,
+            "basis": "public .js variant.available",
+            "guarantee": false
+          },
+          "manufacturer_image_url": "https://cdn.shopify.com/s/files/1/0913/0383/8066/files/whe3m5rhsaou4ut9yroy_fcfeb10e-6b56-45f7-b568-d36b0bb9efc9.png?v=1793482756",
+          "retailer_image_url": null,
+          "image_scope": "Image assigned to this variant by source; may be shared across variants, not proof of every physical label.",
+          "length_values_printed": {
+            "yd": "500",
+            "m": "455"
+          },
+          "usage_scope": "Bulk Hollow-Ace spool line, not a finished wind-on leader."
+        },
+        {
+          "package_id": "powerpro-62692107518322",
+          "vendor": "Shimano North America Fishing",
+          "seller_role": "manufacturer_direct_retail",
+          "product_id": "15276270879090",
+          "variant_id": "62692107518322",
+          "variant_title_printed": "130lb / 100yd/92m / HIVIS YELLOW",
+          "sku": "21101300100HLY",
+          "barcode_printed": "712649206711",
+          "strength_printed": "130lb",
+          "lb": 130,
+          "color_printed": "HIVIS YELLOW",
+          "length_printed": "100yd/92m",
+          "length_value": 100,
+          "length_unit": "yd",
+          "url": "https://fishshop.shimano.com/products/hollowace?variant=62692107518322",
+          "source_ids": [
+            "c-evidence-powerpro-shimano-json",
+            "c-evidence-powerpro-shimano-js"
+          ],
+          "source_locator": "product.variants[id=62692107518322] and public .js variants[id=62692107518322] where supplied",
+          "availability_observed": {
+            "available": true,
+            "basis": "public .js variant.available",
+            "guarantee": false
+          },
+          "manufacturer_image_url": "https://cdn.shopify.com/s/files/1/0913/0383/8066/files/vosqswwjzb4yfskjypba.png?v=1793482757",
+          "retailer_image_url": null,
+          "image_scope": "Image assigned to this variant by source; may be shared across variants, not proof of every physical label.",
+          "length_values_printed": {
+            "yd": "100",
+            "m": "92"
+          },
+          "usage_scope": "100-yard spool of Hollow-Ace; often sold for constructing wind-ons, not a finished mono/fluoro leader."
+        },
+        {
+          "package_id": "powerpro-62692107944306",
+          "vendor": "Shimano North America Fishing",
+          "seller_role": "manufacturer_direct_retail",
+          "product_id": "15276270879090",
+          "variant_id": "62692107944306",
+          "variant_title_printed": "130lb / 3000yd/2750m / MARINE BLUE",
+          "sku": "21101303000HLA",
+          "barcode_printed": "712649206780",
+          "strength_printed": "130lb",
+          "lb": 130,
+          "color_printed": "MARINE BLUE",
+          "length_printed": "3000yd/2750m",
+          "length_value": 3000,
+          "length_unit": "yd",
+          "url": "https://fishshop.shimano.com/products/hollowace?variant=62692107944306",
+          "source_ids": [
+            "c-evidence-powerpro-shimano-json",
+            "c-evidence-powerpro-shimano-js"
+          ],
+          "source_locator": "product.variants[id=62692107944306] and public .js variants[id=62692107944306] where supplied",
+          "availability_observed": {
+            "available": true,
+            "basis": "public .js variant.available",
+            "guarantee": false
+          },
+          "manufacturer_image_url": "https://cdn.shopify.com/s/files/1/0913/0383/8066/files/wtvr8p0wogogpdnvopzd.png?v=1793482756",
+          "retailer_image_url": null,
+          "image_scope": "Image assigned to this variant by source; may be shared across variants, not proof of every physical label.",
+          "length_values_printed": {
+            "yd": "3000",
+            "m": "2750"
+          },
+          "usage_scope": "Bulk Hollow-Ace spool line, not a finished wind-on leader."
+        },
+        {
+          "package_id": "powerpro-62692108271986",
+          "vendor": "Shimano North America Fishing",
+          "seller_role": "manufacturer_direct_retail",
+          "product_id": "15276270879090",
+          "variant_id": "62692108271986",
+          "variant_title_printed": "130lb / 3000yd/2750m / HIVIS YELLOW",
+          "sku": "21101303000HLY",
+          "barcode_printed": "712649206742",
+          "strength_printed": "130lb",
+          "lb": 130,
+          "color_printed": "HIVIS YELLOW",
+          "length_printed": "3000yd/2750m",
+          "length_value": 3000,
+          "length_unit": "yd",
+          "url": "https://fishshop.shimano.com/products/hollowace?variant=62692108271986",
+          "source_ids": [
+            "c-evidence-powerpro-shimano-json",
+            "c-evidence-powerpro-shimano-js"
+          ],
+          "source_locator": "product.variants[id=62692108271986] and public .js variants[id=62692108271986] where supplied",
+          "availability_observed": {
+            "available": true,
+            "basis": "public .js variant.available",
+            "guarantee": false
+          },
+          "manufacturer_image_url": "https://cdn.shopify.com/s/files/1/0913/0383/8066/files/zfqbuwj1ojkgqohwk2am.png?v=1793482756",
+          "retailer_image_url": null,
+          "image_scope": "Image assigned to this variant by source; may be shared across variants, not proof of every physical label.",
+          "length_values_printed": {
+            "yd": "3000",
+            "m": "2750"
+          },
+          "usage_scope": "Bulk Hollow-Ace spool line, not a finished wind-on leader."
+        },
+        {
+          "package_id": "powerpro-62692108566898",
+          "vendor": "Shimano North America Fishing",
+          "seller_role": "manufacturer_direct_retail",
+          "product_id": "15276270879090",
+          "variant_id": "62692108566898",
+          "variant_title_printed": "130lb / 100yd/92m / MARINE BLUE",
+          "sku": "21101300100HLA",
+          "barcode_printed": "712649206759",
+          "strength_printed": "130lb",
+          "lb": 130,
+          "color_printed": "MARINE BLUE",
+          "length_printed": "100yd/92m",
+          "length_value": 100,
+          "length_unit": "yd",
+          "url": "https://fishshop.shimano.com/products/hollowace?variant=62692108566898",
+          "source_ids": [
+            "c-evidence-powerpro-shimano-json",
+            "c-evidence-powerpro-shimano-js"
+          ],
+          "source_locator": "product.variants[id=62692108566898] and public .js variants[id=62692108566898] where supplied",
+          "availability_observed": {
+            "available": true,
+            "basis": "public .js variant.available",
+            "guarantee": false
+          },
+          "manufacturer_image_url": "https://cdn.shopify.com/s/files/1/0913/0383/8066/files/n8rsju0x3dcbm9wgw9yr.png?v=1793482758",
+          "retailer_image_url": null,
+          "image_scope": "Image assigned to this variant by source; may be shared across variants, not proof of every physical label.",
+          "length_values_printed": {
+            "yd": "100",
+            "m": "92"
+          },
+          "usage_scope": "100-yard spool of Hollow-Ace; often sold for constructing wind-ons, not a finished mono/fluoro leader."
+        },
+        {
+          "package_id": "powerpro-62692108632434",
+          "vendor": "Shimano North America Fishing",
+          "seller_role": "manufacturer_direct_retail",
+          "product_id": "15276270879090",
+          "variant_id": "62692108632434",
+          "variant_title_printed": "130lb / 500yd/455m / WHITE",
+          "sku": "21101300500HLW",
+          "barcode_printed": "712649206681",
+          "strength_printed": "130lb",
+          "lb": 130,
+          "color_printed": "WHITE",
+          "length_printed": "500yd/455m",
+          "length_value": 500,
+          "length_unit": "yd",
+          "url": "https://fishshop.shimano.com/products/hollowace?variant=62692108632434",
+          "source_ids": [
+            "c-evidence-powerpro-shimano-json",
+            "c-evidence-powerpro-shimano-js"
+          ],
+          "source_locator": "product.variants[id=62692108632434] and public .js variants[id=62692108632434] where supplied",
+          "availability_observed": {
+            "available": true,
+            "basis": "public .js variant.available",
+            "guarantee": false
+          },
+          "manufacturer_image_url": "https://cdn.shopify.com/s/files/1/0913/0383/8066/files/guccmtgpfryveoa4kuhx.png?v=1793482756",
+          "retailer_image_url": null,
+          "image_scope": "Image assigned to this variant by source; may be shared across variants, not proof of every physical label.",
+          "length_values_printed": {
+            "yd": "500",
+            "m": "455"
+          },
+          "usage_scope": "Bulk Hollow-Ace spool line, not a finished wind-on leader."
+        },
+        {
+          "package_id": "powerpro-62692109025650",
+          "vendor": "Shimano North America Fishing",
+          "seller_role": "manufacturer_direct_retail",
+          "product_id": "15276270879090",
+          "variant_id": "62692109025650",
+          "variant_title_printed": "130lb / 500yd/455m / MARINE BLUE",
+          "sku": "21101300500HLA",
+          "barcode_printed": "712649206766",
+          "strength_printed": "130lb",
+          "lb": 130,
+          "color_printed": "MARINE BLUE",
+          "length_printed": "500yd/455m",
+          "length_value": 500,
+          "length_unit": "yd",
+          "url": "https://fishshop.shimano.com/products/hollowace?variant=62692109025650",
+          "source_ids": [
+            "c-evidence-powerpro-shimano-json",
+            "c-evidence-powerpro-shimano-js"
+          ],
+          "source_locator": "product.variants[id=62692109025650] and public .js variants[id=62692109025650] where supplied",
+          "availability_observed": {
+            "available": true,
+            "basis": "public .js variant.available",
+            "guarantee": false
+          },
+          "manufacturer_image_url": "https://cdn.shopify.com/s/files/1/0913/0383/8066/files/vxgvi3okiwwhl474j5nw.png?v=1793482756",
+          "retailer_image_url": null,
+          "image_scope": "Image assigned to this variant by source; may be shared across variants, not proof of every physical label.",
+          "length_values_printed": {
+            "yd": "500",
+            "m": "455"
+          },
+          "usage_scope": "Bulk Hollow-Ace spool line, not a finished wind-on leader."
+        },
+        {
+          "package_id": "powerpro-62692109255026",
+          "vendor": "Shimano North America Fishing",
+          "seller_role": "manufacturer_direct_retail",
+          "product_id": "15276270879090",
+          "variant_id": "62692109255026",
+          "variant_title_printed": "130lb / 3000yd/2750m / WHITE",
+          "sku": "21101303000HLW",
+          "barcode_printed": "712649206704",
+          "strength_printed": "130lb",
+          "lb": 130,
+          "color_printed": "WHITE",
+          "length_printed": "3000yd/2750m",
+          "length_value": 3000,
+          "length_unit": "yd",
+          "url": "https://fishshop.shimano.com/products/hollowace?variant=62692109255026",
+          "source_ids": [
+            "c-evidence-powerpro-shimano-json",
+            "c-evidence-powerpro-shimano-js"
+          ],
+          "source_locator": "product.variants[id=62692109255026] and public .js variants[id=62692109255026] where supplied",
+          "availability_observed": {
+            "available": true,
+            "basis": "public .js variant.available",
+            "guarantee": false
+          },
+          "manufacturer_image_url": "https://cdn.shopify.com/s/files/1/0913/0383/8066/files/byouvrblczkvpvvkuxaj.png?v=1793482756",
+          "retailer_image_url": null,
+          "image_scope": "Image assigned to this variant by source; may be shared across variants, not proof of every physical label.",
+          "length_values_printed": {
+            "yd": "3000",
+            "m": "2750"
+          },
+          "usage_scope": "Bulk Hollow-Ace spool line, not a finished wind-on leader."
+        },
+        {
+          "package_id": "powerpro-62692109418866",
+          "vendor": "Shimano North America Fishing",
+          "seller_role": "manufacturer_direct_retail",
+          "product_id": "15276270879090",
+          "variant_id": "62692109418866",
+          "variant_title_printed": "130lb / 1500yd/1371m / HIVIS YELLOW",
+          "sku": "21101301500HLY",
+          "barcode_printed": "712649206735",
+          "strength_printed": "130lb",
+          "lb": 130,
+          "color_printed": "HIVIS YELLOW",
+          "length_printed": "1500yd/1371m",
+          "length_value": 1500,
+          "length_unit": "yd",
+          "url": "https://fishshop.shimano.com/products/hollowace?variant=62692109418866",
+          "source_ids": [
+            "c-evidence-powerpro-shimano-json",
+            "c-evidence-powerpro-shimano-js"
+          ],
+          "source_locator": "product.variants[id=62692109418866] and public .js variants[id=62692109418866] where supplied",
+          "availability_observed": {
+            "available": false,
+            "basis": "public .js variant.available",
+            "guarantee": false
+          },
+          "manufacturer_image_url": "https://cdn.shopify.com/s/files/1/0913/0383/8066/files/m6h2oeyai4zxuqvcjy7g.png?v=1793482756",
+          "retailer_image_url": null,
+          "image_scope": "Image assigned to this variant by source; may be shared across variants, not proof of every physical label.",
+          "length_values_printed": {
+            "yd": "1500",
+            "m": "1371"
+          },
+          "usage_scope": "Bulk Hollow-Ace spool line, not a finished wind-on leader."
+        },
+        {
+          "package_id": "powerpro-62692109484402",
+          "vendor": "Shimano North America Fishing",
+          "seller_role": "manufacturer_direct_retail",
+          "product_id": "15276270879090",
+          "variant_id": "62692109484402",
+          "variant_title_printed": "130lb / 100yd/92m / WHITE",
+          "sku": "21101300100HLW",
+          "barcode_printed": "712649206674",
+          "strength_printed": "130lb",
+          "lb": 130,
+          "color_printed": "WHITE",
+          "length_printed": "100yd/92m",
+          "length_value": 100,
+          "length_unit": "yd",
+          "url": "https://fishshop.shimano.com/products/hollowace?variant=62692109484402",
+          "source_ids": [
+            "c-evidence-powerpro-shimano-json",
+            "c-evidence-powerpro-shimano-js"
+          ],
+          "source_locator": "product.variants[id=62692109484402] and public .js variants[id=62692109484402] where supplied",
+          "availability_observed": {
+            "available": true,
+            "basis": "public .js variant.available",
+            "guarantee": false
+          },
+          "manufacturer_image_url": "https://cdn.shopify.com/s/files/1/0913/0383/8066/files/vdvtmas5of8rmydu20r7.png?v=1793482758",
+          "retailer_image_url": null,
+          "image_scope": "Image assigned to this variant by source; may be shared across variants, not proof of every physical label.",
+          "length_values_printed": {
+            "yd": "100",
+            "m": "92"
+          },
+          "usage_scope": "100-yard spool of Hollow-Ace; often sold for constructing wind-ons, not a finished mono/fluoro leader."
+        }
+      ],
+      "hold_reason": "Exact manufacturer-store packages are verified, but no strength-specific numeric inch/mm manufacturer diameter was found. Current page has only qualitative strength-to-diameter text. Cached legacy manufacturer table exposes Line Comparable Mono Diameter (US) as Not Applicable, not a numeric diameter. Do not infer from mono equivalence or accept retailer/competitor estimates.",
+      "source_ids": [
+        "c-evidence-powerpro-shimano-html",
+        "c-evidence-powerpro-shimano-json",
+        "c-evidence-powerpro-shimano-js",
+        "c-evidence-powerpro-legacy",
+        "c-web-discovery"
+      ],
+      "searched_manufacturer_urls": [
+        "https://fishshop.shimano.com/products/hollowace",
+        "https://www.powerpro.com/content/powerpro/northamerica/us/en/homepage/PDP.P-HOLLOWACE.html",
+        "https://fish.shimano.com/en-AU/content/c/Articles/product-articles/fishing-line-guide.html"
+      ],
+      "rejected_diameter_source_urls": [
+        "https://www.tackletour.com/reviewpowerprohollowace.html",
+        "https://www.reelfill.com/lines/powerpro-hollow-ace-braid"
+      ]
+    },
+    {
+      "row_id": "powerpro-hollow-ace-200",
+      "brand": "PowerPro",
+      "model": "Hollow-Ace",
+      "status": "held",
+      "lb": 200,
+      "lb_printed": "200lb",
+      "manufacturer_url": "https://fishshop.shimano.com/products/hollowace",
+      "manufacturer_image_url": "https://cdn.shopify.com/s/files/1/0913/0383/8066/files/vxgvi3okiwwhl474j5nw.png?v=1793482756",
+      "color_scope_printed": [
+        "MARINE BLUE",
+        "WHITE",
+        "HIVIS YELLOW"
+      ],
+      "diameter": {
+        "dia_in_printed": null,
+        "dia_mm_printed": null,
+        "manufacturer_combined_printed": null,
+        "dia_in": null,
+        "dia_mm": null,
+        "preferred_unit_for_parent": null,
+        "printed_pair_rounding_intervals_overlap": null,
+        "source_id": "c-evidence-powerpro-shimano-html",
+        "source_locator": "Product page, product details and public product JSON/JS",
+        "provenance": "Manufacturer-published product specification, not a measured diameter and not a claim that every physical label was inspected.",
+        "missing_unit_policy": "A null unit was not printed in the source used; no equivalent or conversion is presented as a printed value."
+      },
+      "retail_packages": [
+        {
+          "package_id": "powerpro-62692107256178",
+          "vendor": "Shimano North America Fishing",
+          "seller_role": "manufacturer_direct_retail",
+          "product_id": "15276270879090",
+          "variant_id": "62692107256178",
+          "variant_title_printed": "200lb / 500yd/455m / MARINE BLUE",
+          "sku": "21102000500HLA",
+          "barcode_printed": "712649206889",
+          "strength_printed": "200lb",
+          "lb": 200,
+          "color_printed": "MARINE BLUE",
+          "length_printed": "500yd/455m",
+          "length_value": 500,
+          "length_unit": "yd",
+          "url": "https://fishshop.shimano.com/products/hollowace?variant=62692107256178",
+          "source_ids": [
+            "c-evidence-powerpro-shimano-json",
+            "c-evidence-powerpro-shimano-js"
+          ],
+          "source_locator": "product.variants[id=62692107256178] and public .js variants[id=62692107256178] where supplied",
+          "availability_observed": {
+            "available": true,
+            "basis": "public .js variant.available",
+            "guarantee": false
+          },
+          "manufacturer_image_url": "https://cdn.shopify.com/s/files/1/0913/0383/8066/files/vxgvi3okiwwhl474j5nw.png?v=1793482756",
+          "retailer_image_url": null,
+          "image_scope": "Image assigned to this variant by source; may be shared across variants, not proof of every physical label.",
+          "length_values_printed": {
+            "yd": "500",
+            "m": "455"
+          },
+          "usage_scope": "Bulk Hollow-Ace spool line, not a finished wind-on leader."
+        },
+        {
+          "package_id": "powerpro-62692107354482",
+          "vendor": "Shimano North America Fishing",
+          "seller_role": "manufacturer_direct_retail",
+          "product_id": "15276270879090",
+          "variant_id": "62692107354482",
+          "variant_title_printed": "200lb / 1500yd/1371m / WHITE",
+          "sku": "21102001500HLW",
+          "barcode_printed": "712649206810",
+          "strength_printed": "200lb",
+          "lb": 200,
+          "color_printed": "WHITE",
+          "length_printed": "1500yd/1371m",
+          "length_value": 1500,
+          "length_unit": "yd",
+          "url": "https://fishshop.shimano.com/products/hollowace?variant=62692107354482",
+          "source_ids": [
+            "c-evidence-powerpro-shimano-json",
+            "c-evidence-powerpro-shimano-js"
+          ],
+          "source_locator": "product.variants[id=62692107354482] and public .js variants[id=62692107354482] where supplied",
+          "availability_observed": {
+            "available": true,
+            "basis": "public .js variant.available",
+            "guarantee": false
+          },
+          "manufacturer_image_url": "https://cdn.shopify.com/s/files/1/0913/0383/8066/files/y74auhdz1ziywspa6ap1.png?v=1793482756",
+          "retailer_image_url": null,
+          "image_scope": "Image assigned to this variant by source; may be shared across variants, not proof of every physical label.",
+          "length_values_printed": {
+            "yd": "1500",
+            "m": "1371"
+          },
+          "usage_scope": "Bulk Hollow-Ace spool line, not a finished wind-on leader."
+        },
+        {
+          "package_id": "powerpro-62692108009842",
+          "vendor": "Shimano North America Fishing",
+          "seller_role": "manufacturer_direct_retail",
+          "product_id": "15276270879090",
+          "variant_id": "62692108009842",
+          "variant_title_printed": "200lb / 1500yd/1371m / MARINE BLUE",
+          "sku": "21102001500HLA",
+          "barcode_printed": "712649206896",
+          "strength_printed": "200lb",
+          "lb": 200,
+          "color_printed": "MARINE BLUE",
+          "length_printed": "1500yd/1371m",
+          "length_value": 1500,
+          "length_unit": "yd",
+          "url": "https://fishshop.shimano.com/products/hollowace?variant=62692108009842",
+          "source_ids": [
+            "c-evidence-powerpro-shimano-json",
+            "c-evidence-powerpro-shimano-js"
+          ],
+          "source_locator": "product.variants[id=62692108009842] and public .js variants[id=62692108009842] where supplied",
+          "availability_observed": {
+            "available": true,
+            "basis": "public .js variant.available",
+            "guarantee": false
+          },
+          "manufacturer_image_url": "https://cdn.shopify.com/s/files/1/0913/0383/8066/files/mggxxthqno3lvdnk7z8u.png?v=1793482756",
+          "retailer_image_url": null,
+          "image_scope": "Image assigned to this variant by source; may be shared across variants, not proof of every physical label.",
+          "length_values_printed": {
+            "yd": "1500",
+            "m": "1371"
+          },
+          "usage_scope": "Bulk Hollow-Ace spool line, not a finished wind-on leader."
+        },
+        {
+          "package_id": "powerpro-62692108140914",
+          "vendor": "Shimano North America Fishing",
+          "seller_role": "manufacturer_direct_retail",
+          "product_id": "15276270879090",
+          "variant_id": "62692108140914",
+          "variant_title_printed": "200lb / 1500yd/1371m / HIVIS YELLOW",
+          "sku": "21102001500HLY",
+          "barcode_printed": "712649206858",
+          "strength_printed": "200lb",
+          "lb": 200,
+          "color_printed": "HIVIS YELLOW",
+          "length_printed": "1500yd/1371m",
+          "length_value": 1500,
+          "length_unit": "yd",
+          "url": "https://fishshop.shimano.com/products/hollowace?variant=62692108140914",
+          "source_ids": [
+            "c-evidence-powerpro-shimano-json",
+            "c-evidence-powerpro-shimano-js"
+          ],
+          "source_locator": "product.variants[id=62692108140914] and public .js variants[id=62692108140914] where supplied",
+          "availability_observed": {
+            "available": true,
+            "basis": "public .js variant.available",
+            "guarantee": false
+          },
+          "manufacturer_image_url": "https://cdn.shopify.com/s/files/1/0913/0383/8066/files/m6h2oeyai4zxuqvcjy7g.png?v=1793482756",
+          "retailer_image_url": null,
+          "image_scope": "Image assigned to this variant by source; may be shared across variants, not proof of every physical label.",
+          "length_values_printed": {
+            "yd": "1500",
+            "m": "1371"
+          },
+          "usage_scope": "Bulk Hollow-Ace spool line, not a finished wind-on leader."
+        },
+        {
+          "package_id": "powerpro-62692108337522",
+          "vendor": "Shimano North America Fishing",
+          "seller_role": "manufacturer_direct_retail",
+          "product_id": "15276270879090",
+          "variant_id": "62692108337522",
+          "variant_title_printed": "200lb / 500yd/455m / HIVIS YELLOW",
+          "sku": "21102000500HLY",
+          "barcode_printed": "712649206841",
+          "strength_printed": "200lb",
+          "lb": 200,
+          "color_printed": "HIVIS YELLOW",
+          "length_printed": "500yd/455m",
+          "length_value": 500,
+          "length_unit": "yd",
+          "url": "https://fishshop.shimano.com/products/hollowace?variant=62692108337522",
+          "source_ids": [
+            "c-evidence-powerpro-shimano-json",
+            "c-evidence-powerpro-shimano-js"
+          ],
+          "source_locator": "product.variants[id=62692108337522] and public .js variants[id=62692108337522] where supplied",
+          "availability_observed": {
+            "available": true,
+            "basis": "public .js variant.available",
+            "guarantee": false
+          },
+          "manufacturer_image_url": "https://cdn.shopify.com/s/files/1/0913/0383/8066/files/whe3m5rhsaou4ut9yroy_fcfeb10e-6b56-45f7-b568-d36b0bb9efc9.png?v=1793482756",
+          "retailer_image_url": null,
+          "image_scope": "Image assigned to this variant by source; may be shared across variants, not proof of every physical label.",
+          "length_values_printed": {
+            "yd": "500",
+            "m": "455"
+          },
+          "usage_scope": "Bulk Hollow-Ace spool line, not a finished wind-on leader."
+        },
+        {
+          "package_id": "powerpro-62692108403058",
+          "vendor": "Shimano North America Fishing",
+          "seller_role": "manufacturer_direct_retail",
+          "product_id": "15276270879090",
+          "variant_id": "62692108403058",
+          "variant_title_printed": "200lb / 3000yd/2750m / WHITE",
+          "sku": "21102003000HLW",
+          "barcode_printed": "712649206827",
+          "strength_printed": "200lb",
+          "lb": 200,
+          "color_printed": "WHITE",
+          "length_printed": "3000yd/2750m",
+          "length_value": 3000,
+          "length_unit": "yd",
+          "url": "https://fishshop.shimano.com/products/hollowace?variant=62692108403058",
+          "source_ids": [
+            "c-evidence-powerpro-shimano-json",
+            "c-evidence-powerpro-shimano-js"
+          ],
+          "source_locator": "product.variants[id=62692108403058] and public .js variants[id=62692108403058] where supplied",
+          "availability_observed": {
+            "available": true,
+            "basis": "public .js variant.available",
+            "guarantee": false
+          },
+          "manufacturer_image_url": "https://cdn.shopify.com/s/files/1/0913/0383/8066/files/byouvrblczkvpvvkuxaj.png?v=1793482756",
+          "retailer_image_url": null,
+          "image_scope": "Image assigned to this variant by source; may be shared across variants, not proof of every physical label.",
+          "length_values_printed": {
+            "yd": "3000",
+            "m": "2750"
+          },
+          "usage_scope": "Bulk Hollow-Ace spool line, not a finished wind-on leader."
+        },
+        {
+          "package_id": "powerpro-62692108730738",
+          "vendor": "Shimano North America Fishing",
+          "seller_role": "manufacturer_direct_retail",
+          "product_id": "15276270879090",
+          "variant_id": "62692108730738",
+          "variant_title_printed": "200lb / 3000yd/2750m / HIVIS YELLOW",
+          "sku": "21102003000HLY",
+          "barcode_printed": "712649206865",
+          "strength_printed": "200lb",
+          "lb": 200,
+          "color_printed": "HIVIS YELLOW",
+          "length_printed": "3000yd/2750m",
+          "length_value": 3000,
+          "length_unit": "yd",
+          "url": "https://fishshop.shimano.com/products/hollowace?variant=62692108730738",
+          "source_ids": [
+            "c-evidence-powerpro-shimano-json",
+            "c-evidence-powerpro-shimano-js"
+          ],
+          "source_locator": "product.variants[id=62692108730738] and public .js variants[id=62692108730738] where supplied",
+          "availability_observed": {
+            "available": true,
+            "basis": "public .js variant.available",
+            "guarantee": false
+          },
+          "manufacturer_image_url": "https://cdn.shopify.com/s/files/1/0913/0383/8066/files/zfqbuwj1ojkgqohwk2am.png?v=1793482756",
+          "retailer_image_url": null,
+          "image_scope": "Image assigned to this variant by source; may be shared across variants, not proof of every physical label.",
+          "length_values_printed": {
+            "yd": "3000",
+            "m": "2750"
+          },
+          "usage_scope": "Bulk Hollow-Ace spool line, not a finished wind-on leader."
+        },
+        {
+          "package_id": "powerpro-62692108796274",
+          "vendor": "Shimano North America Fishing",
+          "seller_role": "manufacturer_direct_retail",
+          "product_id": "15276270879090",
+          "variant_id": "62692108796274",
+          "variant_title_printed": "200lb / 3000yd/2750m / MARINE BLUE",
+          "sku": "21102003000HLA",
+          "barcode_printed": "712649206902",
+          "strength_printed": "200lb",
+          "lb": 200,
+          "color_printed": "MARINE BLUE",
+          "length_printed": "3000yd/2750m",
+          "length_value": 3000,
+          "length_unit": "yd",
+          "url": "https://fishshop.shimano.com/products/hollowace?variant=62692108796274",
+          "source_ids": [
+            "c-evidence-powerpro-shimano-json",
+            "c-evidence-powerpro-shimano-js"
+          ],
+          "source_locator": "product.variants[id=62692108796274] and public .js variants[id=62692108796274] where supplied",
+          "availability_observed": {
+            "available": true,
+            "basis": "public .js variant.available",
+            "guarantee": false
+          },
+          "manufacturer_image_url": "https://cdn.shopify.com/s/files/1/0913/0383/8066/files/wtvr8p0wogogpdnvopzd.png?v=1793482756",
+          "retailer_image_url": null,
+          "image_scope": "Image assigned to this variant by source; may be shared across variants, not proof of every physical label.",
+          "length_values_printed": {
+            "yd": "3000",
+            "m": "2750"
+          },
+          "usage_scope": "Bulk Hollow-Ace spool line, not a finished wind-on leader."
+        },
+        {
+          "package_id": "powerpro-62692108960114",
+          "vendor": "Shimano North America Fishing",
+          "seller_role": "manufacturer_direct_retail",
+          "product_id": "15276270879090",
+          "variant_id": "62692108960114",
+          "variant_title_printed": "200lb / 100yd/92m / WHITE",
+          "sku": "21102000100HLW",
+          "barcode_printed": "712649206797",
+          "strength_printed": "200lb",
+          "lb": 200,
+          "color_printed": "WHITE",
+          "length_printed": "100yd/92m",
+          "length_value": 100,
+          "length_unit": "yd",
+          "url": "https://fishshop.shimano.com/products/hollowace?variant=62692108960114",
+          "source_ids": [
+            "c-evidence-powerpro-shimano-json",
+            "c-evidence-powerpro-shimano-js"
+          ],
+          "source_locator": "product.variants[id=62692108960114] and public .js variants[id=62692108960114] where supplied",
+          "availability_observed": {
+            "available": true,
+            "basis": "public .js variant.available",
+            "guarantee": false
+          },
+          "manufacturer_image_url": "https://cdn.shopify.com/s/files/1/0913/0383/8066/files/vdvtmas5of8rmydu20r7.png?v=1793482758",
+          "retailer_image_url": null,
+          "image_scope": "Image assigned to this variant by source; may be shared across variants, not proof of every physical label.",
+          "length_values_printed": {
+            "yd": "100",
+            "m": "92"
+          },
+          "usage_scope": "100-yard spool of Hollow-Ace; often sold for constructing wind-ons, not a finished mono/fluoro leader."
+        },
+        {
+          "package_id": "powerpro-62692109156722",
+          "vendor": "Shimano North America Fishing",
+          "seller_role": "manufacturer_direct_retail",
+          "product_id": "15276270879090",
+          "variant_id": "62692109156722",
+          "variant_title_printed": "200lb / 100yd/92m / HIVIS YELLOW",
+          "sku": "21102000100HLY",
+          "barcode_printed": "712649206834",
+          "strength_printed": "200lb",
+          "lb": 200,
+          "color_printed": "HIVIS YELLOW",
+          "length_printed": "100yd/92m",
+          "length_value": 100,
+          "length_unit": "yd",
+          "url": "https://fishshop.shimano.com/products/hollowace?variant=62692109156722",
+          "source_ids": [
+            "c-evidence-powerpro-shimano-json",
+            "c-evidence-powerpro-shimano-js"
+          ],
+          "source_locator": "product.variants[id=62692109156722] and public .js variants[id=62692109156722] where supplied",
+          "availability_observed": {
+            "available": true,
+            "basis": "public .js variant.available",
+            "guarantee": false
+          },
+          "manufacturer_image_url": "https://cdn.shopify.com/s/files/1/0913/0383/8066/files/vosqswwjzb4yfskjypba.png?v=1793482757",
+          "retailer_image_url": null,
+          "image_scope": "Image assigned to this variant by source; may be shared across variants, not proof of every physical label.",
+          "length_values_printed": {
+            "yd": "100",
+            "m": "92"
+          },
+          "usage_scope": "100-yard spool of Hollow-Ace; often sold for constructing wind-ons, not a finished mono/fluoro leader."
+        },
+        {
+          "package_id": "powerpro-62692109451634",
+          "vendor": "Shimano North America Fishing",
+          "seller_role": "manufacturer_direct_retail",
+          "product_id": "15276270879090",
+          "variant_id": "62692109451634",
+          "variant_title_printed": "200lb / 500yd/455m / WHITE",
+          "sku": "21102000500HLW",
+          "barcode_printed": "712649206803",
+          "strength_printed": "200lb",
+          "lb": 200,
+          "color_printed": "WHITE",
+          "length_printed": "500yd/455m",
+          "length_value": 500,
+          "length_unit": "yd",
+          "url": "https://fishshop.shimano.com/products/hollowace?variant=62692109451634",
+          "source_ids": [
+            "c-evidence-powerpro-shimano-json",
+            "c-evidence-powerpro-shimano-js"
+          ],
+          "source_locator": "product.variants[id=62692109451634] and public .js variants[id=62692109451634] where supplied",
+          "availability_observed": {
+            "available": true,
+            "basis": "public .js variant.available",
+            "guarantee": false
+          },
+          "manufacturer_image_url": "https://cdn.shopify.com/s/files/1/0913/0383/8066/files/guccmtgpfryveoa4kuhx.png?v=1793482756",
+          "retailer_image_url": null,
+          "image_scope": "Image assigned to this variant by source; may be shared across variants, not proof of every physical label.",
+          "length_values_printed": {
+            "yd": "500",
+            "m": "455"
+          },
+          "usage_scope": "Bulk Hollow-Ace spool line, not a finished wind-on leader."
+        },
+        {
+          "package_id": "powerpro-62692109549938",
+          "vendor": "Shimano North America Fishing",
+          "seller_role": "manufacturer_direct_retail",
+          "product_id": "15276270879090",
+          "variant_id": "62692109549938",
+          "variant_title_printed": "200lb / 100yd/92m / MARINE BLUE",
+          "sku": "21102000100HLA",
+          "barcode_printed": "712649206872",
+          "strength_printed": "200lb",
+          "lb": 200,
+          "color_printed": "MARINE BLUE",
+          "length_printed": "100yd/92m",
+          "length_value": 100,
+          "length_unit": "yd",
+          "url": "https://fishshop.shimano.com/products/hollowace?variant=62692109549938",
+          "source_ids": [
+            "c-evidence-powerpro-shimano-json",
+            "c-evidence-powerpro-shimano-js"
+          ],
+          "source_locator": "product.variants[id=62692109549938] and public .js variants[id=62692109549938] where supplied",
+          "availability_observed": {
+            "available": true,
+            "basis": "public .js variant.available",
+            "guarantee": false
+          },
+          "manufacturer_image_url": "https://cdn.shopify.com/s/files/1/0913/0383/8066/files/n8rsju0x3dcbm9wgw9yr.png?v=1793482758",
+          "retailer_image_url": null,
+          "image_scope": "Image assigned to this variant by source; may be shared across variants, not proof of every physical label.",
+          "length_values_printed": {
+            "yd": "100",
+            "m": "92"
+          },
+          "usage_scope": "100-yard spool of Hollow-Ace; often sold for constructing wind-ons, not a finished mono/fluoro leader."
+        }
+      ],
+      "hold_reason": "Exact manufacturer-store packages are verified, but no strength-specific numeric inch/mm manufacturer diameter was found. Current page has only qualitative strength-to-diameter text. Cached legacy manufacturer table exposes Line Comparable Mono Diameter (US) as Not Applicable, not a numeric diameter. Do not infer from mono equivalence or accept retailer/competitor estimates.",
+      "source_ids": [
+        "c-evidence-powerpro-shimano-html",
+        "c-evidence-powerpro-shimano-json",
+        "c-evidence-powerpro-shimano-js",
+        "c-evidence-powerpro-legacy",
+        "c-web-discovery"
+      ],
+      "searched_manufacturer_urls": [
+        "https://fishshop.shimano.com/products/hollowace",
+        "https://www.powerpro.com/content/powerpro/northamerica/us/en/homepage/PDP.P-HOLLOWACE.html",
+        "https://fish.shimano.com/en-AU/content/c/Articles/product-articles/fishing-line-guide.html"
+      ],
+      "rejected_diameter_source_urls": [
+        "https://www.tackletour.com/reviewpowerprohollowace.html",
+        "https://www.reelfill.com/lines/powerpro-hollow-ace-braid"
+      ]
+    },
+    {
+      "row_id": "jerry-brown-line-one-hollow-800",
+      "brand": "Jerry Brown / JB Line One",
+      "model": "Hollow Core Spliceable Braided Fishing Line",
+      "status": "held",
+      "lb": 800,
+      "lb_printed": "800 lb",
+      "manufacturer_url": "https://jblineone.com/products/hollow-core-spliceable-braid",
+      "manufacturer_specifications_url": "https://jblineone.com/pages/line-specifications",
+      "manufacturer_image_url": "https://cdn.shopify.com/s/files/1/1004/6845/7794/files/Hollow_Core_25.png?v=1779296946",
+      "color_scope_printed": [
+        "White"
+      ],
+      "colors": [
+        "White"
+      ],
+      "diameter": {
+        "dia_in_printed": "0.072",
+        "dia_mm_printed": "1.854",
+        "manufacturer_combined_printed": "0.072 inches; 1.854 mm",
+        "dia_in": 0.072,
+        "dia_mm": 1.854,
+        "preferred_unit_for_parent": null,
+        "printed_pair_rounding_intervals_overlap": false,
+        "source_id": "c-evidence-jb-specifications",
+        "source_locator": "Inline var hollow array, lc=800, din/dmm; buildGrid/buildCards print both toFixed(3), separate from var solid",
+        "provenance": "Manufacturer-published product specification, not a measured diameter and not a claim that every physical label was inspected.",
+        "missing_unit_policy": "A null unit was not printed in the source used; no equivalent or conversion is presented as a printed value.",
+        "numeric_use_allowed": false
+      },
+      "manufacturer_average_break_strength_lb_printed": "798",
+      "retail_packages": [
+        {
+          "package_id": "jb-52937806152002",
+          "vendor": "JB Line One",
+          "seller_role": "manufacturer_direct_retail",
+          "product_id": "10298679722306",
+          "variant_id": "52937806152002",
+          "variant_title_printed": "800 lb / White / 150 yards",
+          "sku": "800-150-W-HOL",
+          "barcode_printed": "Custom Product",
+          "strength_printed": "800 lb",
+          "lb": 800,
+          "color_printed": "White",
+          "length_printed": "150 yards",
+          "length_value": 150,
+          "length_unit": "yd",
+          "url": "https://jblineone.com/products/hollow-core-spliceable-braid?variant=52937806152002",
+          "source_ids": [
+            "c-evidence-jb-hollow-json",
+            "c-evidence-jb-hollow-js"
+          ],
+          "source_locator": "product.variants[id=52937806152002] and public .js variants[id=52937806152002] where supplied",
+          "availability_observed": {
+            "available": true,
+            "basis": "public .js variant.available",
+            "guarantee": false
+          },
+          "manufacturer_image_url": "https://cdn.shopify.com/s/files/1/1004/6845/7794/files/Hollow_Core_25.png?v=1779296946",
+          "retailer_image_url": null,
+          "image_scope": "Image assigned to this variant by source; may be shared across variants, not proof of every physical label."
+        },
+        {
+          "package_id": "jb-52937806184770",
+          "vendor": "JB Line One",
+          "seller_role": "manufacturer_direct_retail",
+          "product_id": "10298679722306",
+          "variant_id": "52937806184770",
+          "variant_title_printed": "800 lb / White / 300 yards",
+          "sku": "800-300-W-HOL",
+          "barcode_printed": "Custom Product",
+          "strength_printed": "800 lb",
+          "lb": 800,
+          "color_printed": "White",
+          "length_printed": "300 yards",
+          "length_value": 300,
+          "length_unit": "yd",
+          "url": "https://jblineone.com/products/hollow-core-spliceable-braid?variant=52937806184770",
+          "source_ids": [
+            "c-evidence-jb-hollow-json",
+            "c-evidence-jb-hollow-js"
+          ],
+          "source_locator": "product.variants[id=52937806184770] and public .js variants[id=52937806184770] where supplied",
+          "availability_observed": {
+            "available": true,
+            "basis": "public .js variant.available",
+            "guarantee": false
+          },
+          "manufacturer_image_url": "https://cdn.shopify.com/s/files/1/1004/6845/7794/files/Hollow_Core_25.png?v=1779296946",
+          "retailer_image_url": null,
+          "image_scope": "Image assigned to this variant by source; may be shared across variants, not proof of every physical label."
+        },
+        {
+          "package_id": "jb-52937806217538",
+          "vendor": "JB Line One",
+          "seller_role": "manufacturer_direct_retail",
+          "product_id": "10298679722306",
+          "variant_id": "52937806217538",
+          "variant_title_printed": "800 lb / White / 600 yards",
+          "sku": "800-600-W-HOL",
+          "barcode_printed": "Custom Product",
+          "strength_printed": "800 lb",
+          "lb": 800,
+          "color_printed": "White",
+          "length_printed": "600 yards",
+          "length_value": 600,
+          "length_unit": "yd",
+          "url": "https://jblineone.com/products/hollow-core-spliceable-braid?variant=52937806217538",
+          "source_ids": [
+            "c-evidence-jb-hollow-json",
+            "c-evidence-jb-hollow-js"
+          ],
+          "source_locator": "product.variants[id=52937806217538] and public .js variants[id=52937806217538] where supplied",
+          "availability_observed": {
+            "available": true,
+            "basis": "public .js variant.available",
+            "guarantee": false
+          },
+          "manufacturer_image_url": "https://cdn.shopify.com/s/files/1/1004/6845/7794/files/Hollow_Core_25.png?v=1779296946",
+          "retailer_image_url": null,
+          "image_scope": "Image assigned to this variant by source; may be shared across variants, not proof of every physical label."
+        },
+        {
+          "package_id": "jb-54992089088322",
+          "vendor": "JB Line One",
+          "seller_role": "manufacturer_direct_retail",
+          "product_id": "10298679722306",
+          "variant_id": "54992089088322",
+          "variant_title_printed": "800 lb / White / 850 yards",
+          "sku": "800-850-W-HOL",
+          "barcode_printed": null,
+          "strength_printed": "800 lb",
+          "lb": 800,
+          "color_printed": "White",
+          "length_printed": "850 yards",
+          "length_value": 850,
+          "length_unit": "yd",
+          "url": "https://jblineone.com/products/hollow-core-spliceable-braid?variant=54992089088322",
+          "source_ids": [
+            "c-evidence-jb-hollow-json",
+            "c-evidence-jb-hollow-js"
+          ],
+          "source_locator": "product.variants[id=54992089088322] and public .js variants[id=54992089088322] where supplied",
+          "availability_observed": {
+            "available": true,
+            "basis": "public .js variant.available",
+            "guarantee": false
+          },
+          "manufacturer_image_url": "https://cdn.shopify.com/s/files/1/1004/6845/7794/files/Hollow_Core_3.png?v=1779296948",
+          "retailer_image_url": null,
+          "image_scope": "Image assigned to this variant by source; may be shared across variants, not proof of every physical label."
+        }
+      ],
+      "scope_notes": [
+        "Line class, not average tested break, supplies lb.",
+        "All listed packages are actual variants, not every combination of top-level menus.",
+        "Patriot Metered and Multicolor are exact variant names; no equivalence to Diamond Yard Line is implied.",
+        "Manufacturer barcode literal Custom Product is retained as a literal, not represented as a UPC."
+      ],
+      "conflict_ids": [
+        "jb-800-diameter-pair"
+      ],
+      "hold_reason": "Both manufacturer pages print 0.072 inches and 1.854 mm, but their three-decimal rounding intervals do not overlap. The manufacturer values are preserved as conflicting printed evidence, not corrected to an inferred pair. Hold numeric use pending manufacturer clarification."
+    },
+    {
+      "scope": "Diamond 30/40 lb White and 1500 yd; all unlisted Diamond strength/length/color combinations",
+      "reason": "The manufacturer strength rows list only Blue/Orange and 600/3000 yd at 30/40 lb. Do not expand from other strengths or the family paragraph.",
+      "source_ids": [
+        "c-evidence-diamond-manufacturer"
+      ]
+    },
+    {
+      "scope": "Berkley ProSpec Chrome Premium Hollow Braid 200 lb / Cabo White / 3000 yd",
+      "reason": "Captured manufacturer JSON and JS have only 500 yd and 1500 yd variants at 200 lb. 3000 yd is not admitted by multiplying option menus.",
+      "source_ids": [
+        "c-evidence-berkley-canonical-json",
+        "c-evidence-berkley-canonical-js"
+      ]
+    },
+    {
+      "scope": "Tasline named-color or inch claims beyond the captured manufacturer fields",
+      "reason": "No Color option or printed inch diameter is exposed in the current manufacturer product. Retailer White wording is explicitly attributed; white spool imagery is not promoted to a manufacturer line-color label.",
+      "source_ids": [
+        "c-evidence-tasline-hollow-json",
+        "c-evidence-tasline-hollow-html",
+        "c-evidence-tasline-retailer-white"
+      ]
+    },
+    {
+      "row_id": "cortland-c12-super-braid-white-200",
+      "status": "held",
+      "brand": "Cortland",
+      "product_name_printed": "C12 Super Braid  - White",
+      "product_id": "8539633909976",
+      "lb": 200,
+      "lb_printed": "200",
+      "color_scope": [
+        "WHITE"
+      ],
+      "carriers": 12,
+      "diameter": null,
+      "manufacturer_product_url": "https://www.cortlandline.com/products/cortland-c12-super-braid-white",
+      "manufacturer_image_url": "https://cdn.shopify.com/s/files/1/1410/4056/files/C12WHITE.jpg?v=1780416113",
+      "hold_reason": "Unresolved manufacturer website versus 2025 manufacturer catalog numeric diameter conflict; no value is selected.",
+      "diameter_observations": [
+        {
+          "source": {
+            "source_id": "c12-white-page",
+            "source_url": "https://www.cortlandline.com/products/cortland-c12-super-braid-white",
+            "source_file": "research/offshore-hollow-core-2026-12-10/assigned/b-cortland-fins-2026-12-10T14-43-15-749Z-7c942270-c12-white-page.html",
+            "locator": "table.c12-table tbody: strength 200"
+          },
+          "inch_printed": ".026",
+          "mm_printed": ".660",
+          "dia_in": 0.026,
+          "dia_mm": 0.66,
+          "pair_printed": null,
+          "provenance": "Both numeric diameters are manufacturer-printed values, parsed independently without unit conversion.",
+          "pe_inference": null,
+          "mono_equivalent_inference": null
+        },
+        {
+          "source": {
+            "source_id": "c12-guide-indexed-text",
+            "source_url": "https://www.poseidonflyfishing.nl/wp-content/uploads/2025/05/2025_CortlandLineProductGuideFinalVersioncompressed.pdf#page=84",
+            "source_file": "research/offshore-hollow-core-2026-12-10/assigned/b-cortland-c12-guide-indexed-evidence-20261210.json",
+            "locator": "C12 Specifications: strength 200; indexed footer 81 | C12"
+          },
+          "inch_printed": ".031",
+          "mm_printed": ".787",
+          "dia_in": 0.031,
+          "dia_mm": 0.787,
+          "pair_printed": null,
+          "provenance": "Both numeric diameters are manufacturer-printed values, parsed independently without unit conversion.",
+          "pe_inference": null,
+          "mono_equivalent_inference": null
+        }
+      ],
+      "package_lengths_verified_yd": [
+        600,
+        1200,
+        2500
+      ],
+      "retail_packages": [
+        {
+          "status": "held",
+          "package_verification": "Exact manufacturer direct-retail variant; not inferred from option lists.",
+          "product_id": "8539633909976",
+          "variant_id": "45411736355032",
+          "sku": "143364",
+          "barcode_printed": "043372143364",
+          "variant_title_printed": "WHITE / 200 LB / 600 YDS",
+          "color_printed": "WHITE",
+          "lb_printed": "200 LB",
+          "lb": 200,
+          "length_printed": "600 YDS",
+          "length_value": 600,
+          "length_unit": "yd",
+          "length_unit_printed": "YDS",
+          "manufacturer_product_url": "https://www.cortlandline.com/products/cortland-c12-super-braid-white",
+          "retail_variant_url": "https://www.cortlandline.com/products/cortland-c12-super-braid-white?variant=45411736355032",
+          "manufacturer_image_url": "https://cdn.shopify.com/s/files/1/1410/4056/files/C12WHITE.jpg?v=1780416113",
+          "manufacturer_image_id": "46773037629656",
+          "image_scope": "Manufacturer product-level White image; no variant-specific image supplied.",
+          "availability": {
+            "available_at_capture": true,
+            "captured_at_utc": "2026-12-10T14:43:16.363Z",
+            "source_field": "available",
+            "inventory_management": "shopify",
+            "inventory_quantity_at_capture": 1,
+            "guarantee": false,
+            "note": "Snapshot of public storefront state only, not a stock, checkout, delivery, or continuing-availability guarantee."
+          },
+          "evidence": [
+            {
+              "source_id": "c12-white-product-json",
+              "source_url": "https://www.cortlandline.com/products/cortland-c12-super-braid-white.json",
+              "source_file": "research/offshore-hollow-core-2026-12-10/assigned/b-cortland-fins-2026-12-10T14-43-15-749Z-7c942270-c12-white-product-json.json",
+              "locator": "$.product.variants[16]"
+            },
+            {
+              "source_id": "c12-white-product-js",
+              "source_url": "https://www.cortlandline.com/products/cortland-c12-super-braid-white.js",
+              "source_file": "research/offshore-hollow-core-2026-12-10/assigned/b-cortland-fins-2026-12-10T14-43-15-749Z-7c942270-c12-white-product-js.json",
+              "locator": "$.variants[16]"
+            }
+          ]
+        },
+        {
+          "status": "held",
+          "package_verification": "Exact manufacturer direct-retail variant; not inferred from option lists.",
+          "product_id": "8539633909976",
+          "variant_id": "45411736387800",
+          "sku": "143371",
+          "barcode_printed": "043372143371",
+          "variant_title_printed": "WHITE / 200 LB / 1200 YDS",
+          "color_printed": "WHITE",
+          "lb_printed": "200 LB",
+          "lb": 200,
+          "length_printed": "1200 YDS",
+          "length_value": 1200,
+          "length_unit": "yd",
+          "length_unit_printed": "YDS",
+          "manufacturer_product_url": "https://www.cortlandline.com/products/cortland-c12-super-braid-white",
+          "retail_variant_url": "https://www.cortlandline.com/products/cortland-c12-super-braid-white?variant=45411736387800",
+          "manufacturer_image_url": "https://cdn.shopify.com/s/files/1/1410/4056/files/C12WHITE.jpg?v=1780416113",
+          "manufacturer_image_id": "46773037629656",
+          "image_scope": "Manufacturer product-level White image; no variant-specific image supplied.",
+          "availability": {
+            "available_at_capture": true,
+            "captured_at_utc": "2026-12-10T14:43:16.363Z",
+            "source_field": "available",
+            "inventory_management": "shopify",
+            "inventory_quantity_at_capture": 14,
+            "guarantee": false,
+            "note": "Snapshot of public storefront state only, not a stock, checkout, delivery, or continuing-availability guarantee."
+          },
+          "evidence": [
+            {
+              "source_id": "c12-white-product-json",
+              "source_url": "https://www.cortlandline.com/products/cortland-c12-super-braid-white.json",
+              "source_file": "research/offshore-hollow-core-2026-12-10/assigned/b-cortland-fins-2026-12-10T14-43-15-749Z-7c942270-c12-white-product-json.json",
+              "locator": "$.product.variants[17]"
+            },
+            {
+              "source_id": "c12-white-product-js",
+              "source_url": "https://www.cortlandline.com/products/cortland-c12-super-braid-white.js",
+              "source_file": "research/offshore-hollow-core-2026-12-10/assigned/b-cortland-fins-2026-12-10T14-43-15-749Z-7c942270-c12-white-product-js.json",
+              "locator": "$.variants[17]"
+            }
+          ]
+        },
+        {
+          "status": "held",
+          "package_verification": "Exact manufacturer direct-retail variant; not inferred from option lists.",
+          "product_id": "8539633909976",
+          "variant_id": "45411736420568",
+          "sku": "143388",
+          "barcode_printed": "043372143388",
+          "variant_title_printed": "WHITE / 200 LB / 2500 YDS",
+          "color_printed": "WHITE",
+          "lb_printed": "200 LB",
+          "lb": 200,
+          "length_printed": "2500 YDS",
+          "length_value": 2500,
+          "length_unit": "yd",
+          "length_unit_printed": "YDS",
+          "manufacturer_product_url": "https://www.cortlandline.com/products/cortland-c12-super-braid-white",
+          "retail_variant_url": "https://www.cortlandline.com/products/cortland-c12-super-braid-white?variant=45411736420568",
+          "manufacturer_image_url": "https://cdn.shopify.com/s/files/1/1410/4056/files/C12WHITE.jpg?v=1780416113",
+          "manufacturer_image_id": "46773037629656",
+          "image_scope": "Manufacturer product-level White image; no variant-specific image supplied.",
+          "availability": {
+            "available_at_capture": true,
+            "captured_at_utc": "2026-12-10T14:43:16.363Z",
+            "source_field": "available",
+            "inventory_management": "shopify",
+            "inventory_quantity_at_capture": 9,
+            "guarantee": false,
+            "note": "Snapshot of public storefront state only, not a stock, checkout, delivery, or continuing-availability guarantee."
+          },
+          "evidence": [
+            {
+              "source_id": "c12-white-product-json",
+              "source_url": "https://www.cortlandline.com/products/cortland-c12-super-braid-white.json",
+              "source_file": "research/offshore-hollow-core-2026-12-10/assigned/b-cortland-fins-2026-12-10T14-43-15-749Z-7c942270-c12-white-product-json.json",
+              "locator": "$.product.variants[18]"
+            },
+            {
+              "source_id": "c12-white-product-js",
+              "source_url": "https://www.cortlandline.com/products/cortland-c12-super-braid-white.js",
+              "source_file": "research/offshore-hollow-core-2026-12-10/assigned/b-cortland-fins-2026-12-10T14-43-15-749Z-7c942270-c12-white-product-js.json",
+              "locator": "$.variants[18]"
+            }
+          ]
+        }
+      ],
+      "release_condition": "Obtain a manufacturer clarification that resolves the conflicting numeric diameter pair for this exact product. Package existence and availability do not resolve the conflict."
+    }
+  ],
+  "ids": [
+    "cortland-c16-super-braid-braid-40",
+    "cortland-c16-super-braid-braid-60",
+    "cortland-c16-super-braid-braid-80",
+    "cortland-c16-super-braid-braid-100",
+    "cortland-c16-super-braid-braid-130",
+    "cortland-c16-super-braid-braid-200",
+    "cortland-c16-super-braid-braid-300",
+    "seaguar-threadlock-braid-50",
+    "seaguar-threadlock-braid-60",
+    "seaguar-threadlock-braid-80",
+    "seaguar-threadlock-braid-100",
+    "seaguar-threadlock-braid-130",
+    "tuf-line-guides-choice-hollow-braid-60",
+    "tuf-line-guides-choice-hollow-braid-80",
+    "tuf-line-guides-choice-hollow-braid-130",
+    "tuf-line-guides-choice-hollow-braid-150",
+    "tuf-line-guides-choice-hollow-braid-200",
+    "diamond-generation-3-hollow-core-braid-30",
+    "diamond-generation-3-hollow-core-braid-40",
+    "diamond-generation-3-hollow-core-braid-60",
+    "diamond-generation-3-hollow-core-braid-80",
+    "diamond-generation-3-hollow-core-braid-100",
+    "diamond-generation-3-hollow-core-braid-130",
+    "diamond-generation-3-hollow-core-braid-150",
+    "diamond-generation-3-hollow-core-braid-200",
+    "berkley-prospec-chrome-premium-hollow-braid-80",
+    "berkley-prospec-chrome-premium-hollow-braid-100",
+    "berkley-prospec-chrome-premium-hollow-braid-130",
+    "berkley-prospec-chrome-premium-hollow-braid-180",
+    "berkley-prospec-chrome-premium-hollow-braid-200",
+    "jerry-brown-line-one-hollow-braid-40",
+    "jerry-brown-line-one-hollow-braid-60",
+    "jerry-brown-line-one-hollow-braid-80",
+    "jerry-brown-line-one-hollow-braid-100",
+    "jerry-brown-line-one-hollow-braid-130",
+    "jerry-brown-line-one-hollow-braid-200",
+    "jerry-brown-line-one-hollow-braid-300",
+    "jerry-brown-line-one-hollow-braid-500",
+    "tasline-x12-hollow-elite-braid-60",
+    "tasline-x12-hollow-elite-braid-80",
+    "tasline-x12-hollow-elite-braid-100",
+    "tasline-x12-hollow-elite-braid-130",
+    "cortland-c12-super-braid-braid-60",
+    "cortland-c12-super-braid-braid-80",
+    "cortland-c12-super-braid-braid-100",
+    "cortland-c12-super-braid-braid-130",
+    "fins-hollow-core-braid-60",
+    "fins-hollow-core-braid-80",
+    "fins-hollow-core-braid-100",
+    "fins-hollow-core-braid-130",
+    "fins-hollow-core-braid-150",
+    "fins-hollow-core-braid-200",
+    "fins-hollow-core-braid-250",
+    "fins-hollow-core-braid-300"
+  ],
+  "catalogSha256": "3ebb6d04b7cc357e4f2b6b2e1669028827e0b58e51029d8d2fd5c965b6ff162f"
+}

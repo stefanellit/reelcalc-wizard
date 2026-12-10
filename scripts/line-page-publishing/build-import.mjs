@@ -83,7 +83,7 @@ for (const entry of settings) {
     write(preview, fixture + '\n');
     refreshedContent.push({ id: entry.id, title: entry.title, slug: entry.slug, url: entry.url, description,
       descriptionSha256: createHash('sha256').update(description).digest('hex'), preview });
-  } else if (!refreshIds && (selectedIds.has(entry.id) || !fs.existsSync(path.join(root, preview)))) write(preview, fixture + "\n");
+  } else if (!refreshIds && (selectedIds.has(entry.id) || (!args.some(arg => arg.startsWith('--ids=')) && !fs.existsSync(path.join(root, preview))))) write(preview, fixture + "\n");
   previews.push({ id: entry.id, preview });
 }
 if (new Set(rows.map(row => row[7])).size !== rows.length || new Set(rows.map(row => row[4])).size !== rows.length) throw new Error("Duplicate import IDs.");

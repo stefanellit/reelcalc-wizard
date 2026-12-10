@@ -1,0 +1,444 @@
+{
+  "date": "2026-12-10",
+  "commit": "5cb53de055a3576f9bc91208427465cf7937ec48",
+  "branch": "research/offshore-hollow-core-2026-12-10",
+  "counts": {
+    "lines": 1276,
+    "braid": 427,
+    "mainHollow": 0,
+    "pe": 586,
+    "peHollow": 8,
+    "reels": 2048,
+    "conventional": 322
+  },
+  "hashes": {
+    "data/lines.json": "0e5caab5b200adbf7ed7155a9c5f1c51308c227a00eeacc2a90598567f0fbadb",
+    "data/pe-lines.json": "bfd9d482ad1a0d49b465aff9a79a0a7b7c9924ce6fdc1236344ed51b46f07973",
+    "data/reels.json": "24bb27d7e584e4856b068dd3792db06ec30a8e8336ab8e6b429a1f96cf662a4d",
+    "data/conventional-guide-reels.json": "e304528e40e2a1d33d043843305b2169be8b04941ed49c37b978f4e75dbe062d",
+    "data/line-page-products.json": "a75d0bd2c129d5fce21c56ea6df656d0f74e9fb2522044107b06c7c2d265dac8",
+    "data/line-page-release.json": "e1359f66f47cd55f43a9be63e82daa4f9723d0d0565ccd7b081dea347d2ac224",
+    "data/line-guide-links.json": "cd5f677b8eb2c3ced23525f7bcb78e96405ae6fca1c6f19e9edea5e51871d886",
+    "data/line-laboratory-matches.json": "d80a96614a668311f0bf4a43a1b24e5ec85b3486962fa46e2ef486f1d02de2be",
+    "data/capacity-production/capacity-runtime.json": "18e693a2c728ca253293012cdece562dfe4ffee4cd5a7ad9e9a793879826efd9",
+    "data/reel-diameter-evidence.json": "e4a6fafa61e0c7599a34c10a80ccc183bf60b2e80d90b5464cd4debdf58d904e",
+    "data/reel-affiliates.json": "be76749715149ca0d8885460db2c23a6316d97521c877bfb03a21af3f9ea125f",
+    "data/line-page-imports.json": "5d3fcf85ce96f33afdfdb2d4d0797daf56909e0c415e2ec348077871287298aa",
+    "js/calculator-core.js": "0e7016bf6932145a13d65ae902172c69fdf74d8467d61abe5822ea677bda5559",
+    "js/capacity-resolver.js": "5c5bde39ac5c4104606fe2f1f1b698cfab778077ced47439549626a79f559e26",
+    "js/capacity-page-bridge.js": "ff812f1e78f8a34a2da4bbc72f2d0bd827c594fa1e6877a54a2bd8f59e85f047",
+    "js/capacity-adapters.js": "46edaa04d9ad65b20c320adc22a0d0f5f92627321b8ff5690715eda07d8c50a2",
+    "js/capacity-config.js": "17ea31d7e783864b876b27f2d31e1bf43faaad985f5fc830ffe0c6bd18af93c0",
+    "js/wizard.js": "1ac386e7d9a71162517330583e2b7c3d621d710c868414e4272b20b5fc1cc625",
+    "js/recommendation-engine.js": "b14d03866e308603a5a9fccde24a4d0c3045ec32596ac7496c8b8b181241603f",
+    "js/line-selector.js": "c044dfb3884ff2375ad8b33c097951f742b16a0afa5d301b5100dbc9b025b931",
+    "js/line-sources.js": "0ad0f4ee92fe145f475b961244618157898498ebb04a095552eecc8f12d04463",
+    "js/line-database.js": "fb0302c3f0128b2f43271a97e8338119a6d5e7c08575da81781cea5325688056",
+    "js/homepage-calculator-v2.js": "2cb6a608412a0103546cd573ef22faaac3264844dd11f1fa0ff2df9cd7168fe2",
+    "js/reel-page-calculator.js": "8a75feed990bab168949557748eda0ae247d816da660a4e888e1d735aefa5d44",
+    "js/line-page-engine.js": "05e3c3754ef15760c506789d1dee70665c7c25cba99e9e90b29a72e948f4bef9",
+    "js/affiliate-links.js": "7585577ddfa902321d5f51773e1fadb151827d9093b3ffa7f304d52b69d6e23d",
+    "js/analytics.js": "629d8914ca4c69ca67963e7a796fa52919c0e2ba752cedd390025c30aee0f4c9",
+    "examples/reel-comparison.js": "854f4e4c8c89a00dee79a67d35a6b71c5cdd06f567bd2e4b0f662985a292d041",
+    "js/wizard-embed-loader.js": "2640795ac88ce967d21e564ddfee9aa77fcd5d5ed1376d368d55b6a30835f2e8",
+    "js/squarespace-reel-page-loader.js": "738ab473b9dd0d82d3c2417b234602b14c38373de5082e53761b627bb6e91122",
+    "js/squarespace-line-page-loader.js": "737a12d78b7e9ef3cd3568d05b49f48ec879550f08ef49951098d67f59d9ec87",
+    "js/line-page-loader.js": "d4534ea2949fb7f759d58bca2c10149316a2f72900af5550a0b7c7d963dd1829",
+    "index.html": "63392438e1f2f52d181e5403a30007733a08141fcacaed5d73f765e6c4b873d9",
+    "scripts/build-line-pages.mjs": "46f55f42806a2b4c3b6798f4dbc13aa0f20420be8c4c271dbb376b4d32750a4b",
+    "scripts/line-page-publishing/build.mjs": "90d26f726062684cb051619fa6a2ecbc447f740629b5e8eeaa0fb0a38cf41a6d",
+    "scripts/line-page-publishing/build-import.mjs": "16dac82fb1d5be15fbc7f5042623057ca84b4192298982174ee363772df3d8bf",
+    "scripts/line-pack-sources.mjs": "a44f1c2b7780c64b59af254e0e7072c337d434740dfdc58c46b44292b03ea9d3"
+  },
+  "samples": [
+    {
+      "id": "powerpro-spectra-braid-10",
+      "brand": "PowerPro",
+      "model": "Spectra",
+      "type": "Braid",
+      "lb": 10,
+      "dia_in": 0.006,
+      "dia_mm": 0.15,
+      "source_note": "Strengths, colors, construction, and spool offerings verified against Shimano North America's official PowerPro product page and current product variant feed. Diameters verified against Fisherman's Headquarters' published PowerPro Original Spectra chart; 5-80 lb values were cross-checked against FishUSA.",
+      "search_text": "powerpro spectra braid 10 lb",
+      "spool_sizes_yd": [
+        100,
+        150,
+        300,
+        500,
+        1500,
+        3000
+      ],
+      "product_source_url": "https://fishshop.shimano.com/products/powerpro",
+      "diameter_source_url": "https://fishermansheadquarters.com/products/powerpro-original-spectra-braided-line"
+    },
+    {
+      "id": "powerpro-spectra-braid-15",
+      "brand": "PowerPro",
+      "model": "Spectra",
+      "type": "Braid",
+      "lb": 15,
+      "dia_in": 0.008,
+      "dia_mm": 0.19,
+      "source_note": "Strengths, colors, construction, and spool offerings verified against Shimano North America's official PowerPro product page and current product variant feed. Diameters verified against Fisherman's Headquarters' published PowerPro Original Spectra chart; 5-80 lb values were cross-checked against FishUSA.",
+      "search_text": "powerpro spectra braid 15 lb",
+      "spool_sizes_yd": [
+        100,
+        150,
+        300,
+        500,
+        1500,
+        3000
+      ],
+      "product_source_url": "https://fishshop.shimano.com/products/powerpro",
+      "diameter_source_url": "https://fishermansheadquarters.com/products/powerpro-original-spectra-braided-line"
+    },
+    {
+      "id": "powerpro-spectra-braid-20",
+      "brand": "PowerPro",
+      "model": "Spectra",
+      "type": "Braid",
+      "lb": 20,
+      "dia_in": 0.009,
+      "dia_mm": 0.23,
+      "source_note": "Strengths, colors, construction, and spool offerings verified against Shimano North America's official PowerPro product page and current product variant feed. Diameters verified against Fisherman's Headquarters' published PowerPro Original Spectra chart; 5-80 lb values were cross-checked against FishUSA.",
+      "search_text": "powerpro spectra braid 20 lb",
+      "spool_sizes_yd": [
+        100,
+        150,
+        300,
+        500,
+        1500,
+        3000
+      ],
+      "product_source_url": "https://fishshop.shimano.com/products/powerpro",
+      "diameter_source_url": "https://fishermansheadquarters.com/products/powerpro-original-spectra-braided-line"
+    },
+    {
+      "id": "powerpro-spectra-braid-30",
+      "brand": "PowerPro",
+      "model": "Spectra",
+      "type": "Braid",
+      "lb": 30,
+      "dia_in": 0.011,
+      "dia_mm": 0.28,
+      "source_note": "Strengths, colors, construction, and spool offerings verified against Shimano North America's official PowerPro product page and current product variant feed. Diameters verified against Fisherman's Headquarters' published PowerPro Original Spectra chart; 5-80 lb values were cross-checked against FishUSA.",
+      "search_text": "powerpro spectra braid 30 lb",
+      "spool_sizes_yd": [
+        100,
+        150,
+        300,
+        500,
+        1500,
+        3000
+      ],
+      "product_source_url": "https://fishshop.shimano.com/products/powerpro",
+      "diameter_source_url": "https://fishermansheadquarters.com/products/powerpro-original-spectra-braided-line"
+    },
+    {
+      "id": "powerpro-spectra-braid-40",
+      "brand": "PowerPro",
+      "model": "Spectra",
+      "type": "Braid",
+      "lb": 40,
+      "dia_in": 0.012,
+      "dia_mm": 0.32,
+      "source_note": "Strengths, colors, construction, and spool offerings verified against Shimano North America's official PowerPro product page and current product variant feed. Diameters verified against Fisherman's Headquarters' published PowerPro Original Spectra chart; 5-80 lb values were cross-checked against FishUSA.",
+      "search_text": "powerpro spectra braid 40 lb",
+      "spool_sizes_yd": [
+        100,
+        150,
+        300,
+        500,
+        1500,
+        3000
+      ],
+      "product_source_url": "https://fishshop.shimano.com/products/powerpro",
+      "diameter_source_url": "https://fishermansheadquarters.com/products/powerpro-original-spectra-braided-line"
+    },
+    {
+      "id": "powerpro-spectra-braid-50",
+      "brand": "PowerPro",
+      "model": "Spectra",
+      "type": "Braid",
+      "lb": 50,
+      "dia_in": 0.014,
+      "dia_mm": 0.36,
+      "source_note": "Strengths, colors, construction, and spool offerings verified against Shimano North America's official PowerPro product page and current product variant feed. Diameters verified against Fisherman's Headquarters' published PowerPro Original Spectra chart; 5-80 lb values were cross-checked against FishUSA.",
+      "search_text": "powerpro spectra braid 50 lb",
+      "spool_sizes_yd": [
+        100,
+        150,
+        300,
+        500,
+        1500,
+        3000
+      ],
+      "product_source_url": "https://fishshop.shimano.com/products/powerpro",
+      "diameter_source_url": "https://fishermansheadquarters.com/products/powerpro-original-spectra-braided-line"
+    },
+    {
+      "id": "powerpro-spectra-braid-65",
+      "brand": "PowerPro",
+      "model": "Spectra",
+      "type": "Braid",
+      "lb": 65,
+      "dia_in": 0.016,
+      "dia_mm": 0.41,
+      "source_note": "Strengths, colors, construction, and spool offerings verified against Shimano North America's official PowerPro product page and current product variant feed. Diameters verified against Fisherman's Headquarters' published PowerPro Original Spectra chart; 5-80 lb values were cross-checked against FishUSA.",
+      "search_text": "powerpro spectra braid 65 lb",
+      "spool_sizes_yd": [
+        100,
+        150,
+        300,
+        500,
+        1500,
+        3000
+      ],
+      "product_source_url": "https://fishshop.shimano.com/products/powerpro",
+      "diameter_source_url": "https://fishermansheadquarters.com/products/powerpro-original-spectra-braided-line"
+    },
+    {
+      "id": "powerpro-spectra-braid-80",
+      "brand": "PowerPro",
+      "model": "Spectra",
+      "type": "Braid",
+      "lb": 80,
+      "dia_in": 0.017,
+      "dia_mm": 0.43,
+      "source_note": "Strengths, colors, construction, and spool offerings verified against Shimano North America's official PowerPro product page and current product variant feed. Diameters verified against Fisherman's Headquarters' published PowerPro Original Spectra chart; 5-80 lb values were cross-checked against FishUSA.",
+      "search_text": "powerpro spectra braid 80 lb",
+      "spool_sizes_yd": [
+        150,
+        300,
+        500,
+        1500,
+        3000
+      ],
+      "product_source_url": "https://fishshop.shimano.com/products/powerpro",
+      "diameter_source_url": "https://fishermansheadquarters.com/products/powerpro-original-spectra-braided-line"
+    },
+    {
+      "id": "powerpro-spectra-braid-100",
+      "brand": "PowerPro",
+      "model": "Spectra",
+      "type": "Braid",
+      "lb": 100,
+      "dia_in": 0.018,
+      "dia_mm": 0.46,
+      "source_note": "Strengths, colors, construction, and spool offerings verified against Shimano North America's official PowerPro product page and current product variant feed. Diameters verified against Fisherman's Headquarters' published PowerPro Original Spectra chart; 5-80 lb values were cross-checked against FishUSA.",
+      "search_text": "powerpro spectra braid 100 lb",
+      "spool_sizes_yd": [
+        150,
+        300,
+        500,
+        1500,
+        3000
+      ],
+      "product_source_url": "https://fishshop.shimano.com/products/powerpro",
+      "diameter_source_url": "https://fishermansheadquarters.com/products/powerpro-original-spectra-braided-line"
+    },
+    {
+      "id": "powerpro-spectra-braid-150",
+      "brand": "PowerPro",
+      "model": "Spectra",
+      "type": "Braid",
+      "lb": 150,
+      "dia_in": 0.022,
+      "dia_mm": 0.56,
+      "spool_sizes_yd": [
+        300,
+        500,
+        1500,
+        3000
+      ],
+      "product_source_url": "https://fishshop.shimano.com/products/powerpro",
+      "diameter_source_url": "https://fishermansheadquarters.com/products/powerpro-original-spectra-braided-line",
+      "source_note": "Strengths, colors, construction, and spool offerings verified against Shimano North America's official PowerPro product page and current product variant feed. Diameters verified against Fisherman's Headquarters' published PowerPro Original Spectra chart; 5-80 lb values were cross-checked against FishUSA.",
+      "search_text": "powerpro spectra braid 150 lb"
+    },
+    {
+      "id": "daiwa-j-braid-x4-braid-20",
+      "brand": "Daiwa",
+      "model": "J-Braid X4",
+      "type": "Braid",
+      "lb": 20,
+      "dia_in": 0.008,
+      "dia_mm": 0.21,
+      "source_note": "Checked 2026-09-13. published-pair; exact model-specific evidence retained in the source review.",
+      "search_text": "daiwa j-braid x4 braid 20 lb",
+      "role": "mainline",
+      "spool_sizes_yd": [
+        150,
+        300,
+        3000
+      ],
+      "retail_packages": [],
+      "product_source_url": "https://daiwa.us/products/j-braid-braided-line-x4-dark-green",
+      "diameter_source_url": "https://daiwa.us/products/j-braid-braided-line-x4-dark-green",
+      "diameter_basis": "published-pair"
+    },
+    {
+      "id": "seaguar-smackdown-braid-15",
+      "brand": "Seaguar",
+      "model": "Smackdown",
+      "type": "Braid",
+      "lb": 15,
+      "dia_in": 0.009,
+      "dia_mm": 0.235,
+      "source_note": "Verified against Seaguar's current assigned product variants and reviewed source evidence (2026-09-12). Current Stealth Gray chart agrees with all selector diameters. Older retailer references and mono-equivalent marketing copy differ; do not reuse those as diameter specifications. Explicitly scope source to Stealth Gray and ask owners to check their package.",
+      "search_text": "seaguar smackdown braid 15 lb",
+      "spool_sizes_yd": [
+        150,
+        300
+      ],
+      "source_variant_ids": [
+        42857788801243,
+        42857788834011
+      ],
+      "source_skus": [
+        "15SDSG150",
+        "15SDSG300"
+      ],
+      "product_source_url": "https://seaguar.com/products/smackdown",
+      "diameter_source_url": "https://cdn.shopify.com/s/files/1/0646/6548/5531/products/Seaguar_SmackdownGray_SpecChart.jpg?v=1697687420"
+    },
+    {
+      "id": "berkley-trilene-big-game-monofilament-30",
+      "brand": "Berkley",
+      "model": "Trilene Big Game",
+      "type": "Monofilament",
+      "lb": 30,
+      "dia_in": 0.022,
+      "dia_mm": 0.5588,
+      "source_note": "Checked 2026-09-13. published-in; exact model-specific evidence retained in the source review.",
+      "search_text": "berkley trilene big game monofilament 30 lb",
+      "role": "mainline",
+      "spool_sizes_yd": [
+        440
+      ],
+      "retail_packages": [],
+      "product_source_url": "https://www.berkley-fishing.com/products/trilene-big-game-monofilament-quarter-pound-spool",
+      "diameter_source_url": "https://berkleyfishing.eu/products/trilene-big-game-monofilament-1285546",
+      "diameter_basis": "published-in"
+    },
+    {
+      "id": "seaguar-invizx-fluorocarbon-10",
+      "brand": "Seaguar",
+      "model": "InvizX",
+      "type": "Fluorocarbon",
+      "lb": 10,
+      "dia_in": 0.01,
+      "dia_mm": 0.26,
+      "source_note": "Strengths, diameters, and currently offered spool lengths verified against Seaguar's official InvizX product page and product variant feed. The unavailable 25 lb / 600 yd variant was not included.",
+      "search_text": "seaguar invizx fluorocarbon 10 lb",
+      "spool_sizes_yd": [
+        200,
+        600,
+        1000
+      ],
+      "product_source_url": "https://seaguar.com/products/invizx",
+      "diameter_source_url": "https://seaguar.com/products/invizx"
+    },
+    {
+      "id": "yo-zuri-hybrid-copolymer-10",
+      "brand": "Yo-Zuri",
+      "model": "Hybrid",
+      "type": "Copolymer",
+      "lb": 10,
+      "dia_in": 0.012,
+      "dia_mm": 0.308,
+      "source_note": "Checked 2026-09-13. published-pair; exact model-specific evidence retained in the source review.",
+      "search_text": "yo-zuri hybrid copolymer 10 lb",
+      "role": "mainline",
+      "spool_sizes_yd": [
+        275,
+        600
+      ],
+      "retail_packages": [],
+      "product_source_url": "http://www.yo-zuri.com/products/archives/3",
+      "diameter_source_url": "http://www.yo-zuri.com/products/archives/3",
+      "diameter_basis": "published-pair"
+    },
+    {
+      "id": "spro-essential-bronzeye-8x-braid-60",
+      "brand": "SPRO",
+      "model": "Essential Bronzeye 8X",
+      "type": "Braid",
+      "lb": 60,
+      "dia_in": 0.013779528,
+      "dia_mm": 0.35,
+      "source_note": "Checked 2026-09-13. published-mm; exact model-specific evidence retained in the source review.",
+      "search_text": "spro essential bronzeye 8x braid 60 lb",
+      "role": "mainline",
+      "spool_sizes_yd": [
+        164
+      ],
+      "retail_packages": [
+        {
+          "yards": 164,
+          "meters": 150
+        }
+      ],
+      "product_source_url": "https://www.spro.com/products/bronzeye-braid-8x",
+      "diameter_source_url": "https://cdn.shopify.com/s/files/1/0114/8098/9758/products/SBB8X-60MGN150_BronzeyeBraid_8X_60_LB_Green.jpg?v=1755106771",
+      "diameter_basis": "published-mm"
+    },
+    {
+      "id": "sufix-832-advanced-superline-braid-130",
+      "brand": "Sufix",
+      "model": "832 Advanced Superline",
+      "type": "Braid",
+      "role": "mainline",
+      "lb": 130,
+      "dia_in": 0.026,
+      "dia_mm": 0.6604,
+      "spool_sizes_yd": [
+        1200,
+        3000
+      ],
+      "retail_packages": [],
+      "product_source_url": "https://www.rapala.com/us_en/832-advanced-superline",
+      "diameter_source_url": "https://www.rapala.com/us_en/832-advanced-superline",
+      "diameter_basis": "published-in",
+      "source_note": "Checked 2026-09-13. published-in; exact model-specific evidence retained in the source review.",
+      "search_text": "sufix 832 advanced superline braid 130 lb"
+    },
+    {
+      "id": "powerpro-spectra-braid-200",
+      "brand": "PowerPro",
+      "model": "Spectra",
+      "type": "Braid",
+      "lb": 200,
+      "dia_in": 0.03,
+      "dia_mm": 0.76,
+      "spool_sizes_yd": [
+        500,
+        1500,
+        3000
+      ],
+      "product_source_url": "https://fishshop.shimano.com/products/powerpro",
+      "diameter_source_url": "https://fishermansheadquarters.com/products/powerpro-original-spectra-braided-line",
+      "source_note": "Strengths, colors, construction, and spool offerings verified against Shimano North America's official PowerPro product page and current product variant feed. Diameters verified against Fisherman's Headquarters' published PowerPro Original Spectra chart; 5-80 lb values were cross-checked against FishUSA.",
+      "search_text": "powerpro spectra braid 200 lb"
+    },
+    {
+      "id": "line-laboratory:offline-control",
+      "brand": "Offline control",
+      "model": "Measured braid",
+      "type": "Braid",
+      "lb": 20,
+      "dia_in": 0.011811023622047244,
+      "dia_mm": 0.3,
+      "diameter_source": "line_laboratory"
+    }
+  ],
+  "calculationCases": 38912,
+  "recommendationCases": 175,
+  "peHollowFamilies": [
+    "Seaguar Threadlock",
+    "Tasline Hollow Core"
+  ],
+  "calculationsSha256": "08310d6e173f4308dadc7772e353f11ed7a2fde740bc6b179991f656ec6e8f9e",
+  "recommendationsSha256": "c47c3d440b2ff3f3983b1ca026c932de5da0b36122adea5cf309884cdc6dab13"
+}

@@ -64,10 +64,17 @@
           fetchJson("data/line-page-products.json"),
           fetchJson("data/reels.json"),
           fetchJson("data/lines.json"),
-          fetchJson("data/reel-affiliates.json")
+          fetchJson("data/reel-affiliates.json"),
+          fetchJson("data/conventional-guide-reels.json").catch(function() { return []; })
         ]);
         state.product = payload[0] && payload[0].products ? payload[0].products[productId] : null;
-        state.reels = Array.isArray(payload[1]) ? payload[1] : [];
+        var reelIds = new Set();
+        state.reels = (Array.isArray(payload[1]) ? payload[1] : [])
+          .concat(Array.isArray(payload[4]) ? payload[4] : []).filter(function(reel) {
+            if (!reel || !reel.id || reelIds.has(reel.id)) return false;
+            reelIds.add(reel.id);
+            return true;
+          });
         state.lines = Array.isArray(payload[2]) ? payload[2] : [];
         // Choice filtering must not change the calibration medians used by other tools.
         state.calibrationLines = state.lines;
@@ -80,7 +87,9 @@
           return ids.concat(product.excludedLineIds || []);
         }, []));
         state.lines = state.lines.filter(function(line) {
-          return reviewedFamilies.has(JSON.stringify([line.brand, line.model, line.type])) &&
+          // Verified hollow-core records are exact choices, not a new family-wide review exemption.
+          return (line.construction === "hollow-core" ? isVerifiedHollowCore(line)
+            : reviewedFamilies.has(JSON.stringify([line.brand, line.model, line.type]))) &&
             !excludedIds.has(line.id) && line.role !== "leader" && !/leader/i.test(line.type);
         });
         state.affiliateData = payload[3] || null;
@@ -323,6 +332,7 @@
 
     function applyPreload() {
       var params = new URLSearchParams(location.search);
+      if (state.product.defaultReelType === "conventional") state.reelType = "conventional";
       var requestedLine = params.get("line") || "";
       var requestedLb = positiveNumber(params.get("lb"));
       state.selectedLine = state.productLines.find(function(line) { return line.id === requestedLine; }) ||
@@ -335,6 +345,7 @@
       var defaultSpool = positiveNumber(state.product.defaultSpoolYards);
       state.selectedSpoolYards = offered.indexOf(requestedSpool) >= 0
         ? requestedSpool
+        : state.selectedLine.construction === "hollow-core" ? 0
         : offered.indexOf(defaultSpool) >= 0
           ? defaultSpool
           : offered[0];
@@ -342,7 +353,7 @@
       var requestedReel = params.get("reel") || "";
       state.selectedReel = state.reels.find(function(reel) { return reel.id === requestedReel && selectableReel(reel); }) || null;
       if (state.selectedReel) {
-        state.reelType = isBaitcaster(state.selectedReel) ? "baitcasting" : "spinning";
+        state.reelType = reelType(state.selectedReel);
         state.reelBrand = state.selectedReel.brand || "";
         state.reelModel = state.selectedReel.model || "";
       }
@@ -361,8 +372,8 @@
       state.capacityOnly = (params.get("mode") || state.product.defaultMode) === "capacity";
 
       var requestedBacking = params.get("backingLine") || state.product.defaultBackingLineId;
-      state.selectedBackingLine = state.lines.find(function(line) {
-        return line.id === requestedBacking && normalizedType(line.type) === "monofilament" && isLineReady(line);
+      state.selectedBackingLine = backingCandidates().find(function(line) {
+        return line.id === requestedBacking;
       }) || null;
       if (state.selectedBackingLine) {
         state.backingBrand = state.selectedBackingLine.brand || "";
@@ -454,25 +465,30 @@
 
     function populateSpools() {
       var spools = offeredSpools(state.selectedLine);
-      if (spools.indexOf(state.selectedSpoolYards) < 0) state.selectedSpoolYards = spools[0] || 0;
+      var hollow = state.selectedLine.construction === "hollow-core";
+      if (spools.indexOf(state.selectedSpoolYards) < 0) state.selectedSpoolYards = hollow ? 0 : spools[0] || 0;
       fillSelect(el.spool, spools.map(function(yards) {
         var pack = (state.selectedLine.retail_packages || []).find(function(item) { return item.yards === yards; });
-        return { value: String(yards), label: (pack ? pack.meters + " m (about " + formatYards(yards) + ")" : formatYards(yards)) + " retail spool" };
-      }), "No verified spool length", String(state.selectedSpoolYards || ""));
-      el.spool.options[0].disabled = spools.length > 0;
+        return { value: String(yards), label: (Number(pack && pack.meters) > 0 ? pack.meters + " m (about " + formatYards(yards) + ")" : formatYards(yards)) + " retail spool" };
+      }), hollow && spools.length ? "Choose a verified package" : "No verified spool length", String(state.selectedSpoolYards || ""));
+      el.spool.options[0].disabled = !hollow && spools.length > 0;
       renderSelectedLineOffer();
     }
 
     function renderSelectedLineOffer() {
       if (!el.selectedLineOffer) return;
-      var offer = state.selectedLine && state.selectedSpoolYards > 0 && global.ReelCalcAffiliateLinks
+      var risk = conventionalShoppingRisk(activeReel(), state.selectedLine, state.capacityOnly ? null : state.selectedBackingLine);
+      var warning = conventionalShoppingWarningHtml(risk);
+      var resolved = capacityOnlyResult(activeReel(), state.selectedLine);
+      var capacityShoppingAllowed = !resolved || global.ReelCalcCapacityPages.present(resolved).affiliate_capacity_eligible === true;
+      var offer = capacityShoppingAllowed && !(risk && risk.shoppingHold) && state.selectedLine && state.selectedSpoolYards > 0 && global.ReelCalcAffiliateLinks
         ? global.ReelCalcAffiliateLinks.buildRecommendedLineOffer({ affiliateData: state.affiliateData, line: state.selectedLine, spoolYards: state.selectedSpoolYards })
         : null;
-      el.selectedLineOffer.hidden = !offer;
-      el.selectedLineOffer.innerHTML = offer
+      el.selectedLineOffer.hidden = !offer && !warning;
+      el.selectedLineOffer.innerHTML = warning + (offer
         ? lineOfferLink(offer, state.selectedLine, "mainline", state.selectedSpoolYards, "rcSelectedLineCta") +
           '<p class="rc-disclosure">As an Amazon Associate, ReelCalc earns from qualifying purchases. Check the strength and spool length before buying.</p>'
-        : "";
+        : "");
       if (offer) bindLineOfferLinks(el.selectedLineOffer, null, "line_selection");
     }
 
@@ -486,7 +502,7 @@
       if (!line) return;
       state.selectedLine = line;
       var spools = offeredSpools(line);
-      if (spools.indexOf(state.selectedSpoolYards) < 0) state.selectedSpoolYards = spools[0] || 0;
+      if (spools.indexOf(state.selectedSpoolYards) < 0) state.selectedSpoolYards = state.selectedLine.construction === "hollow-core" ? 0 : spools[0] || 0;
       populateStrengths();
       populateSpools();
       updateSelectedLineSummary();
@@ -494,7 +510,7 @@
       renderDiameterIntelligence();
       renderSwitchComparison(false);
       renderRecommendation();
-      if (el.examples.dataset.exampleMode === "capacity") renderExamples();
+      renderExamples();
       setSuggestedWorkingAmount(false);
       if (shouldTrack) {
         track("line_page_strength_selected", Object.assign(baseEventParameters(), selectedLineParameters()));
@@ -509,7 +525,7 @@
         return;
       }
       el.selectedLine.innerHTML = "<strong>" + escapeHtml(lineLabel(line)) + "</strong><br>" +
-        formatDiameter(line);
+        formatDiameter(line) + hollowCoreWarningHtml(line, "main");
       Array.from(root.querySelectorAll("[data-select-line]")).forEach(function(button) {
         var selected = button.dataset.selectLine === line.id;
         button.disabled = false;
@@ -520,18 +536,25 @@
 
     function readyReels() {
       return state.reels.filter(function(reel) {
-        return selectableReel(reel) && (state.reelType === "baitcasting" ? isBaitcaster(reel) : isSpinningReel(reel));
+        return selectableReel(reel) && reelType(reel) === state.reelType;
       });
+    }
+
+    function isConventionalReel(reel) {
+      return /conventional|trolling|overhead/i.test(String(reel && (reel.reel_type || reel.reel_category) || ""));
     }
 
     function isBaitcaster(reel) {
       var type = String(reel && reel.reel_type || "").toLowerCase();
-      return type.indexOf("baitcast") >= 0 || String(reel && reel.source_file || "").toLowerCase().indexOf("baitcaster") >= 0;
+      return !isConventionalReel(reel) && (type.indexOf("baitcast") >= 0 || String(reel && reel.source_file || "").toLowerCase().indexOf("baitcaster") >= 0);
     }
 
     function isSpinningReel(reel) {
-      var type = String(reel && reel.reel_type || "").toLowerCase();
-      return !isBaitcaster(reel) && type.indexOf("conventional") < 0 && type.indexOf("trolling") < 0;
+      return !isBaitcaster(reel) && !isConventionalReel(reel);
+    }
+
+    function reelType(reel) {
+      return isConventionalReel(reel) ? "conventional" : isBaitcaster(reel) ? "baitcasting" : "spinning";
     }
 
     function populateReelSelectors() {
@@ -554,6 +577,14 @@
     }
 
     function updateReelTypeButtons() {
+      if (!el.reelType.querySelector('[data-reel-type="conventional"]')) {
+        var button = document.createElement("button");
+        button.type = "button";
+        button.dataset.reelType = "conventional";
+        button.textContent = "Conventional";
+        button.style.gridColumn = "1 / -1";
+        el.reelType.appendChild(button);
+      }
       Array.from(el.reelType.querySelectorAll("[data-reel-type]")).forEach(function(button) {
         button.setAttribute("aria-pressed", button.dataset.reelType === state.reelType ? "true" : "false");
       });
@@ -593,8 +624,20 @@
 
     function backingCandidates() {
       return state.lines.filter(function(line) {
-        return isLineReady(line) && normalizedType(line.type) === "monofilament" && Number(line.lb) <= 40;
+        return isLineReady(line) && ["monofilament", "braid"].indexOf(normalizedType(line.type)) >= 0;
       }).sort(compareLines);
+    }
+
+    function updateBackingWarning() {
+      var warning = state.capacityOnly ? "" : hollowCoreWarningHtml(state.selectedBackingLine, "backing");
+      if (!el.backingWarning && warning) {
+        el.backingWarning = document.createElement("div");
+        el.backingControls.appendChild(el.backingWarning);
+      }
+      if (el.backingWarning) {
+        el.backingWarning.innerHTML = warning;
+        el.backingWarning.hidden = !warning;
+      }
     }
 
     function populateReplacementLines() {
@@ -632,6 +675,8 @@
 
     function updateCalculateState() {
       renderGuideLinks();
+      updateBackingWarning();
+      renderSelectedLineOffer();
       var resolved = capacityOnlyResult(activeReel(), state.selectedLine);
       var view = resolved && global.ReelCalcCapacityPages.present(resolved);
       if (state.capacityOnly && (!activeReel() || !state.selectedLine)) el.workingYards.value = "";
@@ -703,9 +748,9 @@
         result.workingYards = result.fullCapacity;
         state.lastResult = null;
         el.results.hidden = false;
-        el.results.innerHTML = pages.html(result.capacityResult);
+        el.results.innerHTML = pages.html(result.capacityResult) + conventionalShoppingWarningHtml(result.shoppingRisk) + hollowCoreWarningHtml(result.line, "main");
         var assessment = pages.assessment(result.capacityResult, state.selectedSpoolYards);
-        if (assessment) {
+        if (assessment && !(result.shoppingRisk && result.shoppingRisk.shoppingHold)) {
           el.results.innerHTML += '<p>Selected retail spool: ' + formatYards(state.selectedSpoolYards) + '. ' +
             (assessment.spool_enough ? 'Estimated amount left: ' + formatYards(assessment.spare_yards) : 'Estimated shortfall: ' + formatYards(assessment.shortfall_yards)) + '.</p>';
           var offer = global.ReelCalcAffiliateLinks?.buildRecommendedLineOffer({affiliateData:state.affiliateData, line:state.selectedLine, requiredYards:result.capacityResult.capacity_yards, spoolYards:state.selectedSpoolYards});
@@ -763,7 +808,8 @@
       el.results.innerHTML = '<div class="rc-result-head"><span class="rc-eyebrow">Your ReelCalc setup</span><h3>' +
         escapeHtml(lineLabel(result.line)) + " on " + escapeHtml(reelLabel(result.reel)) +
         '</h3><p>' + escapeHtml(planSummary) + '</p></div>' +
-        ratingWarning + '<div class="rc-result-grid">' +
+        ratingWarning + conventionalShoppingWarningHtml(result.shoppingRisk) + hollowCoreWarningHtml(result.line, "main") +
+        (state.capacityOnly ? "" : hollowCoreWarningHtml(result.backingLine, "backing")) + '<div class="rc-result-grid">' +
           '<div class="rc-result-metric"><span>Estimated full spool</span><strong>' + capacityDisplay + "</strong></div>" +
           '<div class="rc-result-metric"><span>' + (state.capacityOnly ? 'Full-spool amount' : 'Planned main line') + '</span><strong>' + formatYards(result.workingYards) + '</strong><small>' + escapeHtml(lineLabel(result.line)) + "</small></div>" +
           '<div class="rc-result-metric"><span>Calculated backing</span><strong>' + backingDisplay + "</strong></div>" +
@@ -804,9 +850,14 @@
       var spoolYards = positiveNumber(options.spoolYards);
       var workingYards = positiveNumber(options.workingYards);
       var backingLine = options.backingLine;
+      var shoppingRisk = conventionalShoppingRisk(reel, line);
       var resolved = capacityOnlyResult(reel, line, options.capacityOnly === true);
-      if (resolved) return {ok:global.ReelCalcCapacityPages.present(resolved).numeric_available,
-        capacityResult:resolved, reel:reel, line:line, fullCapacity:resolved.capacity_yards};
+      if (resolved) {
+        var capacityResult = {ok:global.ReelCalcCapacityPages.present(resolved).numeric_available,
+          capacityResult:resolved, reel:reel, line:line, fullCapacity:resolved.capacity_yards};
+        if (shoppingRisk) capacityResult.shoppingRisk = shoppingRisk;
+        return capacityResult;
+      }
       if (!reel || !isReelReady(reel)) return { ok: false, message: "Choose a listed reel or enter a valid capacity rating." };
       if (!line || !isLineReady(line)) return { ok: false, message: "Choose a line strength with verified diameter data." };
       if (!spoolYards) return { ok: false, message: "Choose a verified retail spool length." };
@@ -820,6 +871,7 @@
         : null;
       var needsBacking = !options.capacityOnly && workingYards < capacity * (1 - 1e-10);
       var overCapacity = workingYards > capacity * (1 + 1e-10);
+      if (needsBacking && !shoppingRisk) shoppingRisk = conventionalShoppingRisk(reel, backingLine);
       var backing = null;
       var backingRange = null;
       if (needsBacking && backingLine && isLineReady(backingLine)) {
@@ -864,6 +916,7 @@
           : "This retail spool supports one " + formatYards(workingYards) + " working fill, with about " + formatYards(leftoverYards) + " remaining."
         : "This retail spool is about " + formatYards(shortfallYards) + " short of the chosen working-line amount. Select a larger offered spool or reduce the plan.";
       var offer = global.ReelCalcAffiliateLinks && global.ReelCalcAffiliateLinks.buildRecommendedLineOffer
+        && !(shoppingRisk && shoppingRisk.shoppingHold)
         ? global.ReelCalcAffiliateLinks.buildRecommendedLineOffer({
             affiliateData: state.affiliateData,
             line: line,
@@ -872,7 +925,7 @@
           })
         : null;
 
-      return {
+      var result = {
         ok: true,
         reel: reel,
         line: line,
@@ -896,6 +949,16 @@
         offer: offer,
         wizardUrl: wizardUrl(reel, line, workingYards, spoolYards)
       };
+      if (shoppingRisk) {
+        result.shoppingRisk = shoppingRisk;
+        if (shoppingRisk.shoppingHold) {
+          result.assessmentLabel = "Shopping paused";
+          result.assessmentTone = "warning";
+          result.assessmentText = shoppingRisk.shoppingMessage;
+          result.efficiencyText = shoppingRisk.shoppingMessage;
+        }
+      }
+      return result;
     }
 
     function setupAssessment(context) {
@@ -985,6 +1048,10 @@
           result.reel.manualRating ? manualRatingNote(result.reel, result.line, result.backingLine) : "",
           "Estimate from ReelCalc.com"
         ].join("\n");
+        var hollowWarnings = [hollowCoreWarning(result.line), result.needsBacking ? hollowCoreWarning(result.backingLine) : ""].filter(Boolean);
+        if (hollowWarnings.length) text += "\n" + Array.from(new Set(hollowWarnings)).join("\n");
+        if (result.shoppingRisk) text += "\n" + [result.shoppingRisk.title, result.shoppingRisk.referenceMessage,
+          result.shoppingRisk.message, result.shoppingRisk.shoppingMessage, result.shoppingRisk.limitation].filter(Boolean).join("\n");
         copyText(text).then(function() {
           copy.textContent = "Copied";
           window.setTimeout(function() { copy.textContent = "Copy Setup"; }, 1400);
@@ -996,7 +1063,7 @@
       var selected = state.selectedLine;
       if (!selected) return;
       var comparable = uniqueProductStrengths(state.lines.filter(function(line) {
-        return isLineReady(line) &&
+        return isLineReady(line) && line.recommendation_eligible !== false &&
           normalizedType(line.type) === normalizedType(selected.type) &&
           Number(line.lb) === Number(selected.lb) &&
           !sameProduct(line, selected);
@@ -1035,7 +1102,8 @@
       if (!selected) return [];
       var seen = new Set();
       return state.lines.filter(function(line) {
-        return isLineReady(line) && normalizedType(line.type) === normalizedType(selected.type) && !sameProduct(line, selected);
+        return isLineReady(line) && line.recommendation_eligible !== false &&
+          normalizedType(line.type) === normalizedType(selected.type) && !sameProduct(line, selected);
       }).sort(function(a, b) {
         return Math.abs(Number(a.dia_in) - Number(selected.dia_in)) - Math.abs(Number(b.dia_in) - Number(selected.dia_in)) || compareLines(a, b);
       }).filter(function(line) {
@@ -1082,6 +1150,9 @@
         el.switchResult.innerHTML = '<p>' + escapeHtml(lineLabel(current)) + '</p>' + global.ReelCalcCapacityPages.html(currentResult) +
           '<p>' + escapeHtml(lineLabel(replacement)) + '</p>' + global.ReelCalcCapacityPages.html(replacementResult);
       }
+      el.switchResult.innerHTML += conventionalShoppingWarningHtml(conventionalShoppingRisk(reel, current)) +
+        conventionalShoppingWarningHtml(conventionalShoppingRisk(reel, replacement)) +
+        hollowCoreWarningHtml(current, "main") + hollowCoreWarningHtml(replacement, "comparison");
       el.replacementWizard.href = wizardUrl(reel, replacement, state.capacityOnly ? 0 : positiveNumber(el.workingYards.value), 0);
       el.replacementWizard.hidden = false;
       el.replacementWizard.onclick = function() {
@@ -1109,6 +1180,10 @@
         el.recommendation.textContent = "Choose a reel above for a size-aware starting range.";
         return;
       }
+      if (isConventionalReel(state.selectedReel)) {
+        el.recommendation.textContent = "A dependable capacity-based starting range is not available for this conventional reel.";
+        return;
+      }
       if (!global.ReelCalcRecommendations || typeof global.ReelCalcRecommendations.recommendSetups !== "function") {
         el.recommendation.textContent = "The recommendation engine is unavailable. Use the verified chart and your rod, lure, cover, and target fish as the guide.";
         return;
@@ -1116,14 +1191,14 @@
       var setups = global.ReelCalcRecommendations.recommendSetups({
         reel: state.selectedReel,
         capacityOnly: state.capacityOnly,
-        lines: state.lines,
+        lines: state.lines.filter(function(line) { return line.recommendation_eligible !== false; }),
         fishingType: el.fishingType.value,
         priority: el.priority.value,
         calculateFullSpoolCapacity: function(reel, line) { return fullCapacity(reel, line); }
       });
       var material = normalizedType(state.selectedLine && state.selectedLine.type);
       var relevant = setups.filter(function(setup) {
-        return setup.line && normalizedType(setup.line.type) === material;
+        return setup.line && setup.line.recommendation_eligible !== false && normalizedType(setup.line.type) === material;
       }).slice(0, 3);
       if (!relevant.length) {
         el.recommendation.innerHTML = "<strong>No comfortable match found.</strong><br>This reel and fishing choice do not produce a reliable " + escapeHtml(material) + " starting point in the current recommendation engine.";
@@ -1149,7 +1224,7 @@
     }
 
     function closestProductLine(targetLb) {
-      return state.productLines.slice().sort(function(a, b) {
+      return state.productLines.filter(function(line) { return line.recommendation_eligible !== false; }).sort(function(a, b) {
         return Math.abs(Number(a.lb) - targetLb) - Math.abs(Number(b.lb) - targetLb) || Number(a.lb) - Number(b.lb);
       })[0] || null;
     }
@@ -1165,17 +1240,19 @@
         return true;
       }).map(function(example) {
         var reel = state.reels.find(function(item) { return item.id === example.reelId; });
-        var line = capacityExamples ? state.selectedLine : state.lines.find(function(item) { return item.id === example.lineId; });
-        if (!reel || !line || (!isReelReady(reel) && !(capacityExamples && global.ReelCalcCapacityPages?.enabled())) || !isLineReady(line)) return "";
-        if (capacityExamples) {
+        var capacityExample = capacityExamples || isConventionalReel(reel);
+        var line = capacityExample ? state.selectedLine : state.lines.find(function(item) { return item.id === example.lineId; });
+        if (!reel || !line || (!isReelReady(reel) && !(capacityExample && global.ReelCalcCapacityPages?.enabled())) || !isLineReady(line)) return "";
+        if (capacityExample) {
+          var shoppingWarning = conventionalShoppingWarningHtml(conventionalShoppingRisk(reel, line));
           var resolved = capacityOnlyResult(reel, line, true);
-          if (resolved) return '<article class="rc-example-card" data-plan-reel="' + escapeHtml(reel.id) + '"><h3>' + escapeHtml(reelLabel(reel)) + '</h3>' + global.ReelCalcCapacityPages.html(resolved) +
+          if (resolved) return '<article class="rc-example-card" data-plan-reel="' + escapeHtml(reel.id) + '"><h3>' + escapeHtml(reelLabel(reel)) + '</h3>' + global.ReelCalcCapacityPages.html(resolved) + shoppingWarning + hollowCoreWarningHtml(line, "main") +
             '<div class="rc-example-actions"><a class="rc-button rc-button-secondary" href="' + escapeHtml(wizardUrl(reel, line, 0, 0)) + '" data-example-reel="' + escapeHtml(reel.id) + '" data-example-line="' + escapeHtml(line.id) + '">Set Up This Reel</a></div></article>';
           var capacity = fullCapacity(reel, line);
           if (!(capacity > 0) || !Number.isFinite(capacity)) return "";
           return '<article class="rc-example-card rc-capacity-card" data-plan-reel="' + escapeHtml(reel.id) + '"><h3>' + escapeHtml(reelLabel(reel)) +
             '</h3><p class="rc-example-line">' + escapeHtml(lineLabel(line)) + '</p><p class="rc-example-capacity"><span>Estimated full capacity</span><strong>' + formatYards(capacity) +
-            '</strong><span>With no backing underneath</span></p>' +
+            '</strong><span>With no backing underneath</span></p>' + shoppingWarning + hollowCoreWarningHtml(line, "main") +
             (capacity < 50 ? '<p class="rc-example-caution">Low estimated capacity. Consider a thinner line or larger reel.</p>' : '') +
             '<div class="rc-example-actions"><a class="rc-button rc-button-secondary" href="' + escapeHtml(wizardUrl(reel, line, 0, 0)) +
             '" data-example-reel="' + escapeHtml(reel.id) + '" data-example-line="' + escapeHtml(line.id) + '">Set Up This Reel</a></div></article>';
@@ -1198,7 +1275,8 @@
           examplePlanRow("Working main line", formatYards(result.workingYards), "The " + lineLabel(line) + " used for casting and fishing in this plan" + (result.needsBacking && result.backingLine ? ", on top of the backing." : ".")) +
           examplePlanRow("Backing underneath", backingValue, backingExplanation) +
           examplePlanRow("Retail spool", formatYards(result.spoolYards), result.spoolEnoughForPlan ? "The package of " + lineLabel(line) + ". After this one working fill, " + formatYards(result.leftoverYards) + " stays on the package, not on the reel." : "This package is " + formatYards(result.shortfallYards) + " short of the working-line amount. Choose a larger spool.") +
-          '</dl><div class="rc-example-actions"><a class="rc-button rc-button-secondary" href="' + escapeHtml(result.wizardUrl) + '" data-example-reel="' + escapeHtml(reel.id) + '" data-example-line="' + escapeHtml(line.id) + '">Build This Setup</a>' +
+          '</dl>' + hollowCoreWarningHtml(line, "main") + (result.needsBacking ? hollowCoreWarningHtml(backingLine, "backing") : "") +
+          '<div class="rc-example-actions"><a class="rc-button rc-button-secondary" href="' + escapeHtml(result.wizardUrl) + '" data-example-reel="' + escapeHtml(reel.id) + '" data-example-line="' + escapeHtml(line.id) + '">Build This Setup</a>' +
           (result.assessmentTone === "success" ? lineOfferLink(result.offer, line, "mainline", result.spoolYards) + lineOfferLink(backingLineOffer(result), backingLine, "backing", 0) : "") + '</div></article>';
       }).filter(Boolean);
       el.examples.innerHTML = cards.length ? cards.join("") : "<p>Calculated examples are temporarily unavailable.</p>";
@@ -1224,7 +1302,10 @@
     }
 
     function backingLineOffer(result) {
-      if (result.assessmentTone !== "success" || !result.needsBacking || !result.backingLine || !(result.backingYards > 0) || !global.ReelCalcAffiliateLinks) return null;
+      // Backing volume inherits the hollow mainline's packing uncertainty.
+      if (result.line && result.line.construction === "hollow-core") return null;
+      var risk = result.shoppingRisk || conventionalShoppingRisk(result.reel, result.line, result.backingLine);
+      if ((risk && risk.shoppingHold) || result.assessmentTone !== "success" || !result.needsBacking || !result.backingLine || !(result.backingYards > 0) || !global.ReelCalcAffiliateLinks) return null;
       var offer = global.ReelCalcAffiliateLinks.buildRecommendedLineOffer({ affiliateData: state.affiliateData, line: result.backingLine, requiredYards: result.backingYards });
       if (offer && offer.matchType === "generic_search") {
         // Backing package lengths aren't verified here; search by exact product and strength.
@@ -1306,6 +1387,34 @@
 
     function isLineReady(line) {
       return !!(global.ReelCalcCore && global.ReelCalcCore.isLineReady && global.ReelCalcCore.isLineReady(line));
+    }
+
+    function isVerifiedHollowCore(line) {
+      return isLineReady(line) && isBraid(line) && line.construction === "hollow-core" &&
+        line.recommendation_eligible === false &&
+        (line.calibration_eligible === false || line.reference_calibration_eligible === false) &&
+        line.diameter_source === "manufacturer" && !!line.product_source_url && !!line.diameter_source_url;
+    }
+
+    function conventionalShoppingRisk(reel, line, backingLine) {
+      var assess = global.ReelCalcCore.assessConventionalShoppingRisk;
+      return assess ? assess(reel, line) || assess(reel, backingLine) : null;
+    }
+
+    function conventionalShoppingWarningHtml(risk) {
+      if (!risk || !risk.warning) return "";
+      return '<div class="rc-notice rc-rating-warning" data-conventional-shopping-warning><strong>' + escapeHtml(risk.title) + '</strong><p>' +
+        escapeHtml(risk.referenceMessage) + '</p><p>' + escapeHtml(risk.message) + '</p><p>' + escapeHtml(risk.shoppingMessage) + '</p><p>' +
+        escapeHtml(risk.limitation) + '</p><a href="' + escapeHtml(risk.sourceUrl) + '" target="_blank" rel="noopener noreferrer">' + escapeHtml(risk.sourceLabel) + '</a></div>';
+    }
+
+    function hollowCoreWarning(line) {
+      return global.ReelCalcCore.hollowCoreWarning ? global.ReelCalcCore.hollowCoreWarning(line) : "";
+    }
+
+    function hollowCoreWarningHtml(line, role) {
+      var warning = hollowCoreWarning(line);
+      return warning ? '<p class="rc-notice" data-hollow-core-warning="' + escapeHtml(role) + '">' + escapeHtml(warning) + '</p>' : "";
     }
 
     function isBraid(line) {
@@ -1530,7 +1639,7 @@
           state.reelSource = "database";
           state.selectedReel = reel;
           updateReelSource();
-          state.reelType = isBaitcaster(reel) ? "baitcasting" : "spinning";
+          state.reelType = reelType(reel);
           state.reelBrand = reel.brand;
           state.reelModel = reel.model;
           updateReelTypeButtons();

@@ -1,0 +1,2515 @@
+{
+  "auditedAt": "2026-12-10T15:31:25.609Z",
+  "passed": true,
+  "method": "Local Playwright browser checks of generated production pages using the actual shared runtime and local manufacturer-image originals. No live site or account was opened.",
+  "viewportWidths": [
+    390,
+    1440
+  ],
+  "runtimeEvidence": [
+    {
+      "file": "js/calculator-core.js",
+      "sha256": "e34087e90db3e1990bc5f6314ccbd3164e8b10c410bbadeb54617a2d3fe25378"
+    },
+    {
+      "file": "js/line-page-engine.js",
+      "sha256": "11de37255c35c02ce97e31097e3a56d07aadf8c6731ad05c605246c518f0d668"
+    },
+    {
+      "file": "js/affiliate-links.js",
+      "sha256": "1a5fa45b249fe8a61ed7a6a60c563a813191ddea4e4ffbf5b7fdd015049ad7fe"
+    },
+    {
+      "file": "css/line-page-embed.css",
+      "sha256": "b4f7c313b71458fb09350ce3856ce978e034141dc6da210832900fbc999f689e"
+    }
+  ],
+  "results": [
+    {
+      "id": "cortland-c16",
+      "width": 390,
+      "mode": "imported",
+      "initial": {
+        "heading": [
+          "Cortland C16 Super Braid"
+        ],
+        "image": {
+          "loaded": true,
+          "naturalWidth": 3000,
+          "url": "http://127.0.0.1:60347/assets/line-products/cortland-c16/manufacturer.jpg"
+        },
+        "productIds": [
+          "cortland-c16-super-braid-braid-40",
+          "cortland-c16-super-braid-braid-60",
+          "cortland-c16-super-braid-braid-80",
+          "cortland-c16-super-braid-braid-100",
+          "cortland-c16-super-braid-braid-130",
+          "cortland-c16-super-braid-braid-200",
+          "cortland-c16-super-braid-braid-300"
+        ],
+        "selectedPackageYards": 0,
+        "initialOfferCount": 0,
+        "defaultReelType": "conventional",
+        "conventionalSelector": true,
+        "warning": "Hollow-core braid capacity is estimated using the manufacturer's published diameter. Actual capacity may vary with braid construction, spooling tension and compression. Confirm final spool fill before cutting line or purchasing bulk quantities.",
+        "overflow": false,
+        "invalidPackageLabel": false,
+        "packageLinks": [
+          "https://www.amazon.com/s?k=Cortland+C16+Super+Braid+40+lb+braided+fishing+line+600+yard+spool&tag=reelcalc-20",
+          "https://www.amazon.com/s?k=Cortland+C16+Super+Braid+40+lb+braided+fishing+line+1500+yard+spool&tag=reelcalc-20",
+          "https://www.amazon.com/s?k=Cortland+C16+Super+Braid+40+lb+braided+fishing+line+3500+yard+spool&tag=reelcalc-20",
+          "https://www.amazon.com/s?k=Cortland+C16+Super+Braid+40+lb+braided+fishing+line+5000+yard+spool&tag=reelcalc-20",
+          "https://www.amazon.com/s?k=Cortland+C16+Super+Braid+60+lb+braided+fishing+line+600+yard+spool&tag=reelcalc-20",
+          "https://www.amazon.com/s?k=Cortland+C16+Super+Braid+60+lb+braided+fishing+line+1500+yard+spool&tag=reelcalc-20",
+          "https://www.amazon.com/s?k=Cortland+C16+Super+Braid+60+lb+braided+fishing+line+3500+yard+spool&tag=reelcalc-20",
+          "https://www.amazon.com/s?k=Cortland+C16+Super+Braid+60+lb+braided+fishing+line+5000+yard+spool&tag=reelcalc-20",
+          "https://www.amazon.com/s?k=Cortland+C16+Super+Braid+80+lb+braided+fishing+line+600+yard+spool&tag=reelcalc-20",
+          "https://www.amazon.com/s?k=Cortland+C16+Super+Braid+80+lb+braided+fishing+line+1500+yard+spool&tag=reelcalc-20",
+          "https://www.amazon.com/s?k=Cortland+C16+Super+Braid+80+lb+braided+fishing+line+3500+yard+spool&tag=reelcalc-20",
+          "https://www.amazon.com/s?k=Cortland+C16+Super+Braid+80+lb+braided+fishing+line+5000+yard+spool&tag=reelcalc-20",
+          "https://www.amazon.com/s?k=Cortland+C16+Super+Braid+100+lb+braided+fishing+line+600+yard+spool&tag=reelcalc-20",
+          "https://www.amazon.com/s?k=Cortland+C16+Super+Braid+100+lb+braided+fishing+line+1500+yard+spool&tag=reelcalc-20",
+          "https://www.amazon.com/s?k=Cortland+C16+Super+Braid+100+lb+braided+fishing+line+3500+yard+spool&tag=reelcalc-20",
+          "https://www.amazon.com/s?k=Cortland+C16+Super+Braid+100+lb+braided+fishing+line+5000+yard+spool&tag=reelcalc-20",
+          "https://www.amazon.com/s?k=Cortland+C16+Super+Braid+130+lb+braided+fishing+line+600+yard+spool&tag=reelcalc-20",
+          "https://www.amazon.com/s?k=Cortland+C16+Super+Braid+130+lb+braided+fishing+line+1500+yard+spool&tag=reelcalc-20",
+          "https://www.amazon.com/s?k=Cortland+C16+Super+Braid+130+lb+braided+fishing+line+3500+yard+spool&tag=reelcalc-20",
+          "https://www.amazon.com/s?k=Cortland+C16+Super+Braid+130+lb+braided+fishing+line+5000+yard+spool&tag=reelcalc-20",
+          "https://www.amazon.com/s?k=Cortland+C16+Super+Braid+200+lb+braided+fishing+line+600+yard+spool&tag=reelcalc-20",
+          "https://www.amazon.com/s?k=Cortland+C16+Super+Braid+200+lb+braided+fishing+line+1200+yard+spool&tag=reelcalc-20",
+          "https://www.amazon.com/s?k=Cortland+C16+Super+Braid+200+lb+braided+fishing+line+2500+yard+spool&tag=reelcalc-20",
+          "https://www.amazon.com/s?k=Cortland+C16+Super+Braid+300+lb+braided+fishing+line+2400+yard+spool&tag=reelcalc-20"
+        ],
+        "rawChart": [
+          {
+            "id": "cortland-c16-super-braid-braid-40",
+            "cells": [
+              ".011",
+              ".279",
+              "600 yd, 1500 yd, 3500 yd, 5000 yd / White"
+            ]
+          },
+          {
+            "id": "cortland-c16-super-braid-braid-60",
+            "cells": [
+              ".014",
+              ".356",
+              "600 yd, 1500 yd, 3500 yd, 5000 yd / White"
+            ]
+          },
+          {
+            "id": "cortland-c16-super-braid-braid-80",
+            "cells": [
+              ".016",
+              ".406",
+              "600 yd, 1500 yd, 3500 yd, 5000 yd / White"
+            ]
+          },
+          {
+            "id": "cortland-c16-super-braid-braid-100",
+            "cells": [
+              ".018",
+              ".457",
+              "600 yd, 1500 yd, 3500 yd, 5000 yd / White"
+            ]
+          },
+          {
+            "id": "cortland-c16-super-braid-braid-130",
+            "cells": [
+              ".020",
+              ".508",
+              "600 yd, 1500 yd, 3500 yd, 5000 yd / White"
+            ]
+          },
+          {
+            "id": "cortland-c16-super-braid-braid-200",
+            "cells": [
+              ".026",
+              ".660",
+              "600 yd, 1200 yd, 2500 yd / White"
+            ]
+          },
+          {
+            "id": "cortland-c16-super-braid-braid-300",
+            "cells": [
+              ".036",
+              ".914",
+              "2400 yd / White"
+            ]
+          }
+        ],
+        "title": "Cortland C16 Super Braid Diameter Chart & Topshot Guide",
+        "canonical": "https://www.reelcalc.com/lines/p/cortland-c16-diameter-capacity-guide",
+        "commerceVisible": false,
+        "productSchema": false
+      },
+      "calculations": [
+        {
+          "id": "cortland-c16-super-braid-braid-40",
+          "diameter": 0.011,
+          "ok": true,
+          "actual": 4082.644628099174,
+          "expected": 4082.644628099174,
+          "warning": "Hollow-core braid capacity is estimated using the manufacturer's published diameter. Actual capacity may vary with braid construction, spooling tension and compression. Confirm final spool fill before cutting line or purchasing bulk quantities.",
+          "overflow": false
+        },
+        {
+          "id": "cortland-c16-super-braid-braid-60",
+          "diameter": 0.014,
+          "ok": true,
+          "actual": 2520.408163265306,
+          "expected": 2520.408163265306,
+          "warning": "Hollow-core braid capacity is estimated using the manufacturer's published diameter. Actual capacity may vary with braid construction, spooling tension and compression. Confirm final spool fill before cutting line or purchasing bulk quantities.",
+          "overflow": false
+        },
+        {
+          "id": "cortland-c16-super-braid-braid-80",
+          "diameter": 0.016,
+          "ok": true,
+          "actual": 1929.6875,
+          "expected": 1929.6875,
+          "warning": "Hollow-core braid capacity is estimated using the manufacturer's published diameter. Actual capacity may vary with braid construction, spooling tension and compression. Confirm final spool fill before cutting line or purchasing bulk quantities.",
+          "overflow": false
+        },
+        {
+          "id": "cortland-c16-super-braid-braid-100",
+          "diameter": 0.018,
+          "ok": true,
+          "actual": 1524.6913580246915,
+          "expected": 1524.6913580246915,
+          "warning": "Hollow-core braid capacity is estimated using the manufacturer's published diameter. Actual capacity may vary with braid construction, spooling tension and compression. Confirm final spool fill before cutting line or purchasing bulk quantities.",
+          "overflow": false
+        },
+        {
+          "id": "cortland-c16-super-braid-braid-130",
+          "diameter": 0.02,
+          "ok": true,
+          "actual": 1235,
+          "expected": 1235,
+          "warning": "Hollow-core braid capacity is estimated using the manufacturer's published diameter. Actual capacity may vary with braid construction, spooling tension and compression. Confirm final spool fill before cutting line or purchasing bulk quantities.",
+          "overflow": false
+        },
+        {
+          "id": "cortland-c16-super-braid-braid-200",
+          "diameter": 0.026,
+          "ok": true,
+          "actual": 730.7692307692308,
+          "expected": 730.7692307692308,
+          "warning": "Hollow-core braid capacity is estimated using the manufacturer's published diameter. Actual capacity may vary with braid construction, spooling tension and compression. Confirm final spool fill before cutting line or purchasing bulk quantities.",
+          "overflow": false
+        },
+        {
+          "id": "cortland-c16-super-braid-braid-300",
+          "diameter": 0.036,
+          "ok": true,
+          "actual": 381.17283950617286,
+          "expected": 381.17283950617286,
+          "warning": "Hollow-core braid capacity is estimated using the manufacturer's published diameter. Actual capacity may vary with braid construction, spooling tension and compression. Confirm final spool fill before cutting line or purchasing bulk quantities.",
+          "overflow": false
+        }
+      ],
+      "pageErrors": [],
+      "failedLocalRequests": [],
+      "screenshot": {
+        "file": "previews/line-pages/cortland-c16-imported-390.png",
+        "sha256": "e41928cb40c53fdbf19d90af41e9808261585710456b58959738002a5049f39c"
+      },
+      "sourcePack": {
+        "file": "research/line-pages/cortland-c16.json",
+        "sha256": "b7b9b79fa028b4f54df8d54a1ad93a227c878190ec1b2cf819d7a7d841414fde"
+      },
+      "component": {
+        "file": "components/line-pages/cortland-c16.html",
+        "sha256": "5c4c3402dcf5c9e60493ee56423958e2f59e0bfc7bdc1f30dd3a124177f600be"
+      },
+      "fixture": {
+        "file": "previews/line-pages/cortland-c16-imported.html",
+        "sha256": "92b14ed983e0a5fe481f2e719150a468bcc98d87832d5fc6baaafe2bd83f92bb"
+      }
+    },
+    {
+      "id": "cortland-c16",
+      "width": 1440,
+      "mode": "imported",
+      "initial": {
+        "heading": [
+          "Cortland C16 Super Braid"
+        ],
+        "image": {
+          "loaded": true,
+          "naturalWidth": 3000,
+          "url": "http://127.0.0.1:60347/assets/line-products/cortland-c16/manufacturer.jpg"
+        },
+        "productIds": [
+          "cortland-c16-super-braid-braid-40",
+          "cortland-c16-super-braid-braid-60",
+          "cortland-c16-super-braid-braid-80",
+          "cortland-c16-super-braid-braid-100",
+          "cortland-c16-super-braid-braid-130",
+          "cortland-c16-super-braid-braid-200",
+          "cortland-c16-super-braid-braid-300"
+        ],
+        "selectedPackageYards": 0,
+        "initialOfferCount": 0,
+        "defaultReelType": "conventional",
+        "conventionalSelector": true,
+        "warning": "Hollow-core braid capacity is estimated using the manufacturer's published diameter. Actual capacity may vary with braid construction, spooling tension and compression. Confirm final spool fill before cutting line or purchasing bulk quantities.",
+        "overflow": false,
+        "invalidPackageLabel": false,
+        "packageLinks": [
+          "https://www.amazon.com/s?k=Cortland+C16+Super+Braid+40+lb+braided+fishing+line+600+yard+spool&tag=reelcalc-20",
+          "https://www.amazon.com/s?k=Cortland+C16+Super+Braid+40+lb+braided+fishing+line+1500+yard+spool&tag=reelcalc-20",
+          "https://www.amazon.com/s?k=Cortland+C16+Super+Braid+40+lb+braided+fishing+line+3500+yard+spool&tag=reelcalc-20",
+          "https://www.amazon.com/s?k=Cortland+C16+Super+Braid+40+lb+braided+fishing+line+5000+yard+spool&tag=reelcalc-20",
+          "https://www.amazon.com/s?k=Cortland+C16+Super+Braid+60+lb+braided+fishing+line+600+yard+spool&tag=reelcalc-20",
+          "https://www.amazon.com/s?k=Cortland+C16+Super+Braid+60+lb+braided+fishing+line+1500+yard+spool&tag=reelcalc-20",
+          "https://www.amazon.com/s?k=Cortland+C16+Super+Braid+60+lb+braided+fishing+line+3500+yard+spool&tag=reelcalc-20",
+          "https://www.amazon.com/s?k=Cortland+C16+Super+Braid+60+lb+braided+fishing+line+5000+yard+spool&tag=reelcalc-20",
+          "https://www.amazon.com/s?k=Cortland+C16+Super+Braid+80+lb+braided+fishing+line+600+yard+spool&tag=reelcalc-20",
+          "https://www.amazon.com/s?k=Cortland+C16+Super+Braid+80+lb+braided+fishing+line+1500+yard+spool&tag=reelcalc-20",
+          "https://www.amazon.com/s?k=Cortland+C16+Super+Braid+80+lb+braided+fishing+line+3500+yard+spool&tag=reelcalc-20",
+          "https://www.amazon.com/s?k=Cortland+C16+Super+Braid+80+lb+braided+fishing+line+5000+yard+spool&tag=reelcalc-20",
+          "https://www.amazon.com/s?k=Cortland+C16+Super+Braid+100+lb+braided+fishing+line+600+yard+spool&tag=reelcalc-20",
+          "https://www.amazon.com/s?k=Cortland+C16+Super+Braid+100+lb+braided+fishing+line+1500+yard+spool&tag=reelcalc-20",
+          "https://www.amazon.com/s?k=Cortland+C16+Super+Braid+100+lb+braided+fishing+line+3500+yard+spool&tag=reelcalc-20",
+          "https://www.amazon.com/s?k=Cortland+C16+Super+Braid+100+lb+braided+fishing+line+5000+yard+spool&tag=reelcalc-20",
+          "https://www.amazon.com/s?k=Cortland+C16+Super+Braid+130+lb+braided+fishing+line+600+yard+spool&tag=reelcalc-20",
+          "https://www.amazon.com/s?k=Cortland+C16+Super+Braid+130+lb+braided+fishing+line+1500+yard+spool&tag=reelcalc-20",
+          "https://www.amazon.com/s?k=Cortland+C16+Super+Braid+130+lb+braided+fishing+line+3500+yard+spool&tag=reelcalc-20",
+          "https://www.amazon.com/s?k=Cortland+C16+Super+Braid+130+lb+braided+fishing+line+5000+yard+spool&tag=reelcalc-20",
+          "https://www.amazon.com/s?k=Cortland+C16+Super+Braid+200+lb+braided+fishing+line+600+yard+spool&tag=reelcalc-20",
+          "https://www.amazon.com/s?k=Cortland+C16+Super+Braid+200+lb+braided+fishing+line+1200+yard+spool&tag=reelcalc-20",
+          "https://www.amazon.com/s?k=Cortland+C16+Super+Braid+200+lb+braided+fishing+line+2500+yard+spool&tag=reelcalc-20",
+          "https://www.amazon.com/s?k=Cortland+C16+Super+Braid+300+lb+braided+fishing+line+2400+yard+spool&tag=reelcalc-20"
+        ],
+        "rawChart": [
+          {
+            "id": "cortland-c16-super-braid-braid-40",
+            "cells": [
+              ".011",
+              ".279",
+              "600 yd, 1500 yd, 3500 yd, 5000 yd / White"
+            ]
+          },
+          {
+            "id": "cortland-c16-super-braid-braid-60",
+            "cells": [
+              ".014",
+              ".356",
+              "600 yd, 1500 yd, 3500 yd, 5000 yd / White"
+            ]
+          },
+          {
+            "id": "cortland-c16-super-braid-braid-80",
+            "cells": [
+              ".016",
+              ".406",
+              "600 yd, 1500 yd, 3500 yd, 5000 yd / White"
+            ]
+          },
+          {
+            "id": "cortland-c16-super-braid-braid-100",
+            "cells": [
+              ".018",
+              ".457",
+              "600 yd, 1500 yd, 3500 yd, 5000 yd / White"
+            ]
+          },
+          {
+            "id": "cortland-c16-super-braid-braid-130",
+            "cells": [
+              ".020",
+              ".508",
+              "600 yd, 1500 yd, 3500 yd, 5000 yd / White"
+            ]
+          },
+          {
+            "id": "cortland-c16-super-braid-braid-200",
+            "cells": [
+              ".026",
+              ".660",
+              "600 yd, 1200 yd, 2500 yd / White"
+            ]
+          },
+          {
+            "id": "cortland-c16-super-braid-braid-300",
+            "cells": [
+              ".036",
+              ".914",
+              "2400 yd / White"
+            ]
+          }
+        ],
+        "title": "Cortland C16 Super Braid Diameter Chart & Topshot Guide",
+        "canonical": "https://www.reelcalc.com/lines/p/cortland-c16-diameter-capacity-guide",
+        "commerceVisible": false,
+        "productSchema": false
+      },
+      "calculations": [
+        {
+          "id": "cortland-c16-super-braid-braid-40",
+          "diameter": 0.011,
+          "ok": true,
+          "actual": 4082.644628099174,
+          "expected": 4082.644628099174,
+          "warning": "Hollow-core braid capacity is estimated using the manufacturer's published diameter. Actual capacity may vary with braid construction, spooling tension and compression. Confirm final spool fill before cutting line or purchasing bulk quantities.",
+          "overflow": false
+        },
+        {
+          "id": "cortland-c16-super-braid-braid-60",
+          "diameter": 0.014,
+          "ok": true,
+          "actual": 2520.408163265306,
+          "expected": 2520.408163265306,
+          "warning": "Hollow-core braid capacity is estimated using the manufacturer's published diameter. Actual capacity may vary with braid construction, spooling tension and compression. Confirm final spool fill before cutting line or purchasing bulk quantities.",
+          "overflow": false
+        },
+        {
+          "id": "cortland-c16-super-braid-braid-80",
+          "diameter": 0.016,
+          "ok": true,
+          "actual": 1929.6875,
+          "expected": 1929.6875,
+          "warning": "Hollow-core braid capacity is estimated using the manufacturer's published diameter. Actual capacity may vary with braid construction, spooling tension and compression. Confirm final spool fill before cutting line or purchasing bulk quantities.",
+          "overflow": false
+        },
+        {
+          "id": "cortland-c16-super-braid-braid-100",
+          "diameter": 0.018,
+          "ok": true,
+          "actual": 1524.6913580246915,
+          "expected": 1524.6913580246915,
+          "warning": "Hollow-core braid capacity is estimated using the manufacturer's published diameter. Actual capacity may vary with braid construction, spooling tension and compression. Confirm final spool fill before cutting line or purchasing bulk quantities.",
+          "overflow": false
+        },
+        {
+          "id": "cortland-c16-super-braid-braid-130",
+          "diameter": 0.02,
+          "ok": true,
+          "actual": 1235,
+          "expected": 1235,
+          "warning": "Hollow-core braid capacity is estimated using the manufacturer's published diameter. Actual capacity may vary with braid construction, spooling tension and compression. Confirm final spool fill before cutting line or purchasing bulk quantities.",
+          "overflow": false
+        },
+        {
+          "id": "cortland-c16-super-braid-braid-200",
+          "diameter": 0.026,
+          "ok": true,
+          "actual": 730.7692307692308,
+          "expected": 730.7692307692308,
+          "warning": "Hollow-core braid capacity is estimated using the manufacturer's published diameter. Actual capacity may vary with braid construction, spooling tension and compression. Confirm final spool fill before cutting line or purchasing bulk quantities.",
+          "overflow": false
+        },
+        {
+          "id": "cortland-c16-super-braid-braid-300",
+          "diameter": 0.036,
+          "ok": true,
+          "actual": 381.17283950617286,
+          "expected": 381.17283950617286,
+          "warning": "Hollow-core braid capacity is estimated using the manufacturer's published diameter. Actual capacity may vary with braid construction, spooling tension and compression. Confirm final spool fill before cutting line or purchasing bulk quantities.",
+          "overflow": false
+        }
+      ],
+      "pageErrors": [],
+      "failedLocalRequests": [],
+      "screenshot": {
+        "file": "previews/line-pages/cortland-c16-imported-1440.png",
+        "sha256": "92d3e5ec312cb7621c83a76488c96dc7ae2e00f240148b6a65b6dc4cf56179e8"
+      },
+      "sourcePack": {
+        "file": "research/line-pages/cortland-c16.json",
+        "sha256": "b7b9b79fa028b4f54df8d54a1ad93a227c878190ec1b2cf819d7a7d841414fde"
+      },
+      "component": {
+        "file": "components/line-pages/cortland-c16.html",
+        "sha256": "5c4c3402dcf5c9e60493ee56423958e2f59e0bfc7bdc1f30dd3a124177f600be"
+      },
+      "fixture": {
+        "file": "previews/line-pages/cortland-c16-imported.html",
+        "sha256": "92b14ed983e0a5fe481f2e719150a468bcc98d87832d5fc6baaafe2bd83f92bb"
+      }
+    },
+    {
+      "id": "cortland-c12",
+      "width": 390,
+      "mode": "imported",
+      "initial": {
+        "heading": [
+          "Cortland C12 Super Braid"
+        ],
+        "image": {
+          "loaded": true,
+          "naturalWidth": 2000,
+          "url": "http://127.0.0.1:60347/assets/line-products/cortland-c12/manufacturer.jpg"
+        },
+        "productIds": [
+          "cortland-c12-super-braid-braid-60",
+          "cortland-c12-super-braid-braid-80",
+          "cortland-c12-super-braid-braid-100",
+          "cortland-c12-super-braid-braid-130"
+        ],
+        "selectedPackageYards": 0,
+        "initialOfferCount": 0,
+        "defaultReelType": "conventional",
+        "conventionalSelector": true,
+        "warning": "Hollow-core braid capacity is estimated using the manufacturer's published diameter. Actual capacity may vary with braid construction, spooling tension and compression. Confirm final spool fill before cutting line or purchasing bulk quantities.",
+        "overflow": false,
+        "invalidPackageLabel": false,
+        "packageLinks": [
+          "https://www.amazon.com/s?k=Cortland+C12+Super+Braid+60+lb+braided+fishing+line+600+yard+spool&tag=reelcalc-20",
+          "https://www.amazon.com/s?k=Cortland+C12+Super+Braid+60+lb+braided+fishing+line+1500+yard+spool&tag=reelcalc-20",
+          "https://www.amazon.com/s?k=Cortland+C12+Super+Braid+60+lb+braided+fishing+line+3500+yard+spool&tag=reelcalc-20",
+          "https://www.amazon.com/s?k=Cortland+C12+Super+Braid+60+lb+braided+fishing+line+5000+yard+spool&tag=reelcalc-20",
+          "https://www.amazon.com/s?k=Cortland+C12+Super+Braid+80+lb+braided+fishing+line+600+yard+spool&tag=reelcalc-20",
+          "https://www.amazon.com/s?k=Cortland+C12+Super+Braid+80+lb+braided+fishing+line+1500+yard+spool&tag=reelcalc-20",
+          "https://www.amazon.com/s?k=Cortland+C12+Super+Braid+80+lb+braided+fishing+line+3500+yard+spool&tag=reelcalc-20",
+          "https://www.amazon.com/s?k=Cortland+C12+Super+Braid+80+lb+braided+fishing+line+5000+yard+spool&tag=reelcalc-20",
+          "https://www.amazon.com/s?k=Cortland+C12+Super+Braid+100+lb+braided+fishing+line+600+yard+spool&tag=reelcalc-20",
+          "https://www.amazon.com/s?k=Cortland+C12+Super+Braid+100+lb+braided+fishing+line+1500+yard+spool&tag=reelcalc-20",
+          "https://www.amazon.com/s?k=Cortland+C12+Super+Braid+100+lb+braided+fishing+line+3500+yard+spool&tag=reelcalc-20",
+          "https://www.amazon.com/s?k=Cortland+C12+Super+Braid+100+lb+braided+fishing+line+5000+yard+spool&tag=reelcalc-20",
+          "https://www.amazon.com/s?k=Cortland+C12+Super+Braid+130+lb+braided+fishing+line+600+yard+spool&tag=reelcalc-20",
+          "https://www.amazon.com/s?k=Cortland+C12+Super+Braid+130+lb+braided+fishing+line+1500+yard+spool&tag=reelcalc-20",
+          "https://www.amazon.com/s?k=Cortland+C12+Super+Braid+130+lb+braided+fishing+line+3500+yard+spool&tag=reelcalc-20",
+          "https://www.amazon.com/s?k=Cortland+C12+Super+Braid+130+lb+braided+fishing+line+5000+yard+spool&tag=reelcalc-20"
+        ],
+        "rawChart": [
+          {
+            "id": "cortland-c12-super-braid-braid-60",
+            "cells": [
+              ".013",
+              ".330",
+              "600 yd, 1500 yd, 3500 yd, 5000 yd / WHITE"
+            ]
+          },
+          {
+            "id": "cortland-c12-super-braid-braid-80",
+            "cells": [
+              ".015",
+              ".381",
+              "600 yd, 1500 yd, 3500 yd, 5000 yd / WHITE"
+            ]
+          },
+          {
+            "id": "cortland-c12-super-braid-braid-100",
+            "cells": [
+              ".018",
+              ".457",
+              "600 yd, 1500 yd, 3500 yd, 5000 yd / WHITE"
+            ]
+          },
+          {
+            "id": "cortland-c12-super-braid-braid-130",
+            "cells": [
+              ".020",
+              ".508",
+              "600 yd, 1500 yd, 3500 yd, 5000 yd / WHITE"
+            ]
+          }
+        ],
+        "title": "Cortland C12 Super Braid Diameter Chart & Topshot Guide",
+        "canonical": "https://www.reelcalc.com/lines/p/cortland-c12-diameter-capacity-guide",
+        "commerceVisible": false,
+        "productSchema": false
+      },
+      "calculations": [
+        {
+          "id": "cortland-c12-super-braid-braid-60",
+          "diameter": 0.013,
+          "ok": true,
+          "actual": 2923.0769230769233,
+          "expected": 2923.0769230769233,
+          "warning": "Hollow-core braid capacity is estimated using the manufacturer's published diameter. Actual capacity may vary with braid construction, spooling tension and compression. Confirm final spool fill before cutting line or purchasing bulk quantities.",
+          "overflow": false
+        },
+        {
+          "id": "cortland-c12-super-braid-braid-80",
+          "diameter": 0.015,
+          "ok": true,
+          "actual": 2195.5555555555557,
+          "expected": 2195.5555555555557,
+          "warning": "Hollow-core braid capacity is estimated using the manufacturer's published diameter. Actual capacity may vary with braid construction, spooling tension and compression. Confirm final spool fill before cutting line or purchasing bulk quantities.",
+          "overflow": false
+        },
+        {
+          "id": "cortland-c12-super-braid-braid-100",
+          "diameter": 0.018,
+          "ok": true,
+          "actual": 1524.6913580246915,
+          "expected": 1524.6913580246915,
+          "warning": "Hollow-core braid capacity is estimated using the manufacturer's published diameter. Actual capacity may vary with braid construction, spooling tension and compression. Confirm final spool fill before cutting line or purchasing bulk quantities.",
+          "overflow": false
+        },
+        {
+          "id": "cortland-c12-super-braid-braid-130",
+          "diameter": 0.02,
+          "ok": true,
+          "actual": 1235,
+          "expected": 1235,
+          "warning": "Hollow-core braid capacity is estimated using the manufacturer's published diameter. Actual capacity may vary with braid construction, spooling tension and compression. Confirm final spool fill before cutting line or purchasing bulk quantities.",
+          "overflow": false
+        }
+      ],
+      "pageErrors": [],
+      "failedLocalRequests": [],
+      "screenshot": {
+        "file": "previews/line-pages/cortland-c12-imported-390.png",
+        "sha256": "699245bc43449ad345347d136991f8a37f0ef20e2b26c58d03a6719d2876fe2b"
+      },
+      "sourcePack": {
+        "file": "research/line-pages/cortland-c12.json",
+        "sha256": "9e78a9d004afc8eec39042926bd11d8fad5973a158d9e7dc2ce98e37382d070a"
+      },
+      "component": {
+        "file": "components/line-pages/cortland-c12.html",
+        "sha256": "3676e769c785796789e2971647def2deae01f2d4b48bee35335e07af328412fb"
+      },
+      "fixture": {
+        "file": "previews/line-pages/cortland-c12-imported.html",
+        "sha256": "d7991d984ff4b018bb1db37ac8115ff71f7b871fe4d15579558b473ded4a552b"
+      }
+    },
+    {
+      "id": "cortland-c12",
+      "width": 1440,
+      "mode": "imported",
+      "initial": {
+        "heading": [
+          "Cortland C12 Super Braid"
+        ],
+        "image": {
+          "loaded": true,
+          "naturalWidth": 2000,
+          "url": "http://127.0.0.1:60347/assets/line-products/cortland-c12/manufacturer.jpg"
+        },
+        "productIds": [
+          "cortland-c12-super-braid-braid-60",
+          "cortland-c12-super-braid-braid-80",
+          "cortland-c12-super-braid-braid-100",
+          "cortland-c12-super-braid-braid-130"
+        ],
+        "selectedPackageYards": 0,
+        "initialOfferCount": 0,
+        "defaultReelType": "conventional",
+        "conventionalSelector": true,
+        "warning": "Hollow-core braid capacity is estimated using the manufacturer's published diameter. Actual capacity may vary with braid construction, spooling tension and compression. Confirm final spool fill before cutting line or purchasing bulk quantities.",
+        "overflow": false,
+        "invalidPackageLabel": false,
+        "packageLinks": [
+          "https://www.amazon.com/s?k=Cortland+C12+Super+Braid+60+lb+braided+fishing+line+600+yard+spool&tag=reelcalc-20",
+          "https://www.amazon.com/s?k=Cortland+C12+Super+Braid+60+lb+braided+fishing+line+1500+yard+spool&tag=reelcalc-20",
+          "https://www.amazon.com/s?k=Cortland+C12+Super+Braid+60+lb+braided+fishing+line+3500+yard+spool&tag=reelcalc-20",
+          "https://www.amazon.com/s?k=Cortland+C12+Super+Braid+60+lb+braided+fishing+line+5000+yard+spool&tag=reelcalc-20",
+          "https://www.amazon.com/s?k=Cortland+C12+Super+Braid+80+lb+braided+fishing+line+600+yard+spool&tag=reelcalc-20",
+          "https://www.amazon.com/s?k=Cortland+C12+Super+Braid+80+lb+braided+fishing+line+1500+yard+spool&tag=reelcalc-20",
+          "https://www.amazon.com/s?k=Cortland+C12+Super+Braid+80+lb+braided+fishing+line+3500+yard+spool&tag=reelcalc-20",
+          "https://www.amazon.com/s?k=Cortland+C12+Super+Braid+80+lb+braided+fishing+line+5000+yard+spool&tag=reelcalc-20",
+          "https://www.amazon.com/s?k=Cortland+C12+Super+Braid+100+lb+braided+fishing+line+600+yard+spool&tag=reelcalc-20",
+          "https://www.amazon.com/s?k=Cortland+C12+Super+Braid+100+lb+braided+fishing+line+1500+yard+spool&tag=reelcalc-20",
+          "https://www.amazon.com/s?k=Cortland+C12+Super+Braid+100+lb+braided+fishing+line+3500+yard+spool&tag=reelcalc-20",
+          "https://www.amazon.com/s?k=Cortland+C12+Super+Braid+100+lb+braided+fishing+line+5000+yard+spool&tag=reelcalc-20",
+          "https://www.amazon.com/s?k=Cortland+C12+Super+Braid+130+lb+braided+fishing+line+600+yard+spool&tag=reelcalc-20",
+          "https://www.amazon.com/s?k=Cortland+C12+Super+Braid+130+lb+braided+fishing+line+1500+yard+spool&tag=reelcalc-20",
+          "https://www.amazon.com/s?k=Cortland+C12+Super+Braid+130+lb+braided+fishing+line+3500+yard+spool&tag=reelcalc-20",
+          "https://www.amazon.com/s?k=Cortland+C12+Super+Braid+130+lb+braided+fishing+line+5000+yard+spool&tag=reelcalc-20"
+        ],
+        "rawChart": [
+          {
+            "id": "cortland-c12-super-braid-braid-60",
+            "cells": [
+              ".013",
+              ".330",
+              "600 yd, 1500 yd, 3500 yd, 5000 yd / WHITE"
+            ]
+          },
+          {
+            "id": "cortland-c12-super-braid-braid-80",
+            "cells": [
+              ".015",
+              ".381",
+              "600 yd, 1500 yd, 3500 yd, 5000 yd / WHITE"
+            ]
+          },
+          {
+            "id": "cortland-c12-super-braid-braid-100",
+            "cells": [
+              ".018",
+              ".457",
+              "600 yd, 1500 yd, 3500 yd, 5000 yd / WHITE"
+            ]
+          },
+          {
+            "id": "cortland-c12-super-braid-braid-130",
+            "cells": [
+              ".020",
+              ".508",
+              "600 yd, 1500 yd, 3500 yd, 5000 yd / WHITE"
+            ]
+          }
+        ],
+        "title": "Cortland C12 Super Braid Diameter Chart & Topshot Guide",
+        "canonical": "https://www.reelcalc.com/lines/p/cortland-c12-diameter-capacity-guide",
+        "commerceVisible": false,
+        "productSchema": false
+      },
+      "calculations": [
+        {
+          "id": "cortland-c12-super-braid-braid-60",
+          "diameter": 0.013,
+          "ok": true,
+          "actual": 2923.0769230769233,
+          "expected": 2923.0769230769233,
+          "warning": "Hollow-core braid capacity is estimated using the manufacturer's published diameter. Actual capacity may vary with braid construction, spooling tension and compression. Confirm final spool fill before cutting line or purchasing bulk quantities.",
+          "overflow": false
+        },
+        {
+          "id": "cortland-c12-super-braid-braid-80",
+          "diameter": 0.015,
+          "ok": true,
+          "actual": 2195.5555555555557,
+          "expected": 2195.5555555555557,
+          "warning": "Hollow-core braid capacity is estimated using the manufacturer's published diameter. Actual capacity may vary with braid construction, spooling tension and compression. Confirm final spool fill before cutting line or purchasing bulk quantities.",
+          "overflow": false
+        },
+        {
+          "id": "cortland-c12-super-braid-braid-100",
+          "diameter": 0.018,
+          "ok": true,
+          "actual": 1524.6913580246915,
+          "expected": 1524.6913580246915,
+          "warning": "Hollow-core braid capacity is estimated using the manufacturer's published diameter. Actual capacity may vary with braid construction, spooling tension and compression. Confirm final spool fill before cutting line or purchasing bulk quantities.",
+          "overflow": false
+        },
+        {
+          "id": "cortland-c12-super-braid-braid-130",
+          "diameter": 0.02,
+          "ok": true,
+          "actual": 1235,
+          "expected": 1235,
+          "warning": "Hollow-core braid capacity is estimated using the manufacturer's published diameter. Actual capacity may vary with braid construction, spooling tension and compression. Confirm final spool fill before cutting line or purchasing bulk quantities.",
+          "overflow": false
+        }
+      ],
+      "pageErrors": [],
+      "failedLocalRequests": [],
+      "screenshot": {
+        "file": "previews/line-pages/cortland-c12-imported-1440.png",
+        "sha256": "0101a3b0883501c84d74daa11ee7b8100c2e3bf248db5e084fd77a3b50d7a01d"
+      },
+      "sourcePack": {
+        "file": "research/line-pages/cortland-c12.json",
+        "sha256": "9e78a9d004afc8eec39042926bd11d8fad5973a158d9e7dc2ce98e37382d070a"
+      },
+      "component": {
+        "file": "components/line-pages/cortland-c12.html",
+        "sha256": "3676e769c785796789e2971647def2deae01f2d4b48bee35335e07af328412fb"
+      },
+      "fixture": {
+        "file": "previews/line-pages/cortland-c12-imported.html",
+        "sha256": "d7991d984ff4b018bb1db37ac8115ff71f7b871fe4d15579558b473ded4a552b"
+      }
+    },
+    {
+      "id": "seaguar-threadlock",
+      "width": 390,
+      "mode": "imported",
+      "initial": {
+        "heading": [
+          "Seaguar Threadlock"
+        ],
+        "image": {
+          "loaded": true,
+          "naturalWidth": 2400,
+          "url": "http://127.0.0.1:60347/assets/line-products/seaguar-threadlock/manufacturer.png"
+        },
+        "productIds": [
+          "seaguar-threadlock-braid-50",
+          "seaguar-threadlock-braid-60",
+          "seaguar-threadlock-braid-80",
+          "seaguar-threadlock-braid-100",
+          "seaguar-threadlock-braid-130"
+        ],
+        "selectedPackageYards": 0,
+        "initialOfferCount": 0,
+        "defaultReelType": "conventional",
+        "conventionalSelector": true,
+        "warning": "Hollow-core braid capacity is estimated using the manufacturer's published diameter. Actual capacity may vary with braid construction, spooling tension and compression. Confirm final spool fill before cutting line or purchasing bulk quantities.",
+        "overflow": false,
+        "invalidPackageLabel": false,
+        "packageLinks": [
+          "https://www.amazon.com/s?k=Seaguar+Threadlock+50+lb+braided+fishing+line+600+yard+spool&tag=reelcalc-20",
+          "https://www.amazon.com/s?k=Seaguar+Threadlock+50+lb+braided+fishing+line+2500+yard+spool&tag=reelcalc-20",
+          "https://www.amazon.com/s?k=Seaguar+Threadlock+50+lb+braided+fishing+line+600+yard+spool&tag=reelcalc-20",
+          "https://www.amazon.com/s?k=Seaguar+Threadlock+50+lb+braided+fishing+line+2500+yard+spool&tag=reelcalc-20",
+          "https://www.amazon.com/s?k=Seaguar+Threadlock+60+lb+braided+fishing+line+600+yard+spool&tag=reelcalc-20",
+          "https://www.amazon.com/s?k=Seaguar+Threadlock+60+lb+braided+fishing+line+2500+yard+spool&tag=reelcalc-20",
+          "https://www.amazon.com/s?k=Seaguar+Threadlock+60+lb+braided+fishing+line+600+yard+spool&tag=reelcalc-20",
+          "https://www.amazon.com/s?k=Seaguar+Threadlock+60+lb+braided+fishing+line+2500+yard+spool&tag=reelcalc-20",
+          "https://www.amazon.com/s?k=Seaguar+Threadlock+80+lb+braided+fishing+line+600+yard+spool&tag=reelcalc-20",
+          "https://www.amazon.com/s?k=Seaguar+Threadlock+80+lb+braided+fishing+line+2500+yard+spool&tag=reelcalc-20",
+          "https://www.amazon.com/s?k=Seaguar+Threadlock+80+lb+braided+fishing+line+600+yard+spool&tag=reelcalc-20",
+          "https://www.amazon.com/s?k=Seaguar+Threadlock+80+lb+braided+fishing+line+2500+yard+spool&tag=reelcalc-20",
+          "https://www.amazon.com/s?k=Seaguar+Threadlock+100+lb+braided+fishing+line+600+yard+spool&tag=reelcalc-20",
+          "https://www.amazon.com/s?k=Seaguar+Threadlock+100+lb+braided+fishing+line+2500+yard+spool&tag=reelcalc-20",
+          "https://www.amazon.com/s?k=Seaguar+Threadlock+100+lb+braided+fishing+line+600+yard+spool&tag=reelcalc-20",
+          "https://www.amazon.com/s?k=Seaguar+Threadlock+100+lb+braided+fishing+line+2500+yard+spool&tag=reelcalc-20",
+          "https://www.amazon.com/s?k=Seaguar+Threadlock+130+lb+braided+fishing+line+600+yard+spool&tag=reelcalc-20",
+          "https://www.amazon.com/s?k=Seaguar+Threadlock+130+lb+braided+fishing+line+2500+yard+spool&tag=reelcalc-20",
+          "https://www.amazon.com/s?k=Seaguar+Threadlock+130+lb+braided+fishing+line+600+yard+spool&tag=reelcalc-20",
+          "https://www.amazon.com/s?k=Seaguar+Threadlock+130+lb+braided+fishing+line+2500+yard+spool&tag=reelcalc-20"
+        ],
+        "rawChart": [
+          {
+            "id": "seaguar-threadlock-braid-50",
+            "cells": [
+              ".015",
+              ".370",
+              "600 yd, 2500 yd"
+            ]
+          },
+          {
+            "id": "seaguar-threadlock-braid-60",
+            "cells": [
+              ".016",
+              ".405",
+              "600 yd, 2500 yd"
+            ]
+          },
+          {
+            "id": "seaguar-threadlock-braid-80",
+            "cells": [
+              ".019",
+              ".470",
+              "600 yd, 2500 yd"
+            ]
+          },
+          {
+            "id": "seaguar-threadlock-braid-100",
+            "cells": [
+              ".020",
+              ".520",
+              "600 yd, 2500 yd"
+            ]
+          },
+          {
+            "id": "seaguar-threadlock-braid-130",
+            "cells": [
+              ".022",
+              ".570",
+              "600 yd, 2500 yd"
+            ]
+          }
+        ],
+        "title": "Seaguar Threadlock Diameter Chart & Topshot Guide",
+        "canonical": "https://www.reelcalc.com/lines/p/seaguar-threadlock-diameter-capacity-guide",
+        "commerceVisible": false,
+        "productSchema": false
+      },
+      "calculations": [
+        {
+          "id": "seaguar-threadlock-braid-50",
+          "diameter": 0.015,
+          "ok": true,
+          "actual": 2195.5555555555557,
+          "expected": 2195.5555555555557,
+          "warning": "Hollow-core braid capacity is estimated using the manufacturer's published diameter. Actual capacity may vary with braid construction, spooling tension and compression. Confirm final spool fill before cutting line or purchasing bulk quantities.",
+          "overflow": false
+        },
+        {
+          "id": "seaguar-threadlock-braid-60",
+          "diameter": 0.016,
+          "ok": true,
+          "actual": 1929.6875,
+          "expected": 1929.6875,
+          "warning": "Hollow-core braid capacity is estimated using the manufacturer's published diameter. Actual capacity may vary with braid construction, spooling tension and compression. Confirm final spool fill before cutting line or purchasing bulk quantities.",
+          "overflow": false
+        },
+        {
+          "id": "seaguar-threadlock-braid-80",
+          "diameter": 0.019,
+          "ok": true,
+          "actual": 1368.421052631579,
+          "expected": 1368.421052631579,
+          "warning": "Hollow-core braid capacity is estimated using the manufacturer's published diameter. Actual capacity may vary with braid construction, spooling tension and compression. Confirm final spool fill before cutting line or purchasing bulk quantities.",
+          "overflow": false
+        },
+        {
+          "id": "seaguar-threadlock-braid-100",
+          "diameter": 0.02,
+          "ok": true,
+          "actual": 1235,
+          "expected": 1235,
+          "warning": "Hollow-core braid capacity is estimated using the manufacturer's published diameter. Actual capacity may vary with braid construction, spooling tension and compression. Confirm final spool fill before cutting line or purchasing bulk quantities.",
+          "overflow": false
+        },
+        {
+          "id": "seaguar-threadlock-braid-130",
+          "diameter": 0.022,
+          "ok": true,
+          "actual": 1020.6611570247935,
+          "expected": 1020.6611570247935,
+          "warning": "Hollow-core braid capacity is estimated using the manufacturer's published diameter. Actual capacity may vary with braid construction, spooling tension and compression. Confirm final spool fill before cutting line or purchasing bulk quantities.",
+          "overflow": false
+        }
+      ],
+      "pageErrors": [],
+      "failedLocalRequests": [],
+      "screenshot": {
+        "file": "previews/line-pages/seaguar-threadlock-imported-390.png",
+        "sha256": "256d218f1a98f93b660d1a433da9c7fff44ed0217e6780d21a2f19fe94dfbccf"
+      },
+      "sourcePack": {
+        "file": "research/line-pages/seaguar-threadlock.json",
+        "sha256": "1ff8975da2d20d9ab11b0b0b2ffa83530757c48ed3589bbd535039909e610c91"
+      },
+      "component": {
+        "file": "components/line-pages/seaguar-threadlock.html",
+        "sha256": "99e8fccf9dc7d83c77ae0728f0632e11f47fb1f756918023df6f85599da6d575"
+      },
+      "fixture": {
+        "file": "previews/line-pages/seaguar-threadlock-imported.html",
+        "sha256": "c38bf133938e7d0043b155206153f340409f9ed0ea24acbda6670a7fd5e7122f"
+      }
+    },
+    {
+      "id": "seaguar-threadlock",
+      "width": 1440,
+      "mode": "imported",
+      "initial": {
+        "heading": [
+          "Seaguar Threadlock"
+        ],
+        "image": {
+          "loaded": true,
+          "naturalWidth": 2400,
+          "url": "http://127.0.0.1:60347/assets/line-products/seaguar-threadlock/manufacturer.png"
+        },
+        "productIds": [
+          "seaguar-threadlock-braid-50",
+          "seaguar-threadlock-braid-60",
+          "seaguar-threadlock-braid-80",
+          "seaguar-threadlock-braid-100",
+          "seaguar-threadlock-braid-130"
+        ],
+        "selectedPackageYards": 0,
+        "initialOfferCount": 0,
+        "defaultReelType": "conventional",
+        "conventionalSelector": true,
+        "warning": "Hollow-core braid capacity is estimated using the manufacturer's published diameter. Actual capacity may vary with braid construction, spooling tension and compression. Confirm final spool fill before cutting line or purchasing bulk quantities.",
+        "overflow": false,
+        "invalidPackageLabel": false,
+        "packageLinks": [
+          "https://www.amazon.com/s?k=Seaguar+Threadlock+50+lb+braided+fishing+line+600+yard+spool&tag=reelcalc-20",
+          "https://www.amazon.com/s?k=Seaguar+Threadlock+50+lb+braided+fishing+line+2500+yard+spool&tag=reelcalc-20",
+          "https://www.amazon.com/s?k=Seaguar+Threadlock+50+lb+braided+fishing+line+600+yard+spool&tag=reelcalc-20",
+          "https://www.amazon.com/s?k=Seaguar+Threadlock+50+lb+braided+fishing+line+2500+yard+spool&tag=reelcalc-20",
+          "https://www.amazon.com/s?k=Seaguar+Threadlock+60+lb+braided+fishing+line+600+yard+spool&tag=reelcalc-20",
+          "https://www.amazon.com/s?k=Seaguar+Threadlock+60+lb+braided+fishing+line+2500+yard+spool&tag=reelcalc-20",
+          "https://www.amazon.com/s?k=Seaguar+Threadlock+60+lb+braided+fishing+line+600+yard+spool&tag=reelcalc-20",
+          "https://www.amazon.com/s?k=Seaguar+Threadlock+60+lb+braided+fishing+line+2500+yard+spool&tag=reelcalc-20",
+          "https://www.amazon.com/s?k=Seaguar+Threadlock+80+lb+braided+fishing+line+600+yard+spool&tag=reelcalc-20",
+          "https://www.amazon.com/s?k=Seaguar+Threadlock+80+lb+braided+fishing+line+2500+yard+spool&tag=reelcalc-20",
+          "https://www.amazon.com/s?k=Seaguar+Threadlock+80+lb+braided+fishing+line+600+yard+spool&tag=reelcalc-20",
+          "https://www.amazon.com/s?k=Seaguar+Threadlock+80+lb+braided+fishing+line+2500+yard+spool&tag=reelcalc-20",
+          "https://www.amazon.com/s?k=Seaguar+Threadlock+100+lb+braided+fishing+line+600+yard+spool&tag=reelcalc-20",
+          "https://www.amazon.com/s?k=Seaguar+Threadlock+100+lb+braided+fishing+line+2500+yard+spool&tag=reelcalc-20",
+          "https://www.amazon.com/s?k=Seaguar+Threadlock+100+lb+braided+fishing+line+600+yard+spool&tag=reelcalc-20",
+          "https://www.amazon.com/s?k=Seaguar+Threadlock+100+lb+braided+fishing+line+2500+yard+spool&tag=reelcalc-20",
+          "https://www.amazon.com/s?k=Seaguar+Threadlock+130+lb+braided+fishing+line+600+yard+spool&tag=reelcalc-20",
+          "https://www.amazon.com/s?k=Seaguar+Threadlock+130+lb+braided+fishing+line+2500+yard+spool&tag=reelcalc-20",
+          "https://www.amazon.com/s?k=Seaguar+Threadlock+130+lb+braided+fishing+line+600+yard+spool&tag=reelcalc-20",
+          "https://www.amazon.com/s?k=Seaguar+Threadlock+130+lb+braided+fishing+line+2500+yard+spool&tag=reelcalc-20"
+        ],
+        "rawChart": [
+          {
+            "id": "seaguar-threadlock-braid-50",
+            "cells": [
+              ".015",
+              ".370",
+              "600 yd, 2500 yd"
+            ]
+          },
+          {
+            "id": "seaguar-threadlock-braid-60",
+            "cells": [
+              ".016",
+              ".405",
+              "600 yd, 2500 yd"
+            ]
+          },
+          {
+            "id": "seaguar-threadlock-braid-80",
+            "cells": [
+              ".019",
+              ".470",
+              "600 yd, 2500 yd"
+            ]
+          },
+          {
+            "id": "seaguar-threadlock-braid-100",
+            "cells": [
+              ".020",
+              ".520",
+              "600 yd, 2500 yd"
+            ]
+          },
+          {
+            "id": "seaguar-threadlock-braid-130",
+            "cells": [
+              ".022",
+              ".570",
+              "600 yd, 2500 yd"
+            ]
+          }
+        ],
+        "title": "Seaguar Threadlock Diameter Chart & Topshot Guide",
+        "canonical": "https://www.reelcalc.com/lines/p/seaguar-threadlock-diameter-capacity-guide",
+        "commerceVisible": false,
+        "productSchema": false
+      },
+      "calculations": [
+        {
+          "id": "seaguar-threadlock-braid-50",
+          "diameter": 0.015,
+          "ok": true,
+          "actual": 2195.5555555555557,
+          "expected": 2195.5555555555557,
+          "warning": "Hollow-core braid capacity is estimated using the manufacturer's published diameter. Actual capacity may vary with braid construction, spooling tension and compression. Confirm final spool fill before cutting line or purchasing bulk quantities.",
+          "overflow": false
+        },
+        {
+          "id": "seaguar-threadlock-braid-60",
+          "diameter": 0.016,
+          "ok": true,
+          "actual": 1929.6875,
+          "expected": 1929.6875,
+          "warning": "Hollow-core braid capacity is estimated using the manufacturer's published diameter. Actual capacity may vary with braid construction, spooling tension and compression. Confirm final spool fill before cutting line or purchasing bulk quantities.",
+          "overflow": false
+        },
+        {
+          "id": "seaguar-threadlock-braid-80",
+          "diameter": 0.019,
+          "ok": true,
+          "actual": 1368.421052631579,
+          "expected": 1368.421052631579,
+          "warning": "Hollow-core braid capacity is estimated using the manufacturer's published diameter. Actual capacity may vary with braid construction, spooling tension and compression. Confirm final spool fill before cutting line or purchasing bulk quantities.",
+          "overflow": false
+        },
+        {
+          "id": "seaguar-threadlock-braid-100",
+          "diameter": 0.02,
+          "ok": true,
+          "actual": 1235,
+          "expected": 1235,
+          "warning": "Hollow-core braid capacity is estimated using the manufacturer's published diameter. Actual capacity may vary with braid construction, spooling tension and compression. Confirm final spool fill before cutting line or purchasing bulk quantities.",
+          "overflow": false
+        },
+        {
+          "id": "seaguar-threadlock-braid-130",
+          "diameter": 0.022,
+          "ok": true,
+          "actual": 1020.6611570247935,
+          "expected": 1020.6611570247935,
+          "warning": "Hollow-core braid capacity is estimated using the manufacturer's published diameter. Actual capacity may vary with braid construction, spooling tension and compression. Confirm final spool fill before cutting line or purchasing bulk quantities.",
+          "overflow": false
+        }
+      ],
+      "pageErrors": [],
+      "failedLocalRequests": [],
+      "screenshot": {
+        "file": "previews/line-pages/seaguar-threadlock-imported-1440.png",
+        "sha256": "04d936cdfc3831a81e3aa1502e4346f26f240e2787841ccff1bb9222dccefe50"
+      },
+      "sourcePack": {
+        "file": "research/line-pages/seaguar-threadlock.json",
+        "sha256": "1ff8975da2d20d9ab11b0b0b2ffa83530757c48ed3589bbd535039909e610c91"
+      },
+      "component": {
+        "file": "components/line-pages/seaguar-threadlock.html",
+        "sha256": "99e8fccf9dc7d83c77ae0728f0632e11f47fb1f756918023df6f85599da6d575"
+      },
+      "fixture": {
+        "file": "previews/line-pages/seaguar-threadlock-imported.html",
+        "sha256": "c38bf133938e7d0043b155206153f340409f9ed0ea24acbda6670a7fd5e7122f"
+      }
+    },
+    {
+      "id": "diamond-generation-3-hollow-core",
+      "width": 390,
+      "mode": "imported",
+      "initial": {
+        "heading": [
+          "Diamond Generation 3 Hollow Core"
+        ],
+        "image": {
+          "loaded": true,
+          "naturalWidth": 1280,
+          "url": "http://127.0.0.1:60347/assets/line-products/diamond-generation-3-hollow-core/manufacturer.jpg"
+        },
+        "productIds": [
+          "diamond-generation-3-hollow-core-braid-30",
+          "diamond-generation-3-hollow-core-braid-40",
+          "diamond-generation-3-hollow-core-braid-60",
+          "diamond-generation-3-hollow-core-braid-80",
+          "diamond-generation-3-hollow-core-braid-100",
+          "diamond-generation-3-hollow-core-braid-130",
+          "diamond-generation-3-hollow-core-braid-150",
+          "diamond-generation-3-hollow-core-braid-200"
+        ],
+        "selectedPackageYards": 0,
+        "initialOfferCount": 0,
+        "defaultReelType": "conventional",
+        "conventionalSelector": true,
+        "warning": "Hollow-core braid capacity is estimated using the manufacturer's published diameter. Actual capacity may vary with braid construction, spooling tension and compression. Confirm final spool fill before cutting line or purchasing bulk quantities.",
+        "overflow": false,
+        "invalidPackageLabel": false,
+        "packageLinks": [
+          "https://www.amazon.com/s?k=Diamond+Generation+3+Hollow+Core+30+lb+braided+fishing+line+600+yard+spool&tag=reelcalc-20",
+          "https://www.amazon.com/s?k=Diamond+Generation+3+Hollow+Core+30+lb+braided+fishing+line+600+yard+spool&tag=reelcalc-20",
+          "https://www.amazon.com/s?k=Diamond+Generation+3+Hollow+Core+30+lb+braided+fishing+line+3000+yard+spool&tag=reelcalc-20",
+          "https://www.amazon.com/s?k=Diamond+Generation+3+Hollow+Core+30+lb+braided+fishing+line+3000+yard+spool&tag=reelcalc-20",
+          "https://www.amazon.com/s?k=Diamond+Generation+3+Hollow+Core+40+lb+braided+fishing+line+600+yard+spool&tag=reelcalc-20",
+          "https://www.amazon.com/s?k=Diamond+Generation+3+Hollow+Core+40+lb+braided+fishing+line+600+yard+spool&tag=reelcalc-20",
+          "https://www.amazon.com/s?k=Diamond+Generation+3+Hollow+Core+40+lb+braided+fishing+line+3000+yard+spool&tag=reelcalc-20",
+          "https://www.amazon.com/s?k=Diamond+Generation+3+Hollow+Core+40+lb+braided+fishing+line+3000+yard+spool&tag=reelcalc-20",
+          "https://www.amazon.com/s?k=Diamond+Generation+3+Hollow+Core+60+lb+braided+fishing+line+600+yard+spool&tag=reelcalc-20",
+          "https://www.amazon.com/s?k=Diamond+Generation+3+Hollow+Core+60+lb+braided+fishing+line+600+yard+spool&tag=reelcalc-20",
+          "https://www.amazon.com/s?k=Diamond+Generation+3+Hollow+Core+60+lb+braided+fishing+line+600+yard+spool&tag=reelcalc-20",
+          "https://www.amazon.com/s?k=Diamond+Generation+3+Hollow+Core+60+lb+braided+fishing+line+1500+yard+spool&tag=reelcalc-20",
+          "https://www.amazon.com/s?k=Diamond+Generation+3+Hollow+Core+60+lb+braided+fishing+line+1500+yard+spool&tag=reelcalc-20",
+          "https://www.amazon.com/s?k=Diamond+Generation+3+Hollow+Core+60+lb+braided+fishing+line+1500+yard+spool&tag=reelcalc-20",
+          "https://www.amazon.com/s?k=Diamond+Generation+3+Hollow+Core+60+lb+braided+fishing+line+3000+yard+spool&tag=reelcalc-20",
+          "https://www.amazon.com/s?k=Diamond+Generation+3+Hollow+Core+60+lb+braided+fishing+line+3000+yard+spool&tag=reelcalc-20",
+          "https://www.amazon.com/s?k=Diamond+Generation+3+Hollow+Core+60+lb+braided+fishing+line+3000+yard+spool&tag=reelcalc-20",
+          "https://www.amazon.com/s?k=Diamond+Generation+3+Hollow+Core+80+lb+braided+fishing+line+600+yard+spool&tag=reelcalc-20",
+          "https://www.amazon.com/s?k=Diamond+Generation+3+Hollow+Core+80+lb+braided+fishing+line+600+yard+spool&tag=reelcalc-20",
+          "https://www.amazon.com/s?k=Diamond+Generation+3+Hollow+Core+80+lb+braided+fishing+line+600+yard+spool&tag=reelcalc-20",
+          "https://www.amazon.com/s?k=Diamond+Generation+3+Hollow+Core+80+lb+braided+fishing+line+1500+yard+spool&tag=reelcalc-20",
+          "https://www.amazon.com/s?k=Diamond+Generation+3+Hollow+Core+80+lb+braided+fishing+line+1500+yard+spool&tag=reelcalc-20",
+          "https://www.amazon.com/s?k=Diamond+Generation+3+Hollow+Core+80+lb+braided+fishing+line+1500+yard+spool&tag=reelcalc-20",
+          "https://www.amazon.com/s?k=Diamond+Generation+3+Hollow+Core+80+lb+braided+fishing+line+3000+yard+spool&tag=reelcalc-20",
+          "https://www.amazon.com/s?k=Diamond+Generation+3+Hollow+Core+80+lb+braided+fishing+line+3000+yard+spool&tag=reelcalc-20",
+          "https://www.amazon.com/s?k=Diamond+Generation+3+Hollow+Core+80+lb+braided+fishing+line+3000+yard+spool&tag=reelcalc-20",
+          "https://www.amazon.com/s?k=Diamond+Generation+3+Hollow+Core+100+lb+braided+fishing+line+600+yard+spool&tag=reelcalc-20",
+          "https://www.amazon.com/s?k=Diamond+Generation+3+Hollow+Core+100+lb+braided+fishing+line+600+yard+spool&tag=reelcalc-20",
+          "https://www.amazon.com/s?k=Diamond+Generation+3+Hollow+Core+100+lb+braided+fishing+line+600+yard+spool&tag=reelcalc-20",
+          "https://www.amazon.com/s?k=Diamond+Generation+3+Hollow+Core+100+lb+braided+fishing+line+1500+yard+spool&tag=reelcalc-20",
+          "https://www.amazon.com/s?k=Diamond+Generation+3+Hollow+Core+100+lb+braided+fishing+line+1500+yard+spool&tag=reelcalc-20",
+          "https://www.amazon.com/s?k=Diamond+Generation+3+Hollow+Core+100+lb+braided+fishing+line+1500+yard+spool&tag=reelcalc-20",
+          "https://www.amazon.com/s?k=Diamond+Generation+3+Hollow+Core+100+lb+braided+fishing+line+3000+yard+spool&tag=reelcalc-20",
+          "https://www.amazon.com/s?k=Diamond+Generation+3+Hollow+Core+100+lb+braided+fishing+line+3000+yard+spool&tag=reelcalc-20",
+          "https://www.amazon.com/s?k=Diamond+Generation+3+Hollow+Core+100+lb+braided+fishing+line+3000+yard+spool&tag=reelcalc-20",
+          "https://www.amazon.com/s?k=Diamond+Generation+3+Hollow+Core+130+lb+braided+fishing+line+600+yard+spool&tag=reelcalc-20",
+          "https://www.amazon.com/s?k=Diamond+Generation+3+Hollow+Core+130+lb+braided+fishing+line+600+yard+spool&tag=reelcalc-20",
+          "https://www.amazon.com/s?k=Diamond+Generation+3+Hollow+Core+130+lb+braided+fishing+line+600+yard+spool&tag=reelcalc-20",
+          "https://www.amazon.com/s?k=Diamond+Generation+3+Hollow+Core+130+lb+braided+fishing+line+1500+yard+spool&tag=reelcalc-20",
+          "https://www.amazon.com/s?k=Diamond+Generation+3+Hollow+Core+130+lb+braided+fishing+line+1500+yard+spool&tag=reelcalc-20",
+          "https://www.amazon.com/s?k=Diamond+Generation+3+Hollow+Core+130+lb+braided+fishing+line+1500+yard+spool&tag=reelcalc-20",
+          "https://www.amazon.com/s?k=Diamond+Generation+3+Hollow+Core+130+lb+braided+fishing+line+3000+yard+spool&tag=reelcalc-20",
+          "https://www.amazon.com/s?k=Diamond+Generation+3+Hollow+Core+130+lb+braided+fishing+line+3000+yard+spool&tag=reelcalc-20",
+          "https://www.amazon.com/s?k=Diamond+Generation+3+Hollow+Core+130+lb+braided+fishing+line+3000+yard+spool&tag=reelcalc-20",
+          "https://www.amazon.com/s?k=Diamond+Generation+3+Hollow+Core+150+lb+braided+fishing+line+600+yard+spool&tag=reelcalc-20",
+          "https://www.amazon.com/s?k=Diamond+Generation+3+Hollow+Core+150+lb+braided+fishing+line+600+yard+spool&tag=reelcalc-20",
+          "https://www.amazon.com/s?k=Diamond+Generation+3+Hollow+Core+150+lb+braided+fishing+line+600+yard+spool&tag=reelcalc-20",
+          "https://www.amazon.com/s?k=Diamond+Generation+3+Hollow+Core+150+lb+braided+fishing+line+1500+yard+spool&tag=reelcalc-20",
+          "https://www.amazon.com/s?k=Diamond+Generation+3+Hollow+Core+150+lb+braided+fishing+line+1500+yard+spool&tag=reelcalc-20",
+          "https://www.amazon.com/s?k=Diamond+Generation+3+Hollow+Core+150+lb+braided+fishing+line+1500+yard+spool&tag=reelcalc-20",
+          "https://www.amazon.com/s?k=Diamond+Generation+3+Hollow+Core+150+lb+braided+fishing+line+3000+yard+spool&tag=reelcalc-20",
+          "https://www.amazon.com/s?k=Diamond+Generation+3+Hollow+Core+150+lb+braided+fishing+line+3000+yard+spool&tag=reelcalc-20",
+          "https://www.amazon.com/s?k=Diamond+Generation+3+Hollow+Core+150+lb+braided+fishing+line+3000+yard+spool&tag=reelcalc-20",
+          "https://www.amazon.com/s?k=Diamond+Generation+3+Hollow+Core+200+lb+braided+fishing+line+600+yard+spool&tag=reelcalc-20",
+          "https://www.amazon.com/s?k=Diamond+Generation+3+Hollow+Core+200+lb+braided+fishing+line+600+yard+spool&tag=reelcalc-20",
+          "https://www.amazon.com/s?k=Diamond+Generation+3+Hollow+Core+200+lb+braided+fishing+line+600+yard+spool&tag=reelcalc-20",
+          "https://www.amazon.com/s?k=Diamond+Generation+3+Hollow+Core+200+lb+braided+fishing+line+1500+yard+spool&tag=reelcalc-20",
+          "https://www.amazon.com/s?k=Diamond+Generation+3+Hollow+Core+200+lb+braided+fishing+line+1500+yard+spool&tag=reelcalc-20",
+          "https://www.amazon.com/s?k=Diamond+Generation+3+Hollow+Core+200+lb+braided+fishing+line+1500+yard+spool&tag=reelcalc-20",
+          "https://www.amazon.com/s?k=Diamond+Generation+3+Hollow+Core+200+lb+braided+fishing+line+3000+yard+spool&tag=reelcalc-20",
+          "https://www.amazon.com/s?k=Diamond+Generation+3+Hollow+Core+200+lb+braided+fishing+line+3000+yard+spool&tag=reelcalc-20",
+          "https://www.amazon.com/s?k=Diamond+Generation+3+Hollow+Core+200+lb+braided+fishing+line+3000+yard+spool&tag=reelcalc-20"
+        ],
+        "rawChart": [
+          {
+            "id": "diamond-generation-3-hollow-core-braid-30",
+            "cells": [
+              "0.0110",
+              "0.28",
+              "600 yd, 3000 yd"
+            ]
+          },
+          {
+            "id": "diamond-generation-3-hollow-core-braid-40",
+            "cells": [
+              "0.0130",
+              "0.33",
+              "600 yd, 3000 yd"
+            ]
+          },
+          {
+            "id": "diamond-generation-3-hollow-core-braid-60",
+            "cells": [
+              "0.0141",
+              "0.36",
+              "600 yd, 1500 yd, 3000 yd"
+            ]
+          },
+          {
+            "id": "diamond-generation-3-hollow-core-braid-80",
+            "cells": [
+              "0.0161",
+              "0.41",
+              "600 yd, 1500 yd, 3000 yd"
+            ]
+          },
+          {
+            "id": "diamond-generation-3-hollow-core-braid-100",
+            "cells": [
+              "0.0185",
+              "0.47",
+              "600 yd, 1500 yd, 3000 yd"
+            ]
+          },
+          {
+            "id": "diamond-generation-3-hollow-core-braid-130",
+            "cells": [
+              "0.0205",
+              "0.52",
+              "600 yd, 1500 yd, 3000 yd"
+            ]
+          },
+          {
+            "id": "diamond-generation-3-hollow-core-braid-150",
+            "cells": [
+              "0.0256",
+              "0.65",
+              "600 yd, 1500 yd, 3000 yd"
+            ]
+          },
+          {
+            "id": "diamond-generation-3-hollow-core-braid-200",
+            "cells": [
+              "0.0315",
+              "0.80",
+              "600 yd, 1500 yd, 3000 yd"
+            ]
+          }
+        ],
+        "title": "Diamond Generation 3 Hollow Core Diameter Chart & Topshot Guide",
+        "canonical": "https://www.reelcalc.com/lines/p/diamond-generation-3-hollow-core-diameter-capacity-guide",
+        "commerceVisible": false,
+        "productSchema": false
+      },
+      "calculations": [
+        {
+          "id": "diamond-generation-3-hollow-core-braid-30",
+          "diameter": 0.011,
+          "ok": true,
+          "actual": 4082.644628099174,
+          "expected": 4082.644628099174,
+          "warning": "Hollow-core braid capacity is estimated using the manufacturer's published diameter. Actual capacity may vary with braid construction, spooling tension and compression. Confirm final spool fill before cutting line or purchasing bulk quantities.",
+          "overflow": false
+        },
+        {
+          "id": "diamond-generation-3-hollow-core-braid-40",
+          "diameter": 0.013,
+          "ok": true,
+          "actual": 2923.0769230769233,
+          "expected": 2923.0769230769233,
+          "warning": "Hollow-core braid capacity is estimated using the manufacturer's published diameter. Actual capacity may vary with braid construction, spooling tension and compression. Confirm final spool fill before cutting line or purchasing bulk quantities.",
+          "overflow": false
+        },
+        {
+          "id": "diamond-generation-3-hollow-core-braid-60",
+          "diameter": 0.0141,
+          "ok": true,
+          "actual": 2484.7844675821134,
+          "expected": 2484.7844675821134,
+          "warning": "Hollow-core braid capacity is estimated using the manufacturer's published diameter. Actual capacity may vary with braid construction, spooling tension and compression. Confirm final spool fill before cutting line or purchasing bulk quantities.",
+          "overflow": false
+        },
+        {
+          "id": "diamond-generation-3-hollow-core-braid-80",
+          "diameter": 0.0161,
+          "ok": true,
+          "actual": 1905.790671656186,
+          "expected": 1905.790671656186,
+          "warning": "Hollow-core braid capacity is estimated using the manufacturer's published diameter. Actual capacity may vary with braid construction, spooling tension and compression. Confirm final spool fill before cutting line or purchasing bulk quantities.",
+          "overflow": false
+        },
+        {
+          "id": "diamond-generation-3-hollow-core-braid-100",
+          "diameter": 0.0185,
+          "ok": true,
+          "actual": 1443.3893352812274,
+          "expected": 1443.3893352812274,
+          "warning": "Hollow-core braid capacity is estimated using the manufacturer's published diameter. Actual capacity may vary with braid construction, spooling tension and compression. Confirm final spool fill before cutting line or purchasing bulk quantities.",
+          "overflow": false
+        },
+        {
+          "id": "diamond-generation-3-hollow-core-braid-130",
+          "diameter": 0.0205,
+          "ok": true,
+          "actual": 1175.4907792980368,
+          "expected": 1175.4907792980368,
+          "warning": "Hollow-core braid capacity is estimated using the manufacturer's published diameter. Actual capacity may vary with braid construction, spooling tension and compression. Confirm final spool fill before cutting line or purchasing bulk quantities.",
+          "overflow": false
+        },
+        {
+          "id": "diamond-generation-3-hollow-core-braid-150",
+          "diameter": 0.0256,
+          "ok": true,
+          "actual": 753.7841796875,
+          "expected": 753.7841796875,
+          "warning": "Hollow-core braid capacity is estimated using the manufacturer's published diameter. Actual capacity may vary with braid construction, spooling tension and compression. Confirm final spool fill before cutting line or purchasing bulk quantities.",
+          "overflow": false
+        },
+        {
+          "id": "diamond-generation-3-hollow-core-braid-200",
+          "diameter": 0.0315,
+          "ok": true,
+          "actual": 497.85840262030734,
+          "expected": 497.85840262030734,
+          "warning": "Hollow-core braid capacity is estimated using the manufacturer's published diameter. Actual capacity may vary with braid construction, spooling tension and compression. Confirm final spool fill before cutting line or purchasing bulk quantities.",
+          "overflow": false
+        }
+      ],
+      "pageErrors": [],
+      "failedLocalRequests": [],
+      "screenshot": {
+        "file": "previews/line-pages/diamond-generation-3-hollow-core-imported-390.png",
+        "sha256": "c381b3a4071bd6467e816f8efb37c751718ddbf9ed858ad38f2083ae2e1afb4f"
+      },
+      "sourcePack": {
+        "file": "research/line-pages/diamond-generation-3-hollow-core.json",
+        "sha256": "c84042a5de3d12c100aa91940449562e97fec63efe27d66b6af0c77a3ade6523"
+      },
+      "component": {
+        "file": "components/line-pages/diamond-generation-3-hollow-core.html",
+        "sha256": "d98bd00a4c8d402ddbf4e450b5bc67ee1b511a76a6b59b10057ece10c5a60b62"
+      },
+      "fixture": {
+        "file": "previews/line-pages/diamond-generation-3-hollow-core-imported.html",
+        "sha256": "f8118667b94c56bfff24e4f3c0aea51d2827aa789a925c24a25a8722b0264c80"
+      }
+    },
+    {
+      "id": "diamond-generation-3-hollow-core",
+      "width": 1440,
+      "mode": "imported",
+      "initial": {
+        "heading": [
+          "Diamond Generation 3 Hollow Core"
+        ],
+        "image": {
+          "loaded": true,
+          "naturalWidth": 1280,
+          "url": "http://127.0.0.1:60347/assets/line-products/diamond-generation-3-hollow-core/manufacturer.jpg"
+        },
+        "productIds": [
+          "diamond-generation-3-hollow-core-braid-30",
+          "diamond-generation-3-hollow-core-braid-40",
+          "diamond-generation-3-hollow-core-braid-60",
+          "diamond-generation-3-hollow-core-braid-80",
+          "diamond-generation-3-hollow-core-braid-100",
+          "diamond-generation-3-hollow-core-braid-130",
+          "diamond-generation-3-hollow-core-braid-150",
+          "diamond-generation-3-hollow-core-braid-200"
+        ],
+        "selectedPackageYards": 0,
+        "initialOfferCount": 0,
+        "defaultReelType": "conventional",
+        "conventionalSelector": true,
+        "warning": "Hollow-core braid capacity is estimated using the manufacturer's published diameter. Actual capacity may vary with braid construction, spooling tension and compression. Confirm final spool fill before cutting line or purchasing bulk quantities.",
+        "overflow": false,
+        "invalidPackageLabel": false,
+        "packageLinks": [
+          "https://www.amazon.com/s?k=Diamond+Generation+3+Hollow+Core+30+lb+braided+fishing+line+600+yard+spool&tag=reelcalc-20",
+          "https://www.amazon.com/s?k=Diamond+Generation+3+Hollow+Core+30+lb+braided+fishing+line+600+yard+spool&tag=reelcalc-20",
+          "https://www.amazon.com/s?k=Diamond+Generation+3+Hollow+Core+30+lb+braided+fishing+line+3000+yard+spool&tag=reelcalc-20",
+          "https://www.amazon.com/s?k=Diamond+Generation+3+Hollow+Core+30+lb+braided+fishing+line+3000+yard+spool&tag=reelcalc-20",
+          "https://www.amazon.com/s?k=Diamond+Generation+3+Hollow+Core+40+lb+braided+fishing+line+600+yard+spool&tag=reelcalc-20",
+          "https://www.amazon.com/s?k=Diamond+Generation+3+Hollow+Core+40+lb+braided+fishing+line+600+yard+spool&tag=reelcalc-20",
+          "https://www.amazon.com/s?k=Diamond+Generation+3+Hollow+Core+40+lb+braided+fishing+line+3000+yard+spool&tag=reelcalc-20",
+          "https://www.amazon.com/s?k=Diamond+Generation+3+Hollow+Core+40+lb+braided+fishing+line+3000+yard+spool&tag=reelcalc-20",
+          "https://www.amazon.com/s?k=Diamond+Generation+3+Hollow+Core+60+lb+braided+fishing+line+600+yard+spool&tag=reelcalc-20",
+          "https://www.amazon.com/s?k=Diamond+Generation+3+Hollow+Core+60+lb+braided+fishing+line+600+yard+spool&tag=reelcalc-20",
+          "https://www.amazon.com/s?k=Diamond+Generation+3+Hollow+Core+60+lb+braided+fishing+line+600+yard+spool&tag=reelcalc-20",
+          "https://www.amazon.com/s?k=Diamond+Generation+3+Hollow+Core+60+lb+braided+fishing+line+1500+yard+spool&tag=reelcalc-20",
+          "https://www.amazon.com/s?k=Diamond+Generation+3+Hollow+Core+60+lb+braided+fishing+line+1500+yard+spool&tag=reelcalc-20",
+          "https://www.amazon.com/s?k=Diamond+Generation+3+Hollow+Core+60+lb+braided+fishing+line+1500+yard+spool&tag=reelcalc-20",
+          "https://www.amazon.com/s?k=Diamond+Generation+3+Hollow+Core+60+lb+braided+fishing+line+3000+yard+spool&tag=reelcalc-20",
+          "https://www.amazon.com/s?k=Diamond+Generation+3+Hollow+Core+60+lb+braided+fishing+line+3000+yard+spool&tag=reelcalc-20",
+          "https://www.amazon.com/s?k=Diamond+Generation+3+Hollow+Core+60+lb+braided+fishing+line+3000+yard+spool&tag=reelcalc-20",
+          "https://www.amazon.com/s?k=Diamond+Generation+3+Hollow+Core+80+lb+braided+fishing+line+600+yard+spool&tag=reelcalc-20",
+          "https://www.amazon.com/s?k=Diamond+Generation+3+Hollow+Core+80+lb+braided+fishing+line+600+yard+spool&tag=reelcalc-20",
+          "https://www.amazon.com/s?k=Diamond+Generation+3+Hollow+Core+80+lb+braided+fishing+line+600+yard+spool&tag=reelcalc-20",
+          "https://www.amazon.com/s?k=Diamond+Generation+3+Hollow+Core+80+lb+braided+fishing+line+1500+yard+spool&tag=reelcalc-20",
+          "https://www.amazon.com/s?k=Diamond+Generation+3+Hollow+Core+80+lb+braided+fishing+line+1500+yard+spool&tag=reelcalc-20",
+          "https://www.amazon.com/s?k=Diamond+Generation+3+Hollow+Core+80+lb+braided+fishing+line+1500+yard+spool&tag=reelcalc-20",
+          "https://www.amazon.com/s?k=Diamond+Generation+3+Hollow+Core+80+lb+braided+fishing+line+3000+yard+spool&tag=reelcalc-20",
+          "https://www.amazon.com/s?k=Diamond+Generation+3+Hollow+Core+80+lb+braided+fishing+line+3000+yard+spool&tag=reelcalc-20",
+          "https://www.amazon.com/s?k=Diamond+Generation+3+Hollow+Core+80+lb+braided+fishing+line+3000+yard+spool&tag=reelcalc-20",
+          "https://www.amazon.com/s?k=Diamond+Generation+3+Hollow+Core+100+lb+braided+fishing+line+600+yard+spool&tag=reelcalc-20",
+          "https://www.amazon.com/s?k=Diamond+Generation+3+Hollow+Core+100+lb+braided+fishing+line+600+yard+spool&tag=reelcalc-20",
+          "https://www.amazon.com/s?k=Diamond+Generation+3+Hollow+Core+100+lb+braided+fishing+line+600+yard+spool&tag=reelcalc-20",
+          "https://www.amazon.com/s?k=Diamond+Generation+3+Hollow+Core+100+lb+braided+fishing+line+1500+yard+spool&tag=reelcalc-20",
+          "https://www.amazon.com/s?k=Diamond+Generation+3+Hollow+Core+100+lb+braided+fishing+line+1500+yard+spool&tag=reelcalc-20",
+          "https://www.amazon.com/s?k=Diamond+Generation+3+Hollow+Core+100+lb+braided+fishing+line+1500+yard+spool&tag=reelcalc-20",
+          "https://www.amazon.com/s?k=Diamond+Generation+3+Hollow+Core+100+lb+braided+fishing+line+3000+yard+spool&tag=reelcalc-20",
+          "https://www.amazon.com/s?k=Diamond+Generation+3+Hollow+Core+100+lb+braided+fishing+line+3000+yard+spool&tag=reelcalc-20",
+          "https://www.amazon.com/s?k=Diamond+Generation+3+Hollow+Core+100+lb+braided+fishing+line+3000+yard+spool&tag=reelcalc-20",
+          "https://www.amazon.com/s?k=Diamond+Generation+3+Hollow+Core+130+lb+braided+fishing+line+600+yard+spool&tag=reelcalc-20",
+          "https://www.amazon.com/s?k=Diamond+Generation+3+Hollow+Core+130+lb+braided+fishing+line+600+yard+spool&tag=reelcalc-20",
+          "https://www.amazon.com/s?k=Diamond+Generation+3+Hollow+Core+130+lb+braided+fishing+line+600+yard+spool&tag=reelcalc-20",
+          "https://www.amazon.com/s?k=Diamond+Generation+3+Hollow+Core+130+lb+braided+fishing+line+1500+yard+spool&tag=reelcalc-20",
+          "https://www.amazon.com/s?k=Diamond+Generation+3+Hollow+Core+130+lb+braided+fishing+line+1500+yard+spool&tag=reelcalc-20",
+          "https://www.amazon.com/s?k=Diamond+Generation+3+Hollow+Core+130+lb+braided+fishing+line+1500+yard+spool&tag=reelcalc-20",
+          "https://www.amazon.com/s?k=Diamond+Generation+3+Hollow+Core+130+lb+braided+fishing+line+3000+yard+spool&tag=reelcalc-20",
+          "https://www.amazon.com/s?k=Diamond+Generation+3+Hollow+Core+130+lb+braided+fishing+line+3000+yard+spool&tag=reelcalc-20",
+          "https://www.amazon.com/s?k=Diamond+Generation+3+Hollow+Core+130+lb+braided+fishing+line+3000+yard+spool&tag=reelcalc-20",
+          "https://www.amazon.com/s?k=Diamond+Generation+3+Hollow+Core+150+lb+braided+fishing+line+600+yard+spool&tag=reelcalc-20",
+          "https://www.amazon.com/s?k=Diamond+Generation+3+Hollow+Core+150+lb+braided+fishing+line+600+yard+spool&tag=reelcalc-20",
+          "https://www.amazon.com/s?k=Diamond+Generation+3+Hollow+Core+150+lb+braided+fishing+line+600+yard+spool&tag=reelcalc-20",
+          "https://www.amazon.com/s?k=Diamond+Generation+3+Hollow+Core+150+lb+braided+fishing+line+1500+yard+spool&tag=reelcalc-20",
+          "https://www.amazon.com/s?k=Diamond+Generation+3+Hollow+Core+150+lb+braided+fishing+line+1500+yard+spool&tag=reelcalc-20",
+          "https://www.amazon.com/s?k=Diamond+Generation+3+Hollow+Core+150+lb+braided+fishing+line+1500+yard+spool&tag=reelcalc-20",
+          "https://www.amazon.com/s?k=Diamond+Generation+3+Hollow+Core+150+lb+braided+fishing+line+3000+yard+spool&tag=reelcalc-20",
+          "https://www.amazon.com/s?k=Diamond+Generation+3+Hollow+Core+150+lb+braided+fishing+line+3000+yard+spool&tag=reelcalc-20",
+          "https://www.amazon.com/s?k=Diamond+Generation+3+Hollow+Core+150+lb+braided+fishing+line+3000+yard+spool&tag=reelcalc-20",
+          "https://www.amazon.com/s?k=Diamond+Generation+3+Hollow+Core+200+lb+braided+fishing+line+600+yard+spool&tag=reelcalc-20",
+          "https://www.amazon.com/s?k=Diamond+Generation+3+Hollow+Core+200+lb+braided+fishing+line+600+yard+spool&tag=reelcalc-20",
+          "https://www.amazon.com/s?k=Diamond+Generation+3+Hollow+Core+200+lb+braided+fishing+line+600+yard+spool&tag=reelcalc-20",
+          "https://www.amazon.com/s?k=Diamond+Generation+3+Hollow+Core+200+lb+braided+fishing+line+1500+yard+spool&tag=reelcalc-20",
+          "https://www.amazon.com/s?k=Diamond+Generation+3+Hollow+Core+200+lb+braided+fishing+line+1500+yard+spool&tag=reelcalc-20",
+          "https://www.amazon.com/s?k=Diamond+Generation+3+Hollow+Core+200+lb+braided+fishing+line+1500+yard+spool&tag=reelcalc-20",
+          "https://www.amazon.com/s?k=Diamond+Generation+3+Hollow+Core+200+lb+braided+fishing+line+3000+yard+spool&tag=reelcalc-20",
+          "https://www.amazon.com/s?k=Diamond+Generation+3+Hollow+Core+200+lb+braided+fishing+line+3000+yard+spool&tag=reelcalc-20",
+          "https://www.amazon.com/s?k=Diamond+Generation+3+Hollow+Core+200+lb+braided+fishing+line+3000+yard+spool&tag=reelcalc-20"
+        ],
+        "rawChart": [
+          {
+            "id": "diamond-generation-3-hollow-core-braid-30",
+            "cells": [
+              "0.0110",
+              "0.28",
+              "600 yd, 3000 yd"
+            ]
+          },
+          {
+            "id": "diamond-generation-3-hollow-core-braid-40",
+            "cells": [
+              "0.0130",
+              "0.33",
+              "600 yd, 3000 yd"
+            ]
+          },
+          {
+            "id": "diamond-generation-3-hollow-core-braid-60",
+            "cells": [
+              "0.0141",
+              "0.36",
+              "600 yd, 1500 yd, 3000 yd"
+            ]
+          },
+          {
+            "id": "diamond-generation-3-hollow-core-braid-80",
+            "cells": [
+              "0.0161",
+              "0.41",
+              "600 yd, 1500 yd, 3000 yd"
+            ]
+          },
+          {
+            "id": "diamond-generation-3-hollow-core-braid-100",
+            "cells": [
+              "0.0185",
+              "0.47",
+              "600 yd, 1500 yd, 3000 yd"
+            ]
+          },
+          {
+            "id": "diamond-generation-3-hollow-core-braid-130",
+            "cells": [
+              "0.0205",
+              "0.52",
+              "600 yd, 1500 yd, 3000 yd"
+            ]
+          },
+          {
+            "id": "diamond-generation-3-hollow-core-braid-150",
+            "cells": [
+              "0.0256",
+              "0.65",
+              "600 yd, 1500 yd, 3000 yd"
+            ]
+          },
+          {
+            "id": "diamond-generation-3-hollow-core-braid-200",
+            "cells": [
+              "0.0315",
+              "0.80",
+              "600 yd, 1500 yd, 3000 yd"
+            ]
+          }
+        ],
+        "title": "Diamond Generation 3 Hollow Core Diameter Chart & Topshot Guide",
+        "canonical": "https://www.reelcalc.com/lines/p/diamond-generation-3-hollow-core-diameter-capacity-guide",
+        "commerceVisible": false,
+        "productSchema": false
+      },
+      "calculations": [
+        {
+          "id": "diamond-generation-3-hollow-core-braid-30",
+          "diameter": 0.011,
+          "ok": true,
+          "actual": 4082.644628099174,
+          "expected": 4082.644628099174,
+          "warning": "Hollow-core braid capacity is estimated using the manufacturer's published diameter. Actual capacity may vary with braid construction, spooling tension and compression. Confirm final spool fill before cutting line or purchasing bulk quantities.",
+          "overflow": false
+        },
+        {
+          "id": "diamond-generation-3-hollow-core-braid-40",
+          "diameter": 0.013,
+          "ok": true,
+          "actual": 2923.0769230769233,
+          "expected": 2923.0769230769233,
+          "warning": "Hollow-core braid capacity is estimated using the manufacturer's published diameter. Actual capacity may vary with braid construction, spooling tension and compression. Confirm final spool fill before cutting line or purchasing bulk quantities.",
+          "overflow": false
+        },
+        {
+          "id": "diamond-generation-3-hollow-core-braid-60",
+          "diameter": 0.0141,
+          "ok": true,
+          "actual": 2484.7844675821134,
+          "expected": 2484.7844675821134,
+          "warning": "Hollow-core braid capacity is estimated using the manufacturer's published diameter. Actual capacity may vary with braid construction, spooling tension and compression. Confirm final spool fill before cutting line or purchasing bulk quantities.",
+          "overflow": false
+        },
+        {
+          "id": "diamond-generation-3-hollow-core-braid-80",
+          "diameter": 0.0161,
+          "ok": true,
+          "actual": 1905.790671656186,
+          "expected": 1905.790671656186,
+          "warning": "Hollow-core braid capacity is estimated using the manufacturer's published diameter. Actual capacity may vary with braid construction, spooling tension and compression. Confirm final spool fill before cutting line or purchasing bulk quantities.",
+          "overflow": false
+        },
+        {
+          "id": "diamond-generation-3-hollow-core-braid-100",
+          "diameter": 0.0185,
+          "ok": true,
+          "actual": 1443.3893352812274,
+          "expected": 1443.3893352812274,
+          "warning": "Hollow-core braid capacity is estimated using the manufacturer's published diameter. Actual capacity may vary with braid construction, spooling tension and compression. Confirm final spool fill before cutting line or purchasing bulk quantities.",
+          "overflow": false
+        },
+        {
+          "id": "diamond-generation-3-hollow-core-braid-130",
+          "diameter": 0.0205,
+          "ok": true,
+          "actual": 1175.4907792980368,
+          "expected": 1175.4907792980368,
+          "warning": "Hollow-core braid capacity is estimated using the manufacturer's published diameter. Actual capacity may vary with braid construction, spooling tension and compression. Confirm final spool fill before cutting line or purchasing bulk quantities.",
+          "overflow": false
+        },
+        {
+          "id": "diamond-generation-3-hollow-core-braid-150",
+          "diameter": 0.0256,
+          "ok": true,
+          "actual": 753.7841796875,
+          "expected": 753.7841796875,
+          "warning": "Hollow-core braid capacity is estimated using the manufacturer's published diameter. Actual capacity may vary with braid construction, spooling tension and compression. Confirm final spool fill before cutting line or purchasing bulk quantities.",
+          "overflow": false
+        },
+        {
+          "id": "diamond-generation-3-hollow-core-braid-200",
+          "diameter": 0.0315,
+          "ok": true,
+          "actual": 497.85840262030734,
+          "expected": 497.85840262030734,
+          "warning": "Hollow-core braid capacity is estimated using the manufacturer's published diameter. Actual capacity may vary with braid construction, spooling tension and compression. Confirm final spool fill before cutting line or purchasing bulk quantities.",
+          "overflow": false
+        }
+      ],
+      "pageErrors": [],
+      "failedLocalRequests": [],
+      "screenshot": {
+        "file": "previews/line-pages/diamond-generation-3-hollow-core-imported-1440.png",
+        "sha256": "71c805f3a43966ee7d21ee0e6b87d0c2b7de7e3a59fd6727b9c86f07ccdae618"
+      },
+      "sourcePack": {
+        "file": "research/line-pages/diamond-generation-3-hollow-core.json",
+        "sha256": "c84042a5de3d12c100aa91940449562e97fec63efe27d66b6af0c77a3ade6523"
+      },
+      "component": {
+        "file": "components/line-pages/diamond-generation-3-hollow-core.html",
+        "sha256": "d98bd00a4c8d402ddbf4e450b5bc67ee1b511a76a6b59b10057ece10c5a60b62"
+      },
+      "fixture": {
+        "file": "previews/line-pages/diamond-generation-3-hollow-core-imported.html",
+        "sha256": "f8118667b94c56bfff24e4f3c0aea51d2827aa789a925c24a25a8722b0264c80"
+      }
+    },
+    {
+      "id": "fins-hollow-core",
+      "width": 390,
+      "mode": "imported",
+      "initial": {
+        "heading": [
+          "FINS Hollow Core"
+        ],
+        "image": {
+          "loaded": true,
+          "naturalWidth": 2000,
+          "url": "http://127.0.0.1:60347/assets/line-products/fins-hollow-core/manufacturer.png"
+        },
+        "productIds": [
+          "fins-hollow-core-braid-60",
+          "fins-hollow-core-braid-80",
+          "fins-hollow-core-braid-100",
+          "fins-hollow-core-braid-130",
+          "fins-hollow-core-braid-150",
+          "fins-hollow-core-braid-200",
+          "fins-hollow-core-braid-250",
+          "fins-hollow-core-braid-300"
+        ],
+        "selectedPackageYards": 0,
+        "initialOfferCount": 0,
+        "defaultReelType": "conventional",
+        "conventionalSelector": true,
+        "warning": "Hollow-core braid capacity is estimated using the manufacturer's published diameter. Actual capacity may vary with braid construction, spooling tension and compression. Confirm final spool fill before cutting line or purchasing bulk quantities.",
+        "overflow": false,
+        "invalidPackageLabel": false,
+        "packageLinks": [
+          "https://www.amazon.com/s?k=FINS+Hollow+Core+60+lb+braided+fishing+line+100+yard+spool&tag=reelcalc-20",
+          "https://www.amazon.com/s?k=FINS+Hollow+Core+60+lb+braided+fishing+line+300+yard+spool&tag=reelcalc-20",
+          "https://www.amazon.com/s?k=FINS+Hollow+Core+60+lb+braided+fishing+line+600+yard+spool&tag=reelcalc-20",
+          "https://www.amazon.com/s?k=FINS+Hollow+Core+60+lb+braided+fishing+line+1200+yard+spool&tag=reelcalc-20",
+          "https://www.amazon.com/s?k=FINS+Hollow+Core+60+lb+braided+fishing+line+2400+yard+spool&tag=reelcalc-20",
+          "https://www.amazon.com/s?k=FINS+Hollow+Core+60+lb+braided+fishing+line+4800+yard+spool&tag=reelcalc-20",
+          "https://www.amazon.com/s?k=FINS+Hollow+Core+60+lb+braided+fishing+line+100+yard+spool&tag=reelcalc-20",
+          "https://www.amazon.com/s?k=FINS+Hollow+Core+60+lb+braided+fishing+line+300+yard+spool&tag=reelcalc-20",
+          "https://www.amazon.com/s?k=FINS+Hollow+Core+60+lb+braided+fishing+line+600+yard+spool&tag=reelcalc-20",
+          "https://www.amazon.com/s?k=FINS+Hollow+Core+60+lb+braided+fishing+line+1200+yard+spool&tag=reelcalc-20",
+          "https://www.amazon.com/s?k=FINS+Hollow+Core+60+lb+braided+fishing+line+2400+yard+spool&tag=reelcalc-20",
+          "https://www.amazon.com/s?k=FINS+Hollow+Core+60+lb+braided+fishing+line+4800+yard+spool&tag=reelcalc-20",
+          "https://www.amazon.com/s?k=FINS+Hollow+Core+60+lb+braided+fishing+line+100+yard+spool&tag=reelcalc-20",
+          "https://www.amazon.com/s?k=FINS+Hollow+Core+60+lb+braided+fishing+line+300+yard+spool&tag=reelcalc-20",
+          "https://www.amazon.com/s?k=FINS+Hollow+Core+60+lb+braided+fishing+line+600+yard+spool&tag=reelcalc-20",
+          "https://www.amazon.com/s?k=FINS+Hollow+Core+60+lb+braided+fishing+line+1200+yard+spool&tag=reelcalc-20",
+          "https://www.amazon.com/s?k=FINS+Hollow+Core+60+lb+braided+fishing+line+2400+yard+spool&tag=reelcalc-20",
+          "https://www.amazon.com/s?k=FINS+Hollow+Core+60+lb+braided+fishing+line+4800+yard+spool&tag=reelcalc-20",
+          "https://www.amazon.com/s?k=FINS+Hollow+Core+80+lb+braided+fishing+line+100+yard+spool&tag=reelcalc-20",
+          "https://www.amazon.com/s?k=FINS+Hollow+Core+80+lb+braided+fishing+line+300+yard+spool&tag=reelcalc-20",
+          "https://www.amazon.com/s?k=FINS+Hollow+Core+80+lb+braided+fishing+line+600+yard+spool&tag=reelcalc-20",
+          "https://www.amazon.com/s?k=FINS+Hollow+Core+80+lb+braided+fishing+line+1200+yard+spool&tag=reelcalc-20",
+          "https://www.amazon.com/s?k=FINS+Hollow+Core+80+lb+braided+fishing+line+2400+yard+spool&tag=reelcalc-20",
+          "https://www.amazon.com/s?k=FINS+Hollow+Core+80+lb+braided+fishing+line+4800+yard+spool&tag=reelcalc-20",
+          "https://www.amazon.com/s?k=FINS+Hollow+Core+80+lb+braided+fishing+line+100+yard+spool&tag=reelcalc-20",
+          "https://www.amazon.com/s?k=FINS+Hollow+Core+80+lb+braided+fishing+line+300+yard+spool&tag=reelcalc-20",
+          "https://www.amazon.com/s?k=FINS+Hollow+Core+80+lb+braided+fishing+line+600+yard+spool&tag=reelcalc-20",
+          "https://www.amazon.com/s?k=FINS+Hollow+Core+80+lb+braided+fishing+line+1200+yard+spool&tag=reelcalc-20",
+          "https://www.amazon.com/s?k=FINS+Hollow+Core+80+lb+braided+fishing+line+2400+yard+spool&tag=reelcalc-20",
+          "https://www.amazon.com/s?k=FINS+Hollow+Core+80+lb+braided+fishing+line+4800+yard+spool&tag=reelcalc-20",
+          "https://www.amazon.com/s?k=FINS+Hollow+Core+80+lb+braided+fishing+line+100+yard+spool&tag=reelcalc-20",
+          "https://www.amazon.com/s?k=FINS+Hollow+Core+80+lb+braided+fishing+line+300+yard+spool&tag=reelcalc-20",
+          "https://www.amazon.com/s?k=FINS+Hollow+Core+80+lb+braided+fishing+line+600+yard+spool&tag=reelcalc-20",
+          "https://www.amazon.com/s?k=FINS+Hollow+Core+80+lb+braided+fishing+line+1200+yard+spool&tag=reelcalc-20",
+          "https://www.amazon.com/s?k=FINS+Hollow+Core+80+lb+braided+fishing+line+2400+yard+spool&tag=reelcalc-20",
+          "https://www.amazon.com/s?k=FINS+Hollow+Core+80+lb+braided+fishing+line+4800+yard+spool&tag=reelcalc-20",
+          "https://www.amazon.com/s?k=FINS+Hollow+Core+100+lb+braided+fishing+line+100+yard+spool&tag=reelcalc-20",
+          "https://www.amazon.com/s?k=FINS+Hollow+Core+100+lb+braided+fishing+line+300+yard+spool&tag=reelcalc-20",
+          "https://www.amazon.com/s?k=FINS+Hollow+Core+100+lb+braided+fishing+line+600+yard+spool&tag=reelcalc-20",
+          "https://www.amazon.com/s?k=FINS+Hollow+Core+100+lb+braided+fishing+line+1200+yard+spool&tag=reelcalc-20",
+          "https://www.amazon.com/s?k=FINS+Hollow+Core+100+lb+braided+fishing+line+2400+yard+spool&tag=reelcalc-20",
+          "https://www.amazon.com/s?k=FINS+Hollow+Core+100+lb+braided+fishing+line+4800+yard+spool&tag=reelcalc-20",
+          "https://www.amazon.com/s?k=FINS+Hollow+Core+100+lb+braided+fishing+line+100+yard+spool&tag=reelcalc-20",
+          "https://www.amazon.com/s?k=FINS+Hollow+Core+100+lb+braided+fishing+line+300+yard+spool&tag=reelcalc-20",
+          "https://www.amazon.com/s?k=FINS+Hollow+Core+100+lb+braided+fishing+line+600+yard+spool&tag=reelcalc-20",
+          "https://www.amazon.com/s?k=FINS+Hollow+Core+100+lb+braided+fishing+line+1200+yard+spool&tag=reelcalc-20",
+          "https://www.amazon.com/s?k=FINS+Hollow+Core+100+lb+braided+fishing+line+2400+yard+spool&tag=reelcalc-20",
+          "https://www.amazon.com/s?k=FINS+Hollow+Core+100+lb+braided+fishing+line+4800+yard+spool&tag=reelcalc-20",
+          "https://www.amazon.com/s?k=FINS+Hollow+Core+100+lb+braided+fishing+line+100+yard+spool&tag=reelcalc-20",
+          "https://www.amazon.com/s?k=FINS+Hollow+Core+100+lb+braided+fishing+line+300+yard+spool&tag=reelcalc-20",
+          "https://www.amazon.com/s?k=FINS+Hollow+Core+100+lb+braided+fishing+line+600+yard+spool&tag=reelcalc-20",
+          "https://www.amazon.com/s?k=FINS+Hollow+Core+100+lb+braided+fishing+line+1200+yard+spool&tag=reelcalc-20",
+          "https://www.amazon.com/s?k=FINS+Hollow+Core+100+lb+braided+fishing+line+2400+yard+spool&tag=reelcalc-20",
+          "https://www.amazon.com/s?k=FINS+Hollow+Core+100+lb+braided+fishing+line+4800+yard+spool&tag=reelcalc-20",
+          "https://www.amazon.com/s?k=FINS+Hollow+Core+130+lb+braided+fishing+line+100+yard+spool&tag=reelcalc-20",
+          "https://www.amazon.com/s?k=FINS+Hollow+Core+130+lb+braided+fishing+line+300+yard+spool&tag=reelcalc-20",
+          "https://www.amazon.com/s?k=FINS+Hollow+Core+130+lb+braided+fishing+line+600+yard+spool&tag=reelcalc-20",
+          "https://www.amazon.com/s?k=FINS+Hollow+Core+130+lb+braided+fishing+line+1200+yard+spool&tag=reelcalc-20",
+          "https://www.amazon.com/s?k=FINS+Hollow+Core+130+lb+braided+fishing+line+2400+yard+spool&tag=reelcalc-20",
+          "https://www.amazon.com/s?k=FINS+Hollow+Core+130+lb+braided+fishing+line+4800+yard+spool&tag=reelcalc-20",
+          "https://www.amazon.com/s?k=FINS+Hollow+Core+130+lb+braided+fishing+line+100+yard+spool&tag=reelcalc-20",
+          "https://www.amazon.com/s?k=FINS+Hollow+Core+130+lb+braided+fishing+line+300+yard+spool&tag=reelcalc-20",
+          "https://www.amazon.com/s?k=FINS+Hollow+Core+130+lb+braided+fishing+line+600+yard+spool&tag=reelcalc-20",
+          "https://www.amazon.com/s?k=FINS+Hollow+Core+130+lb+braided+fishing+line+1200+yard+spool&tag=reelcalc-20",
+          "https://www.amazon.com/s?k=FINS+Hollow+Core+130+lb+braided+fishing+line+2400+yard+spool&tag=reelcalc-20",
+          "https://www.amazon.com/s?k=FINS+Hollow+Core+130+lb+braided+fishing+line+4800+yard+spool&tag=reelcalc-20",
+          "https://www.amazon.com/s?k=FINS+Hollow+Core+130+lb+braided+fishing+line+100+yard+spool&tag=reelcalc-20",
+          "https://www.amazon.com/s?k=FINS+Hollow+Core+130+lb+braided+fishing+line+300+yard+spool&tag=reelcalc-20",
+          "https://www.amazon.com/s?k=FINS+Hollow+Core+130+lb+braided+fishing+line+600+yard+spool&tag=reelcalc-20",
+          "https://www.amazon.com/s?k=FINS+Hollow+Core+130+lb+braided+fishing+line+1200+yard+spool&tag=reelcalc-20",
+          "https://www.amazon.com/s?k=FINS+Hollow+Core+130+lb+braided+fishing+line+2400+yard+spool&tag=reelcalc-20",
+          "https://www.amazon.com/s?k=FINS+Hollow+Core+130+lb+braided+fishing+line+4800+yard+spool&tag=reelcalc-20",
+          "https://www.amazon.com/s?k=FINS+Hollow+Core+150+lb+braided+fishing+line+100+yard+spool&tag=reelcalc-20",
+          "https://www.amazon.com/s?k=FINS+Hollow+Core+150+lb+braided+fishing+line+300+yard+spool&tag=reelcalc-20",
+          "https://www.amazon.com/s?k=FINS+Hollow+Core+150+lb+braided+fishing+line+600+yard+spool&tag=reelcalc-20",
+          "https://www.amazon.com/s?k=FINS+Hollow+Core+150+lb+braided+fishing+line+1200+yard+spool&tag=reelcalc-20",
+          "https://www.amazon.com/s?k=FINS+Hollow+Core+150+lb+braided+fishing+line+2400+yard+spool&tag=reelcalc-20",
+          "https://www.amazon.com/s?k=FINS+Hollow+Core+150+lb+braided+fishing+line+4800+yard+spool&tag=reelcalc-20",
+          "https://www.amazon.com/s?k=FINS+Hollow+Core+150+lb+braided+fishing+line+100+yard+spool&tag=reelcalc-20",
+          "https://www.amazon.com/s?k=FINS+Hollow+Core+150+lb+braided+fishing+line+300+yard+spool&tag=reelcalc-20",
+          "https://www.amazon.com/s?k=FINS+Hollow+Core+150+lb+braided+fishing+line+600+yard+spool&tag=reelcalc-20",
+          "https://www.amazon.com/s?k=FINS+Hollow+Core+150+lb+braided+fishing+line+1200+yard+spool&tag=reelcalc-20",
+          "https://www.amazon.com/s?k=FINS+Hollow+Core+150+lb+braided+fishing+line+2400+yard+spool&tag=reelcalc-20",
+          "https://www.amazon.com/s?k=FINS+Hollow+Core+150+lb+braided+fishing+line+4800+yard+spool&tag=reelcalc-20",
+          "https://www.amazon.com/s?k=FINS+Hollow+Core+150+lb+braided+fishing+line+100+yard+spool&tag=reelcalc-20",
+          "https://www.amazon.com/s?k=FINS+Hollow+Core+150+lb+braided+fishing+line+300+yard+spool&tag=reelcalc-20",
+          "https://www.amazon.com/s?k=FINS+Hollow+Core+150+lb+braided+fishing+line+600+yard+spool&tag=reelcalc-20",
+          "https://www.amazon.com/s?k=FINS+Hollow+Core+150+lb+braided+fishing+line+1200+yard+spool&tag=reelcalc-20",
+          "https://www.amazon.com/s?k=FINS+Hollow+Core+150+lb+braided+fishing+line+2400+yard+spool&tag=reelcalc-20",
+          "https://www.amazon.com/s?k=FINS+Hollow+Core+150+lb+braided+fishing+line+4800+yard+spool&tag=reelcalc-20",
+          "https://www.amazon.com/s?k=FINS+Hollow+Core+200+lb+braided+fishing+line+100+yard+spool&tag=reelcalc-20",
+          "https://www.amazon.com/s?k=FINS+Hollow+Core+200+lb+braided+fishing+line+300+yard+spool&tag=reelcalc-20",
+          "https://www.amazon.com/s?k=FINS+Hollow+Core+200+lb+braided+fishing+line+600+yard+spool&tag=reelcalc-20",
+          "https://www.amazon.com/s?k=FINS+Hollow+Core+200+lb+braided+fishing+line+1200+yard+spool&tag=reelcalc-20",
+          "https://www.amazon.com/s?k=FINS+Hollow+Core+200+lb+braided+fishing+line+2400+yard+spool&tag=reelcalc-20",
+          "https://www.amazon.com/s?k=FINS+Hollow+Core+200+lb+braided+fishing+line+4800+yard+spool&tag=reelcalc-20",
+          "https://www.amazon.com/s?k=FINS+Hollow+Core+200+lb+braided+fishing+line+100+yard+spool&tag=reelcalc-20",
+          "https://www.amazon.com/s?k=FINS+Hollow+Core+200+lb+braided+fishing+line+300+yard+spool&tag=reelcalc-20",
+          "https://www.amazon.com/s?k=FINS+Hollow+Core+200+lb+braided+fishing+line+600+yard+spool&tag=reelcalc-20",
+          "https://www.amazon.com/s?k=FINS+Hollow+Core+200+lb+braided+fishing+line+1200+yard+spool&tag=reelcalc-20",
+          "https://www.amazon.com/s?k=FINS+Hollow+Core+200+lb+braided+fishing+line+2400+yard+spool&tag=reelcalc-20",
+          "https://www.amazon.com/s?k=FINS+Hollow+Core+200+lb+braided+fishing+line+4800+yard+spool&tag=reelcalc-20",
+          "https://www.amazon.com/s?k=FINS+Hollow+Core+200+lb+braided+fishing+line+100+yard+spool&tag=reelcalc-20",
+          "https://www.amazon.com/s?k=FINS+Hollow+Core+200+lb+braided+fishing+line+300+yard+spool&tag=reelcalc-20",
+          "https://www.amazon.com/s?k=FINS+Hollow+Core+200+lb+braided+fishing+line+600+yard+spool&tag=reelcalc-20",
+          "https://www.amazon.com/s?k=FINS+Hollow+Core+200+lb+braided+fishing+line+1200+yard+spool&tag=reelcalc-20",
+          "https://www.amazon.com/s?k=FINS+Hollow+Core+200+lb+braided+fishing+line+2400+yard+spool&tag=reelcalc-20",
+          "https://www.amazon.com/s?k=FINS+Hollow+Core+200+lb+braided+fishing+line+4800+yard+spool&tag=reelcalc-20",
+          "https://www.amazon.com/s?k=FINS+Hollow+Core+250+lb+braided+fishing+line+100+yard+spool&tag=reelcalc-20",
+          "https://www.amazon.com/s?k=FINS+Hollow+Core+250+lb+braided+fishing+line+300+yard+spool&tag=reelcalc-20",
+          "https://www.amazon.com/s?k=FINS+Hollow+Core+250+lb+braided+fishing+line+600+yard+spool&tag=reelcalc-20",
+          "https://www.amazon.com/s?k=FINS+Hollow+Core+250+lb+braided+fishing+line+1200+yard+spool&tag=reelcalc-20",
+          "https://www.amazon.com/s?k=FINS+Hollow+Core+250+lb+braided+fishing+line+2400+yard+spool&tag=reelcalc-20",
+          "https://www.amazon.com/s?k=FINS+Hollow+Core+250+lb+braided+fishing+line+100+yard+spool&tag=reelcalc-20",
+          "https://www.amazon.com/s?k=FINS+Hollow+Core+250+lb+braided+fishing+line+300+yard+spool&tag=reelcalc-20",
+          "https://www.amazon.com/s?k=FINS+Hollow+Core+250+lb+braided+fishing+line+600+yard+spool&tag=reelcalc-20",
+          "https://www.amazon.com/s?k=FINS+Hollow+Core+250+lb+braided+fishing+line+1200+yard+spool&tag=reelcalc-20",
+          "https://www.amazon.com/s?k=FINS+Hollow+Core+250+lb+braided+fishing+line+2400+yard+spool&tag=reelcalc-20",
+          "https://www.amazon.com/s?k=FINS+Hollow+Core+250+lb+braided+fishing+line+100+yard+spool&tag=reelcalc-20",
+          "https://www.amazon.com/s?k=FINS+Hollow+Core+250+lb+braided+fishing+line+300+yard+spool&tag=reelcalc-20",
+          "https://www.amazon.com/s?k=FINS+Hollow+Core+250+lb+braided+fishing+line+600+yard+spool&tag=reelcalc-20",
+          "https://www.amazon.com/s?k=FINS+Hollow+Core+250+lb+braided+fishing+line+1200+yard+spool&tag=reelcalc-20",
+          "https://www.amazon.com/s?k=FINS+Hollow+Core+250+lb+braided+fishing+line+2400+yard+spool&tag=reelcalc-20",
+          "https://www.amazon.com/s?k=FINS+Hollow+Core+300+lb+braided+fishing+line+100+yard+spool&tag=reelcalc-20",
+          "https://www.amazon.com/s?k=FINS+Hollow+Core+300+lb+braided+fishing+line+300+yard+spool&tag=reelcalc-20",
+          "https://www.amazon.com/s?k=FINS+Hollow+Core+300+lb+braided+fishing+line+600+yard+spool&tag=reelcalc-20",
+          "https://www.amazon.com/s?k=FINS+Hollow+Core+300+lb+braided+fishing+line+1200+yard+spool&tag=reelcalc-20",
+          "https://www.amazon.com/s?k=FINS+Hollow+Core+300+lb+braided+fishing+line+2400+yard+spool&tag=reelcalc-20",
+          "https://www.amazon.com/s?k=FINS+Hollow+Core+300+lb+braided+fishing+line+100+yard+spool&tag=reelcalc-20",
+          "https://www.amazon.com/s?k=FINS+Hollow+Core+300+lb+braided+fishing+line+300+yard+spool&tag=reelcalc-20",
+          "https://www.amazon.com/s?k=FINS+Hollow+Core+300+lb+braided+fishing+line+600+yard+spool&tag=reelcalc-20",
+          "https://www.amazon.com/s?k=FINS+Hollow+Core+300+lb+braided+fishing+line+1200+yard+spool&tag=reelcalc-20",
+          "https://www.amazon.com/s?k=FINS+Hollow+Core+300+lb+braided+fishing+line+2400+yard+spool&tag=reelcalc-20",
+          "https://www.amazon.com/s?k=FINS+Hollow+Core+300+lb+braided+fishing+line+100+yard+spool&tag=reelcalc-20",
+          "https://www.amazon.com/s?k=FINS+Hollow+Core+300+lb+braided+fishing+line+300+yard+spool&tag=reelcalc-20",
+          "https://www.amazon.com/s?k=FINS+Hollow+Core+300+lb+braided+fishing+line+600+yard+spool&tag=reelcalc-20",
+          "https://www.amazon.com/s?k=FINS+Hollow+Core+300+lb+braided+fishing+line+1200+yard+spool&tag=reelcalc-20",
+          "https://www.amazon.com/s?k=FINS+Hollow+Core+300+lb+braided+fishing+line+2400+yard+spool&tag=reelcalc-20"
+        ],
+        "rawChart": [
+          {
+            "id": "fins-hollow-core-braid-60",
+            "cells": [
+              ".012",
+              "0.305",
+              "100 yd, 300 yd, 600 yd, 1200 yd, 2400 yd, 4800 yd"
+            ]
+          },
+          {
+            "id": "fins-hollow-core-braid-80",
+            "cells": [
+              ".014",
+              "0.356",
+              "100 yd, 300 yd, 600 yd, 1200 yd, 2400 yd, 4800 yd"
+            ]
+          },
+          {
+            "id": "fins-hollow-core-braid-100",
+            "cells": [
+              ".018",
+              "0.457",
+              "100 yd, 300 yd, 600 yd, 1200 yd, 2400 yd, 4800 yd"
+            ]
+          },
+          {
+            "id": "fins-hollow-core-braid-130",
+            "cells": [
+              ".022",
+              "0.559",
+              "100 yd, 300 yd, 600 yd, 1200 yd, 2400 yd, 4800 yd"
+            ]
+          },
+          {
+            "id": "fins-hollow-core-braid-150",
+            "cells": [
+              ".031",
+              "0.787",
+              "100 yd, 300 yd, 600 yd, 1200 yd, 2400 yd, 4800 yd"
+            ]
+          },
+          {
+            "id": "fins-hollow-core-braid-200",
+            "cells": [
+              ".034",
+              "0.864",
+              "100 yd, 300 yd, 600 yd, 1200 yd, 2400 yd, 4800 yd"
+            ]
+          },
+          {
+            "id": "fins-hollow-core-braid-250",
+            "cells": [
+              ".038",
+              "0.965",
+              "100 yd, 300 yd, 600 yd, 1200 yd, 2400 yd"
+            ]
+          },
+          {
+            "id": "fins-hollow-core-braid-300",
+            "cells": [
+              ".042",
+              "1.067",
+              "100 yd, 300 yd, 600 yd, 1200 yd, 2400 yd"
+            ]
+          }
+        ],
+        "title": "FINS Hollow Core Diameter Chart & Topshot Guide",
+        "canonical": "https://www.reelcalc.com/lines/p/fins-hollow-core-diameter-capacity-guide",
+        "commerceVisible": false,
+        "productSchema": false
+      },
+      "calculations": [
+        {
+          "id": "fins-hollow-core-braid-60",
+          "diameter": 0.012,
+          "ok": true,
+          "actual": 3430.5555555555557,
+          "expected": 3430.5555555555557,
+          "warning": "Hollow-core braid capacity is estimated using the manufacturer's published diameter. Actual capacity may vary with braid construction, spooling tension and compression. Confirm final spool fill before cutting line or purchasing bulk quantities.",
+          "overflow": false
+        },
+        {
+          "id": "fins-hollow-core-braid-80",
+          "diameter": 0.014,
+          "ok": true,
+          "actual": 2520.408163265306,
+          "expected": 2520.408163265306,
+          "warning": "Hollow-core braid capacity is estimated using the manufacturer's published diameter. Actual capacity may vary with braid construction, spooling tension and compression. Confirm final spool fill before cutting line or purchasing bulk quantities.",
+          "overflow": false
+        },
+        {
+          "id": "fins-hollow-core-braid-100",
+          "diameter": 0.018,
+          "ok": true,
+          "actual": 1524.6913580246915,
+          "expected": 1524.6913580246915,
+          "warning": "Hollow-core braid capacity is estimated using the manufacturer's published diameter. Actual capacity may vary with braid construction, spooling tension and compression. Confirm final spool fill before cutting line or purchasing bulk quantities.",
+          "overflow": false
+        },
+        {
+          "id": "fins-hollow-core-braid-130",
+          "diameter": 0.022,
+          "ok": true,
+          "actual": 1020.6611570247935,
+          "expected": 1020.6611570247935,
+          "warning": "Hollow-core braid capacity is estimated using the manufacturer's published diameter. Actual capacity may vary with braid construction, spooling tension and compression. Confirm final spool fill before cutting line or purchasing bulk quantities.",
+          "overflow": false
+        },
+        {
+          "id": "fins-hollow-core-braid-150",
+          "diameter": 0.031,
+          "ok": true,
+          "actual": 514.0478668054111,
+          "expected": 514.0478668054111,
+          "warning": "Hollow-core braid capacity is estimated using the manufacturer's published diameter. Actual capacity may vary with braid construction, spooling tension and compression. Confirm final spool fill before cutting line or purchasing bulk quantities.",
+          "overflow": false
+        },
+        {
+          "id": "fins-hollow-core-braid-200",
+          "diameter": 0.034,
+          "ok": true,
+          "actual": 427.3356401384083,
+          "expected": 427.3356401384083,
+          "warning": "Hollow-core braid capacity is estimated using the manufacturer's published diameter. Actual capacity may vary with braid construction, spooling tension and compression. Confirm final spool fill before cutting line or purchasing bulk quantities.",
+          "overflow": false
+        },
+        {
+          "id": "fins-hollow-core-braid-250",
+          "diameter": 0.038,
+          "ok": true,
+          "actual": 342.10526315789474,
+          "expected": 342.10526315789474,
+          "warning": "Hollow-core braid capacity is estimated using the manufacturer's published diameter. Actual capacity may vary with braid construction, spooling tension and compression. Confirm final spool fill before cutting line or purchasing bulk quantities.",
+          "overflow": false
+        },
+        {
+          "id": "fins-hollow-core-braid-300",
+          "diameter": 0.042,
+          "ok": true,
+          "actual": 280.0453514739229,
+          "expected": 280.0453514739229,
+          "warning": "Hollow-core braid capacity is estimated using the manufacturer's published diameter. Actual capacity may vary with braid construction, spooling tension and compression. Confirm final spool fill before cutting line or purchasing bulk quantities.",
+          "overflow": false
+        }
+      ],
+      "pageErrors": [],
+      "failedLocalRequests": [],
+      "screenshot": {
+        "file": "previews/line-pages/fins-hollow-core-imported-390.png",
+        "sha256": "d58fa63386b143df4672f0e676503f40b9c09a0e454c04bab222bf0e43cdbfdb"
+      },
+      "sourcePack": {
+        "file": "research/line-pages/fins-hollow-core.json",
+        "sha256": "024a5a12cf22d63f67f2baaca96f521feba6504b114a47d3dbefa737b7235381"
+      },
+      "component": {
+        "file": "components/line-pages/fins-hollow-core.html",
+        "sha256": "b0382264d84d15294f93d858e2ea5d53cdb5a9c5cc15a2042772e54863394cdf"
+      },
+      "fixture": {
+        "file": "previews/line-pages/fins-hollow-core-imported.html",
+        "sha256": "d1f6832717cfb3303e66b295be64e89f5d0ad13b03b801380c056d1b05e6ebe3"
+      }
+    },
+    {
+      "id": "fins-hollow-core",
+      "width": 1440,
+      "mode": "imported",
+      "initial": {
+        "heading": [
+          "FINS Hollow Core"
+        ],
+        "image": {
+          "loaded": true,
+          "naturalWidth": 2000,
+          "url": "http://127.0.0.1:60347/assets/line-products/fins-hollow-core/manufacturer.png"
+        },
+        "productIds": [
+          "fins-hollow-core-braid-60",
+          "fins-hollow-core-braid-80",
+          "fins-hollow-core-braid-100",
+          "fins-hollow-core-braid-130",
+          "fins-hollow-core-braid-150",
+          "fins-hollow-core-braid-200",
+          "fins-hollow-core-braid-250",
+          "fins-hollow-core-braid-300"
+        ],
+        "selectedPackageYards": 0,
+        "initialOfferCount": 0,
+        "defaultReelType": "conventional",
+        "conventionalSelector": true,
+        "warning": "Hollow-core braid capacity is estimated using the manufacturer's published diameter. Actual capacity may vary with braid construction, spooling tension and compression. Confirm final spool fill before cutting line or purchasing bulk quantities.",
+        "overflow": false,
+        "invalidPackageLabel": false,
+        "packageLinks": [
+          "https://www.amazon.com/s?k=FINS+Hollow+Core+60+lb+braided+fishing+line+100+yard+spool&tag=reelcalc-20",
+          "https://www.amazon.com/s?k=FINS+Hollow+Core+60+lb+braided+fishing+line+300+yard+spool&tag=reelcalc-20",
+          "https://www.amazon.com/s?k=FINS+Hollow+Core+60+lb+braided+fishing+line+600+yard+spool&tag=reelcalc-20",
+          "https://www.amazon.com/s?k=FINS+Hollow+Core+60+lb+braided+fishing+line+1200+yard+spool&tag=reelcalc-20",
+          "https://www.amazon.com/s?k=FINS+Hollow+Core+60+lb+braided+fishing+line+2400+yard+spool&tag=reelcalc-20",
+          "https://www.amazon.com/s?k=FINS+Hollow+Core+60+lb+braided+fishing+line+4800+yard+spool&tag=reelcalc-20",
+          "https://www.amazon.com/s?k=FINS+Hollow+Core+60+lb+braided+fishing+line+100+yard+spool&tag=reelcalc-20",
+          "https://www.amazon.com/s?k=FINS+Hollow+Core+60+lb+braided+fishing+line+300+yard+spool&tag=reelcalc-20",
+          "https://www.amazon.com/s?k=FINS+Hollow+Core+60+lb+braided+fishing+line+600+yard+spool&tag=reelcalc-20",
+          "https://www.amazon.com/s?k=FINS+Hollow+Core+60+lb+braided+fishing+line+1200+yard+spool&tag=reelcalc-20",
+          "https://www.amazon.com/s?k=FINS+Hollow+Core+60+lb+braided+fishing+line+2400+yard+spool&tag=reelcalc-20",
+          "https://www.amazon.com/s?k=FINS+Hollow+Core+60+lb+braided+fishing+line+4800+yard+spool&tag=reelcalc-20",
+          "https://www.amazon.com/s?k=FINS+Hollow+Core+60+lb+braided+fishing+line+100+yard+spool&tag=reelcalc-20",
+          "https://www.amazon.com/s?k=FINS+Hollow+Core+60+lb+braided+fishing+line+300+yard+spool&tag=reelcalc-20",
+          "https://www.amazon.com/s?k=FINS+Hollow+Core+60+lb+braided+fishing+line+600+yard+spool&tag=reelcalc-20",
+          "https://www.amazon.com/s?k=FINS+Hollow+Core+60+lb+braided+fishing+line+1200+yard+spool&tag=reelcalc-20",
+          "https://www.amazon.com/s?k=FINS+Hollow+Core+60+lb+braided+fishing+line+2400+yard+spool&tag=reelcalc-20",
+          "https://www.amazon.com/s?k=FINS+Hollow+Core+60+lb+braided+fishing+line+4800+yard+spool&tag=reelcalc-20",
+          "https://www.amazon.com/s?k=FINS+Hollow+Core+80+lb+braided+fishing+line+100+yard+spool&tag=reelcalc-20",
+          "https://www.amazon.com/s?k=FINS+Hollow+Core+80+lb+braided+fishing+line+300+yard+spool&tag=reelcalc-20",
+          "https://www.amazon.com/s?k=FINS+Hollow+Core+80+lb+braided+fishing+line+600+yard+spool&tag=reelcalc-20",
+          "https://www.amazon.com/s?k=FINS+Hollow+Core+80+lb+braided+fishing+line+1200+yard+spool&tag=reelcalc-20",
+          "https://www.amazon.com/s?k=FINS+Hollow+Core+80+lb+braided+fishing+line+2400+yard+spool&tag=reelcalc-20",
+          "https://www.amazon.com/s?k=FINS+Hollow+Core+80+lb+braided+fishing+line+4800+yard+spool&tag=reelcalc-20",
+          "https://www.amazon.com/s?k=FINS+Hollow+Core+80+lb+braided+fishing+line+100+yard+spool&tag=reelcalc-20",
+          "https://www.amazon.com/s?k=FINS+Hollow+Core+80+lb+braided+fishing+line+300+yard+spool&tag=reelcalc-20",
+          "https://www.amazon.com/s?k=FINS+Hollow+Core+80+lb+braided+fishing+line+600+yard+spool&tag=reelcalc-20",
+          "https://www.amazon.com/s?k=FINS+Hollow+Core+80+lb+braided+fishing+line+1200+yard+spool&tag=reelcalc-20",
+          "https://www.amazon.com/s?k=FINS+Hollow+Core+80+lb+braided+fishing+line+2400+yard+spool&tag=reelcalc-20",
+          "https://www.amazon.com/s?k=FINS+Hollow+Core+80+lb+braided+fishing+line+4800+yard+spool&tag=reelcalc-20",
+          "https://www.amazon.com/s?k=FINS+Hollow+Core+80+lb+braided+fishing+line+100+yard+spool&tag=reelcalc-20",
+          "https://www.amazon.com/s?k=FINS+Hollow+Core+80+lb+braided+fishing+line+300+yard+spool&tag=reelcalc-20",
+          "https://www.amazon.com/s?k=FINS+Hollow+Core+80+lb+braided+fishing+line+600+yard+spool&tag=reelcalc-20",
+          "https://www.amazon.com/s?k=FINS+Hollow+Core+80+lb+braided+fishing+line+1200+yard+spool&tag=reelcalc-20",
+          "https://www.amazon.com/s?k=FINS+Hollow+Core+80+lb+braided+fishing+line+2400+yard+spool&tag=reelcalc-20",
+          "https://www.amazon.com/s?k=FINS+Hollow+Core+80+lb+braided+fishing+line+4800+yard+spool&tag=reelcalc-20",
+          "https://www.amazon.com/s?k=FINS+Hollow+Core+100+lb+braided+fishing+line+100+yard+spool&tag=reelcalc-20",
+          "https://www.amazon.com/s?k=FINS+Hollow+Core+100+lb+braided+fishing+line+300+yard+spool&tag=reelcalc-20",
+          "https://www.amazon.com/s?k=FINS+Hollow+Core+100+lb+braided+fishing+line+600+yard+spool&tag=reelcalc-20",
+          "https://www.amazon.com/s?k=FINS+Hollow+Core+100+lb+braided+fishing+line+1200+yard+spool&tag=reelcalc-20",
+          "https://www.amazon.com/s?k=FINS+Hollow+Core+100+lb+braided+fishing+line+2400+yard+spool&tag=reelcalc-20",
+          "https://www.amazon.com/s?k=FINS+Hollow+Core+100+lb+braided+fishing+line+4800+yard+spool&tag=reelcalc-20",
+          "https://www.amazon.com/s?k=FINS+Hollow+Core+100+lb+braided+fishing+line+100+yard+spool&tag=reelcalc-20",
+          "https://www.amazon.com/s?k=FINS+Hollow+Core+100+lb+braided+fishing+line+300+yard+spool&tag=reelcalc-20",
+          "https://www.amazon.com/s?k=FINS+Hollow+Core+100+lb+braided+fishing+line+600+yard+spool&tag=reelcalc-20",
+          "https://www.amazon.com/s?k=FINS+Hollow+Core+100+lb+braided+fishing+line+1200+yard+spool&tag=reelcalc-20",
+          "https://www.amazon.com/s?k=FINS+Hollow+Core+100+lb+braided+fishing+line+2400+yard+spool&tag=reelcalc-20",
+          "https://www.amazon.com/s?k=FINS+Hollow+Core+100+lb+braided+fishing+line+4800+yard+spool&tag=reelcalc-20",
+          "https://www.amazon.com/s?k=FINS+Hollow+Core+100+lb+braided+fishing+line+100+yard+spool&tag=reelcalc-20",
+          "https://www.amazon.com/s?k=FINS+Hollow+Core+100+lb+braided+fishing+line+300+yard+spool&tag=reelcalc-20",
+          "https://www.amazon.com/s?k=FINS+Hollow+Core+100+lb+braided+fishing+line+600+yard+spool&tag=reelcalc-20",
+          "https://www.amazon.com/s?k=FINS+Hollow+Core+100+lb+braided+fishing+line+1200+yard+spool&tag=reelcalc-20",
+          "https://www.amazon.com/s?k=FINS+Hollow+Core+100+lb+braided+fishing+line+2400+yard+spool&tag=reelcalc-20",
+          "https://www.amazon.com/s?k=FINS+Hollow+Core+100+lb+braided+fishing+line+4800+yard+spool&tag=reelcalc-20",
+          "https://www.amazon.com/s?k=FINS+Hollow+Core+130+lb+braided+fishing+line+100+yard+spool&tag=reelcalc-20",
+          "https://www.amazon.com/s?k=FINS+Hollow+Core+130+lb+braided+fishing+line+300+yard+spool&tag=reelcalc-20",
+          "https://www.amazon.com/s?k=FINS+Hollow+Core+130+lb+braided+fishing+line+600+yard+spool&tag=reelcalc-20",
+          "https://www.amazon.com/s?k=FINS+Hollow+Core+130+lb+braided+fishing+line+1200+yard+spool&tag=reelcalc-20",
+          "https://www.amazon.com/s?k=FINS+Hollow+Core+130+lb+braided+fishing+line+2400+yard+spool&tag=reelcalc-20",
+          "https://www.amazon.com/s?k=FINS+Hollow+Core+130+lb+braided+fishing+line+4800+yard+spool&tag=reelcalc-20",
+          "https://www.amazon.com/s?k=FINS+Hollow+Core+130+lb+braided+fishing+line+100+yard+spool&tag=reelcalc-20",
+          "https://www.amazon.com/s?k=FINS+Hollow+Core+130+lb+braided+fishing+line+300+yard+spool&tag=reelcalc-20",
+          "https://www.amazon.com/s?k=FINS+Hollow+Core+130+lb+braided+fishing+line+600+yard+spool&tag=reelcalc-20",
+          "https://www.amazon.com/s?k=FINS+Hollow+Core+130+lb+braided+fishing+line+1200+yard+spool&tag=reelcalc-20",
+          "https://www.amazon.com/s?k=FINS+Hollow+Core+130+lb+braided+fishing+line+2400+yard+spool&tag=reelcalc-20",
+          "https://www.amazon.com/s?k=FINS+Hollow+Core+130+lb+braided+fishing+line+4800+yard+spool&tag=reelcalc-20",
+          "https://www.amazon.com/s?k=FINS+Hollow+Core+130+lb+braided+fishing+line+100+yard+spool&tag=reelcalc-20",
+          "https://www.amazon.com/s?k=FINS+Hollow+Core+130+lb+braided+fishing+line+300+yard+spool&tag=reelcalc-20",
+          "https://www.amazon.com/s?k=FINS+Hollow+Core+130+lb+braided+fishing+line+600+yard+spool&tag=reelcalc-20",
+          "https://www.amazon.com/s?k=FINS+Hollow+Core+130+lb+braided+fishing+line+1200+yard+spool&tag=reelcalc-20",
+          "https://www.amazon.com/s?k=FINS+Hollow+Core+130+lb+braided+fishing+line+2400+yard+spool&tag=reelcalc-20",
+          "https://www.amazon.com/s?k=FINS+Hollow+Core+130+lb+braided+fishing+line+4800+yard+spool&tag=reelcalc-20",
+          "https://www.amazon.com/s?k=FINS+Hollow+Core+150+lb+braided+fishing+line+100+yard+spool&tag=reelcalc-20",
+          "https://www.amazon.com/s?k=FINS+Hollow+Core+150+lb+braided+fishing+line+300+yard+spool&tag=reelcalc-20",
+          "https://www.amazon.com/s?k=FINS+Hollow+Core+150+lb+braided+fishing+line+600+yard+spool&tag=reelcalc-20",
+          "https://www.amazon.com/s?k=FINS+Hollow+Core+150+lb+braided+fishing+line+1200+yard+spool&tag=reelcalc-20",
+          "https://www.amazon.com/s?k=FINS+Hollow+Core+150+lb+braided+fishing+line+2400+yard+spool&tag=reelcalc-20",
+          "https://www.amazon.com/s?k=FINS+Hollow+Core+150+lb+braided+fishing+line+4800+yard+spool&tag=reelcalc-20",
+          "https://www.amazon.com/s?k=FINS+Hollow+Core+150+lb+braided+fishing+line+100+yard+spool&tag=reelcalc-20",
+          "https://www.amazon.com/s?k=FINS+Hollow+Core+150+lb+braided+fishing+line+300+yard+spool&tag=reelcalc-20",
+          "https://www.amazon.com/s?k=FINS+Hollow+Core+150+lb+braided+fishing+line+600+yard+spool&tag=reelcalc-20",
+          "https://www.amazon.com/s?k=FINS+Hollow+Core+150+lb+braided+fishing+line+1200+yard+spool&tag=reelcalc-20",
+          "https://www.amazon.com/s?k=FINS+Hollow+Core+150+lb+braided+fishing+line+2400+yard+spool&tag=reelcalc-20",
+          "https://www.amazon.com/s?k=FINS+Hollow+Core+150+lb+braided+fishing+line+4800+yard+spool&tag=reelcalc-20",
+          "https://www.amazon.com/s?k=FINS+Hollow+Core+150+lb+braided+fishing+line+100+yard+spool&tag=reelcalc-20",
+          "https://www.amazon.com/s?k=FINS+Hollow+Core+150+lb+braided+fishing+line+300+yard+spool&tag=reelcalc-20",
+          "https://www.amazon.com/s?k=FINS+Hollow+Core+150+lb+braided+fishing+line+600+yard+spool&tag=reelcalc-20",
+          "https://www.amazon.com/s?k=FINS+Hollow+Core+150+lb+braided+fishing+line+1200+yard+spool&tag=reelcalc-20",
+          "https://www.amazon.com/s?k=FINS+Hollow+Core+150+lb+braided+fishing+line+2400+yard+spool&tag=reelcalc-20",
+          "https://www.amazon.com/s?k=FINS+Hollow+Core+150+lb+braided+fishing+line+4800+yard+spool&tag=reelcalc-20",
+          "https://www.amazon.com/s?k=FINS+Hollow+Core+200+lb+braided+fishing+line+100+yard+spool&tag=reelcalc-20",
+          "https://www.amazon.com/s?k=FINS+Hollow+Core+200+lb+braided+fishing+line+300+yard+spool&tag=reelcalc-20",
+          "https://www.amazon.com/s?k=FINS+Hollow+Core+200+lb+braided+fishing+line+600+yard+spool&tag=reelcalc-20",
+          "https://www.amazon.com/s?k=FINS+Hollow+Core+200+lb+braided+fishing+line+1200+yard+spool&tag=reelcalc-20",
+          "https://www.amazon.com/s?k=FINS+Hollow+Core+200+lb+braided+fishing+line+2400+yard+spool&tag=reelcalc-20",
+          "https://www.amazon.com/s?k=FINS+Hollow+Core+200+lb+braided+fishing+line+4800+yard+spool&tag=reelcalc-20",
+          "https://www.amazon.com/s?k=FINS+Hollow+Core+200+lb+braided+fishing+line+100+yard+spool&tag=reelcalc-20",
+          "https://www.amazon.com/s?k=FINS+Hollow+Core+200+lb+braided+fishing+line+300+yard+spool&tag=reelcalc-20",
+          "https://www.amazon.com/s?k=FINS+Hollow+Core+200+lb+braided+fishing+line+600+yard+spool&tag=reelcalc-20",
+          "https://www.amazon.com/s?k=FINS+Hollow+Core+200+lb+braided+fishing+line+1200+yard+spool&tag=reelcalc-20",
+          "https://www.amazon.com/s?k=FINS+Hollow+Core+200+lb+braided+fishing+line+2400+yard+spool&tag=reelcalc-20",
+          "https://www.amazon.com/s?k=FINS+Hollow+Core+200+lb+braided+fishing+line+4800+yard+spool&tag=reelcalc-20",
+          "https://www.amazon.com/s?k=FINS+Hollow+Core+200+lb+braided+fishing+line+100+yard+spool&tag=reelcalc-20",
+          "https://www.amazon.com/s?k=FINS+Hollow+Core+200+lb+braided+fishing+line+300+yard+spool&tag=reelcalc-20",
+          "https://www.amazon.com/s?k=FINS+Hollow+Core+200+lb+braided+fishing+line+600+yard+spool&tag=reelcalc-20",
+          "https://www.amazon.com/s?k=FINS+Hollow+Core+200+lb+braided+fishing+line+1200+yard+spool&tag=reelcalc-20",
+          "https://www.amazon.com/s?k=FINS+Hollow+Core+200+lb+braided+fishing+line+2400+yard+spool&tag=reelcalc-20",
+          "https://www.amazon.com/s?k=FINS+Hollow+Core+200+lb+braided+fishing+line+4800+yard+spool&tag=reelcalc-20",
+          "https://www.amazon.com/s?k=FINS+Hollow+Core+250+lb+braided+fishing+line+100+yard+spool&tag=reelcalc-20",
+          "https://www.amazon.com/s?k=FINS+Hollow+Core+250+lb+braided+fishing+line+300+yard+spool&tag=reelcalc-20",
+          "https://www.amazon.com/s?k=FINS+Hollow+Core+250+lb+braided+fishing+line+600+yard+spool&tag=reelcalc-20",
+          "https://www.amazon.com/s?k=FINS+Hollow+Core+250+lb+braided+fishing+line+1200+yard+spool&tag=reelcalc-20",
+          "https://www.amazon.com/s?k=FINS+Hollow+Core+250+lb+braided+fishing+line+2400+yard+spool&tag=reelcalc-20",
+          "https://www.amazon.com/s?k=FINS+Hollow+Core+250+lb+braided+fishing+line+100+yard+spool&tag=reelcalc-20",
+          "https://www.amazon.com/s?k=FINS+Hollow+Core+250+lb+braided+fishing+line+300+yard+spool&tag=reelcalc-20",
+          "https://www.amazon.com/s?k=FINS+Hollow+Core+250+lb+braided+fishing+line+600+yard+spool&tag=reelcalc-20",
+          "https://www.amazon.com/s?k=FINS+Hollow+Core+250+lb+braided+fishing+line+1200+yard+spool&tag=reelcalc-20",
+          "https://www.amazon.com/s?k=FINS+Hollow+Core+250+lb+braided+fishing+line+2400+yard+spool&tag=reelcalc-20",
+          "https://www.amazon.com/s?k=FINS+Hollow+Core+250+lb+braided+fishing+line+100+yard+spool&tag=reelcalc-20",
+          "https://www.amazon.com/s?k=FINS+Hollow+Core+250+lb+braided+fishing+line+300+yard+spool&tag=reelcalc-20",
+          "https://www.amazon.com/s?k=FINS+Hollow+Core+250+lb+braided+fishing+line+600+yard+spool&tag=reelcalc-20",
+          "https://www.amazon.com/s?k=FINS+Hollow+Core+250+lb+braided+fishing+line+1200+yard+spool&tag=reelcalc-20",
+          "https://www.amazon.com/s?k=FINS+Hollow+Core+250+lb+braided+fishing+line+2400+yard+spool&tag=reelcalc-20",
+          "https://www.amazon.com/s?k=FINS+Hollow+Core+300+lb+braided+fishing+line+100+yard+spool&tag=reelcalc-20",
+          "https://www.amazon.com/s?k=FINS+Hollow+Core+300+lb+braided+fishing+line+300+yard+spool&tag=reelcalc-20",
+          "https://www.amazon.com/s?k=FINS+Hollow+Core+300+lb+braided+fishing+line+600+yard+spool&tag=reelcalc-20",
+          "https://www.amazon.com/s?k=FINS+Hollow+Core+300+lb+braided+fishing+line+1200+yard+spool&tag=reelcalc-20",
+          "https://www.amazon.com/s?k=FINS+Hollow+Core+300+lb+braided+fishing+line+2400+yard+spool&tag=reelcalc-20",
+          "https://www.amazon.com/s?k=FINS+Hollow+Core+300+lb+braided+fishing+line+100+yard+spool&tag=reelcalc-20",
+          "https://www.amazon.com/s?k=FINS+Hollow+Core+300+lb+braided+fishing+line+300+yard+spool&tag=reelcalc-20",
+          "https://www.amazon.com/s?k=FINS+Hollow+Core+300+lb+braided+fishing+line+600+yard+spool&tag=reelcalc-20",
+          "https://www.amazon.com/s?k=FINS+Hollow+Core+300+lb+braided+fishing+line+1200+yard+spool&tag=reelcalc-20",
+          "https://www.amazon.com/s?k=FINS+Hollow+Core+300+lb+braided+fishing+line+2400+yard+spool&tag=reelcalc-20",
+          "https://www.amazon.com/s?k=FINS+Hollow+Core+300+lb+braided+fishing+line+100+yard+spool&tag=reelcalc-20",
+          "https://www.amazon.com/s?k=FINS+Hollow+Core+300+lb+braided+fishing+line+300+yard+spool&tag=reelcalc-20",
+          "https://www.amazon.com/s?k=FINS+Hollow+Core+300+lb+braided+fishing+line+600+yard+spool&tag=reelcalc-20",
+          "https://www.amazon.com/s?k=FINS+Hollow+Core+300+lb+braided+fishing+line+1200+yard+spool&tag=reelcalc-20",
+          "https://www.amazon.com/s?k=FINS+Hollow+Core+300+lb+braided+fishing+line+2400+yard+spool&tag=reelcalc-20"
+        ],
+        "rawChart": [
+          {
+            "id": "fins-hollow-core-braid-60",
+            "cells": [
+              ".012",
+              "0.305",
+              "100 yd, 300 yd, 600 yd, 1200 yd, 2400 yd, 4800 yd"
+            ]
+          },
+          {
+            "id": "fins-hollow-core-braid-80",
+            "cells": [
+              ".014",
+              "0.356",
+              "100 yd, 300 yd, 600 yd, 1200 yd, 2400 yd, 4800 yd"
+            ]
+          },
+          {
+            "id": "fins-hollow-core-braid-100",
+            "cells": [
+              ".018",
+              "0.457",
+              "100 yd, 300 yd, 600 yd, 1200 yd, 2400 yd, 4800 yd"
+            ]
+          },
+          {
+            "id": "fins-hollow-core-braid-130",
+            "cells": [
+              ".022",
+              "0.559",
+              "100 yd, 300 yd, 600 yd, 1200 yd, 2400 yd, 4800 yd"
+            ]
+          },
+          {
+            "id": "fins-hollow-core-braid-150",
+            "cells": [
+              ".031",
+              "0.787",
+              "100 yd, 300 yd, 600 yd, 1200 yd, 2400 yd, 4800 yd"
+            ]
+          },
+          {
+            "id": "fins-hollow-core-braid-200",
+            "cells": [
+              ".034",
+              "0.864",
+              "100 yd, 300 yd, 600 yd, 1200 yd, 2400 yd, 4800 yd"
+            ]
+          },
+          {
+            "id": "fins-hollow-core-braid-250",
+            "cells": [
+              ".038",
+              "0.965",
+              "100 yd, 300 yd, 600 yd, 1200 yd, 2400 yd"
+            ]
+          },
+          {
+            "id": "fins-hollow-core-braid-300",
+            "cells": [
+              ".042",
+              "1.067",
+              "100 yd, 300 yd, 600 yd, 1200 yd, 2400 yd"
+            ]
+          }
+        ],
+        "title": "FINS Hollow Core Diameter Chart & Topshot Guide",
+        "canonical": "https://www.reelcalc.com/lines/p/fins-hollow-core-diameter-capacity-guide",
+        "commerceVisible": false,
+        "productSchema": false
+      },
+      "calculations": [
+        {
+          "id": "fins-hollow-core-braid-60",
+          "diameter": 0.012,
+          "ok": true,
+          "actual": 3430.5555555555557,
+          "expected": 3430.5555555555557,
+          "warning": "Hollow-core braid capacity is estimated using the manufacturer's published diameter. Actual capacity may vary with braid construction, spooling tension and compression. Confirm final spool fill before cutting line or purchasing bulk quantities.",
+          "overflow": false
+        },
+        {
+          "id": "fins-hollow-core-braid-80",
+          "diameter": 0.014,
+          "ok": true,
+          "actual": 2520.408163265306,
+          "expected": 2520.408163265306,
+          "warning": "Hollow-core braid capacity is estimated using the manufacturer's published diameter. Actual capacity may vary with braid construction, spooling tension and compression. Confirm final spool fill before cutting line or purchasing bulk quantities.",
+          "overflow": false
+        },
+        {
+          "id": "fins-hollow-core-braid-100",
+          "diameter": 0.018,
+          "ok": true,
+          "actual": 1524.6913580246915,
+          "expected": 1524.6913580246915,
+          "warning": "Hollow-core braid capacity is estimated using the manufacturer's published diameter. Actual capacity may vary with braid construction, spooling tension and compression. Confirm final spool fill before cutting line or purchasing bulk quantities.",
+          "overflow": false
+        },
+        {
+          "id": "fins-hollow-core-braid-130",
+          "diameter": 0.022,
+          "ok": true,
+          "actual": 1020.6611570247935,
+          "expected": 1020.6611570247935,
+          "warning": "Hollow-core braid capacity is estimated using the manufacturer's published diameter. Actual capacity may vary with braid construction, spooling tension and compression. Confirm final spool fill before cutting line or purchasing bulk quantities.",
+          "overflow": false
+        },
+        {
+          "id": "fins-hollow-core-braid-150",
+          "diameter": 0.031,
+          "ok": true,
+          "actual": 514.0478668054111,
+          "expected": 514.0478668054111,
+          "warning": "Hollow-core braid capacity is estimated using the manufacturer's published diameter. Actual capacity may vary with braid construction, spooling tension and compression. Confirm final spool fill before cutting line or purchasing bulk quantities.",
+          "overflow": false
+        },
+        {
+          "id": "fins-hollow-core-braid-200",
+          "diameter": 0.034,
+          "ok": true,
+          "actual": 427.3356401384083,
+          "expected": 427.3356401384083,
+          "warning": "Hollow-core braid capacity is estimated using the manufacturer's published diameter. Actual capacity may vary with braid construction, spooling tension and compression. Confirm final spool fill before cutting line or purchasing bulk quantities.",
+          "overflow": false
+        },
+        {
+          "id": "fins-hollow-core-braid-250",
+          "diameter": 0.038,
+          "ok": true,
+          "actual": 342.10526315789474,
+          "expected": 342.10526315789474,
+          "warning": "Hollow-core braid capacity is estimated using the manufacturer's published diameter. Actual capacity may vary with braid construction, spooling tension and compression. Confirm final spool fill before cutting line or purchasing bulk quantities.",
+          "overflow": false
+        },
+        {
+          "id": "fins-hollow-core-braid-300",
+          "diameter": 0.042,
+          "ok": true,
+          "actual": 280.0453514739229,
+          "expected": 280.0453514739229,
+          "warning": "Hollow-core braid capacity is estimated using the manufacturer's published diameter. Actual capacity may vary with braid construction, spooling tension and compression. Confirm final spool fill before cutting line or purchasing bulk quantities.",
+          "overflow": false
+        }
+      ],
+      "pageErrors": [],
+      "failedLocalRequests": [],
+      "screenshot": {
+        "file": "previews/line-pages/fins-hollow-core-imported-1440.png",
+        "sha256": "8d09712e42d86a201315189307cc1d1717c665a3bd0c2969cda67b787a3791ef"
+      },
+      "sourcePack": {
+        "file": "research/line-pages/fins-hollow-core.json",
+        "sha256": "024a5a12cf22d63f67f2baaca96f521feba6504b114a47d3dbefa737b7235381"
+      },
+      "component": {
+        "file": "components/line-pages/fins-hollow-core.html",
+        "sha256": "b0382264d84d15294f93d858e2ea5d53cdb5a9c5cc15a2042772e54863394cdf"
+      },
+      "fixture": {
+        "file": "previews/line-pages/fins-hollow-core-imported.html",
+        "sha256": "d1f6832717cfb3303e66b295be64e89f5d0ad13b03b801380c056d1b05e6ebe3"
+      }
+    },
+    {
+      "id": "tuf-line-guides-choice-hollow",
+      "width": 390,
+      "mode": "imported",
+      "initial": {
+        "heading": [
+          "TUF-Line Guide's Choice Hollow"
+        ],
+        "image": {
+          "loaded": true,
+          "naturalWidth": 2000,
+          "url": "http://127.0.0.1:60347/assets/line-products/tuf-line-guides-choice-hollow/manufacturer.png"
+        },
+        "productIds": [
+          "tuf-line-guides-choice-hollow-braid-60",
+          "tuf-line-guides-choice-hollow-braid-80",
+          "tuf-line-guides-choice-hollow-braid-130",
+          "tuf-line-guides-choice-hollow-braid-150",
+          "tuf-line-guides-choice-hollow-braid-200"
+        ],
+        "selectedPackageYards": 0,
+        "initialOfferCount": 0,
+        "defaultReelType": "conventional",
+        "conventionalSelector": true,
+        "warning": "Hollow-core braid capacity is estimated using the manufacturer's published diameter. Actual capacity may vary with braid construction, spooling tension and compression. Confirm final spool fill before cutting line or purchasing bulk quantities.",
+        "overflow": false,
+        "invalidPackageLabel": false,
+        "packageLinks": [
+          "https://www.amazon.com/s?k=TUF-Line+Guide%27s+Choice+Hollow+60+lb+braided+fishing+line+2500+yard+spool&tag=reelcalc-20",
+          "https://www.amazon.com/s?k=TUF-Line+Guide%27s+Choice+Hollow+80+lb+braided+fishing+line+2500+yard+spool&tag=reelcalc-20",
+          "https://www.amazon.com/s?k=TUF-Line+Guide%27s+Choice+Hollow+130+lb+braided+fishing+line+2500+yard+spool&tag=reelcalc-20",
+          "https://www.amazon.com/s?k=TUF-Line+Guide%27s+Choice+Hollow+150+lb+braided+fishing+line+300+yard+spool&tag=reelcalc-20",
+          "https://www.amazon.com/s?k=TUF-Line+Guide%27s+Choice+Hollow+200+lb+braided+fishing+line+2500+yard+spool&tag=reelcalc-20"
+        ],
+        "rawChart": [
+          {
+            "id": "tuf-line-guides-choice-hollow-braid-60",
+            "cells": [
+              "0.016",
+              "0.407",
+              "2500 yd / Yellow"
+            ]
+          },
+          {
+            "id": "tuf-line-guides-choice-hollow-braid-80",
+            "cells": [
+              "0.019",
+              "0.483",
+              "2500 yd / Green"
+            ]
+          },
+          {
+            "id": "tuf-line-guides-choice-hollow-braid-130",
+            "cells": [
+              "0.024",
+              "0.61",
+              "2500 yd / Green"
+            ]
+          },
+          {
+            "id": "tuf-line-guides-choice-hollow-braid-150",
+            "cells": [
+              "0.025",
+              "0.636",
+              "300 yd / Blue"
+            ]
+          },
+          {
+            "id": "tuf-line-guides-choice-hollow-braid-200",
+            "cells": [
+              "0.029",
+              "0.737",
+              "2500 yd / Green"
+            ]
+          }
+        ],
+        "title": "TUF-Line Guide's Choice Hollow Diameter Chart & Topshot Guide",
+        "canonical": "https://www.reelcalc.com/lines/p/tuf-line-guides-choice-hollow-diameter-capacity-guide",
+        "commerceVisible": false,
+        "productSchema": false
+      },
+      "calculations": [
+        {
+          "id": "tuf-line-guides-choice-hollow-braid-60",
+          "diameter": 0.016,
+          "ok": true,
+          "actual": 1929.6875,
+          "expected": 1929.6875,
+          "warning": "Hollow-core braid capacity is estimated using the manufacturer's published diameter. Actual capacity may vary with braid construction, spooling tension and compression. Confirm final spool fill before cutting line or purchasing bulk quantities.",
+          "overflow": false
+        },
+        {
+          "id": "tuf-line-guides-choice-hollow-braid-80",
+          "diameter": 0.019,
+          "ok": true,
+          "actual": 1368.421052631579,
+          "expected": 1368.421052631579,
+          "warning": "Hollow-core braid capacity is estimated using the manufacturer's published diameter. Actual capacity may vary with braid construction, spooling tension and compression. Confirm final spool fill before cutting line or purchasing bulk quantities.",
+          "overflow": false
+        },
+        {
+          "id": "tuf-line-guides-choice-hollow-braid-130",
+          "diameter": 0.024,
+          "ok": true,
+          "actual": 857.6388888888889,
+          "expected": 857.6388888888889,
+          "warning": "Hollow-core braid capacity is estimated using the manufacturer's published diameter. Actual capacity may vary with braid construction, spooling tension and compression. Confirm final spool fill before cutting line or purchasing bulk quantities.",
+          "overflow": false
+        },
+        {
+          "id": "tuf-line-guides-choice-hollow-braid-150",
+          "diameter": 0.025,
+          "ok": true,
+          "actual": 790.3999999999999,
+          "expected": 790.3999999999999,
+          "warning": "Hollow-core braid capacity is estimated using the manufacturer's published diameter. Actual capacity may vary with braid construction, spooling tension and compression. Confirm final spool fill before cutting line or purchasing bulk quantities.",
+          "overflow": false
+        },
+        {
+          "id": "tuf-line-guides-choice-hollow-braid-200",
+          "diameter": 0.029,
+          "ok": true,
+          "actual": 587.3959571938168,
+          "expected": 587.3959571938168,
+          "warning": "Hollow-core braid capacity is estimated using the manufacturer's published diameter. Actual capacity may vary with braid construction, spooling tension and compression. Confirm final spool fill before cutting line or purchasing bulk quantities.",
+          "overflow": false
+        }
+      ],
+      "pageErrors": [],
+      "failedLocalRequests": [],
+      "screenshot": {
+        "file": "previews/line-pages/tuf-line-guides-choice-hollow-imported-390.png",
+        "sha256": "ffe3b9c3f0cf5a05b8cf6c587d935ffe4fad76aac6298ef319f6b9f13556fe19"
+      },
+      "sourcePack": {
+        "file": "research/line-pages/tuf-line-guides-choice-hollow.json",
+        "sha256": "10758072b9931f4b3272f941b837912afb76fa42ed8108f22da61917075416b3"
+      },
+      "component": {
+        "file": "components/line-pages/tuf-line-guides-choice-hollow.html",
+        "sha256": "74dbc623ec180fb607289fd957aac270d92a50abec198f7e7324229595259df7"
+      },
+      "fixture": {
+        "file": "previews/line-pages/tuf-line-guides-choice-hollow-imported.html",
+        "sha256": "4f0b893022e915c6126a8b71539aed9a3ac252561fa445d371ebaf2dcb4d82c4"
+      }
+    },
+    {
+      "id": "tuf-line-guides-choice-hollow",
+      "width": 1440,
+      "mode": "imported",
+      "initial": {
+        "heading": [
+          "TUF-Line Guide's Choice Hollow"
+        ],
+        "image": {
+          "loaded": true,
+          "naturalWidth": 2000,
+          "url": "http://127.0.0.1:60347/assets/line-products/tuf-line-guides-choice-hollow/manufacturer.png"
+        },
+        "productIds": [
+          "tuf-line-guides-choice-hollow-braid-60",
+          "tuf-line-guides-choice-hollow-braid-80",
+          "tuf-line-guides-choice-hollow-braid-130",
+          "tuf-line-guides-choice-hollow-braid-150",
+          "tuf-line-guides-choice-hollow-braid-200"
+        ],
+        "selectedPackageYards": 0,
+        "initialOfferCount": 0,
+        "defaultReelType": "conventional",
+        "conventionalSelector": true,
+        "warning": "Hollow-core braid capacity is estimated using the manufacturer's published diameter. Actual capacity may vary with braid construction, spooling tension and compression. Confirm final spool fill before cutting line or purchasing bulk quantities.",
+        "overflow": false,
+        "invalidPackageLabel": false,
+        "packageLinks": [
+          "https://www.amazon.com/s?k=TUF-Line+Guide%27s+Choice+Hollow+60+lb+braided+fishing+line+2500+yard+spool&tag=reelcalc-20",
+          "https://www.amazon.com/s?k=TUF-Line+Guide%27s+Choice+Hollow+80+lb+braided+fishing+line+2500+yard+spool&tag=reelcalc-20",
+          "https://www.amazon.com/s?k=TUF-Line+Guide%27s+Choice+Hollow+130+lb+braided+fishing+line+2500+yard+spool&tag=reelcalc-20",
+          "https://www.amazon.com/s?k=TUF-Line+Guide%27s+Choice+Hollow+150+lb+braided+fishing+line+300+yard+spool&tag=reelcalc-20",
+          "https://www.amazon.com/s?k=TUF-Line+Guide%27s+Choice+Hollow+200+lb+braided+fishing+line+2500+yard+spool&tag=reelcalc-20"
+        ],
+        "rawChart": [
+          {
+            "id": "tuf-line-guides-choice-hollow-braid-60",
+            "cells": [
+              "0.016",
+              "0.407",
+              "2500 yd / Yellow"
+            ]
+          },
+          {
+            "id": "tuf-line-guides-choice-hollow-braid-80",
+            "cells": [
+              "0.019",
+              "0.483",
+              "2500 yd / Green"
+            ]
+          },
+          {
+            "id": "tuf-line-guides-choice-hollow-braid-130",
+            "cells": [
+              "0.024",
+              "0.61",
+              "2500 yd / Green"
+            ]
+          },
+          {
+            "id": "tuf-line-guides-choice-hollow-braid-150",
+            "cells": [
+              "0.025",
+              "0.636",
+              "300 yd / Blue"
+            ]
+          },
+          {
+            "id": "tuf-line-guides-choice-hollow-braid-200",
+            "cells": [
+              "0.029",
+              "0.737",
+              "2500 yd / Green"
+            ]
+          }
+        ],
+        "title": "TUF-Line Guide's Choice Hollow Diameter Chart & Topshot Guide",
+        "canonical": "https://www.reelcalc.com/lines/p/tuf-line-guides-choice-hollow-diameter-capacity-guide",
+        "commerceVisible": false,
+        "productSchema": false
+      },
+      "calculations": [
+        {
+          "id": "tuf-line-guides-choice-hollow-braid-60",
+          "diameter": 0.016,
+          "ok": true,
+          "actual": 1929.6875,
+          "expected": 1929.6875,
+          "warning": "Hollow-core braid capacity is estimated using the manufacturer's published diameter. Actual capacity may vary with braid construction, spooling tension and compression. Confirm final spool fill before cutting line or purchasing bulk quantities.",
+          "overflow": false
+        },
+        {
+          "id": "tuf-line-guides-choice-hollow-braid-80",
+          "diameter": 0.019,
+          "ok": true,
+          "actual": 1368.421052631579,
+          "expected": 1368.421052631579,
+          "warning": "Hollow-core braid capacity is estimated using the manufacturer's published diameter. Actual capacity may vary with braid construction, spooling tension and compression. Confirm final spool fill before cutting line or purchasing bulk quantities.",
+          "overflow": false
+        },
+        {
+          "id": "tuf-line-guides-choice-hollow-braid-130",
+          "diameter": 0.024,
+          "ok": true,
+          "actual": 857.6388888888889,
+          "expected": 857.6388888888889,
+          "warning": "Hollow-core braid capacity is estimated using the manufacturer's published diameter. Actual capacity may vary with braid construction, spooling tension and compression. Confirm final spool fill before cutting line or purchasing bulk quantities.",
+          "overflow": false
+        },
+        {
+          "id": "tuf-line-guides-choice-hollow-braid-150",
+          "diameter": 0.025,
+          "ok": true,
+          "actual": 790.3999999999999,
+          "expected": 790.3999999999999,
+          "warning": "Hollow-core braid capacity is estimated using the manufacturer's published diameter. Actual capacity may vary with braid construction, spooling tension and compression. Confirm final spool fill before cutting line or purchasing bulk quantities.",
+          "overflow": false
+        },
+        {
+          "id": "tuf-line-guides-choice-hollow-braid-200",
+          "diameter": 0.029,
+          "ok": true,
+          "actual": 587.3959571938168,
+          "expected": 587.3959571938168,
+          "warning": "Hollow-core braid capacity is estimated using the manufacturer's published diameter. Actual capacity may vary with braid construction, spooling tension and compression. Confirm final spool fill before cutting line or purchasing bulk quantities.",
+          "overflow": false
+        }
+      ],
+      "pageErrors": [],
+      "failedLocalRequests": [],
+      "screenshot": {
+        "file": "previews/line-pages/tuf-line-guides-choice-hollow-imported-1440.png",
+        "sha256": "9ceca3aeb1a8f54a5b63236c0da9cb3f6d506510c6a5167501c8b328ba5691f3"
+      },
+      "sourcePack": {
+        "file": "research/line-pages/tuf-line-guides-choice-hollow.json",
+        "sha256": "10758072b9931f4b3272f941b837912afb76fa42ed8108f22da61917075416b3"
+      },
+      "component": {
+        "file": "components/line-pages/tuf-line-guides-choice-hollow.html",
+        "sha256": "74dbc623ec180fb607289fd957aac270d92a50abec198f7e7324229595259df7"
+      },
+      "fixture": {
+        "file": "previews/line-pages/tuf-line-guides-choice-hollow-imported.html",
+        "sha256": "4f0b893022e915c6126a8b71539aed9a3ac252561fa445d371ebaf2dcb4d82c4"
+      }
+    }
+  ]
+}

@@ -1,7 +1,7 @@
 const DATA_PATHS = {
   reels: "data/reels.json?v=11",
   conventional: "data/conventional-guide-reels.json?v=conventional-batch2-20261205",
-  lines: "data/lines.json",
+  lines: "data/lines.json?v=hollow-core-20261210",
   quality: "data/data-quality-report.json?v=2",
   reelAffiliates: "data/reel-affiliates.json?v=conventional-batch2-20261205"
 };
@@ -561,6 +561,7 @@ function renderAll() {
   renderReelSummary();
   renderRecommendations();
   renderLineSummary();
+  renderHollowCoreWarnings();
   renderCapacityResult();
   renderBackingResult();
   renderSimilarLines();
@@ -597,6 +598,27 @@ function scrollToMainResultAfterRender() {
         behavior: "smooth"
       });
     });
+  });
+}
+
+function renderHollowCoreWarnings() {
+  [
+    { host: el.lineSummary, line: getActiveMainLine(), role: "main" },
+    { host: el.backingLb.closest("label"), line: state.backingMode === "yes" ? getBackingLine() : null, role: "backing" }
+  ].forEach(function(entry) {
+    var id = "hollowCoreNotice-" + entry.role;
+    var notice = byId(id);
+    var message = window.ReelCalcCore.hollowCoreWarning(entry.line);
+    if (!message) { if (notice) notice.remove(); return; }
+    if (!notice) {
+      notice = document.createElement("p");
+      notice.id = id;
+      notice.className = "empty-state warning-box";
+      notice.dataset.hollowCoreWarning = entry.role;
+      notice.setAttribute("role", "note");
+      entry.host.after(notice);
+    }
+    notice.textContent = message;
   });
 }
 
@@ -1835,13 +1857,16 @@ function formatRetailSpoolLength(yards) {
   return formatNumber(value, 0) + " yd";
 }
 
-function conventionalShoppingRisk(reel, line) {
-  if (state.useManualReel || state.useManualLine || state.lineSource !== "manufacturer") return null;
-  return window.ReelCalcCore.assessConventionalShoppingRisk(reel, line);
+function conventionalShoppingRisk(reel, line, backingLine) {
+  if (state.useManualReel) return null;
+  var mainRisk = !state.useManualLine && state.lineSource === "manufacturer"
+    ? window.ReelCalcCore.assessConventionalShoppingRisk(reel, line) : null;
+  return mainRisk || (state.backingMode === "yes" && !state.useManualBacking && state.backingSource === "manufacturer"
+    ? window.ReelCalcCore.assessConventionalShoppingRisk(reel, backingLine) : null);
 }
 
-function conventionalShoppingWarningHtml(reel, line) {
-  var risk = conventionalShoppingRisk(reel, line);
+function conventionalShoppingWarningHtml(reel, line, backingLine) {
+  var risk = conventionalShoppingRisk(reel, line, backingLine);
   if (!risk) return "";
   var legacyMarker = reel.id === "shimano-tiagra-80wa-ti80wa" ? " data-tiagra-shopping-hold" : "";
   return '<div class="empty-state warning-box"' + legacyMarker + ' data-conventional-shopping-hold role="note"><strong>' + escapeHtml(risk.title) + '</strong>' +
@@ -1851,7 +1876,7 @@ function conventionalShoppingWarningHtml(reel, line) {
 }
 
 function recommendationAffiliateHtml(line, fullCapacity, capacityRange) {
-  if (conventionalShoppingRisk(getActiveReel(), line)) return "";
+  if (conventionalShoppingRisk(getActiveReel(), line, state.backingMode === "yes" ? getBackingLine() : null)) return "";
   if (line && line.diameter_source === "line_laboratory") return "";
   if ((!isConventionalSelection() && (state.path !== "recommend" || !state.selectedSetup)) || !line ||
       !window.ReelCalcAffiliateLinks || !state.affiliateData) return "";
@@ -1982,7 +2007,7 @@ function renderBackingResult() {
   var resolved = wizardCapacity(reel, line);
   if (resolved) {
     el.backingResult.className = "";
-    el.backingResult.innerHTML = conventionalShoppingWarningHtml(reel, line) + window.ReelCalcCapacityPages.html(resolved, {unit:state.unitSystem});
+    el.backingResult.innerHTML = window.ReelCalcCapacityPages.html(resolved, {unit:state.unitSystem});
     return;
   }
   if (state.useManualReel && !state.manualReel) {
@@ -2000,7 +2025,7 @@ function renderBackingResult() {
   updateSliderBounds(fullCapacity);
   if (state.backingMode !== "yes") {
     el.backingResult.className = "";
-    el.backingResult.innerHTML = "<div class=\"result-box\">" + conventionalShoppingWarningHtml(reel, line) + "<p><strong>No backing:</strong> best estimate " + formatLength(fullCapacityRange ? fullCapacityRange.centerYards : fullCapacity, fullCapacityRange ? 0 : 1, true) + " of " + escapeHtml(formatActiveLineShort(line)) + ".</p>" + (fullCapacityRange ? "<p><strong>Expected real-world range:</strong> " + formatCapacityRange(fullCapacityRange, true) + ".</p>" : "") + spoolBar(0, 100) + "<p class=\"tiny-note\">" + (fullCapacityRange ? "Start near the low end, wind under firm even tension, and stop at the reel's recommended fill level. The upper end is an allowance, not an amount that must fit." : "This is the estimated full-spool capacity of the selected main line.") + "</p></div>";
+    el.backingResult.innerHTML = "<div class=\"result-box\"><p><strong>No backing:</strong> best estimate " + formatLength(fullCapacityRange ? fullCapacityRange.centerYards : fullCapacity, fullCapacityRange ? 0 : 1, true) + " of " + escapeHtml(formatActiveLineShort(line)) + ".</p>" + (fullCapacityRange ? "<p><strong>Expected real-world range:</strong> " + formatCapacityRange(fullCapacityRange, true) + ".</p>" : "") + spoolBar(0, 100) + "<p class=\"tiny-note\">" + (fullCapacityRange ? "Start near the low end, wind under firm even tension, and stop at the reel's recommended fill level. The upper end is an allowance, not an amount that must fit." : "This is the estimated full-spool capacity of the selected main line.") + "</p></div>";
     return;
   }
   if (!(Number(state.desiredMainYards) > 0)) {
@@ -2026,7 +2051,8 @@ function renderBackingResult() {
     return;
   }
   var html = "<div class=\"result-box" + (result.overCapacity ? " error-box" : "") + "\">";
-  html += conventionalShoppingWarningHtml(reel, line);
+  // A mainline hold is already explained in the capacity result above.
+  if (!conventionalShoppingRisk(reel, line)) html += conventionalShoppingWarningHtml(reel, line, backing);
   html += capacityRatingWarningHtml(reel, line, "Main line") + capacityRatingWarningHtml(reel, backing, "Backing line");
   if (result.overCapacity) {
     html += "<p><strong>That is more line than this reel is estimated to hold.</strong> Use less main line or a thinner line.</p>";
@@ -2108,7 +2134,7 @@ function renderSimilarLines() {
 function findSimilarDiameterLines(lines, diameterIn, reel, excludeId) {
   var grouped = new Map();
   lines.filter(function(line) {
-    return isLineReady(line) && line.id !== excludeId && Math.abs(Number(line.dia_in) - diameterIn) <= SIMILAR_DIAMETER_TOLERANCE_IN;
+    return line.construction !== "hollow-core" && isLineReady(line) && line.id !== excludeId && Math.abs(Number(line.dia_in) - diameterIn) <= SIMILAR_DIAMETER_TOLERANCE_IN;
   }).sort(function(a, b) {
     return Math.abs(Number(a.dia_in) - diameterIn) - Math.abs(Number(b.dia_in) - diameterIn);
   }).forEach(function(line) {
@@ -2224,7 +2250,8 @@ function formatReelShort(reel) {
 
 function formatLineLabel(line) {
   if (line.diameter_source === "line_laboratory") return window.ReelCalcLineSources.label(line) + " (Line Laboratory)";
-  return [line.brand, line.model, line.type, line.lb ? formatStrength(line.lb) : ""].filter(Boolean).join(" ") + (line.source_scope_label ? " (" + line.source_scope_label + ")" : "");
+  var type = line.construction === "hollow-core" && /\bbraid$/i.test(line.model || "") ? "" : line.type;
+  return [line.brand, line.model, type, line.lb ? formatStrength(line.lb) : ""].filter(Boolean).join(" ") + (line.source_scope_label ? " (" + line.source_scope_label + ")" : "");
 }
 
 function formatLineShort(line) {

@@ -4,6 +4,7 @@ import { fileURLToPath } from "node:url";
 import { buildGoldLinePage } from "./line-page-gold-template.mjs";
 import { buildReferencePage } from "./line-page-reference-template.mjs";
 import { buildLeaderGoldPage } from "./line-leader-gold-template.mjs";
+import { buildHollowCoreLinePage, validateHollowCorePage } from "./line-page-hollow-core-template.mjs";
 
 const root = path.resolve(path.dirname(fileURLToPath(import.meta.url)), "..");
 const config = JSON.parse(fs.readFileSync(path.join(root, "data", "line-page-products.json"), "utf8"));
@@ -123,10 +124,11 @@ function buildPage(productId, product) {
     for (const field of ["h1", "seoTitle", "metaDescription", "construction", "quickSummary", "suitabilityTitle", "suitabilitySummary", "chartNote", "sourceNote", "reviewNote", "localImagePath"]) {
       if (!product[field]) throw new Error(`${productId}: missing gold-page ${field}`);
     }
-    for (const field of ["strengthGuide", "spoolingGuide", "sources", "faqs", ...(product.role === "leader" ? [] : ["exampleSetups"])]) {
+    for (const field of ["strengthGuide", "spoolingGuide", "sources", "faqs", ...(product.role === "leader" || product.offshore ? [] : ["exampleSetups"])]) {
       if (!Array.isArray(product[field]) || !product[field].length) throw new Error(`${productId}: missing ${field}`);
     }
-    if (!records.length || !records.some(line => line.id === product.defaultLineId && line.spool_sizes_yd?.includes(product.defaultSpoolYards))) throw new Error(`${productId}: invalid default line/spool`);
+    if (product.offshore) validateHollowCorePage(productId, product, records);
+    else if (!records.length || !records.some(line => line.id === product.defaultLineId && line.spool_sizes_yd?.includes(product.defaultSpoolYards))) throw new Error(`${productId}: invalid default line/spool`);
     for (const line of records) {
       if (!(line.dia_mm > 0) || !line.spool_sizes_yd?.length || !line.spool_sizes_yd.every(yards => Number.isFinite(yards) && yards > 0)) throw new Error(`${productId}: incomplete verified specifications for ${line.id}`);
     }
@@ -137,6 +139,7 @@ function buildPage(productId, product) {
     return buildLeaderGoldPage(productId, product, records, { escapeHtml, jsonLd, sourceItems, faqs });
   }
   if (product.presentation === "gold") {
+    if (product.offshore) return buildHollowCoreLinePage(productId, product, records, { escapeHtml, jsonLd, sourceItems, faqs, testLinks });
     return buildGoldLinePage(productId, product, records, { escapeHtml, jsonLd, sourceItems, faqs, testLinks });
   }
   const range = `${records[0].lb}-${records.at(-1).lb} lb`;
@@ -401,8 +404,12 @@ function buildPage(productId, product) {
 </html>`;
 }
 
+const args = process.argv.slice(2);
+if (args.length > 1 || args.some(arg => arg.startsWith('--') && !arg.startsWith('--ids='))) throw new Error('Use one product ID or --ids=id-one,id-two.');
+const selectedIds = args.length ? (args[0].startsWith('--ids=') ? args[0].slice(6).split(',') : args) : null;
+if (selectedIds && (new Set(selectedIds).size !== selectedIds.length || selectedIds.some(id => !config.products[id]))) throw new Error('Unknown or duplicate product ID.');
 for (const [productId, product] of Object.entries(config.products)) {
-  if (process.argv[2] && process.argv[2] !== productId) continue;
+  if (selectedIds && !selectedIds.includes(productId)) continue;
   const outputPath = path.join(outputDirectory, `${productId}.html`);
   fs.writeFileSync(outputPath, `${buildPage(productId, product)}\n`);
   console.log(`Built ${path.relative(root, outputPath)}`);

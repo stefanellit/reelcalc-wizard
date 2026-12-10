@@ -1,0 +1,564 @@
+{
+  "verifiedAt": "2026-12-10T15:34:21.916Z",
+  "productionPreparedOnly": true,
+  "deployed": false,
+  "imported": false,
+  "importFile": "generated/line-pages/UPLOAD-THIS-6-new-line-guides.csv",
+  "importSha256": "4d0e582e31c29af7bd9b0b664ddfb411622c8f858ab0f2ed6b1d3a6613f5877d",
+  "visibility": "hidden",
+  "count": 6,
+  "releaseVersion": 28,
+  "originalProductsPreserved": 136,
+  "publishedProductsPreserved": 136,
+  "originalImportIdentitiesPreserved": true,
+  "importedLedgerPreserved": true,
+  "publicDirectoryLinksUnchanged": true,
+  "reproducibleThroughExistingBuilders": true,
+  "browserEvidence": [
+    {
+      "file": "research/line-pages/reviews/offshore-hollow-core-production-hosted-browser.json",
+      "sha256": "accc4258c7200c52b6ab06b9c1d3a7722e9884109e1a226b2a20478da3750ef6",
+      "views": 12,
+      "strengthCalculations": 74
+    },
+    {
+      "file": "research/line-pages/reviews/offshore-hollow-core-production-imported-browser.json",
+      "sha256": "ca2a10f2ffba5bf8e813e3df1104804eb4aa1617280b8424540404cd1e47c695",
+      "views": 12,
+      "strengthCalculations": 74
+    }
+  ],
+  "tests": [
+    {
+      "file": "scripts/test-line-page-engine.mjs",
+      "passed": true,
+      "output": "{\n  \"passed\": true,\n  \"lineRecords\": 1330,\n  \"calculationCases\": [\n    {\n      \"name\": \"PowerPro small spinning\",\n      \"capacityYards\": 257.8,\n      \"backingYards\": 60.6\n    },\n    {\n      \"name\": \"PowerPro 3000 spinning\",\n      \"capacityYards\": 177.2,\n      \"backingYards\": 21.1\n    },\n    {\n      \"name\": \"PowerPro baitcaster\",\n      \"capacityYards\": 135,\n      \"backingYards\": 36.5\n    },\n    {\n      \"name\": \"InvizX small spinning\",\n      \"capacityYards\": 209.3,\n      \"backingYards\": 50.2\n    },\n    {\n      \"name\": \"InvizX larger spinning\",\n      \"capacityYards\": 302.4,\n      \"backingYards\": 105.8\n    },\n    {\n      \"name\": \"InvizX baitcaster\",\n      \"capacityYards\": 167.4,\n      \"backingYards\": 56.6\n    },\n    {\n      \"name\": \"Trilene XL spinning\",\n      \"capacityYards\": 169.5,\n      \"backingYards\": 48.3\n    },\n    {\n      \"name\": \"Trilene XL baitcaster\",\n      \"capacityYards\": 119.8,\n      \"backingYards\": 52.6\n    },\n    {\n      \"name\": \"Trilene XL verified 17 lb\",\n      \"capacityYards\": 90,\n      \"backingYards\": 62.5\n    }\n  ]\n}"
+    },
+    {
+      "file": "scripts/test-line-page-clarity.mjs",
+      "passed": true,
+      "output": "{\"passed\":true,\"fullSpoolStates\":5,\"offerCases\":2029,\"hollowCoreUnselectedCases\":37,\"affiliateTag\":\"reelcalc-20\",\"shoppingClickWithoutReel\":true}"
+    },
+    {
+      "file": "scripts/line-page-publishing/test-import-selection.mjs",
+      "passed": true,
+      "output": "Passed 14 incremental import safety checks, including already-imported hidden guides."
+    }
+  ],
+  "pages": [
+    {
+      "id": "cortland-c16",
+      "sku": "RCLC067575451A534C51",
+      "slug": "cortland-c16-diameter-capacity-guide",
+      "strengths": 7,
+      "packages": 24
+    },
+    {
+      "id": "cortland-c12",
+      "sku": "RCL20BD2DC5257772C9B",
+      "slug": "cortland-c12-diameter-capacity-guide",
+      "strengths": 4,
+      "packages": 16
+    },
+    {
+      "id": "seaguar-threadlock",
+      "sku": "RCL2E16216E5C1E2AF41",
+      "slug": "seaguar-threadlock-diameter-capacity-guide",
+      "strengths": 5,
+      "packages": 20
+    },
+    {
+      "id": "diamond-generation-3-hollow-core",
+      "sku": "RCL6E416CB47E7A74F82",
+      "slug": "diamond-generation-3-hollow-core-diameter-capacity-guide",
+      "strengths": 8,
+      "packages": 62
+    },
+    {
+      "id": "fins-hollow-core",
+      "sku": "RCLD0820CF4B1B976B42",
+      "slug": "fins-hollow-core-diameter-capacity-guide",
+      "strengths": 8,
+      "packages": 138
+    },
+    {
+      "id": "tuf-line-guides-choice-hollow",
+      "sku": "RCL9C16BEC643BD168B7",
+      "slug": "tuf-line-guides-choice-hollow-diameter-capacity-guide",
+      "strengths": 5,
+      "packages": 5
+    }
+  ],
+  "changedFiles": [
+    "assets/line-products/cortland-c12/manufacturer.jpg",
+    "assets/line-products/cortland-c16/manufacturer.jpg",
+    "assets/line-products/diamond-generation-3-hollow-core/manufacturer.jpg",
+    "assets/line-products/fins-hollow-core/manufacturer.png",
+    "assets/line-products/seaguar-threadlock/manufacturer.png",
+    "assets/line-products/tuf-line-guides-choice-hollow/manufacturer.png",
+    "components/line-pages/cortland-c12.html",
+    "components/line-pages/cortland-c16.html",
+    "components/line-pages/diamond-generation-3-hollow-core.html",
+    "components/line-pages/fins-hollow-core.html",
+    "components/line-pages/seaguar-threadlock.html",
+    "components/line-pages/tuf-line-guides-choice-hollow.html",
+    "css/line-page-embed.css",
+    "css/line-page-gold.css",
+    "data/line-page-imports.json",
+    "data/line-page-products.json",
+    "data/line-page-release.json",
+    "examples/line-pages/cortland-c12.html",
+    "examples/line-pages/cortland-c16.html",
+    "examples/line-pages/diamond-generation-3-hollow-core.html",
+    "examples/line-pages/fins-hollow-core.html",
+    "examples/line-pages/seaguar-threadlock.html",
+    "examples/line-pages/tuf-line-guides-choice-hollow.html",
+    "generated/line-pages/UPLOAD-THIS-6-new-line-guides.csv",
+    "generated/line-pages/cortland-c12-squarespace-snippet.html",
+    "generated/line-pages/cortland-c16-squarespace-snippet.html",
+    "generated/line-pages/diamond-generation-3-hollow-core-squarespace-snippet.html",
+    "generated/line-pages/fins-hollow-core-squarespace-snippet.html",
+    "generated/line-pages/import-inventory.json",
+    "generated/line-pages/launch-settings.json",
+    "generated/line-pages/seaguar-threadlock-squarespace-snippet.html",
+    "generated/line-pages/tuf-line-guides-choice-hollow-squarespace-snippet.html",
+    "previews/line-pages/cortland-c12-hosted-1440.png",
+    "previews/line-pages/cortland-c12-hosted-390.png",
+    "previews/line-pages/cortland-c12-hosted.html",
+    "previews/line-pages/cortland-c12-imported-1440.png",
+    "previews/line-pages/cortland-c12-imported-390.png",
+    "previews/line-pages/cortland-c12-imported.html",
+    "previews/line-pages/cortland-c16-hosted-1440.png",
+    "previews/line-pages/cortland-c16-hosted-390.png",
+    "previews/line-pages/cortland-c16-hosted.html",
+    "previews/line-pages/cortland-c16-imported-1440.png",
+    "previews/line-pages/cortland-c16-imported-390.png",
+    "previews/line-pages/cortland-c16-imported.html",
+    "previews/line-pages/diamond-generation-3-hollow-core-hosted-1440.png",
+    "previews/line-pages/diamond-generation-3-hollow-core-hosted-390.png",
+    "previews/line-pages/diamond-generation-3-hollow-core-hosted.html",
+    "previews/line-pages/diamond-generation-3-hollow-core-imported-1440.png",
+    "previews/line-pages/diamond-generation-3-hollow-core-imported-390.png",
+    "previews/line-pages/diamond-generation-3-hollow-core-imported.html",
+    "previews/line-pages/fins-hollow-core-hosted-1440.png",
+    "previews/line-pages/fins-hollow-core-hosted-390.png",
+    "previews/line-pages/fins-hollow-core-hosted.html",
+    "previews/line-pages/fins-hollow-core-imported-1440.png",
+    "previews/line-pages/fins-hollow-core-imported-390.png",
+    "previews/line-pages/fins-hollow-core-imported.html",
+    "previews/line-pages/seaguar-threadlock-hosted-1440.png",
+    "previews/line-pages/seaguar-threadlock-hosted-390.png",
+    "previews/line-pages/seaguar-threadlock-hosted.html",
+    "previews/line-pages/seaguar-threadlock-imported-1440.png",
+    "previews/line-pages/seaguar-threadlock-imported-390.png",
+    "previews/line-pages/seaguar-threadlock-imported.html",
+    "previews/line-pages/tuf-line-guides-choice-hollow-hosted-1440.png",
+    "previews/line-pages/tuf-line-guides-choice-hollow-hosted-390.png",
+    "previews/line-pages/tuf-line-guides-choice-hollow-hosted.html",
+    "previews/line-pages/tuf-line-guides-choice-hollow-imported-1440.png",
+    "previews/line-pages/tuf-line-guides-choice-hollow-imported-390.png",
+    "previews/line-pages/tuf-line-guides-choice-hollow-imported.html",
+    "research/line-pages/cortland-c12.json",
+    "research/line-pages/cortland-c16.json",
+    "research/line-pages/diamond-generation-3-hollow-core.json",
+    "research/line-pages/fins-hollow-core.json",
+    "research/line-pages/review-status.json",
+    "research/line-pages/reviews/cortland-c12-image.json",
+    "research/line-pages/reviews/cortland-c16-image.json",
+    "research/line-pages/reviews/cortland-c16-source-review.json",
+    "research/line-pages/reviews/diamond-generation-3-hollow-core-image.json",
+    "research/line-pages/reviews/fins-hollow-core-image.json",
+    "research/line-pages/reviews/offshore-hollow-core-2026-12-10-preparation.json",
+    "research/line-pages/reviews/offshore-hollow-core-production-hosted-browser.json",
+    "research/line-pages/reviews/offshore-hollow-core-production-imported-browser.json",
+    "research/line-pages/reviews/seaguar-threadlock-image.json",
+    "research/line-pages/reviews/tuf-line-guides-choice-hollow-image.json",
+    "research/line-pages/seaguar-threadlock.json",
+    "research/line-pages/tuf-line-guides-choice-hollow.json",
+    "scripts/build-line-pages.mjs",
+    "scripts/line-page-hollow-core-template.mjs",
+    "scripts/line-page-publishing/build-import.mjs",
+    "scripts/offshore-hollow-core/audit-publication-pages.mjs",
+    "scripts/offshore-hollow-core/prepare-publication.mjs",
+    "scripts/test-line-page-clarity.mjs",
+    "scripts/test-line-page-engine.mjs",
+    "research/line-pages/reviews/offshore-hollow-core-publication-handoff.json"
+  ],
+  "fileSignatures": [
+    {
+      "file": "assets/line-products/cortland-c12/manufacturer.jpg",
+      "sha256": "fdc3c2e1529e55aa9a51ac47a2afdf1d5c5a0491f63f99d19884accbfcbf40e6"
+    },
+    {
+      "file": "assets/line-products/cortland-c16/manufacturer.jpg",
+      "sha256": "eba09dabfcf5c3bb11ec5d285f97f03ca84654809bab47afeaf6fb5657c66f52"
+    },
+    {
+      "file": "assets/line-products/diamond-generation-3-hollow-core/manufacturer.jpg",
+      "sha256": "cdf2a072ca82b9809b7184483f99bbc519339317511e10ae92cfcacef5bdcb04"
+    },
+    {
+      "file": "assets/line-products/fins-hollow-core/manufacturer.png",
+      "sha256": "d4a30869f125a4e561a5b33c0e4b263877913586af3bdefe1e6b431b24b93fec"
+    },
+    {
+      "file": "assets/line-products/seaguar-threadlock/manufacturer.png",
+      "sha256": "69113c96bf52cc58e0112bfc3658ff80ac0ef31e746e58e3e54ed1f32a7512e0"
+    },
+    {
+      "file": "assets/line-products/tuf-line-guides-choice-hollow/manufacturer.png",
+      "sha256": "94ef4d84723e0c9dd254abe31be4a1bba0ba3afd21b21c8fc66268637ae0089e"
+    },
+    {
+      "file": "components/line-pages/cortland-c12.html",
+      "sha256": "3676e769c785796789e2971647def2deae01f2d4b48bee35335e07af328412fb"
+    },
+    {
+      "file": "components/line-pages/cortland-c16.html",
+      "sha256": "5c4c3402dcf5c9e60493ee56423958e2f59e0bfc7bdc1f30dd3a124177f600be"
+    },
+    {
+      "file": "components/line-pages/diamond-generation-3-hollow-core.html",
+      "sha256": "d98bd00a4c8d402ddbf4e450b5bc67ee1b511a76a6b59b10057ece10c5a60b62"
+    },
+    {
+      "file": "components/line-pages/fins-hollow-core.html",
+      "sha256": "b0382264d84d15294f93d858e2ea5d53cdb5a9c5cc15a2042772e54863394cdf"
+    },
+    {
+      "file": "components/line-pages/seaguar-threadlock.html",
+      "sha256": "99e8fccf9dc7d83c77ae0728f0632e11f47fb1f756918023df6f85599da6d575"
+    },
+    {
+      "file": "components/line-pages/tuf-line-guides-choice-hollow.html",
+      "sha256": "74dbc623ec180fb607289fd957aac270d92a50abec198f7e7324229595259df7"
+    },
+    {
+      "file": "css/line-page-embed.css",
+      "sha256": "b4f7c313b71458fb09350ce3856ce978e034141dc6da210832900fbc999f689e"
+    },
+    {
+      "file": "css/line-page-gold.css",
+      "sha256": "20ff72518960481df07972c1f4f35ec6d816b6087b4ba8bf7f18b65b950f1806"
+    },
+    {
+      "file": "data/line-page-imports.json",
+      "sha256": "7bb8eb61ffc5bcfe56967964f3620ce54f4cb5bbac3a1c02e0e37d89b5e8d013"
+    },
+    {
+      "file": "data/line-page-products.json",
+      "sha256": "2e43867ffda8a0beaa1008eea76a6418215c070bf6a80c4afb25fbc211c65c66"
+    },
+    {
+      "file": "data/line-page-release.json",
+      "sha256": "0f4d583e3f731ad24accb7e245e91f27492117bbc1986b60772f8bbf3b3b61c7"
+    },
+    {
+      "file": "examples/line-pages/cortland-c12.html",
+      "sha256": "598acf215ca41ea568370956f4e9d666b9714d7a35d94d940e4a90f99b5e6fcc"
+    },
+    {
+      "file": "examples/line-pages/cortland-c16.html",
+      "sha256": "53cd5f8f5097212ac57e6d1eb0eaed8daf8eba398aa2be32f163daa26efce077"
+    },
+    {
+      "file": "examples/line-pages/diamond-generation-3-hollow-core.html",
+      "sha256": "641427333075d93c48c57615752f9942260e6deb352da29ee0fa5fa162356907"
+    },
+    {
+      "file": "examples/line-pages/fins-hollow-core.html",
+      "sha256": "6a49a2334291f6046b5fad3282b1e10e446c9fb6dfd2a4496afb54fbf8eec7e7"
+    },
+    {
+      "file": "examples/line-pages/seaguar-threadlock.html",
+      "sha256": "55b0fff55d7c6cff04d9077244d03d1f9cc0122ad7dbe0f51ac1010f2a01369b"
+    },
+    {
+      "file": "examples/line-pages/tuf-line-guides-choice-hollow.html",
+      "sha256": "b2dd243638fc5fa6ace7cc0c5d42274d62da9a499babd69c7b3b7fb7ac774bc5"
+    },
+    {
+      "file": "generated/line-pages/UPLOAD-THIS-6-new-line-guides.csv",
+      "sha256": "4d0e582e31c29af7bd9b0b664ddfb411622c8f858ab0f2ed6b1d3a6613f5877d"
+    },
+    {
+      "file": "generated/line-pages/cortland-c12-squarespace-snippet.html",
+      "sha256": "50a9dc8f43aa48a22f6544c37d54b31abeff40b4a5f25d90b5252349a934327a"
+    },
+    {
+      "file": "generated/line-pages/cortland-c16-squarespace-snippet.html",
+      "sha256": "027fb3fb4b8467df95314fcbb648e656570377788887243101cff65d8fa4a06e"
+    },
+    {
+      "file": "generated/line-pages/diamond-generation-3-hollow-core-squarespace-snippet.html",
+      "sha256": "a0d51412c44ac7ca09922bea553105102fda17eae953c24504cb89cb3f23db90"
+    },
+    {
+      "file": "generated/line-pages/fins-hollow-core-squarespace-snippet.html",
+      "sha256": "5321d6bb1d60d34572ff56ee8c8af7c6e6a3cfe4baaefc01a1901caedec3c467"
+    },
+    {
+      "file": "generated/line-pages/import-inventory.json",
+      "sha256": "5bd82a2537b550d2487f5554d2f6d9abb49a49838d48796b2392066e765bd779"
+    },
+    {
+      "file": "generated/line-pages/launch-settings.json",
+      "sha256": "14731b42c4fc2418ce704f9ecd1ac112cc107f00a294b012cbdcfa235b8c230d"
+    },
+    {
+      "file": "generated/line-pages/seaguar-threadlock-squarespace-snippet.html",
+      "sha256": "b57735a4dd17f34731368be54130bbb113aa5b2b6abe66abf2f4fba913af798c"
+    },
+    {
+      "file": "generated/line-pages/tuf-line-guides-choice-hollow-squarespace-snippet.html",
+      "sha256": "e452c90b23ee12ea9bfc169620e4e043f6b2fc8b1a7f0809c6c14de6bfed26f6"
+    },
+    {
+      "file": "previews/line-pages/cortland-c12-hosted-1440.png",
+      "sha256": "4d698d6fb52a992c42ab9897bc36c52d068b19c0f0b8756e8c0d83de49846bc6"
+    },
+    {
+      "file": "previews/line-pages/cortland-c12-hosted-390.png",
+      "sha256": "79e838ca1da3e75a5877de5e015e7d60e4d73c2f29abb25551e97dfddd26e721"
+    },
+    {
+      "file": "previews/line-pages/cortland-c12-hosted.html",
+      "sha256": "d3a9ad2f842a16dc2d8a32c11a052584e5e4054c756709d314b20a1d955f375d"
+    },
+    {
+      "file": "previews/line-pages/cortland-c12-imported-1440.png",
+      "sha256": "0101a3b0883501c84d74daa11ee7b8100c2e3bf248db5e084fd77a3b50d7a01d"
+    },
+    {
+      "file": "previews/line-pages/cortland-c12-imported-390.png",
+      "sha256": "699245bc43449ad345347d136991f8a37f0ef20e2b26c58d03a6719d2876fe2b"
+    },
+    {
+      "file": "previews/line-pages/cortland-c12-imported.html",
+      "sha256": "d7991d984ff4b018bb1db37ac8115ff71f7b871fe4d15579558b473ded4a552b"
+    },
+    {
+      "file": "previews/line-pages/cortland-c16-hosted-1440.png",
+      "sha256": "39b149a918e0c31e146ef5ca25725f47128a9a8624084bee4eebd9158a54ec77"
+    },
+    {
+      "file": "previews/line-pages/cortland-c16-hosted-390.png",
+      "sha256": "161c65f8c88ed95f7433662c95736bdcd4c2312100e0900895ca1a24a3bf1e1d"
+    },
+    {
+      "file": "previews/line-pages/cortland-c16-hosted.html",
+      "sha256": "efffce68cccad749d09c5ab9acceb28e12334e98e12b2666ac1fb56a5273488f"
+    },
+    {
+      "file": "previews/line-pages/cortland-c16-imported-1440.png",
+      "sha256": "92d3e5ec312cb7621c83a76488c96dc7ae2e00f240148b6a65b6dc4cf56179e8"
+    },
+    {
+      "file": "previews/line-pages/cortland-c16-imported-390.png",
+      "sha256": "e41928cb40c53fdbf19d90af41e9808261585710456b58959738002a5049f39c"
+    },
+    {
+      "file": "previews/line-pages/cortland-c16-imported.html",
+      "sha256": "92b14ed983e0a5fe481f2e719150a468bcc98d87832d5fc6baaafe2bd83f92bb"
+    },
+    {
+      "file": "previews/line-pages/diamond-generation-3-hollow-core-hosted-1440.png",
+      "sha256": "991f8930e62d00f2cf4d39643e0e595e4fdaad36cdd37de93ffa2a14c83bf728"
+    },
+    {
+      "file": "previews/line-pages/diamond-generation-3-hollow-core-hosted-390.png",
+      "sha256": "5ea6a36bc6893e0f254da148454ef4bad1a838b12e13bb7fd40633b738c13e93"
+    },
+    {
+      "file": "previews/line-pages/diamond-generation-3-hollow-core-hosted.html",
+      "sha256": "d5f4b1e8b6e5d5dbfe6f43ee680379b4f72ac1fbaa9eea78a00faadab64d0895"
+    },
+    {
+      "file": "previews/line-pages/diamond-generation-3-hollow-core-imported-1440.png",
+      "sha256": "71c805f3a43966ee7d21ee0e6b87d0c2b7de7e3a59fd6727b9c86f07ccdae618"
+    },
+    {
+      "file": "previews/line-pages/diamond-generation-3-hollow-core-imported-390.png",
+      "sha256": "c381b3a4071bd6467e816f8efb37c751718ddbf9ed858ad38f2083ae2e1afb4f"
+    },
+    {
+      "file": "previews/line-pages/diamond-generation-3-hollow-core-imported.html",
+      "sha256": "f8118667b94c56bfff24e4f3c0aea51d2827aa789a925c24a25a8722b0264c80"
+    },
+    {
+      "file": "previews/line-pages/fins-hollow-core-hosted-1440.png",
+      "sha256": "dd2ef4d8a202e38d44067ac6d08013f935be3eb44d1e640384e16763526e2869"
+    },
+    {
+      "file": "previews/line-pages/fins-hollow-core-hosted-390.png",
+      "sha256": "da2c25174922e6fb598709645e6e8af839ba08c5dd27b9ab0400a48f8298a9ff"
+    },
+    {
+      "file": "previews/line-pages/fins-hollow-core-hosted.html",
+      "sha256": "df64df8ed2c2d62f0a60c0d15931918fc4f8672529da8ddab7016e06f61d7a86"
+    },
+    {
+      "file": "previews/line-pages/fins-hollow-core-imported-1440.png",
+      "sha256": "8d09712e42d86a201315189307cc1d1717c665a3bd0c2969cda67b787a3791ef"
+    },
+    {
+      "file": "previews/line-pages/fins-hollow-core-imported-390.png",
+      "sha256": "d58fa63386b143df4672f0e676503f40b9c09a0e454c04bab222bf0e43cdbfdb"
+    },
+    {
+      "file": "previews/line-pages/fins-hollow-core-imported.html",
+      "sha256": "d1f6832717cfb3303e66b295be64e89f5d0ad13b03b801380c056d1b05e6ebe3"
+    },
+    {
+      "file": "previews/line-pages/seaguar-threadlock-hosted-1440.png",
+      "sha256": "a9ec295d01c68798f397bd6c841d5714babf42d1a24723605c90e36c738e6b87"
+    },
+    {
+      "file": "previews/line-pages/seaguar-threadlock-hosted-390.png",
+      "sha256": "560432c088ff4770a2b562b0f1a4ea9077727228e31d5685373ed67579b34045"
+    },
+    {
+      "file": "previews/line-pages/seaguar-threadlock-hosted.html",
+      "sha256": "21222fee7e2c7dcf2798eaa690747e6bf84a309c0b776d993aaab9f914a0eada"
+    },
+    {
+      "file": "previews/line-pages/seaguar-threadlock-imported-1440.png",
+      "sha256": "04d936cdfc3831a81e3aa1502e4346f26f240e2787841ccff1bb9222dccefe50"
+    },
+    {
+      "file": "previews/line-pages/seaguar-threadlock-imported-390.png",
+      "sha256": "256d218f1a98f93b660d1a433da9c7fff44ed0217e6780d21a2f19fe94dfbccf"
+    },
+    {
+      "file": "previews/line-pages/seaguar-threadlock-imported.html",
+      "sha256": "c38bf133938e7d0043b155206153f340409f9ed0ea24acbda6670a7fd5e7122f"
+    },
+    {
+      "file": "previews/line-pages/tuf-line-guides-choice-hollow-hosted-1440.png",
+      "sha256": "e179baf0ab370ad876c7dd07cbdf8947ab4d4c404424070323b77d8681764000"
+    },
+    {
+      "file": "previews/line-pages/tuf-line-guides-choice-hollow-hosted-390.png",
+      "sha256": "27a4bd2c2eae37f5394e9fbd2616085dc84ba41db3744cc6ba73eb8db7824438"
+    },
+    {
+      "file": "previews/line-pages/tuf-line-guides-choice-hollow-hosted.html",
+      "sha256": "22c0703de2569aeea390cd537560a9d23b4dfc82c470cfe53b2a5ec7768d8da1"
+    },
+    {
+      "file": "previews/line-pages/tuf-line-guides-choice-hollow-imported-1440.png",
+      "sha256": "9ceca3aeb1a8f54a5b63236c0da9cb3f6d506510c6a5167501c8b328ba5691f3"
+    },
+    {
+      "file": "previews/line-pages/tuf-line-guides-choice-hollow-imported-390.png",
+      "sha256": "ffe3b9c3f0cf5a05b8cf6c587d935ffe4fad76aac6298ef319f6b9f13556fe19"
+    },
+    {
+      "file": "previews/line-pages/tuf-line-guides-choice-hollow-imported.html",
+      "sha256": "4f0b893022e915c6126a8b71539aed9a3ac252561fa445d371ebaf2dcb4d82c4"
+    },
+    {
+      "file": "research/line-pages/cortland-c12.json",
+      "sha256": "9e78a9d004afc8eec39042926bd11d8fad5973a158d9e7dc2ce98e37382d070a"
+    },
+    {
+      "file": "research/line-pages/cortland-c16.json",
+      "sha256": "b7b9b79fa028b4f54df8d54a1ad93a227c878190ec1b2cf819d7a7d841414fde"
+    },
+    {
+      "file": "research/line-pages/diamond-generation-3-hollow-core.json",
+      "sha256": "c84042a5de3d12c100aa91940449562e97fec63efe27d66b6af0c77a3ade6523"
+    },
+    {
+      "file": "research/line-pages/fins-hollow-core.json",
+      "sha256": "024a5a12cf22d63f67f2baaca96f521feba6504b114a47d3dbefa737b7235381"
+    },
+    {
+      "file": "research/line-pages/review-status.json",
+      "sha256": "90868b64120043a48ba0c7d04e4d803a00ffe8e1fff452d1f4573d6d88475005"
+    },
+    {
+      "file": "research/line-pages/reviews/cortland-c12-image.json",
+      "sha256": "92efffca3d0c7f664fc9697977139cef525e487d2729b52a891572b1ddb74695"
+    },
+    {
+      "file": "research/line-pages/reviews/cortland-c16-image.json",
+      "sha256": "1646e7e6136cf4c364c0020db02c3d724d602aff5536b1d0dc8c6d31415428b7"
+    },
+    {
+      "file": "research/line-pages/reviews/cortland-c16-source-review.json",
+      "sha256": "d4e897b2de0a328b408a51c9fc0227e19967857895c7ee338cec219bfd8106a8"
+    },
+    {
+      "file": "research/line-pages/reviews/diamond-generation-3-hollow-core-image.json",
+      "sha256": "185cde37646f0f75376a1257bf6f2c8bfa6bfdd50289669069fb6699e39059d2"
+    },
+    {
+      "file": "research/line-pages/reviews/fins-hollow-core-image.json",
+      "sha256": "bd55a0633b62f1578a6028fe68bbc7ea93f1b7c96a85cbdf0f22bdbc84d4ce68"
+    },
+    {
+      "file": "research/line-pages/reviews/offshore-hollow-core-2026-12-10-preparation.json",
+      "sha256": "31d356a6a50e5abbe0dcb4aea2be37e01b943293d46e73c27f82ccd396555dea"
+    },
+    {
+      "file": "research/line-pages/reviews/offshore-hollow-core-production-hosted-browser.json",
+      "sha256": "accc4258c7200c52b6ab06b9c1d3a7722e9884109e1a226b2a20478da3750ef6"
+    },
+    {
+      "file": "research/line-pages/reviews/offshore-hollow-core-production-imported-browser.json",
+      "sha256": "ca2a10f2ffba5bf8e813e3df1104804eb4aa1617280b8424540404cd1e47c695"
+    },
+    {
+      "file": "research/line-pages/reviews/seaguar-threadlock-image.json",
+      "sha256": "71f91f0af7900cb61f669f376b18060fff44404f4f7f92fa36e8aebfe11528bc"
+    },
+    {
+      "file": "research/line-pages/reviews/tuf-line-guides-choice-hollow-image.json",
+      "sha256": "e1239b72ba62c00bd9742b8f928d7d8f249f064cd75ce4a4877993bb128ca11d"
+    },
+    {
+      "file": "research/line-pages/seaguar-threadlock.json",
+      "sha256": "1ff8975da2d20d9ab11b0b0b2ffa83530757c48ed3589bbd535039909e610c91"
+    },
+    {
+      "file": "research/line-pages/tuf-line-guides-choice-hollow.json",
+      "sha256": "10758072b9931f4b3272f941b837912afb76fa42ed8108f22da61917075416b3"
+    },
+    {
+      "file": "scripts/build-line-pages.mjs",
+      "sha256": "d18615c9a6eaa2416246af1d243478a7bcea812c4386674bad44fb59303d4ed2"
+    },
+    {
+      "file": "scripts/line-page-hollow-core-template.mjs",
+      "sha256": "f8541becde9ba0499b3f93d69a2e5341048756800eb0023b3fa72333d82b2636"
+    },
+    {
+      "file": "scripts/line-page-publishing/build-import.mjs",
+      "sha256": "b14403b340d9564f9596d5e7323da4d866f9f5da67e49bc7b78879e21fb7d875"
+    },
+    {
+      "file": "scripts/offshore-hollow-core/audit-publication-pages.mjs",
+      "sha256": "4a4d7e58af06111e68bd739afe8a5c515092a7778b9462f8cee07781a7e582ba"
+    },
+    {
+      "file": "scripts/offshore-hollow-core/prepare-publication.mjs",
+      "sha256": "fa51b3ced56b1ecdc3f0f2187b262c25f452d412b381be66dd35799e58da6b61"
+    },
+    {
+      "file": "scripts/test-line-page-clarity.mjs",
+      "sha256": "2aa96db315c42353525f56615aa0847f5beb40209eca3a80c534ffe3abafb2ac"
+    },
+    {
+      "file": "scripts/test-line-page-engine.mjs",
+      "sha256": "0164dc5f723350d5ea6ffab685bc1db31034af7365500d580960878b4285b57c"
+    }
+  ],
+  "scopeNotes": [
+    "The original gold template already had parent/runtime changes; this page-preparation work did not modify it.",
+    "The importer fix prevents --ids from creating a missing unrelated preview.",
+    "The two existing test files were explicitly assigned in the parent follow-up; legacy checks are retained.",
+    "Original manufacturer-image bytes are copied locally. No synthetic images or fabricated source/browser signatures.",
+    "No changes to runtime loaders, line data, public guide links, existing imported ledger, or existing published product membership."
+  ]
+}

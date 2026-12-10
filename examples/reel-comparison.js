@@ -991,6 +991,7 @@
   }
 
   function renderLineFit() {
+    renderHollowCoreWarnings();
     if (state.reelA && state.reelB) elements.sources.innerHTML = sourceColumn(state.reelA, state.pageByReelId.get(state.reelA.id), "left") + sourceColumn(state.reelB, state.pageByReelId.get(state.reelB.id), "right");
     if (elements.secondLineControls) elements.secondLineControls.hidden = state.backingEnabled;
     if (elements.secondLineControls) {
@@ -1026,7 +1027,8 @@
     }
     var fitB = lineFitForReel(state.reelB, secondLine, backingLine, desiredYards);
     var shoppingWarnings = [{ reel: state.reelA, line: mainLine }, { reel: state.reelB, line: secondLine }].map(function(entry) {
-      var risk = window.ReelCalcCore.assessConventionalShoppingRisk(entry.reel, entry.line);
+      var risk = window.ReelCalcCore.assessConventionalShoppingRisk(entry.reel, entry.line) ||
+        (state.backingEnabled ? window.ReelCalcCore.assessConventionalShoppingRisk(entry.reel, backingLine) : null);
       if (!risk) return "";
       return '<div class="rc-rating-warning" data-conventional-shopping-hold role="note"><strong>' + escapeHtml(displayName(entry.reel)) + ': ' + escapeHtml(risk.title) + '</strong>' +
         '<p>' + escapeHtml(risk.referenceMessage) + '</p><p>' + escapeHtml(risk.message) + '</p>' +
@@ -1135,6 +1137,29 @@
       affiliate ? '<p class="rc-affiliate-disclosure">' + escapeHtml(affiliate.disclosure) + "</p>" : "",
       "</article>"
     ].join("");
+  }
+
+  function renderHollowCoreWarnings() {
+    var secondLine = !state.backingEnabled && state.secondSource !== "line_laboratory" && elements.secondLineStrength
+      ? state.lines.find(function(line) { return line.id === elements.secondLineStrength.value; }) : null;
+    [
+      { host: roleElements("main").detail, line: state.lineRoles.main.line, role: "main" },
+      { host: roleElements("backing").detail, line: state.backingEnabled ? state.lineRoles.backing.line : null, role: "backing" },
+      { host: elements.secondLineControls, line: secondLine, role: "second" }
+    ].forEach(function(entry) {
+      if (!entry.host) return;
+      var notice = entry.host.parentNode.querySelector('[data-hollow-core-warning="' + entry.role + '"]');
+      var message = window.ReelCalcCore.hollowCoreWarning(entry.line);
+      if (!message) { if (notice) notice.remove(); return; }
+      if (!notice) {
+        notice = document.createElement("p");
+        notice.className = "rc-rating-warning";
+        notice.dataset.hollowCoreWarning = entry.role;
+        notice.setAttribute("role", "note");
+        entry.host.after(notice);
+      }
+      notice.textContent = message;
+    });
   }
 
   function renderComparison(options) {
@@ -1772,7 +1797,7 @@
       var responses = await Promise.all([
         fetch(assetUrl("data/reels.json?v=10"), { credentials: "omit" }),
         fetch(assetUrl("data/reel-pages.json"), { credentials: "omit" }),
-        fetch(assetUrl("data/lines.json"), { credentials: "omit" }),
+        fetch(assetUrl("data/lines.json?v=hollow-core-20261210"), { credentials: "omit" }),
         fetch(assetUrl("data/reel-affiliates.json"), { credentials: "omit" }),
         loadConventionalCatalog()
       ]);

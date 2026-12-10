@@ -1,0 +1,23 @@
+{
+  "reviewedAt": "2026-12-10T15:29:55.848Z",
+  "reviewer": "Codex page preparation agent",
+  "method": "Independent reparse of the original manufacturer HTML chart and exact product JSON variants; no fresh physical measurements or human signature claimed.",
+  "verdict": "pass-white-mainline-only",
+  "rows": 7,
+  "exactPackages": 24,
+  "sourceEvidence": [
+    {
+      "file": "research/offshore-hollow-core-2026-12-10/sources/cortland-white.html",
+      "sha256": "2e50e4c5c9ca695ff3946aa83735af715b933aded0c1c05614d9862019a27a49"
+    },
+    {
+      "file": "research/offshore-hollow-core-2026-12-10/sources/cortland-white.json",
+      "sha256": "cb5f1b8e8f0421a519c1f6ae82a51ec94931b5c364c2da039987fb82ecfcbd74"
+    }
+  ],
+  "checks": [
+    "All seven raw inch/mm strings and carrier counts matched the source table.",
+    "All 24 exact variant IDs, SKUs, strengths, colors and yardages matched the source JSON."
+  ],
+  "blockers": []
+}

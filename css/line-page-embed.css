@@ -1445,6 +1445,10 @@
   .rc-line-page.rc-line-gold .rc-leader-controls { grid-template-columns: minmax(0, 1fr); }
 }
 .rc-line-page.rc-line-gold .rc-product-figure figcaption { margin-top: 8px; font-size: 12px; line-height: 1.5; color: var(--rc-muted); }
+.rc-line-page.rc-line-gold.rc-hollow-core .rc-package-group { padding: 14px 0; border-bottom: 1px solid var(--rc-border); }
+.rc-line-page.rc-line-gold.rc-hollow-core .rc-package-group summary { cursor: pointer; font-weight: 700; }
+.rc-line-page.rc-line-gold.rc-hollow-core .rc-package-group li { margin: 14px 0; overflow-wrap: anywhere; }
+.rc-line-page.rc-line-gold.rc-hollow-core .rc-table td, .rc-line-page.rc-line-gold.rc-hollow-core .rc-table th { overflow-wrap: anywhere; }
 .rc-line-page { box-sizing: border-box; font-size: 16px; container: rc-line-guide / inline-size; }
 .rc-line-page .rc-product-title { margin: 0; font-size: 38px; line-height: 1.14; color: var(--rc-ink); }
 @media (max-width: 720px) { .rc-line-page .rc-product-title { font-size: 30px; } }
