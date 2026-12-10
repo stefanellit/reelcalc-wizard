@@ -124,7 +124,13 @@
     "spiderwire-durabraid",
     "spiderwire-ez-braid",
     "sunline-kantan-cast-braid-x8",
-    "strike-king-contra-braid"
+    "strike-king-contra-braid",
+    "cortland-c16",
+    "cortland-c12",
+    "seaguar-threadlock",
+    "diamond-generation-3-hollow-core",
+    "fins-hollow-core",
+    "tuf-line-guides-choice-hollow"
   ],
   "importBatches": [
     {
@@ -326,6 +332,72 @@
           "nativeVariantId": "df7051ac-f5ec-4279-ae03-8ecbda337e51",
           "sku": "RCL139C934E7AA8433D1",
           "url": "https://www.reelcalc.com/lines/p/strike-king-contra-braid-diameter-capacity-guide"
+        }
+      }
+    },
+    {
+      "id": "offshore-hollow-core-2026-12-10",
+      "ids": [
+        "cortland-c16",
+        "cortland-c12",
+        "seaguar-threadlock",
+        "diamond-generation-3-hollow-core",
+        "fins-hollow-core",
+        "tuf-line-guides-choice-hollow"
+      ],
+      "observedAt": "2026-12-10T17:36:55.892Z",
+      "performedBy": "user",
+      "importedAt": null,
+      "importFile": "generated/line-pages/UPLOAD-THIS-6-new-line-guides.csv",
+      "importFileSha256": "4d0e582e31c29af7bd9b0b664ddfb411622c8f858ab0f2ed6b1d3a6613f5877d",
+      "proofFile": "research/line-pages/reviews/offshore-hollow-core-publication.json",
+      "proofSha256": "78d3b292a63deb7e00f427354173065f05b69d053cd0df4bd008f14d2d37418a",
+      "userConfirmation": {
+        "statement": "ok it uploaded. finish off what you usually do"
+      },
+      "postImportObservation": {
+        "exactSearchMatchesPerProduct": 1,
+        "servicesCountBeforeAndAfter": 2085,
+        "allSixVisibilityValuesAfterReload": "Public",
+        "noReimport": true,
+        "quantitiesOrPricesChanged": false
+      },
+      "nativeProducts": {
+        "cortland-c16": {
+          "nativeProductId": "6b1ae173516c9940b52e1fab",
+          "nativeVariantId": "0f13edf1-9eda-4c97-ab70-f110594d3f1b",
+          "sku": "RCLC067575451A534C51",
+          "url": "https://www.reelcalc.com/lines/p/cortland-c16-diameter-capacity-guide"
+        },
+        "cortland-c12": {
+          "nativeProductId": "6b1ae1753a07493291b214de",
+          "nativeVariantId": "03596685-a89e-4cab-b232-887ba8730834",
+          "sku": "RCL20BD2DC5257772C9B",
+          "url": "https://www.reelcalc.com/lines/p/cortland-c12-diameter-capacity-guide"
+        },
+        "seaguar-threadlock": {
+          "nativeProductId": "6b1ae177516c9940b52e1fb6",
+          "nativeVariantId": "7bad1394-49fb-413a-b541-7f5ea7ab5bb7",
+          "sku": "RCL2E16216E5C1E2AF41",
+          "url": "https://www.reelcalc.com/lines/p/seaguar-threadlock-diameter-capacity-guide"
+        },
+        "diamond-generation-3-hollow-core": {
+          "nativeProductId": "6b1ae17983a04d400ae67c2c",
+          "nativeVariantId": "6a2ed851-df61-4f42-ab58-8b357c5fc877",
+          "sku": "RCL6E416CB47E7A74F82",
+          "url": "https://www.reelcalc.com/lines/p/diamond-generation-3-hollow-core-diameter-capacity-guide"
+        },
+        "fins-hollow-core": {
+          "nativeProductId": "6b1ae17c57e0d6158c09c0b7",
+          "nativeVariantId": "58222495-079d-4028-8176-83ee49d0f993",
+          "sku": "RCLD0820CF4B1B976B42",
+          "url": "https://www.reelcalc.com/lines/p/fins-hollow-core-diameter-capacity-guide"
+        },
+        "tuf-line-guides-choice-hollow": {
+          "nativeProductId": "6b1ae17e83a04d400ae67c31",
+          "nativeVariantId": "48cb3335-5995-4102-a336-cc0cfdeeb931",
+          "sku": "RCL9C16BEC643BD168B7",
+          "url": "https://www.reelcalc.com/lines/p/tuf-line-guides-choice-hollow-diameter-capacity-guide"
         }
       }
     }
