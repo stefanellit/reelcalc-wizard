@@ -130,7 +130,30 @@
     "seaguar-threadlock",
     "diamond-generation-3-hollow-core",
     "fins-hollow-core",
-    "tuf-line-guides-choice-hollow"
+    "tuf-line-guides-choice-hollow",
+    "berkley-fireline-current",
+    "berkley-fluoroshield",
+    "berkley-prospec-chrome-braid",
+    "berkley-prospec-chrome-monofilament",
+    "berkley-prospec-chrome-premium-hollow-braid",
+    "berkley-trilene-big-game-braid",
+    "berkley-trilene-sensation",
+    "fins-icetamer",
+    "jerry-brown-line-one-hollow",
+    "jerry-brown-standard-braid",
+    "momoi-hi-catch-diamond-monofilament",
+    "sunline-big-bait-fc",
+    "sunline-fc-ice-premium",
+    "sunline-model-fc",
+    "tasline-x12-hollow-elite-braid",
+    "tuf-line-xp",
+    "varivas-super-trout-advance",
+    "varivas-super-trout-advance-twitch-master-marking",
+    "berkley-trilene-fluorocarbon-ice",
+    "berkley-trilene-micro-ice",
+    "seaguar-tactx",
+    "sufix-832-advanced-ice-braid",
+    "toray-trout-real-fighter-fluoro"
   ],
   "importBatches": [
     {
@@ -400,6 +423,242 @@
           "url": "https://www.reelcalc.com/lines/p/tuf-line-guides-choice-hollow-diameter-capacity-guide"
         }
       }
+    },
+    {
+      "id": "next-batch-2026-12-10",
+      "ids": [
+        "berkley-fireline-current",
+        "berkley-fluoroshield",
+        "berkley-prospec-chrome-braid",
+        "berkley-prospec-chrome-monofilament",
+        "berkley-prospec-chrome-premium-hollow-braid",
+        "berkley-trilene-big-game-braid",
+        "berkley-trilene-sensation",
+        "fins-icetamer",
+        "jerry-brown-line-one-hollow",
+        "jerry-brown-standard-braid",
+        "momoi-hi-catch-diamond-monofilament",
+        "sunline-big-bait-fc",
+        "sunline-fc-ice-premium",
+        "sunline-model-fc",
+        "tasline-x12-hollow-elite-braid",
+        "tuf-line-xp",
+        "varivas-super-trout-advance",
+        "varivas-super-trout-advance-twitch-master-marking",
+        "berkley-trilene-fluorocarbon-ice",
+        "berkley-trilene-micro-ice",
+        "seaguar-tactx",
+        "sufix-832-advanced-ice-braid",
+        "toray-trout-real-fighter-fluoro"
+      ],
+      "observedAt": "2026-12-11T02:08:45.521Z",
+      "performedBy": "mixed",
+      "importedAt": null,
+      "importFile": "generated/line-pages/UPLOAD-THIS-23-new-line-guides.csv",
+      "importFileSha256": "658fbe5382a7bef1bde968c4e284d2a136af19db6036517ee8b0cbcb308e4be3",
+      "proofFile": "research/next-batch-2026-12-10/publication-evidence.json",
+      "proofSha256": "df231bc4fa3721447f4851c69509ecf58a9b19a994f30e1219b10a3935a22db1",
+      "userConfirmation": {
+        "statement": "approve"
+      },
+      "postImportObservation": {
+        "counts": {
+          "reels": 30,
+          "lines": 23,
+          "matched": 53,
+          "public": 53,
+          "missing": 0,
+          "duplicates": 0,
+          "previouslyPublicProducts": 2085,
+          "totalProductsBefore": 2138,
+          "totalProductsAfter": 2138
+        },
+        "existingProductsReimported": false,
+        "quantitiesOrPricesChanged": false
+      },
+      "nativeProducts": {
+        "berkley-fireline-current": {
+          "nativeProductId": "6b1b43b33a07493291b294b8",
+          "nativeVariantId": "52e61da8-ab63-4236-bfd1-8762e7afb9cb",
+          "sku": "RCLD237421DFFF2CA887",
+          "url": "https://www.reelcalc.com/lines/p/berkley-fireline-current-diameter-capacity-guide"
+        },
+        "berkley-fluoroshield": {
+          "nativeProductId": "6b1b43b53a07493291b294b9",
+          "nativeVariantId": "1e7cd87b-6042-465b-87e4-7645192d86d7",
+          "sku": "RCL7AE1298B1C4CCDCFE",
+          "url": "https://www.reelcalc.com/lines/p/berkley-fluoroshield-diameter-capacity-guide"
+        },
+        "berkley-prospec-chrome-braid": {
+          "nativeProductId": "6b1b43b8d3a2532087db0886",
+          "nativeVariantId": "b1ae94d0-ca7c-4081-ad4b-ca78433c60d9",
+          "sku": "RCL49179613DE52EFC8D",
+          "url": "https://www.reelcalc.com/lines/p/berkley-prospec-chrome-braid-diameter-capacity-guide"
+        },
+        "berkley-prospec-chrome-monofilament": {
+          "nativeProductId": "6b1b43ba49d3eb06cd8f8ba4",
+          "nativeVariantId": "ca4e2611-ce7a-499b-9930-d61af2c632a9",
+          "sku": "RCLFDE70B239E82E3315",
+          "url": "https://www.reelcalc.com/lines/p/berkley-prospec-chrome-monofilament-diameter-capacity-guide"
+        },
+        "berkley-prospec-chrome-premium-hollow-braid": {
+          "nativeProductId": "6b1b43bc516c9940b52e9ff1",
+          "nativeVariantId": "80e29de2-dc66-426d-89a5-31f1a6e1d417",
+          "sku": "RCL2CB0F9C7EB8CAA898",
+          "url": "https://www.reelcalc.com/lines/p/berkley-prospec-chrome-premium-hollow-braid-diameter-capacity-guide"
+        },
+        "berkley-trilene-big-game-braid": {
+          "nativeProductId": "6b1b43be49d3eb06cd8f8bac",
+          "nativeVariantId": "8cde9000-1b2e-488d-a356-088a48706859",
+          "sku": "RCL401E34293E128E017",
+          "url": "https://www.reelcalc.com/lines/p/berkley-trilene-big-game-braid-diameter-capacity-guide"
+        },
+        "berkley-trilene-sensation": {
+          "nativeProductId": "6b1b43c0516c9940b52e9ff9",
+          "nativeVariantId": "9bc25445-7497-4346-917a-8684980f8253",
+          "sku": "RCL03C7F1311BC333C76",
+          "url": "https://www.reelcalc.com/lines/p/berkley-trilene-sensation-diameter-capacity-guide"
+        },
+        "fins-icetamer": {
+          "nativeProductId": "6b1b43c249d3eb06cd8f8bb1",
+          "nativeVariantId": "9d8ede61-0b7c-4172-87cd-507b17692bce",
+          "sku": "RCL6FB7F8522001CC5C0",
+          "url": "https://www.reelcalc.com/lines/p/fins-icetamer-diameter-capacity-guide"
+        },
+        "jerry-brown-line-one-hollow": {
+          "nativeProductId": "6b1b57693a07493291b2a5a3",
+          "nativeVariantId": "05f827eb-76e9-49b1-a241-ea73daf606fa",
+          "sku": "RCLB8E863062529FCBE2",
+          "url": "https://www.reelcalc.com/lines/p/jerry-brown-line-one-hollow-diameter-capacity-guide"
+        },
+        "jerry-brown-standard-braid": {
+          "nativeProductId": "6b1b576b516c9940b52eafaf",
+          "nativeVariantId": "3e21d23c-6469-41c5-9b1b-996b2d03d2b9",
+          "sku": "RCL465A3B0C397B15EAF",
+          "url": "https://www.reelcalc.com/lines/p/jerry-brown-standard-braid-diameter-capacity-guide"
+        },
+        "momoi-hi-catch-diamond-monofilament": {
+          "nativeProductId": "6b1b43c449d3eb06cd8f8bb4",
+          "nativeVariantId": "de11dd33-5d48-4ecc-8e44-d2e6ddf311db",
+          "sku": "RCLAE529E9C4ACFBEC0B",
+          "url": "https://www.reelcalc.com/lines/p/momoi-hi-catch-diamond-monofilament-diameter-capacity-guide"
+        },
+        "sunline-big-bait-fc": {
+          "nativeProductId": "6b1b43c6516c9940b52ea001",
+          "nativeVariantId": "30800643-d398-4918-9b26-4eb77611cc1b",
+          "sku": "RCLB5B993B3E93664887",
+          "url": "https://www.reelcalc.com/lines/p/sunline-big-bait-fc-diameter-capacity-guide"
+        },
+        "sunline-fc-ice-premium": {
+          "nativeProductId": "6b1b43c93a07493291b294d1",
+          "nativeVariantId": "54464cbf-bb64-4dc4-9d3b-db417f1abd82",
+          "sku": "RCLDF24372CA485FCB6E",
+          "url": "https://www.reelcalc.com/lines/p/sunline-fc-ice-premium-diameter-capacity-guide"
+        },
+        "sunline-model-fc": {
+          "nativeProductId": "6b1b43cbd3a2532087db0898",
+          "nativeVariantId": "4ebbe6f1-1d29-438a-83c5-141aa3da8a21",
+          "sku": "RCL65A384000959C3744",
+          "url": "https://www.reelcalc.com/lines/p/sunline-model-fc-diameter-capacity-guide"
+        },
+        "tasline-x12-hollow-elite-braid": {
+          "nativeProductId": "6b1b43ce49d3eb06cd8f8bb8",
+          "nativeVariantId": "abe54f09-fdfb-48b5-9725-23c2bc944512",
+          "sku": "RCL6A380E5F69F4DDEBD",
+          "url": "https://www.reelcalc.com/lines/p/tasline-x12-hollow-elite-braid-diameter-capacity-guide"
+        },
+        "tuf-line-xp": {
+          "nativeProductId": "6b1b43cf3a07493291b294d6",
+          "nativeVariantId": "abcf6c22-e3d5-44ef-8595-16d740857034",
+          "sku": "RCLA5BD66F54D8A74D6C",
+          "url": "https://www.reelcalc.com/lines/p/tuf-line-xp-diameter-capacity-guide"
+        },
+        "varivas-super-trout-advance": {
+          "nativeProductId": "6b1b43d1d3a2532087db08a1",
+          "nativeVariantId": "4d2057e8-ed1f-484d-b4a0-b031530c8186",
+          "sku": "RCLD833DA597FA6AB57F",
+          "url": "https://www.reelcalc.com/lines/p/varivas-super-trout-advance-diameter-capacity-guide"
+        },
+        "varivas-super-trout-advance-twitch-master-marking": {
+          "nativeProductId": "6b1b43d33a07493291b294d8",
+          "nativeVariantId": "a3bdc944-22c0-4361-83df-24e61d708335",
+          "sku": "RCL4F7D9E9A3996F2A34",
+          "url": "https://www.reelcalc.com/lines/p/varivas-super-trout-advance-twitch-master-marking-diameter-capacity-guide"
+        },
+        "berkley-trilene-fluorocarbon-ice": {
+          "nativeProductId": "6b1b43d5516c9940b52ea00e",
+          "nativeVariantId": "05b3c757-6f67-4acc-8d7c-6ed78738caf8",
+          "sku": "RCL16AF7F94BC877D7ED",
+          "url": "https://www.reelcalc.com/lines/p/berkley-trilene-fluorocarbon-ice-diameter-capacity-guide"
+        },
+        "berkley-trilene-micro-ice": {
+          "nativeProductId": "6b1b43d7516c9940b52ea00f",
+          "nativeVariantId": "26e49601-1ec9-42e4-8c68-0a55312da64d",
+          "sku": "RCL8BB5EEBF976409A5B",
+          "url": "https://www.reelcalc.com/lines/p/berkley-trilene-micro-ice-diameter-capacity-guide"
+        },
+        "seaguar-tactx": {
+          "nativeProductId": "6b1b43d9d3a2532087db08ab",
+          "nativeVariantId": "61b26515-a0af-45b6-9463-293bf3b87127",
+          "sku": "RCL0BAD7C55268C88407",
+          "url": "https://www.reelcalc.com/lines/p/seaguar-tactx-diameter-capacity-guide"
+        },
+        "sufix-832-advanced-ice-braid": {
+          "nativeProductId": "6b1b43dc49d3eb06cd8f8bc3",
+          "nativeVariantId": "3deec4de-541a-449f-b638-e856eaf0dc9d",
+          "sku": "RCL356C83C803BF8017E",
+          "url": "https://www.reelcalc.com/lines/p/sufix-832-advanced-ice-braid-diameter-capacity-guide"
+        },
+        "toray-trout-real-fighter-fluoro": {
+          "nativeProductId": "6b1b43de516c9940b52ea01a",
+          "nativeVariantId": "cfa81beb-5f21-4e16-99a7-b083ae5c3772",
+          "sku": "RCL6A9B79F2B5F66F224",
+          "url": "https://www.reelcalc.com/lines/p/toray-trout-real-fighter-fluoro-diameter-capacity-guide"
+        }
+      },
+      "importProvenance": [
+        {
+          "performedBy": "user",
+          "ids": [
+            "berkley-fireline-current",
+            "berkley-fluoroshield",
+            "berkley-prospec-chrome-braid",
+            "berkley-prospec-chrome-monofilament",
+            "berkley-prospec-chrome-premium-hollow-braid",
+            "berkley-trilene-big-game-braid",
+            "berkley-trilene-sensation",
+            "fins-icetamer",
+            "momoi-hi-catch-diamond-monofilament",
+            "sunline-big-bait-fc",
+            "sunline-fc-ice-premium",
+            "sunline-model-fc",
+            "tasline-x12-hollow-elite-braid",
+            "tuf-line-xp",
+            "varivas-super-trout-advance",
+            "varivas-super-trout-advance-twitch-master-marking",
+            "berkley-trilene-fluorocarbon-ice",
+            "berkley-trilene-micro-ice",
+            "seaguar-tactx",
+            "sufix-832-advanced-ice-braid",
+            "toray-trout-real-fighter-fluoro"
+          ],
+          "count": 21,
+          "importFile": "generated/line-pages/UPLOAD-THIS-23-new-line-guides.csv",
+          "importFileSha256": "658fbe5382a7bef1bde968c4e284d2a136af19db6036517ee8b0cbcb308e4be3",
+          "importedAt": null
+        },
+        {
+          "performedBy": "Codex",
+          "ids": [
+            "jerry-brown-line-one-hollow",
+            "jerry-brown-standard-braid"
+          ],
+          "count": 2,
+          "importFile": "outputs/next-batch-2026-12-10/RECOVERY-ONLY-2-JERRY-BROWN-GUIDES-HIDDEN.csv",
+          "importFileSha256": "051aa04c6f70cfa8fde61cd7c59ce312030d572a3e1578bd6323c1d47827f2ee",
+          "importedAt": null
+        }
+      ]
     }
   ]
 }

@@ -1,0 +1,65 @@
+{
+  "schemaVersion": 1,
+  "batchId": "next-batch-2026-12-10",
+  "observedAt": "2026-12-11T02:04:37.272Z",
+  "method": "squarespace-ui-and-export",
+  "userConfirmation": "approve",
+  "export": {
+    "file": "outputs/next-batch-2026-12-10/post-import/native-after.csv",
+    "sha256": "49274aa09c4009a08b30899b8601e682d9dfb7e97fde2a31f837245a6dfbcff9"
+  },
+  "existingProductsReimported": false,
+  "quantitiesOrPricesChanged": false,
+  "counts": {
+    "reels": 30,
+    "lines": 23,
+    "matched": 53,
+    "public": 53,
+    "missing": 0,
+    "duplicates": 0,
+    "previouslyPublicProducts": 2085,
+    "totalProductsBefore": 2138,
+    "totalProductsAfter": 2138
+  },
+  "recovery": {
+    "performedBy": "Codex",
+    "ids": [
+      "jerry-brown-line-one-hollow",
+      "jerry-brown-standard-braid"
+    ],
+    "importedAt": null,
+    "importFile": {
+      "file": "outputs/next-batch-2026-12-10/RECOVERY-ONLY-2-JERRY-BROWN-GUIDES-HIDDEN.csv",
+      "sha256": "051aa04c6f70cfa8fde61cd7c59ce312030d572a3e1578bd6323c1d47827f2ee"
+    }
+  },
+  "independentAudit": {
+    "file": "outputs/next-batch-2026-12-10/post-import/native-export-audit.json",
+    "sha256": "6d5b8ef29daebaefeafe5f920df5288c71cec8a7f6170ad7b3d56a17c6cc8adb",
+    "browserWorkPerformed": false,
+    "old2085AllFieldsUnchanged": true,
+    "contentPassed": true
+  },
+  "observationProvenance": {
+    "uiActions": "Parent reports CUA completed two Jerry Brown recovery imports, uploaded/published Tasline, and individually changed the remaining 52 guides from Hidden to Public.",
+    "userConfirmation": "approve",
+    "importedAt": null,
+    "totalProductsBeforeVisibility": {
+      "value": 2138,
+      "source": "Parent CUA observation after two-row recovery; not the 2136-row pre-recovery CSV."
+    },
+    "totalProductsAfter": {
+      "value": 2138,
+      "source": "Independently parsed complete after export."
+    },
+    "existingProductsReimported": {
+      "value": false,
+      "source": "Parent UI report; consistent with exactly two new native IDs and 2085 unchanged older rows."
+    }
+  },
+  "notes": [
+    "This is UI/export identity and commerce proof, not browser signoff.",
+    "All descriptions were reserialized by Squarespace; consult the independent audit for semantic comparisons and lost attributes.",
+    "Recovery import timestamps were not supplied and remain null."
+  ]
+}

@@ -1,0 +1,1054 @@
+{
+  "status": "prepared-not-imported",
+  "authorizedScope": "Only native fallback package lists condensed to structured strength/yard/color summaries",
+  "originalCsv": "C:\\Users\\Tyler\\.codex\\worktrees\\next-batch-2026-12-10\\reelcalc-wizard\\generated\\line-pages\\UPLOAD-THIS-23-new-line-guides.csv",
+  "originalCsvSha256": "658fbe5382a7bef1bde968c4e284d2a136af19db6036517ee8b0cbcb308e4be3",
+  "originalCsvUnchanged": true,
+  "csvCreated": true,
+  "recoveryCsv": "C:\\Users\\Tyler\\.codex\\worktrees\\next-batch-2026-12-10\\reelcalc-wizard\\outputs\\next-batch-2026-12-10\\RECOVERY-ONLY-2-JERRY-BROWN-GUIDES-HIDDEN.csv",
+  "recoveryCsvBytes": 48959,
+  "recoveryCsvSha256": "051aa04c6f70cfa8fde61cd7c59ce312030d572a3e1578bd6323c1d47827f2ee",
+  "rows": 2,
+  "columns": 28,
+  "typedRoundTripPassed": true,
+  "exactByteRoundTripPassed": true,
+  "imported": false,
+  "productionFilesModified": false,
+  "protectedFilesUnchanged": {
+    "data/lines.json": {
+      "sha256": "183b6661f82aaacce312d85dccc6a9580ff219bcc63d4c03302f155b72363035",
+      "mtimeMs": 1796947054375.4336
+    },
+    "data/line-page-products.json": {
+      "sha256": "40cfd50c19efda7a6cec7e77369fb673e0e020070815d022319f16f601de5a03",
+      "mtimeMs": 1796947253045.2437
+    },
+    "data/line-page-release.json": {
+      "sha256": "fdffdde5ce6ffabbd72961ce57cd8608230b765f7f0d913a21a287282cc2c3a7",
+      "mtimeMs": 1796946186261.9153
+    },
+    "data/line-page-imports.json": {
+      "sha256": "38dc974ffa82bf0e292bd10eaf16be647de1a7cb082eae1736b0b883be7126ce",
+      "mtimeMs": 1796947514702.2185
+    },
+    "data/line-guide-links.json": {
+      "sha256": "ae5faaa62d9be967c401cda0894bf74e8badbaba12c2bf3e271de9b809f8a014",
+      "mtimeMs": 1796947679977.2148
+    },
+    "data/reel-affiliates.json": {
+      "sha256": "95f0186ca2f893cecf8891ff34bece3f3667057a59d154829c68d3e4b7457478",
+      "mtimeMs": 1796946699072.005
+    },
+    "js/squarespace-reel-page-loader.js": {
+      "sha256": "0adf8b629b472c04e8bf27ae962d975950881e4a8df169bc2244e5fc6751cf12",
+      "mtimeMs": 1796947686604.22
+    },
+    "research/next-batch-2026-12-10/lines-catalog-evidence.json": {
+      "sha256": "2064401b6ad02c65dc9b1b7b6eb2e9873b9995ab40870c0833eb7da61c1b76dc",
+      "mtimeMs": 1796947054342.2332
+    },
+    "components/line-pages/jerry-brown-line-one-hollow.html": {
+      "sha256": "2799f30d23e9dcb2167dbcf7ade95d986da25147d18527cda5e907b3484b2171",
+      "mtimeMs": 1796947427512.6187
+    },
+    "examples/line-pages/jerry-brown-line-one-hollow.html": {
+      "sha256": "c355ed37f1242ec61be1a0993553544106ed4b2a81902c1d7b69785075c41d36",
+      "mtimeMs": 1796947252737.0505
+    },
+    "research/line-pages/jerry-brown-line-one-hollow.json": {
+      "sha256": "259d18a1f70e9bf5730086e5521fcfa848a8596c3f750d8a6d462fab5b3ba9c7",
+      "mtimeMs": 1796947252751.4302
+    },
+    "components/line-pages/jerry-brown-standard-braid.html": {
+      "sha256": "4b4afb1565b7c67f7150749fdf7573e916f2ba84702704f88d9b56080913a46c",
+      "mtimeMs": 1796947427526.624
+    },
+    "examples/line-pages/jerry-brown-standard-braid.html": {
+      "sha256": "e3a4d63befd90bf778231ed3c4bc983f03dc8db190204a5976de55b01ee7846d",
+      "mtimeMs": 1796947252786.695
+    },
+    "research/line-pages/jerry-brown-standard-braid.json": {
+      "sha256": "6e2f4b8b96ad10b32446d09711d6ac23e61da1e72f51c9a254443d4ce7546a5e",
+      "mtimeMs": 1796947252801.3926
+    },
+    "research/next-batch-2026-12-10/sources/lines-catalog-9bd84b10430f9ad8.json": {
+      "sha256": "2a42d7fb8749af64409d6353026bd1258b80659a01d3175203244815519645a3",
+      "mtimeMs": 1796945832978.6055
+    }
+  },
+  "documentedLimit": 102400,
+  "target": 90000,
+  "limitSource": "https://commerce-apis.squarespace.com/commerce-apis/create-product",
+  "checks": [
+    {
+      "title": "Jerry Brown Line One Hollow",
+      "sku": "RCLB8E863062529FCBE2",
+      "slug": "jerry-brown-line-one-hollow-diameter-capacity-guide",
+      "familyId": "jerry-brown-line-one-hollow",
+      "originalCharacters": 157828,
+      "recoveryCharacters": 24615,
+      "limit": 102400,
+      "target": 90000,
+      "belowTarget": true,
+      "originalDescriptionSha256": "340d8ce2f32685d08583268f5672fe112dfeb09c1e659d0b1f02f04abe71f3d9",
+      "compactDescriptionSha256": "8a81cedefccb8ec7275feaec08f4a70379e3dfdee589276a4482022690fdf096",
+      "outsidePackageDomIdentityPassed": true,
+      "outsideListingBytesIdentical": true,
+      "editorialChartSourcesAndDisclosuresPreserved": true,
+      "originalIdsAndHydrationAttributesPreserved": true,
+      "allNonDescriptionFieldsIdentical": true,
+      "originalPackageVariants": 232,
+      "uniqueStrengthYardPairs": 43,
+      "strengthYardColorCombinations": 232,
+      "completePackageAndColorCoveragePassed": true,
+      "combinations": [
+        {
+          "lb": 40,
+          "yards": 150,
+          "colors": [
+            "Blue",
+            "Green",
+            "Hi Viz Yellow",
+            "White"
+          ]
+        },
+        {
+          "lb": 40,
+          "yards": 300,
+          "colors": [
+            "Blue",
+            "Green",
+            "Hi Viz Yellow",
+            "White"
+          ]
+        },
+        {
+          "lb": 40,
+          "yards": 600,
+          "colors": [
+            "Blue",
+            "Green",
+            "Hi Viz Yellow",
+            "White"
+          ]
+        },
+        {
+          "lb": 40,
+          "yards": 1200,
+          "colors": [
+            "Blue",
+            "Green",
+            "Hi Viz Yellow",
+            "White"
+          ]
+        },
+        {
+          "lb": 40,
+          "yards": 2500,
+          "colors": [
+            "Blue",
+            "Green",
+            "Hi Viz Yellow",
+            "White"
+          ]
+        },
+        {
+          "lb": 60,
+          "yards": 150,
+          "colors": [
+            "Blue",
+            "Green",
+            "Hi Viz Yellow",
+            "Multicolor",
+            "Patriot Metered",
+            "White"
+          ]
+        },
+        {
+          "lb": 60,
+          "yards": 300,
+          "colors": [
+            "Blue",
+            "Green",
+            "Hi Viz Yellow",
+            "Multicolor",
+            "Patriot Metered",
+            "White"
+          ]
+        },
+        {
+          "lb": 60,
+          "yards": 600,
+          "colors": [
+            "Blue",
+            "Green",
+            "Hi Viz Yellow",
+            "Multicolor",
+            "Patriot Metered",
+            "White"
+          ]
+        },
+        {
+          "lb": 60,
+          "yards": 1200,
+          "colors": [
+            "Blue",
+            "Green",
+            "Hi Viz Yellow",
+            "Multicolor",
+            "Patriot Metered",
+            "White"
+          ]
+        },
+        {
+          "lb": 60,
+          "yards": 2500,
+          "colors": [
+            "Blue",
+            "Green",
+            "Hi Viz Yellow",
+            "Multicolor",
+            "Patriot Metered",
+            "White"
+          ]
+        },
+        {
+          "lb": 60,
+          "yards": 5000,
+          "colors": [
+            "Blue",
+            "Green",
+            "Hi Viz Yellow",
+            "Multicolor",
+            "Patriot Metered",
+            "White"
+          ]
+        },
+        {
+          "lb": 80,
+          "yards": 150,
+          "colors": [
+            "Blue",
+            "Green",
+            "Hi Viz Yellow",
+            "Multicolor",
+            "Orange",
+            "Patriot Metered",
+            "White"
+          ]
+        },
+        {
+          "lb": 80,
+          "yards": 300,
+          "colors": [
+            "Blue",
+            "Green",
+            "Hi Viz Yellow",
+            "Multicolor",
+            "Orange",
+            "Patriot Metered",
+            "White"
+          ]
+        },
+        {
+          "lb": 80,
+          "yards": 600,
+          "colors": [
+            "Blue",
+            "Green",
+            "Hi Viz Yellow",
+            "Multicolor",
+            "Orange",
+            "Patriot Metered",
+            "White"
+          ]
+        },
+        {
+          "lb": 80,
+          "yards": 1200,
+          "colors": [
+            "Blue",
+            "Green",
+            "Hi Viz Yellow",
+            "Multicolor",
+            "Orange",
+            "Patriot Metered",
+            "White"
+          ]
+        },
+        {
+          "lb": 80,
+          "yards": 2500,
+          "colors": [
+            "Blue",
+            "Green",
+            "Hi Viz Yellow",
+            "Multicolor",
+            "Orange",
+            "Patriot Metered",
+            "White"
+          ]
+        },
+        {
+          "lb": 80,
+          "yards": 5000,
+          "colors": [
+            "Blue",
+            "Green",
+            "Hi Viz Yellow",
+            "Multicolor",
+            "Orange",
+            "Patriot Metered",
+            "White"
+          ]
+        },
+        {
+          "lb": 100,
+          "yards": 150,
+          "colors": [
+            "Blue",
+            "Green",
+            "Hi Viz Yellow",
+            "Multicolor",
+            "Orange",
+            "Patriot Metered",
+            "White"
+          ]
+        },
+        {
+          "lb": 100,
+          "yards": 300,
+          "colors": [
+            "Blue",
+            "Green",
+            "Hi Viz Yellow",
+            "Multicolor",
+            "Orange",
+            "Patriot Metered",
+            "White"
+          ]
+        },
+        {
+          "lb": 100,
+          "yards": 600,
+          "colors": [
+            "Blue",
+            "Green",
+            "Hi Viz Yellow",
+            "Multicolor",
+            "Orange",
+            "Patriot Metered",
+            "White"
+          ]
+        },
+        {
+          "lb": 100,
+          "yards": 1200,
+          "colors": [
+            "Blue",
+            "Green",
+            "Hi Viz Yellow",
+            "Multicolor",
+            "Orange",
+            "Patriot Metered",
+            "White"
+          ]
+        },
+        {
+          "lb": 100,
+          "yards": 2500,
+          "colors": [
+            "Blue",
+            "Green",
+            "Hi Viz Yellow",
+            "Multicolor",
+            "Orange",
+            "Patriot Metered",
+            "White"
+          ]
+        },
+        {
+          "lb": 100,
+          "yards": 5000,
+          "colors": [
+            "Blue",
+            "Green",
+            "Hi Viz Yellow",
+            "Multicolor",
+            "Orange",
+            "Patriot Metered",
+            "White"
+          ]
+        },
+        {
+          "lb": 130,
+          "yards": 150,
+          "colors": [
+            "Blue",
+            "Green",
+            "Hi Viz Yellow",
+            "Multicolor",
+            "Orange",
+            "Patriot Metered",
+            "White"
+          ]
+        },
+        {
+          "lb": 130,
+          "yards": 300,
+          "colors": [
+            "Blue",
+            "Green",
+            "Hi Viz Yellow",
+            "Multicolor",
+            "Orange",
+            "Patriot Metered",
+            "White"
+          ]
+        },
+        {
+          "lb": 130,
+          "yards": 600,
+          "colors": [
+            "Blue",
+            "Green",
+            "Hi Viz Yellow",
+            "Multicolor",
+            "Orange",
+            "Patriot Metered",
+            "White"
+          ]
+        },
+        {
+          "lb": 130,
+          "yards": 1200,
+          "colors": [
+            "Blue",
+            "Green",
+            "Hi Viz Yellow",
+            "Multicolor",
+            "Orange",
+            "Patriot Metered",
+            "White"
+          ]
+        },
+        {
+          "lb": 130,
+          "yards": 2500,
+          "colors": [
+            "Blue",
+            "Green",
+            "Hi Viz Yellow",
+            "Multicolor",
+            "Orange",
+            "Patriot Metered",
+            "White"
+          ]
+        },
+        {
+          "lb": 130,
+          "yards": 5000,
+          "colors": [
+            "Blue",
+            "Green",
+            "Hi Viz Yellow",
+            "Multicolor",
+            "Orange",
+            "Patriot Metered",
+            "White"
+          ]
+        },
+        {
+          "lb": 200,
+          "yards": 150,
+          "colors": [
+            "Blue",
+            "Green",
+            "Hi Viz Yellow",
+            "Multicolor",
+            "Orange",
+            "Patriot Metered",
+            "White"
+          ]
+        },
+        {
+          "lb": 200,
+          "yards": 300,
+          "colors": [
+            "Blue",
+            "Green",
+            "Hi Viz Yellow",
+            "Multicolor",
+            "Orange",
+            "Patriot Metered",
+            "White"
+          ]
+        },
+        {
+          "lb": 200,
+          "yards": 600,
+          "colors": [
+            "Blue",
+            "Green",
+            "Hi Viz Yellow",
+            "Multicolor",
+            "Orange",
+            "Patriot Metered",
+            "White"
+          ]
+        },
+        {
+          "lb": 200,
+          "yards": 1200,
+          "colors": [
+            "Blue",
+            "Green",
+            "Hi Viz Yellow",
+            "Multicolor",
+            "Orange",
+            "Patriot Metered",
+            "White"
+          ]
+        },
+        {
+          "lb": 200,
+          "yards": 2500,
+          "colors": [
+            "Blue",
+            "Green",
+            "Hi Viz Yellow",
+            "Multicolor",
+            "Orange",
+            "Patriot Metered",
+            "White"
+          ]
+        },
+        {
+          "lb": 200,
+          "yards": 5000,
+          "colors": [
+            "Blue",
+            "Green",
+            "Hi Viz Yellow",
+            "Multicolor",
+            "Orange",
+            "Patriot Metered",
+            "White"
+          ]
+        },
+        {
+          "lb": 300,
+          "yards": 150,
+          "colors": [
+            "White"
+          ]
+        },
+        {
+          "lb": 300,
+          "yards": 300,
+          "colors": [
+            "White"
+          ]
+        },
+        {
+          "lb": 300,
+          "yards": 600,
+          "colors": [
+            "White"
+          ]
+        },
+        {
+          "lb": 300,
+          "yards": 1200,
+          "colors": [
+            "White"
+          ]
+        },
+        {
+          "lb": 500,
+          "yards": 150,
+          "colors": [
+            "White"
+          ]
+        },
+        {
+          "lb": 500,
+          "yards": 300,
+          "colors": [
+            "White"
+          ]
+        },
+        {
+          "lb": 500,
+          "yards": 600,
+          "colors": [
+            "White"
+          ]
+        },
+        {
+          "lb": 500,
+          "yards": 1200,
+          "colors": [
+            "White"
+          ]
+        }
+      ],
+      "fullGuideUrl": "https://stefanellit.github.io/reelcalc-wizard/examples/line-pages/jerry-brown-line-one-hollow.html#verified-packages",
+      "fullGuideHttpStatus": 200,
+      "fullHostedPackageVariants": 232,
+      "nativePackageLinksCondensed": true,
+      "originalPackageSectionCharacters": 148096,
+      "recoveryPackageSectionCharacters": 14883,
+      "image": "https://stefanellit.github.io/reelcalc-wizard/assets/line-products/jerry-brown-line-one-hollow/manufacturer.png",
+      "hidden": true,
+      "blankIds": true
+    },
+    {
+      "title": "Jerry Brown Standard Braided Fishing Line",
+      "sku": "RCL465A3B0C397B15EAF",
+      "slug": "jerry-brown-standard-braid-diameter-capacity-guide",
+      "familyId": "jerry-brown-standard-braid",
+      "originalCharacters": 131710,
+      "recoveryCharacters": 21992,
+      "limit": 102400,
+      "target": 90000,
+      "belowTarget": true,
+      "originalDescriptionSha256": "29f24a697a7ef09def7f7c0f10a0891974a8ba257bb97827f5edae51debb76a1",
+      "compactDescriptionSha256": "e63d90377f54161b0c9cec383fd990750383b724edf008d35a5ee73fec5aa58f",
+      "outsidePackageDomIdentityPassed": true,
+      "outsideListingBytesIdentical": true,
+      "editorialChartSourcesAndDisclosuresPreserved": true,
+      "originalIdsAndHydrationAttributesPreserved": true,
+      "allNonDescriptionFieldsIdentical": true,
+      "originalPackageVariants": 198,
+      "uniqueStrengthYardPairs": 36,
+      "strengthYardColorCombinations": 198,
+      "completePackageAndColorCoveragePassed": true,
+      "combinations": [
+        {
+          "lb": 10,
+          "yards": 150,
+          "colors": [
+            "Blue",
+            "Green",
+            "Hi Viz Yellow",
+            "White"
+          ]
+        },
+        {
+          "lb": 10,
+          "yards": 300,
+          "colors": [
+            "Blue",
+            "Green",
+            "Hi Viz Yellow",
+            "White"
+          ]
+        },
+        {
+          "lb": 10,
+          "yards": 600,
+          "colors": [
+            "Blue",
+            "Green",
+            "Hi Viz Yellow",
+            "White"
+          ]
+        },
+        {
+          "lb": 10,
+          "yards": 1200,
+          "colors": [
+            "Blue",
+            "Green",
+            "Hi Viz Yellow",
+            "White"
+          ]
+        },
+        {
+          "lb": 10,
+          "yards": 2500,
+          "colors": [
+            "Blue",
+            "Green",
+            "Hi Viz Yellow",
+            "White"
+          ]
+        },
+        {
+          "lb": 10,
+          "yards": 5000,
+          "colors": [
+            "Blue",
+            "Green",
+            "Hi Viz Yellow",
+            "White"
+          ]
+        },
+        {
+          "lb": 20,
+          "yards": 150,
+          "colors": [
+            "Blue",
+            "Green",
+            "Hi Viz Yellow",
+            "White"
+          ]
+        },
+        {
+          "lb": 20,
+          "yards": 300,
+          "colors": [
+            "Blue",
+            "Green",
+            "Hi Viz Yellow",
+            "White"
+          ]
+        },
+        {
+          "lb": 20,
+          "yards": 600,
+          "colors": [
+            "Blue",
+            "Green",
+            "Hi Viz Yellow",
+            "White"
+          ]
+        },
+        {
+          "lb": 20,
+          "yards": 1200,
+          "colors": [
+            "Blue",
+            "Green",
+            "Hi Viz Yellow",
+            "White"
+          ]
+        },
+        {
+          "lb": 20,
+          "yards": 2500,
+          "colors": [
+            "Blue",
+            "Green",
+            "Hi Viz Yellow",
+            "White"
+          ]
+        },
+        {
+          "lb": 20,
+          "yards": 5000,
+          "colors": [
+            "Blue",
+            "Green",
+            "Hi Viz Yellow",
+            "White"
+          ]
+        },
+        {
+          "lb": 30,
+          "yards": 150,
+          "colors": [
+            "Blue",
+            "Green",
+            "Hi Viz Yellow",
+            "Multicolor",
+            "White"
+          ]
+        },
+        {
+          "lb": 30,
+          "yards": 300,
+          "colors": [
+            "Blue",
+            "Green",
+            "Hi Viz Yellow",
+            "Multicolor",
+            "White"
+          ]
+        },
+        {
+          "lb": 30,
+          "yards": 600,
+          "colors": [
+            "Blue",
+            "Green",
+            "Hi Viz Yellow",
+            "Multicolor",
+            "White"
+          ]
+        },
+        {
+          "lb": 30,
+          "yards": 1200,
+          "colors": [
+            "Blue",
+            "Green",
+            "Hi Viz Yellow",
+            "Multicolor",
+            "White"
+          ]
+        },
+        {
+          "lb": 30,
+          "yards": 2500,
+          "colors": [
+            "Blue",
+            "Green",
+            "Hi Viz Yellow",
+            "Multicolor",
+            "White"
+          ]
+        },
+        {
+          "lb": 30,
+          "yards": 5000,
+          "colors": [
+            "Blue",
+            "Green",
+            "Hi Viz Yellow",
+            "Multicolor",
+            "White"
+          ]
+        },
+        {
+          "lb": 50,
+          "yards": 150,
+          "colors": [
+            "Blue",
+            "Green",
+            "Hi Viz Yellow",
+            "Multicolor",
+            "Patriot Metered",
+            "White"
+          ]
+        },
+        {
+          "lb": 50,
+          "yards": 300,
+          "colors": [
+            "Blue",
+            "Green",
+            "Hi Viz Yellow",
+            "Multicolor",
+            "Patriot Metered",
+            "White"
+          ]
+        },
+        {
+          "lb": 50,
+          "yards": 600,
+          "colors": [
+            "Blue",
+            "Green",
+            "Hi Viz Yellow",
+            "Multicolor",
+            "Patriot Metered",
+            "White"
+          ]
+        },
+        {
+          "lb": 50,
+          "yards": 1200,
+          "colors": [
+            "Blue",
+            "Green",
+            "Hi Viz Yellow",
+            "Multicolor",
+            "Patriot Metered",
+            "White"
+          ]
+        },
+        {
+          "lb": 50,
+          "yards": 2500,
+          "colors": [
+            "Blue",
+            "Green",
+            "Hi Viz Yellow",
+            "Multicolor",
+            "Patriot Metered",
+            "White"
+          ]
+        },
+        {
+          "lb": 50,
+          "yards": 5000,
+          "colors": [
+            "Blue",
+            "Green",
+            "Hi Viz Yellow",
+            "Multicolor",
+            "Patriot Metered",
+            "White"
+          ]
+        },
+        {
+          "lb": 65,
+          "yards": 150,
+          "colors": [
+            "Blue",
+            "Green",
+            "Hi Viz Yellow",
+            "Multicolor",
+            "Orange",
+            "Patriot Metered",
+            "White"
+          ]
+        },
+        {
+          "lb": 65,
+          "yards": 300,
+          "colors": [
+            "Blue",
+            "Green",
+            "Hi Viz Yellow",
+            "Multicolor",
+            "Orange",
+            "Patriot Metered",
+            "White"
+          ]
+        },
+        {
+          "lb": 65,
+          "yards": 600,
+          "colors": [
+            "Blue",
+            "Green",
+            "Hi Viz Yellow",
+            "Multicolor",
+            "Orange",
+            "Patriot Metered",
+            "White"
+          ]
+        },
+        {
+          "lb": 65,
+          "yards": 1200,
+          "colors": [
+            "Blue",
+            "Green",
+            "Hi Viz Yellow",
+            "Multicolor",
+            "Orange",
+            "Patriot Metered",
+            "White"
+          ]
+        },
+        {
+          "lb": 65,
+          "yards": 2500,
+          "colors": [
+            "Blue",
+            "Green",
+            "Hi Viz Yellow",
+            "Multicolor",
+            "Orange",
+            "Patriot Metered",
+            "White"
+          ]
+        },
+        {
+          "lb": 65,
+          "yards": 5000,
+          "colors": [
+            "Blue",
+            "Green",
+            "Hi Viz Yellow",
+            "Multicolor",
+            "Orange",
+            "Patriot Metered",
+            "White"
+          ]
+        },
+        {
+          "lb": 80,
+          "yards": 150,
+          "colors": [
+            "Blue",
+            "Green",
+            "Hi Viz Yellow",
+            "Multicolor",
+            "Orange",
+            "Patriot Metered",
+            "White"
+          ]
+        },
+        {
+          "lb": 80,
+          "yards": 300,
+          "colors": [
+            "Blue",
+            "Green",
+            "Hi Viz Yellow",
+            "Multicolor",
+            "Orange",
+            "Patriot Metered",
+            "White"
+          ]
+        },
+        {
+          "lb": 80,
+          "yards": 600,
+          "colors": [
+            "Blue",
+            "Green",
+            "Hi Viz Yellow",
+            "Multicolor",
+            "Orange",
+            "Patriot Metered",
+            "White"
+          ]
+        },
+        {
+          "lb": 80,
+          "yards": 1200,
+          "colors": [
+            "Blue",
+            "Green",
+            "Hi Viz Yellow",
+            "Multicolor",
+            "Orange",
+            "Patriot Metered",
+            "White"
+          ]
+        },
+        {
+          "lb": 80,
+          "yards": 2500,
+          "colors": [
+            "Blue",
+            "Green",
+            "Hi Viz Yellow",
+            "Multicolor",
+            "Orange",
+            "Patriot Metered",
+            "White"
+          ]
+        },
+        {
+          "lb": 80,
+          "yards": 5000,
+          "colors": [
+            "Blue",
+            "Green",
+            "Hi Viz Yellow",
+            "Multicolor",
+            "Orange",
+            "Patriot Metered",
+            "White"
+          ]
+        }
+      ],
+      "fullGuideUrl": "https://stefanellit.github.io/reelcalc-wizard/examples/line-pages/jerry-brown-standard-braid.html#verified-packages",
+      "fullGuideHttpStatus": 200,
+      "fullHostedPackageVariants": 198,
+      "nativePackageLinksCondensed": true,
+      "originalPackageSectionCharacters": 122488,
+      "recoveryPackageSectionCharacters": 12770,
+      "image": "https://stefanellit.github.io/reelcalc-wizard/assets/line-products/jerry-brown-standard-braid/manufacturer.png",
+      "hidden": true,
+      "blankIds": true
+    }
+  ]
+}
