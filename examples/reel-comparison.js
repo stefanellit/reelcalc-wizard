@@ -607,7 +607,7 @@
 
   function lineLabel(line) {
     if (line && line.diameter_source === "line_laboratory") return window.ReelCalcLineSources.label(line) + " (Line Laboratory)";
-    return line ? lineProductLabel(line) + " " + trimNumber(line.lb, 1) + " lb" : "Choose a line";
+    return line ? lineProductLabel(line) + " " + Number(line.lb) + " lb" : "Choose a line";
   }
 
   function roleElements(role) {
@@ -663,7 +663,7 @@
     controls.strength.innerHTML = strengths.length
       ? '<option value=""' + (selected ? "" : " selected") + '>Choose strength</option>' + strengths.map(function(line) {
           return '<option value="' + escapeHtml(line.id) + '"' + (selected && line.id === selected.id ? " selected" : "") + ">" +
-            escapeHtml(trimNumber(line.lb, 1) + " lb") + "</option>";
+            escapeHtml(Number(line.lb) + " lb") + "</option>";
         }).join("")
       : '<option value="">Choose a line first</option>';
     controls.strength.disabled = !strengths.length;
@@ -701,7 +701,7 @@
       return '<button id="' + role + '-line-option-' + index + '" type="button" class="rc-line-option" role="option" data-line-id="' +
         escapeHtml(line.id) + '" aria-selected="' + String(Boolean(selected)) + '"><span>' +
         escapeHtml(lineProductLabel(line)) + '</span><small>' +
-        escapeHtml(trimNumber(line.lb, 1) + " lb | " + trimNumber(line.dia_in, 4) + " in | " + trimNumber(metricDiameter, 3) + " mm") +
+        escapeHtml(Number(line.lb) + " lb | " + trimNumber(line.dia_in, 4) + " in | " + trimNumber(metricDiameter, 3) + " mm") +
         "</small></button>";
     }).join("") : '<p class="rc-no-line-results">No matching ' + escapeHtml(roleState.material.toLowerCase()) + ' lines found. Try a brand, model, or pound test.</p>';
     if (matches.length > visible.length) {
@@ -1795,10 +1795,10 @@
         throw new Error("The ReelCalc calculation engine could not be loaded.");
       }
       var responses = await Promise.all([
-        fetch(assetUrl("data/reels.json?v=10"), { credentials: "omit" }),
+        fetch(assetUrl("data/reels.json?v=next-batch-20261210"), { credentials: "omit" }),
         fetch(assetUrl("data/reel-pages.json"), { credentials: "omit" }),
-        fetch(assetUrl("data/lines.json?v=hollow-core-20261210"), { credentials: "omit" }),
-        fetch(assetUrl("data/reel-affiliates.json"), { credentials: "omit" }),
+        fetch(assetUrl("data/lines.json?v=next-batch-20261210"), { credentials: "omit" }),
+        fetch(assetUrl("data/reel-affiliates.json?v=next-batch-20261210"), { credentials: "omit" }),
         loadConventionalCatalog()
       ]);
       if (!responses[0].ok || !responses[1].ok || !responses[2].ok || !responses[3].ok) {

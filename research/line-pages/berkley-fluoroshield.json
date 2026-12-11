@@ -1,0 +1,1028 @@
+{
+  "id": "berkley-fluoroshield",
+  "status": "source-reviewed; parent browser QA and publication approval pending",
+  "sourceCheckedAt": "2026-12-10",
+  "product": {
+    "presentation": "gold",
+    "role": "mainline",
+    "brand": "Berkley",
+    "model": "FluoroShield",
+    "lineType": "Copolymer",
+    "slug": "berkley-fluoroshield-diameter-capacity-guide",
+    "h1": "Berkley FluoroShield",
+    "shortName": "FluoroShield",
+    "seoTitle": "Berkley FluoroShield Diameter & Capacity | ReelCalc",
+    "metaDescription": "Compare Berkley FluoroShield diameters and verified packages by strength. Plan a full reel fill or main line over backing.",
+    "construction": "Fluorocarbon-infused copolymer",
+    "quickSummary": "FluoroShield is a copolymer with a fluorocarbon infusion, not 100% fluorocarbon. Use this chart to compare its diameter, then plan either a full-mainline fill or a shorter working section over backing. The 300-yard package is available throughout the verified range; the 3,000-yard option is limited to 4 through 10 lb.",
+    "suitabilityTitle": "Choose it as a copolymer main line",
+    "suitabilitySummary": "This is a mainline option for spinning and casting tackle when you want a single line from reel to lure. Judge the strength against the lure, cover and rod, then check spool room. The fluorocarbon name does not make it equivalent to a separate fluorocarbon leader product.",
+    "strengthGuide": [
+      "The 4, 6 and 8 lb rows are useful comparisons for lighter spinning setups. Moving up in strength also increases the space each yard occupies.",
+      "For casting tackle, compare 10, 12 and 17 lb against the cover and lure load. There is no verified 14 or 15 lb option in this chart, so do not substitute one by rounding.",
+      "The 20 and 25 lb sizes need more spool room and appropriate tackle. A capacity result cannot establish casting comfort or a safe working drag."
+    ],
+    "spoolingGuide": [
+      {
+        "title": "Do not swap material labels",
+        "text": "Select FluoroShield itself, not an assumed diameter for pure fluorocarbon at the same pound test."
+      },
+      {
+        "title": "Bulk is strength-specific",
+        "text": "A 3,000-yard FluoroShield listing does not establish that length for the 12 through 25 lb sizes."
+      },
+      {
+        "title": "Full spool or a working section",
+        "text": "You can fill the reel entirely with FluoroShield, or keep suitable backing under a working section. Leave enough fresh line for your longest presentation, fish runs and future retying."
+      },
+      {
+        "title": "Check the last part of the fill",
+        "text": "Wind under steady tension and stop at the reel manufacturer's fill level. A calculated yardage is an estimate, not a reason to keep winding once the spool is full."
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Is FluoroShield 100% fluorocarbon?",
+        "answer": "No. Berkley identifies it as a fluorocarbon-infused copolymer. The calculator uses the verified physical diameter for this family."
+      },
+      {
+        "question": "Can I use backing below it?",
+        "answer": "Yes, if the working section leaves enough line for your fishing and the connection stays below it. You can also fill the reel entirely with FluoroShield; backing is an option, not a requirement."
+      }
+    ],
+    "chartNote": "U.S.. The manufacturer publishes inches; the millimeter values are labeled unit conversions. Only reviewed strength-and-package combinations are included; unlisted combinations are not inferred.",
+    "chartCaption": "Manufacturer diameter specifications and verified package lengths; availability may change.",
+    "convertedMm": true,
+    "convertedInches": false,
+    "sourceNote": "Specifications checked December 10, 2026. Clear: 4/6/8/10 lb: 300 and 3,000 yd; 12/17/20/25: 300 yd only. 12 actual variants. Fluorocarbon-infused copolymer, not 100% fluorocarbon. No verified current 14 or 15 lb variant.",
+    "reviewNote": "This is a specification-based line setup guide, not a ReelCalc hands-on performance or filled-spool test.",
+    "defaultLineId": "berkley-fluoroshield-copolymer-10",
+    "defaultMode": "capacity",
+    "defaultSpoolYards": 300,
+    "defaultReelType": "spinning",
+    "defaultBackingLineId": null,
+    "excludedLineIds": [],
+    "localImagePath": "assets/line-products/berkley-fluoroshield/manufacturer.jpg",
+    "imageUrl": "https://cdn.shopify.com/s/files/1/0331/1799/5147/files/Berkley_FluoroShield_Filler_Clear_2020_alt5.jpg?v=1713987846",
+    "imageAlt": "Berkley FluoroShield manufacturer product photograph; representative package",
+    "imageCaption": "Manufacturer product image. The pictured strength, color or length does not represent every option in the chart.",
+    "sources": [
+      {
+        "label": "Berkley FluoroShield: manufacturer specifications",
+        "url": "https://www.berkley-fishing.com/products/fluoroshield-1524017",
+        "note": "Exact family, published physical diameters and strength-specific package evidence."
+      }
+    ],
+    "exampleSetups": [
+      {
+        "reelId": "shimano-vanford-fa-2500hga-vf2500hga-691",
+        "lineId": "berkley-fluoroshield-copolymer-10",
+        "workingYards": 75,
+        "spoolYards": 300
+      },
+      {
+        "reelId": "shimano-stradic-fm-c3000xg-stc3000xgfm-686",
+        "lineId": "berkley-fluoroshield-copolymer-10",
+        "workingYards": 75,
+        "spoolYards": 300
+      }
+    ],
+    "verifiedLineIds": [
+      "berkley-fluoroshield-copolymer-4",
+      "berkley-fluoroshield-copolymer-6",
+      "berkley-fluoroshield-copolymer-8",
+      "berkley-fluoroshield-copolymer-10",
+      "berkley-fluoroshield-copolymer-12",
+      "berkley-fluoroshield-copolymer-17",
+      "berkley-fluoroshield-copolymer-20",
+      "berkley-fluoroshield-copolymer-25"
+    ],
+    "relatedReels": [
+      {
+        "reelId": "shimano-vanford-fa-2500hga-vf2500hga-691",
+        "label": "Shimano Vanford FA 2500",
+        "url": "https://www.reelcalc.com/reel-pages/p/shimano-vanford-2500",
+        "verification": "data/reel-pages.json verifiedLive=true; exact-model reference, not a tested line pairing."
+      },
+      {
+        "reelId": "shimano-stradic-fm-c3000xg-stc3000xgfm-686",
+        "label": "Shimano Stradic FM C3000XG",
+        "url": "https://www.reelcalc.com/reel-pages/p/shimano-stradic-3000",
+        "verification": "data/reel-pages.json verifiedLive=true; exact-model reference, not a tested line pairing."
+      }
+    ],
+    "nativeGuide": {
+      "schemaVersion": 1,
+      "authoringSource": "scripts/next-batch-2026-12-10/line-pages-editorial.mjs",
+      "renderer": "scripts/next-batch-2026-12-10/line-pages-build.mjs",
+      "useCase": "mono",
+      "printedDiameterPrecision": true,
+      "verifiedPackages": true,
+      "automaticQuantityRecommendation": false,
+      "manufacturerMeasurementOnly": true,
+      "noLabMatchClaim": true
+    }
+  },
+  "verifiedRows": [
+    {
+      "id": "berkley-fluoroshield-copolymer-4",
+      "brand": "Berkley",
+      "model": "FluoroShield",
+      "type": "Copolymer",
+      "role": "mainline",
+      "lb": 4,
+      "dia_in": 0.008,
+      "dia_mm": 0.2032,
+      "published_diameter": {
+        "inches": "0.008",
+        "millimeters": null
+      },
+      "diameter_basis": "published-inches",
+      "diameter_source": "manufacturer",
+      "market": "U.S.",
+      "diameter_unit_conversion": {
+        "source_unit": "in",
+        "derived_unit": "mm",
+        "factor": 25.4,
+        "note": "Exact unit conversion for runtime; not an additional manufacturer-published specification."
+      },
+      "source_note": "Verified 2026-12-10 from exact manufacturer physical diameter evidence. Not independently measured; no PE or mono-equivalent diameter inferred. Fluorocarbon-infused copolymer, not 100% fluorocarbon. No verified current 14 or 15 lb variant. Listed packages are verified source examples, not stock or retailer-match claims. Automatic recommendations and generic calibration are excluded.",
+      "source_scope_label": "U.S.; verified mainline product",
+      "search_text": "Berkley FluoroShield Copolymer 4 lb",
+      "product_source_url": "https://www.berkley-fishing.com/products/fluoroshield-1524017",
+      "diameter_source_url": "https://www.berkley-fishing.com/products/fluoroshield-1524017",
+      "product_image_url": "https://cdn.shopify.com/s/files/1/0331/1799/5147/files/Berkley_FluoroShield_Filler_Clear_2020_alt5.jpg?v=1713987846",
+      "evidence_review": {
+        "file": "research/next-batch-2026-12-10/lines-catalog-evidence.json",
+        "row_id": "berkley-fluoroshield-copolymer-4"
+      },
+      "recommendation_eligible": false,
+      "calibration_eligible": false,
+      "retail_packages": [
+        {
+          "yards": 300,
+          "source_length_unit": "yd",
+          "published_length": "300 yd",
+          "color": "Clear",
+          "sku": "1521238",
+          "variant_id": "42291202359435",
+          "manufacturer_model": "BFSVF4-15",
+          "source_url": "https://www.berkley-fishing.com/products/fluoroshield-1524017?variant=42291202359435",
+          "evidence_file": "research/next-batch-2026-12-10/sources/lines-catalog-749feaf5b287040e.json",
+          "evidence_sha256": "f227cc236eb3300377fe949ac29f43f7f013bd623fe2c0595a8eb08908d71ebf",
+          "evidence_kind": "manufacturer-exact-variant",
+          "original_variant_title": "4 lb / Clear / 300 yd"
+        },
+        {
+          "yards": 3000,
+          "source_length_unit": "yd",
+          "published_length": "3000 yd",
+          "color": "Clear",
+          "sku": "1521248",
+          "variant_id": "49368493949067",
+          "manufacturer_model": "BFSBK4-15",
+          "source_url": "https://www.berkley-fishing.com/products/fluoroshield-1524017?variant=49368493949067",
+          "evidence_file": "research/next-batch-2026-12-10/sources/lines-catalog-749feaf5b287040e.json",
+          "evidence_sha256": "f227cc236eb3300377fe949ac29f43f7f013bd623fe2c0595a8eb08908d71ebf",
+          "evidence_kind": "manufacturer-exact-variant",
+          "original_variant_title": "4 lb / Clear / 3000 yd"
+        }
+      ],
+      "spool_sizes_yd": [
+        300,
+        3000
+      ],
+      "retail_spools_verified": true
+    },
+    {
+      "id": "berkley-fluoroshield-copolymer-6",
+      "brand": "Berkley",
+      "model": "FluoroShield",
+      "type": "Copolymer",
+      "role": "mainline",
+      "lb": 6,
+      "dia_in": 0.009,
+      "dia_mm": 0.22859999999999997,
+      "published_diameter": {
+        "inches": "0.009",
+        "millimeters": null
+      },
+      "diameter_basis": "published-inches",
+      "diameter_source": "manufacturer",
+      "market": "U.S.",
+      "diameter_unit_conversion": {
+        "source_unit": "in",
+        "derived_unit": "mm",
+        "factor": 25.4,
+        "note": "Exact unit conversion for runtime; not an additional manufacturer-published specification."
+      },
+      "source_note": "Verified 2026-12-10 from exact manufacturer physical diameter evidence. Not independently measured; no PE or mono-equivalent diameter inferred. Fluorocarbon-infused copolymer, not 100% fluorocarbon. No verified current 14 or 15 lb variant. Listed packages are verified source examples, not stock or retailer-match claims. Automatic recommendations and generic calibration are excluded.",
+      "source_scope_label": "U.S.; verified mainline product",
+      "search_text": "Berkley FluoroShield Copolymer 6 lb",
+      "product_source_url": "https://www.berkley-fishing.com/products/fluoroshield-1524017",
+      "diameter_source_url": "https://www.berkley-fishing.com/products/fluoroshield-1524017",
+      "product_image_url": "https://cdn.shopify.com/s/files/1/0331/1799/5147/files/Berkley_FluoroShield_Filler_Clear_2020_alt5.jpg?v=1713987846",
+      "evidence_review": {
+        "file": "research/next-batch-2026-12-10/lines-catalog-evidence.json",
+        "row_id": "berkley-fluoroshield-copolymer-6"
+      },
+      "recommendation_eligible": false,
+      "calibration_eligible": false,
+      "retail_packages": [
+        {
+          "yards": 300,
+          "source_length_unit": "yd",
+          "published_length": "300 yd",
+          "color": "Clear",
+          "sku": "1521239",
+          "variant_id": "42291202392203",
+          "manufacturer_model": "BFSVF6-15",
+          "source_url": "https://www.berkley-fishing.com/products/fluoroshield-1524017?variant=42291202392203",
+          "evidence_file": "research/next-batch-2026-12-10/sources/lines-catalog-749feaf5b287040e.json",
+          "evidence_sha256": "f227cc236eb3300377fe949ac29f43f7f013bd623fe2c0595a8eb08908d71ebf",
+          "evidence_kind": "manufacturer-exact-variant",
+          "original_variant_title": "6 lb / Clear / 300 yd"
+        },
+        {
+          "yards": 3000,
+          "source_length_unit": "yd",
+          "published_length": "3000 yd",
+          "color": "Clear",
+          "sku": "1521249",
+          "variant_id": "49368493981835",
+          "manufacturer_model": "BFSBK6-15",
+          "source_url": "https://www.berkley-fishing.com/products/fluoroshield-1524017?variant=49368493981835",
+          "evidence_file": "research/next-batch-2026-12-10/sources/lines-catalog-749feaf5b287040e.json",
+          "evidence_sha256": "f227cc236eb3300377fe949ac29f43f7f013bd623fe2c0595a8eb08908d71ebf",
+          "evidence_kind": "manufacturer-exact-variant",
+          "original_variant_title": "6 lb / Clear / 3000 yd"
+        }
+      ],
+      "spool_sizes_yd": [
+        300,
+        3000
+      ],
+      "retail_spools_verified": true
+    },
+    {
+      "id": "berkley-fluoroshield-copolymer-8",
+      "brand": "Berkley",
+      "model": "FluoroShield",
+      "type": "Copolymer",
+      "role": "mainline",
+      "lb": 8,
+      "dia_in": 0.01,
+      "dia_mm": 0.254,
+      "published_diameter": {
+        "inches": "0.010",
+        "millimeters": null
+      },
+      "diameter_basis": "published-inches",
+      "diameter_source": "manufacturer",
+      "market": "U.S.",
+      "diameter_unit_conversion": {
+        "source_unit": "in",
+        "derived_unit": "mm",
+        "factor": 25.4,
+        "note": "Exact unit conversion for runtime; not an additional manufacturer-published specification."
+      },
+      "source_note": "Verified 2026-12-10 from exact manufacturer physical diameter evidence. Not independently measured; no PE or mono-equivalent diameter inferred. Fluorocarbon-infused copolymer, not 100% fluorocarbon. No verified current 14 or 15 lb variant. Listed packages are verified source examples, not stock or retailer-match claims. Automatic recommendations and generic calibration are excluded.",
+      "source_scope_label": "U.S.; verified mainline product",
+      "search_text": "Berkley FluoroShield Copolymer 8 lb",
+      "product_source_url": "https://www.berkley-fishing.com/products/fluoroshield-1524017",
+      "diameter_source_url": "https://www.berkley-fishing.com/products/fluoroshield-1524017",
+      "product_image_url": "https://cdn.shopify.com/s/files/1/0331/1799/5147/files/Berkley_FluoroShield_Filler_Clear_2020_alt5.jpg?v=1713987846",
+      "evidence_review": {
+        "file": "research/next-batch-2026-12-10/lines-catalog-evidence.json",
+        "row_id": "berkley-fluoroshield-copolymer-8"
+      },
+      "recommendation_eligible": false,
+      "calibration_eligible": false,
+      "retail_packages": [
+        {
+          "yards": 300,
+          "source_length_unit": "yd",
+          "published_length": "300 yd",
+          "color": "Clear",
+          "sku": "1521240",
+          "variant_id": "42291202424971",
+          "manufacturer_model": "BFSVF8-15",
+          "source_url": "https://www.berkley-fishing.com/products/fluoroshield-1524017?variant=42291202424971",
+          "evidence_file": "research/next-batch-2026-12-10/sources/lines-catalog-749feaf5b287040e.json",
+          "evidence_sha256": "f227cc236eb3300377fe949ac29f43f7f013bd623fe2c0595a8eb08908d71ebf",
+          "evidence_kind": "manufacturer-exact-variant",
+          "original_variant_title": "8 lb / Clear / 300 yd"
+        },
+        {
+          "yards": 3000,
+          "source_length_unit": "yd",
+          "published_length": "3000 yd",
+          "color": "Clear",
+          "sku": "1521250",
+          "variant_id": "49368494014603",
+          "manufacturer_model": "BFSBK8-15",
+          "source_url": "https://www.berkley-fishing.com/products/fluoroshield-1524017?variant=49368494014603",
+          "evidence_file": "research/next-batch-2026-12-10/sources/lines-catalog-749feaf5b287040e.json",
+          "evidence_sha256": "f227cc236eb3300377fe949ac29f43f7f013bd623fe2c0595a8eb08908d71ebf",
+          "evidence_kind": "manufacturer-exact-variant",
+          "original_variant_title": "8 lb / Clear / 3000 yd"
+        }
+      ],
+      "spool_sizes_yd": [
+        300,
+        3000
+      ],
+      "retail_spools_verified": true
+    },
+    {
+      "id": "berkley-fluoroshield-copolymer-10",
+      "brand": "Berkley",
+      "model": "FluoroShield",
+      "type": "Copolymer",
+      "role": "mainline",
+      "lb": 10,
+      "dia_in": 0.011,
+      "dia_mm": 0.2794,
+      "published_diameter": {
+        "inches": "0.011",
+        "millimeters": null
+      },
+      "diameter_basis": "published-inches",
+      "diameter_source": "manufacturer",
+      "market": "U.S.",
+      "diameter_unit_conversion": {
+        "source_unit": "in",
+        "derived_unit": "mm",
+        "factor": 25.4,
+        "note": "Exact unit conversion for runtime; not an additional manufacturer-published specification."
+      },
+      "source_note": "Verified 2026-12-10 from exact manufacturer physical diameter evidence. Not independently measured; no PE or mono-equivalent diameter inferred. Fluorocarbon-infused copolymer, not 100% fluorocarbon. No verified current 14 or 15 lb variant. Listed packages are verified source examples, not stock or retailer-match claims. Automatic recommendations and generic calibration are excluded.",
+      "source_scope_label": "U.S.; verified mainline product",
+      "search_text": "Berkley FluoroShield Copolymer 10 lb",
+      "product_source_url": "https://www.berkley-fishing.com/products/fluoroshield-1524017",
+      "diameter_source_url": "https://www.berkley-fishing.com/products/fluoroshield-1524017",
+      "product_image_url": "https://cdn.shopify.com/s/files/1/0331/1799/5147/files/Berkley_FluoroShield_Filler_Clear_2020_alt5.jpg?v=1713987846",
+      "evidence_review": {
+        "file": "research/next-batch-2026-12-10/lines-catalog-evidence.json",
+        "row_id": "berkley-fluoroshield-copolymer-10"
+      },
+      "recommendation_eligible": false,
+      "calibration_eligible": false,
+      "retail_packages": [
+        {
+          "yards": 300,
+          "source_length_unit": "yd",
+          "published_length": "300 yd",
+          "color": "Clear",
+          "sku": "1521241",
+          "variant_id": "42291202457739",
+          "manufacturer_model": "BFSVF10-15",
+          "source_url": "https://www.berkley-fishing.com/products/fluoroshield-1524017?variant=42291202457739",
+          "evidence_file": "research/next-batch-2026-12-10/sources/lines-catalog-749feaf5b287040e.json",
+          "evidence_sha256": "f227cc236eb3300377fe949ac29f43f7f013bd623fe2c0595a8eb08908d71ebf",
+          "evidence_kind": "manufacturer-exact-variant",
+          "original_variant_title": "10 lb / Clear / 300 yd"
+        },
+        {
+          "yards": 3000,
+          "source_length_unit": "yd",
+          "published_length": "3000 yd",
+          "color": "Clear",
+          "sku": "1521251",
+          "variant_id": "49368494047371",
+          "manufacturer_model": "BFSBK10-15",
+          "source_url": "https://www.berkley-fishing.com/products/fluoroshield-1524017?variant=49368494047371",
+          "evidence_file": "research/next-batch-2026-12-10/sources/lines-catalog-749feaf5b287040e.json",
+          "evidence_sha256": "f227cc236eb3300377fe949ac29f43f7f013bd623fe2c0595a8eb08908d71ebf",
+          "evidence_kind": "manufacturer-exact-variant",
+          "original_variant_title": "10 lb / Clear / 3000 yd"
+        }
+      ],
+      "spool_sizes_yd": [
+        300,
+        3000
+      ],
+      "retail_spools_verified": true
+    },
+    {
+      "id": "berkley-fluoroshield-copolymer-12",
+      "brand": "Berkley",
+      "model": "FluoroShield",
+      "type": "Copolymer",
+      "role": "mainline",
+      "lb": 12,
+      "dia_in": 0.012,
+      "dia_mm": 0.3048,
+      "published_diameter": {
+        "inches": "0.012",
+        "millimeters": null
+      },
+      "diameter_basis": "published-inches",
+      "diameter_source": "manufacturer",
+      "market": "U.S.",
+      "diameter_unit_conversion": {
+        "source_unit": "in",
+        "derived_unit": "mm",
+        "factor": 25.4,
+        "note": "Exact unit conversion for runtime; not an additional manufacturer-published specification."
+      },
+      "source_note": "Verified 2026-12-10 from exact manufacturer physical diameter evidence. Not independently measured; no PE or mono-equivalent diameter inferred. Fluorocarbon-infused copolymer, not 100% fluorocarbon. No verified current 14 or 15 lb variant. Listed packages are verified source examples, not stock or retailer-match claims. Automatic recommendations and generic calibration are excluded.",
+      "source_scope_label": "U.S.; verified mainline product",
+      "search_text": "Berkley FluoroShield Copolymer 12 lb",
+      "product_source_url": "https://www.berkley-fishing.com/products/fluoroshield-1524017",
+      "diameter_source_url": "https://www.berkley-fishing.com/products/fluoroshield-1524017",
+      "product_image_url": "https://cdn.shopify.com/s/files/1/0331/1799/5147/files/Berkley_FluoroShield_Filler_Clear_2020_alt5.jpg?v=1713987846",
+      "evidence_review": {
+        "file": "research/next-batch-2026-12-10/lines-catalog-evidence.json",
+        "row_id": "berkley-fluoroshield-copolymer-12"
+      },
+      "recommendation_eligible": false,
+      "calibration_eligible": false,
+      "retail_packages": [
+        {
+          "yards": 300,
+          "source_length_unit": "yd",
+          "published_length": "300 yd",
+          "color": "Clear",
+          "sku": "1521242",
+          "variant_id": "42291202490507",
+          "manufacturer_model": "BFSVF12-15",
+          "source_url": "https://www.berkley-fishing.com/products/fluoroshield-1524017?variant=42291202490507",
+          "evidence_file": "research/next-batch-2026-12-10/sources/lines-catalog-749feaf5b287040e.json",
+          "evidence_sha256": "f227cc236eb3300377fe949ac29f43f7f013bd623fe2c0595a8eb08908d71ebf",
+          "evidence_kind": "manufacturer-exact-variant",
+          "original_variant_title": "12 lb / Clear / 300 yd"
+        }
+      ],
+      "spool_sizes_yd": [
+        300
+      ],
+      "retail_spools_verified": true
+    },
+    {
+      "id": "berkley-fluoroshield-copolymer-17",
+      "brand": "Berkley",
+      "model": "FluoroShield",
+      "type": "Copolymer",
+      "role": "mainline",
+      "lb": 17,
+      "dia_in": 0.015,
+      "dia_mm": 0.38099999999999995,
+      "published_diameter": {
+        "inches": "0.015",
+        "millimeters": null
+      },
+      "diameter_basis": "published-inches",
+      "diameter_source": "manufacturer",
+      "market": "U.S.",
+      "diameter_unit_conversion": {
+        "source_unit": "in",
+        "derived_unit": "mm",
+        "factor": 25.4,
+        "note": "Exact unit conversion for runtime; not an additional manufacturer-published specification."
+      },
+      "source_note": "Verified 2026-12-10 from exact manufacturer physical diameter evidence. Not independently measured; no PE or mono-equivalent diameter inferred. Fluorocarbon-infused copolymer, not 100% fluorocarbon. No verified current 14 or 15 lb variant. Listed packages are verified source examples, not stock or retailer-match claims. Automatic recommendations and generic calibration are excluded.",
+      "source_scope_label": "U.S.; verified mainline product",
+      "search_text": "Berkley FluoroShield Copolymer 17 lb",
+      "product_source_url": "https://www.berkley-fishing.com/products/fluoroshield-1524017",
+      "diameter_source_url": "https://www.berkley-fishing.com/products/fluoroshield-1524017",
+      "product_image_url": "https://cdn.shopify.com/s/files/1/0331/1799/5147/files/Berkley_FluoroShield_Filler_Clear_2020_alt5.jpg?v=1713987846",
+      "evidence_review": {
+        "file": "research/next-batch-2026-12-10/lines-catalog-evidence.json",
+        "row_id": "berkley-fluoroshield-copolymer-17"
+      },
+      "recommendation_eligible": false,
+      "calibration_eligible": false,
+      "retail_packages": [
+        {
+          "yards": 300,
+          "source_length_unit": "yd",
+          "published_length": "300 yd",
+          "color": "Clear",
+          "sku": "1521244",
+          "variant_id": "42291202556043",
+          "manufacturer_model": "BFSVF17-15",
+          "source_url": "https://www.berkley-fishing.com/products/fluoroshield-1524017?variant=42291202556043",
+          "evidence_file": "research/next-batch-2026-12-10/sources/lines-catalog-749feaf5b287040e.json",
+          "evidence_sha256": "f227cc236eb3300377fe949ac29f43f7f013bd623fe2c0595a8eb08908d71ebf",
+          "evidence_kind": "manufacturer-exact-variant",
+          "original_variant_title": "17 lb / Clear / 300 yd"
+        }
+      ],
+      "spool_sizes_yd": [
+        300
+      ],
+      "retail_spools_verified": true
+    },
+    {
+      "id": "berkley-fluoroshield-copolymer-20",
+      "brand": "Berkley",
+      "model": "FluoroShield",
+      "type": "Copolymer",
+      "role": "mainline",
+      "lb": 20,
+      "dia_in": 0.016,
+      "dia_mm": 0.4064,
+      "published_diameter": {
+        "inches": "0.016",
+        "millimeters": null
+      },
+      "diameter_basis": "published-inches",
+      "diameter_source": "manufacturer",
+      "market": "U.S.",
+      "diameter_unit_conversion": {
+        "source_unit": "in",
+        "derived_unit": "mm",
+        "factor": 25.4,
+        "note": "Exact unit conversion for runtime; not an additional manufacturer-published specification."
+      },
+      "source_note": "Verified 2026-12-10 from exact manufacturer physical diameter evidence. Not independently measured; no PE or mono-equivalent diameter inferred. Fluorocarbon-infused copolymer, not 100% fluorocarbon. No verified current 14 or 15 lb variant. Listed packages are verified source examples, not stock or retailer-match claims. Automatic recommendations and generic calibration are excluded.",
+      "source_scope_label": "U.S.; verified mainline product",
+      "search_text": "Berkley FluoroShield Copolymer 20 lb",
+      "product_source_url": "https://www.berkley-fishing.com/products/fluoroshield-1524017",
+      "diameter_source_url": "https://www.berkley-fishing.com/products/fluoroshield-1524017",
+      "product_image_url": "https://cdn.shopify.com/s/files/1/0331/1799/5147/files/Berkley_FluoroShield_Filler_Clear_2020_alt5.jpg?v=1713987846",
+      "evidence_review": {
+        "file": "research/next-batch-2026-12-10/lines-catalog-evidence.json",
+        "row_id": "berkley-fluoroshield-copolymer-20"
+      },
+      "recommendation_eligible": false,
+      "calibration_eligible": false,
+      "retail_packages": [
+        {
+          "yards": 300,
+          "source_length_unit": "yd",
+          "published_length": "300 yd",
+          "color": "Clear",
+          "sku": "1521245",
+          "variant_id": "42291202588811",
+          "manufacturer_model": "BFSVF20-15",
+          "source_url": "https://www.berkley-fishing.com/products/fluoroshield-1524017?variant=42291202588811",
+          "evidence_file": "research/next-batch-2026-12-10/sources/lines-catalog-749feaf5b287040e.json",
+          "evidence_sha256": "f227cc236eb3300377fe949ac29f43f7f013bd623fe2c0595a8eb08908d71ebf",
+          "evidence_kind": "manufacturer-exact-variant",
+          "original_variant_title": "20 lb / Clear / 300 yd"
+        }
+      ],
+      "spool_sizes_yd": [
+        300
+      ],
+      "retail_spools_verified": true
+    },
+    {
+      "id": "berkley-fluoroshield-copolymer-25",
+      "brand": "Berkley",
+      "model": "FluoroShield",
+      "type": "Copolymer",
+      "role": "mainline",
+      "lb": 25,
+      "dia_in": 0.018,
+      "dia_mm": 0.45719999999999994,
+      "published_diameter": {
+        "inches": "0.018",
+        "millimeters": null
+      },
+      "diameter_basis": "published-inches",
+      "diameter_source": "manufacturer",
+      "market": "U.S.",
+      "diameter_unit_conversion": {
+        "source_unit": "in",
+        "derived_unit": "mm",
+        "factor": 25.4,
+        "note": "Exact unit conversion for runtime; not an additional manufacturer-published specification."
+      },
+      "source_note": "Verified 2026-12-10 from exact manufacturer physical diameter evidence. Not independently measured; no PE or mono-equivalent diameter inferred. Fluorocarbon-infused copolymer, not 100% fluorocarbon. No verified current 14 or 15 lb variant. Listed packages are verified source examples, not stock or retailer-match claims. Automatic recommendations and generic calibration are excluded.",
+      "source_scope_label": "U.S.; verified mainline product",
+      "search_text": "Berkley FluoroShield Copolymer 25 lb",
+      "product_source_url": "https://www.berkley-fishing.com/products/fluoroshield-1524017",
+      "diameter_source_url": "https://www.berkley-fishing.com/products/fluoroshield-1524017",
+      "product_image_url": "https://cdn.shopify.com/s/files/1/0331/1799/5147/files/Berkley_FluoroShield_Filler_Clear_2020_alt5.jpg?v=1713987846",
+      "evidence_review": {
+        "file": "research/next-batch-2026-12-10/lines-catalog-evidence.json",
+        "row_id": "berkley-fluoroshield-copolymer-25"
+      },
+      "recommendation_eligible": false,
+      "calibration_eligible": false,
+      "retail_packages": [
+        {
+          "yards": 300,
+          "source_length_unit": "yd",
+          "published_length": "300 yd",
+          "color": "Clear",
+          "sku": "1521246",
+          "variant_id": "42291202621579",
+          "manufacturer_model": "BFSVF25-15",
+          "source_url": "https://www.berkley-fishing.com/products/fluoroshield-1524017?variant=42291202621579",
+          "evidence_file": "research/next-batch-2026-12-10/sources/lines-catalog-749feaf5b287040e.json",
+          "evidence_sha256": "f227cc236eb3300377fe949ac29f43f7f013bd623fe2c0595a8eb08908d71ebf",
+          "evidence_kind": "manufacturer-exact-variant",
+          "original_variant_title": "25 lb / Clear / 300 yd"
+        }
+      ],
+      "spool_sizes_yd": [
+        300
+      ],
+      "retail_spools_verified": true
+    }
+  ],
+  "affiliateSearches": [
+    {
+      "lineId": "berkley-fluoroshield-copolymer-4",
+      "lb": 4,
+      "package": {
+        "yards": 300,
+        "source_length_unit": "yd",
+        "published_length": "300 yd",
+        "color": "Clear",
+        "sku": "1521238",
+        "variant_id": "42291202359435",
+        "manufacturer_model": "BFSVF4-15",
+        "source_url": "https://www.berkley-fishing.com/products/fluoroshield-1524017?variant=42291202359435",
+        "evidence_file": "research/next-batch-2026-12-10/sources/lines-catalog-749feaf5b287040e.json",
+        "evidence_sha256": "f227cc236eb3300377fe949ac29f43f7f013bd623fe2c0595a8eb08908d71ebf",
+        "evidence_kind": "manufacturer-exact-variant",
+        "original_variant_title": "4 lb / Clear / 300 yd"
+      },
+      "label": "Search Amazon for Berkley FluoroShield 4 lb (U.S.; verified mainline product) - 300 yd",
+      "url": "https://www.amazon.com/s?k=Berkley+FluoroShield+4+lb+copolymer+fishing+line+300+yard+spool&tag=reelcalc-20",
+      "query": "Berkley FluoroShield 4 lb copolymer fishing line 300 yard spool",
+      "retailerName": "Amazon",
+      "matchType": "generic_search",
+      "disclosure": "ReelCalc may earn a commission from purchases made through these links, at no extra cost to you. As an Amazon Associate, ReelCalc earns from qualifying purchases.",
+      "reminder": "Confirm the model, strength, and spool size on the retailer's page before buying. Search results may include other options.",
+      "automaticQuantityRecommendation": false,
+      "intent": "Search this explicitly verified package configuration, not a calculated purchase quantity."
+    },
+    {
+      "lineId": "berkley-fluoroshield-copolymer-4",
+      "lb": 4,
+      "package": {
+        "yards": 3000,
+        "source_length_unit": "yd",
+        "published_length": "3000 yd",
+        "color": "Clear",
+        "sku": "1521248",
+        "variant_id": "49368493949067",
+        "manufacturer_model": "BFSBK4-15",
+        "source_url": "https://www.berkley-fishing.com/products/fluoroshield-1524017?variant=49368493949067",
+        "evidence_file": "research/next-batch-2026-12-10/sources/lines-catalog-749feaf5b287040e.json",
+        "evidence_sha256": "f227cc236eb3300377fe949ac29f43f7f013bd623fe2c0595a8eb08908d71ebf",
+        "evidence_kind": "manufacturer-exact-variant",
+        "original_variant_title": "4 lb / Clear / 3000 yd"
+      },
+      "label": "Search Amazon for Berkley FluoroShield 4 lb (U.S.; verified mainline product) - 3000 yd",
+      "url": "https://www.amazon.com/s?k=Berkley+FluoroShield+4+lb+copolymer+fishing+line+3000+yard+spool&tag=reelcalc-20",
+      "query": "Berkley FluoroShield 4 lb copolymer fishing line 3000 yard spool",
+      "retailerName": "Amazon",
+      "matchType": "generic_search",
+      "disclosure": "ReelCalc may earn a commission from purchases made through these links, at no extra cost to you. As an Amazon Associate, ReelCalc earns from qualifying purchases.",
+      "reminder": "Confirm the model, strength, and spool size on the retailer's page before buying. Search results may include other options.",
+      "automaticQuantityRecommendation": false,
+      "intent": "Search this explicitly verified package configuration, not a calculated purchase quantity."
+    },
+    {
+      "lineId": "berkley-fluoroshield-copolymer-6",
+      "lb": 6,
+      "package": {
+        "yards": 300,
+        "source_length_unit": "yd",
+        "published_length": "300 yd",
+        "color": "Clear",
+        "sku": "1521239",
+        "variant_id": "42291202392203",
+        "manufacturer_model": "BFSVF6-15",
+        "source_url": "https://www.berkley-fishing.com/products/fluoroshield-1524017?variant=42291202392203",
+        "evidence_file": "research/next-batch-2026-12-10/sources/lines-catalog-749feaf5b287040e.json",
+        "evidence_sha256": "f227cc236eb3300377fe949ac29f43f7f013bd623fe2c0595a8eb08908d71ebf",
+        "evidence_kind": "manufacturer-exact-variant",
+        "original_variant_title": "6 lb / Clear / 300 yd"
+      },
+      "label": "Search Amazon for Berkley FluoroShield 6 lb (U.S.; verified mainline product) - 300 yd",
+      "url": "https://www.amazon.com/s?k=Berkley+FluoroShield+6+lb+copolymer+fishing+line+300+yard+spool&tag=reelcalc-20",
+      "query": "Berkley FluoroShield 6 lb copolymer fishing line 300 yard spool",
+      "retailerName": "Amazon",
+      "matchType": "generic_search",
+      "disclosure": "ReelCalc may earn a commission from purchases made through these links, at no extra cost to you. As an Amazon Associate, ReelCalc earns from qualifying purchases.",
+      "reminder": "Confirm the model, strength, and spool size on the retailer's page before buying. Search results may include other options.",
+      "automaticQuantityRecommendation": false,
+      "intent": "Search this explicitly verified package configuration, not a calculated purchase quantity."
+    },
+    {
+      "lineId": "berkley-fluoroshield-copolymer-6",
+      "lb": 6,
+      "package": {
+        "yards": 3000,
+        "source_length_unit": "yd",
+        "published_length": "3000 yd",
+        "color": "Clear",
+        "sku": "1521249",
+        "variant_id": "49368493981835",
+        "manufacturer_model": "BFSBK6-15",
+        "source_url": "https://www.berkley-fishing.com/products/fluoroshield-1524017?variant=49368493981835",
+        "evidence_file": "research/next-batch-2026-12-10/sources/lines-catalog-749feaf5b287040e.json",
+        "evidence_sha256": "f227cc236eb3300377fe949ac29f43f7f013bd623fe2c0595a8eb08908d71ebf",
+        "evidence_kind": "manufacturer-exact-variant",
+        "original_variant_title": "6 lb / Clear / 3000 yd"
+      },
+      "label": "Search Amazon for Berkley FluoroShield 6 lb (U.S.; verified mainline product) - 3000 yd",
+      "url": "https://www.amazon.com/s?k=Berkley+FluoroShield+6+lb+copolymer+fishing+line+3000+yard+spool&tag=reelcalc-20",
+      "query": "Berkley FluoroShield 6 lb copolymer fishing line 3000 yard spool",
+      "retailerName": "Amazon",
+      "matchType": "generic_search",
+      "disclosure": "ReelCalc may earn a commission from purchases made through these links, at no extra cost to you. As an Amazon Associate, ReelCalc earns from qualifying purchases.",
+      "reminder": "Confirm the model, strength, and spool size on the retailer's page before buying. Search results may include other options.",
+      "automaticQuantityRecommendation": false,
+      "intent": "Search this explicitly verified package configuration, not a calculated purchase quantity."
+    },
+    {
+      "lineId": "berkley-fluoroshield-copolymer-8",
+      "lb": 8,
+      "package": {
+        "yards": 300,
+        "source_length_unit": "yd",
+        "published_length": "300 yd",
+        "color": "Clear",
+        "sku": "1521240",
+        "variant_id": "42291202424971",
+        "manufacturer_model": "BFSVF8-15",
+        "source_url": "https://www.berkley-fishing.com/products/fluoroshield-1524017?variant=42291202424971",
+        "evidence_file": "research/next-batch-2026-12-10/sources/lines-catalog-749feaf5b287040e.json",
+        "evidence_sha256": "f227cc236eb3300377fe949ac29f43f7f013bd623fe2c0595a8eb08908d71ebf",
+        "evidence_kind": "manufacturer-exact-variant",
+        "original_variant_title": "8 lb / Clear / 300 yd"
+      },
+      "label": "Search Amazon for Berkley FluoroShield 8 lb (U.S.; verified mainline product) - 300 yd",
+      "url": "https://www.amazon.com/s?k=Berkley+FluoroShield+8+lb+copolymer+fishing+line+300+yard+spool&tag=reelcalc-20",
+      "query": "Berkley FluoroShield 8 lb copolymer fishing line 300 yard spool",
+      "retailerName": "Amazon",
+      "matchType": "generic_search",
+      "disclosure": "ReelCalc may earn a commission from purchases made through these links, at no extra cost to you. As an Amazon Associate, ReelCalc earns from qualifying purchases.",
+      "reminder": "Confirm the model, strength, and spool size on the retailer's page before buying. Search results may include other options.",
+      "automaticQuantityRecommendation": false,
+      "intent": "Search this explicitly verified package configuration, not a calculated purchase quantity."
+    },
+    {
+      "lineId": "berkley-fluoroshield-copolymer-8",
+      "lb": 8,
+      "package": {
+        "yards": 3000,
+        "source_length_unit": "yd",
+        "published_length": "3000 yd",
+        "color": "Clear",
+        "sku": "1521250",
+        "variant_id": "49368494014603",
+        "manufacturer_model": "BFSBK8-15",
+        "source_url": "https://www.berkley-fishing.com/products/fluoroshield-1524017?variant=49368494014603",
+        "evidence_file": "research/next-batch-2026-12-10/sources/lines-catalog-749feaf5b287040e.json",
+        "evidence_sha256": "f227cc236eb3300377fe949ac29f43f7f013bd623fe2c0595a8eb08908d71ebf",
+        "evidence_kind": "manufacturer-exact-variant",
+        "original_variant_title": "8 lb / Clear / 3000 yd"
+      },
+      "label": "Search Amazon for Berkley FluoroShield 8 lb (U.S.; verified mainline product) - 3000 yd",
+      "url": "https://www.amazon.com/s?k=Berkley+FluoroShield+8+lb+copolymer+fishing+line+3000+yard+spool&tag=reelcalc-20",
+      "query": "Berkley FluoroShield 8 lb copolymer fishing line 3000 yard spool",
+      "retailerName": "Amazon",
+      "matchType": "generic_search",
+      "disclosure": "ReelCalc may earn a commission from purchases made through these links, at no extra cost to you. As an Amazon Associate, ReelCalc earns from qualifying purchases.",
+      "reminder": "Confirm the model, strength, and spool size on the retailer's page before buying. Search results may include other options.",
+      "automaticQuantityRecommendation": false,
+      "intent": "Search this explicitly verified package configuration, not a calculated purchase quantity."
+    },
+    {
+      "lineId": "berkley-fluoroshield-copolymer-10",
+      "lb": 10,
+      "package": {
+        "yards": 300,
+        "source_length_unit": "yd",
+        "published_length": "300 yd",
+        "color": "Clear",
+        "sku": "1521241",
+        "variant_id": "42291202457739",
+        "manufacturer_model": "BFSVF10-15",
+        "source_url": "https://www.berkley-fishing.com/products/fluoroshield-1524017?variant=42291202457739",
+        "evidence_file": "research/next-batch-2026-12-10/sources/lines-catalog-749feaf5b287040e.json",
+        "evidence_sha256": "f227cc236eb3300377fe949ac29f43f7f013bd623fe2c0595a8eb08908d71ebf",
+        "evidence_kind": "manufacturer-exact-variant",
+        "original_variant_title": "10 lb / Clear / 300 yd"
+      },
+      "label": "Search Amazon for Berkley FluoroShield 10 lb (U.S.; verified mainline product) - 300 yd",
+      "url": "https://www.amazon.com/s?k=Berkley+FluoroShield+10+lb+copolymer+fishing+line+300+yard+spool&tag=reelcalc-20",
+      "query": "Berkley FluoroShield 10 lb copolymer fishing line 300 yard spool",
+      "retailerName": "Amazon",
+      "matchType": "generic_search",
+      "disclosure": "ReelCalc may earn a commission from purchases made through these links, at no extra cost to you. As an Amazon Associate, ReelCalc earns from qualifying purchases.",
+      "reminder": "Confirm the model, strength, and spool size on the retailer's page before buying. Search results may include other options.",
+      "automaticQuantityRecommendation": false,
+      "intent": "Search this explicitly verified package configuration, not a calculated purchase quantity."
+    },
+    {
+      "lineId": "berkley-fluoroshield-copolymer-10",
+      "lb": 10,
+      "package": {
+        "yards": 3000,
+        "source_length_unit": "yd",
+        "published_length": "3000 yd",
+        "color": "Clear",
+        "sku": "1521251",
+        "variant_id": "49368494047371",
+        "manufacturer_model": "BFSBK10-15",
+        "source_url": "https://www.berkley-fishing.com/products/fluoroshield-1524017?variant=49368494047371",
+        "evidence_file": "research/next-batch-2026-12-10/sources/lines-catalog-749feaf5b287040e.json",
+        "evidence_sha256": "f227cc236eb3300377fe949ac29f43f7f013bd623fe2c0595a8eb08908d71ebf",
+        "evidence_kind": "manufacturer-exact-variant",
+        "original_variant_title": "10 lb / Clear / 3000 yd"
+      },
+      "label": "Search Amazon for Berkley FluoroShield 10 lb (U.S.; verified mainline product) - 3000 yd",
+      "url": "https://www.amazon.com/s?k=Berkley+FluoroShield+10+lb+copolymer+fishing+line+3000+yard+spool&tag=reelcalc-20",
+      "query": "Berkley FluoroShield 10 lb copolymer fishing line 3000 yard spool",
+      "retailerName": "Amazon",
+      "matchType": "generic_search",
+      "disclosure": "ReelCalc may earn a commission from purchases made through these links, at no extra cost to you. As an Amazon Associate, ReelCalc earns from qualifying purchases.",
+      "reminder": "Confirm the model, strength, and spool size on the retailer's page before buying. Search results may include other options.",
+      "automaticQuantityRecommendation": false,
+      "intent": "Search this explicitly verified package configuration, not a calculated purchase quantity."
+    },
+    {
+      "lineId": "berkley-fluoroshield-copolymer-12",
+      "lb": 12,
+      "package": {
+        "yards": 300,
+        "source_length_unit": "yd",
+        "published_length": "300 yd",
+        "color": "Clear",
+        "sku": "1521242",
+        "variant_id": "42291202490507",
+        "manufacturer_model": "BFSVF12-15",
+        "source_url": "https://www.berkley-fishing.com/products/fluoroshield-1524017?variant=42291202490507",
+        "evidence_file": "research/next-batch-2026-12-10/sources/lines-catalog-749feaf5b287040e.json",
+        "evidence_sha256": "f227cc236eb3300377fe949ac29f43f7f013bd623fe2c0595a8eb08908d71ebf",
+        "evidence_kind": "manufacturer-exact-variant",
+        "original_variant_title": "12 lb / Clear / 300 yd"
+      },
+      "label": "Search Amazon for Berkley FluoroShield 12 lb (U.S.; verified mainline product) - 300 yd",
+      "url": "https://www.amazon.com/s?k=Berkley+FluoroShield+12+lb+copolymer+fishing+line+300+yard+spool&tag=reelcalc-20",
+      "query": "Berkley FluoroShield 12 lb copolymer fishing line 300 yard spool",
+      "retailerName": "Amazon",
+      "matchType": "generic_search",
+      "disclosure": "ReelCalc may earn a commission from purchases made through these links, at no extra cost to you. As an Amazon Associate, ReelCalc earns from qualifying purchases.",
+      "reminder": "Confirm the model, strength, and spool size on the retailer's page before buying. Search results may include other options.",
+      "automaticQuantityRecommendation": false,
+      "intent": "Search this explicitly verified package configuration, not a calculated purchase quantity."
+    },
+    {
+      "lineId": "berkley-fluoroshield-copolymer-17",
+      "lb": 17,
+      "package": {
+        "yards": 300,
+        "source_length_unit": "yd",
+        "published_length": "300 yd",
+        "color": "Clear",
+        "sku": "1521244",
+        "variant_id": "42291202556043",
+        "manufacturer_model": "BFSVF17-15",
+        "source_url": "https://www.berkley-fishing.com/products/fluoroshield-1524017?variant=42291202556043",
+        "evidence_file": "research/next-batch-2026-12-10/sources/lines-catalog-749feaf5b287040e.json",
+        "evidence_sha256": "f227cc236eb3300377fe949ac29f43f7f013bd623fe2c0595a8eb08908d71ebf",
+        "evidence_kind": "manufacturer-exact-variant",
+        "original_variant_title": "17 lb / Clear / 300 yd"
+      },
+      "label": "Search Amazon for Berkley FluoroShield 17 lb (U.S.; verified mainline product) - 300 yd",
+      "url": "https://www.amazon.com/s?k=Berkley+FluoroShield+17+lb+copolymer+fishing+line+300+yard+spool&tag=reelcalc-20",
+      "query": "Berkley FluoroShield 17 lb copolymer fishing line 300 yard spool",
+      "retailerName": "Amazon",
+      "matchType": "generic_search",
+      "disclosure": "ReelCalc may earn a commission from purchases made through these links, at no extra cost to you. As an Amazon Associate, ReelCalc earns from qualifying purchases.",
+      "reminder": "Confirm the model, strength, and spool size on the retailer's page before buying. Search results may include other options.",
+      "automaticQuantityRecommendation": false,
+      "intent": "Search this explicitly verified package configuration, not a calculated purchase quantity."
+    },
+    {
+      "lineId": "berkley-fluoroshield-copolymer-20",
+      "lb": 20,
+      "package": {
+        "yards": 300,
+        "source_length_unit": "yd",
+        "published_length": "300 yd",
+        "color": "Clear",
+        "sku": "1521245",
+        "variant_id": "42291202588811",
+        "manufacturer_model": "BFSVF20-15",
+        "source_url": "https://www.berkley-fishing.com/products/fluoroshield-1524017?variant=42291202588811",
+        "evidence_file": "research/next-batch-2026-12-10/sources/lines-catalog-749feaf5b287040e.json",
+        "evidence_sha256": "f227cc236eb3300377fe949ac29f43f7f013bd623fe2c0595a8eb08908d71ebf",
+        "evidence_kind": "manufacturer-exact-variant",
+        "original_variant_title": "20 lb / Clear / 300 yd"
+      },
+      "label": "Search Amazon for Berkley FluoroShield 20 lb (U.S.; verified mainline product) - 300 yd",
+      "url": "https://www.amazon.com/s?k=Berkley+FluoroShield+20+lb+copolymer+fishing+line+300+yard+spool&tag=reelcalc-20",
+      "query": "Berkley FluoroShield 20 lb copolymer fishing line 300 yard spool",
+      "retailerName": "Amazon",
+      "matchType": "generic_search",
+      "disclosure": "ReelCalc may earn a commission from purchases made through these links, at no extra cost to you. As an Amazon Associate, ReelCalc earns from qualifying purchases.",
+      "reminder": "Confirm the model, strength, and spool size on the retailer's page before buying. Search results may include other options.",
+      "automaticQuantityRecommendation": false,
+      "intent": "Search this explicitly verified package configuration, not a calculated purchase quantity."
+    },
+    {
+      "lineId": "berkley-fluoroshield-copolymer-25",
+      "lb": 25,
+      "package": {
+        "yards": 300,
+        "source_length_unit": "yd",
+        "published_length": "300 yd",
+        "color": "Clear",
+        "sku": "1521246",
+        "variant_id": "42291202621579",
+        "manufacturer_model": "BFSVF25-15",
+        "source_url": "https://www.berkley-fishing.com/products/fluoroshield-1524017?variant=42291202621579",
+        "evidence_file": "research/next-batch-2026-12-10/sources/lines-catalog-749feaf5b287040e.json",
+        "evidence_sha256": "f227cc236eb3300377fe949ac29f43f7f013bd623fe2c0595a8eb08908d71ebf",
+        "evidence_kind": "manufacturer-exact-variant",
+        "original_variant_title": "25 lb / Clear / 300 yd"
+      },
+      "label": "Search Amazon for Berkley FluoroShield 25 lb (U.S.; verified mainline product) - 300 yd",
+      "url": "https://www.amazon.com/s?k=Berkley+FluoroShield+25+lb+copolymer+fishing+line+300+yard+spool&tag=reelcalc-20",
+      "query": "Berkley FluoroShield 25 lb copolymer fishing line 300 yard spool",
+      "retailerName": "Amazon",
+      "matchType": "generic_search",
+      "disclosure": "ReelCalc may earn a commission from purchases made through these links, at no extra cost to you. As an Amazon Associate, ReelCalc earns from qualifying purchases.",
+      "reminder": "Confirm the model, strength, and spool size on the retailer's page before buying. Search results may include other options.",
+      "automaticQuantityRecommendation": false,
+      "intent": "Search this explicitly verified package configuration, not a calculated purchase quantity."
+    }
+  ],
+  "sourceEvidence": [
+    {
+      "file": "research/next-batch-2026-12-10/lines-catalog-evidence.json",
+      "sha256": "2064401b6ad02c65dc9b1b7b6eb2e9873b9995ab40870c0833eb7da61c1b76dc"
+    }
+  ],
+  "capturedSourceFiles": [
+    {
+      "file": "research/next-batch-2026-12-10/line-pages-sources/berkley-fluoroshield.html",
+      "sha256": "fe00ce24c0a28a54f60359c177346963dff1e66b065d515b7e692268a911ca8e",
+      "url": "https://www.berkley-fishing.com/products/fluoroshield-1524017",
+      "status": 200
+    },
+    {
+      "file": "research/next-batch-2026-12-10/line-pages-sources/berkley-fluoroshield.product.json",
+      "sha256": "f227cc236eb3300377fe949ac29f43f7f013bd623fe2c0595a8eb08908d71ebf",
+      "url": "https://www.berkley-fishing.com/products/fluoroshield-1524017.js",
+      "status": 200
+    },
+    {
+      "file": "research/next-batch-2026-12-10/sources/lines-catalog-b8aec11cfa39b7de.html",
+      "sha256": "54032aa81d5695adfa02bd4531d8357fffc1995fed3a512508f190182ba8bcd0",
+      "url": "https://www.berkley-fishing.com/products/fluoroshield-1524017",
+      "status": 200
+    },
+    {
+      "file": "research/next-batch-2026-12-10/sources/lines-catalog-749feaf5b287040e.json",
+      "sha256": "f227cc236eb3300377fe949ac29f43f7f013bd623fe2c0595a8eb08908d71ebf",
+      "url": "https://www.berkley-fishing.com/products/fluoroshield-1524017.js",
+      "status": 200
+    }
+  ],
+  "independentResearch": {
+    "file": "research/next-batch-2026-12-10/lines-catalog-evidence.json",
+    "sha256": "2064401b6ad02c65dc9b1b7b6eb2e9873b9995ab40870c0833eb7da61c1b76dc"
+  },
+  "independentContextReview": {
+    "file": "research/next-batch-2026-12-10/lines-catalog-page-review.json",
+    "context": "Fluorocarbon-infused copolymer, not 100% fluorocarbon. 3000 yd packages only at 4/6/8/10 lb.",
+    "note": "Independent catalog reviewer supplied context rules. Final config review remains a separate parent gate; no human sign-off claimed."
+  },
+  "reviewAttribution": "Page authoring and source/asset checking by the line-page worker; catalog verification by the separate catalog researcher. Parent owns browser QA and review-status approval.",
+  "originalImage": {
+    "url": "https://cdn.shopify.com/s/files/1/0331/1799/5147/files/Berkley_FluoroShield_Filler_Clear_2020_alt5.jpg?v=1713987846",
+    "finalUrl": "https://cdn.shopify.com/s/files/1/0331/1799/5147/files/Berkley_FluoroShield_Filler_Clear_2020_alt5.jpg?v=1713987846",
+    "status": 200,
+    "contentType": "image/jpeg",
+    "file": "assets/line-products/berkley-fluoroshield/manufacturer.jpg",
+    "bytes": 162456,
+    "sha256": "7ca2221b167fba1663da9c1988ce668afbf266e87d5b66e55dd6c73f1333e412",
+    "retrievedAt": "2026-12-10T23:37:42.055Z",
+    "originalUnmodifiedBytes": true,
+    "sourceUrl": "https://www.berkley-fishing.com/products/fluoroshield-1524017",
+    "visualReview": "Assistant visually inspected the product photo on December 10, 2026. FireLine and Tasline default gallery mismatches were replaced and rechecked. Representative family image only.",
+    "localPath": "assets/line-products/berkley-fluoroshield/manufacturer.jpg"
+  },
+  "displayedImage": {
+    "file": "assets/line-products/berkley-fluoroshield/manufacturer.jpg",
+    "sha256": "7ca2221b167fba1663da9c1988ce668afbf266e87d5b66e55dd6c73f1333e412",
+    "existingRegistryIdentityPreserved": false
+  },
+  "sourceConstraints": {
+    "admissionNotes": "Fluorocarbon-infused copolymer, not 100% fluorocarbon. No verified current 14 or 15 lb variant.",
+    "packageScope": "Clear: 4/6/8/10 lb: 300 and 3,000 yd; 12/17/20/25: 300 yd only. 12 actual variants.",
+    "units": "U.S.. The manufacturer publishes inches; the millimeter values are labeled unit conversions. Only reviewed strength-and-package combinations are included; unlisted combinations are not inferred.",
+    "noMeasuredLabMatchAdded": true,
+    "noRealWorldTestClaim": true
+  },
+  "heldRows": [],
+  "publication": {
+    "performed": false,
+    "importVisibility": "Hidden",
+    "csvOwner": "parent"
+  }
+}

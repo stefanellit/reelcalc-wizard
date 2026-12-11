@@ -1,0 +1,23 @@
+{
+  "date": "2026-12-10",
+  "pass": true,
+  "installed": true,
+  "baseline_record_count": 1330,
+  "added_record_count": 149,
+  "unchanged_hollow_records": 17,
+  "new_package_count": 673,
+  "calibration_medians_unchanged": true,
+  "calibration_positive_control_detected_change": true,
+  "recommendation_flags_honored": 149,
+  "shared_selector_manual_ids": 149,
+  "source_hash_checks": true,
+  "physical_diameter_and_original_unit_checks": 149,
+  "capacity_parity_cases": 5320,
+  "new_line_capacity_checks": 596,
+  "new_line_backing_checks": 1192,
+  "recommendation_parity_cases": 20,
+  "typical_diameter_parity_cases": 52,
+  "original_object_bytes_preserved": true,
+  "scope": "Catalog and legacy runtime checks only. Parent owns sealed resolver admission, full baseline parity, page integration, browser and publication checks.",
+  "preexisting_test_failure": "scripts/test-reel-page-line-selection.mjs asserts 903 valid records; unchanged baseline already has 1200. Not edited."
+}

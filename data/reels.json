@@ -25916,7 +25916,7 @@
     "sku": "KVDSS300G2",
     "size_label": "300 Shallow",
     "size_class": "300",
-    "reel_type": "",
+    "reel_type": "Spinning reel",
     "capacity_yards": 120,
     "rated_line_lb": 8,
     "rated_line_diameter_in": 0.011,
@@ -25936,9 +25936,7 @@
     "capacity_data_source": "Official Lew's 2026 new-product guide",
     "source_url": "https://core-prod.lews.com/globalassets/media---lews/resources/2026_lews_mach_newproducts.pdf",
     "source_file": "lews_reel_database_master.json",
-    "data_warnings": [
-      "Lew's 2026 manufacturer guide and current retailer tables disagree on shallow-spool mono capacity; manufacturer-guide value retained."
-    ],
+    "data_warnings": [],
     "gear_ratio": "6.2:1",
     "max_drag_lb": 18,
     "weight_oz": 7.7,
@@ -25962,7 +25960,7 @@
     "aliases": [
       "KVD300SSG2"
     ],
-    "spec_verification_status": "source_conflict",
+    "spec_verification_status": "manufacturer_confirmed_with_historical_retailer_conflict",
     "spec_checked_date": "2026-08-15",
     "spec_source_note": "The 2026 Lew's guide confirms SKU KVDSS300G2, 8/120 mono, 10/180 braid, and the mechanical specifications.",
     "source_conflicts": [
@@ -25972,6 +25970,188 @@
         "selected_source": "https://core-prod.lews.com/globalassets/media---lews/resources/2026_lews_mach_newproducts.pdf",
         "conflicting_value": "8 lb / 160 yd",
         "conflicting_source": "https://www.basspro.com/shop/en/lews-kvd-elite-spinning-reel-62%3A1-300-size-4488157"
+      }
+    ],
+    "data_warning_history": [
+      {
+        "message": "Lew's 2026 manufacturer guide and current retailer tables disagree on shallow-spool mono capacity; manufacturer-guide value retained.",
+        "resolved_at": "2026-12-10",
+        "resolution": "Current exact-SKU manufacturer table independently confirms the retained 8 lb / 120 yd nylon anchor. The historical retailer discrepancy remains in source_conflicts."
+      }
+    ],
+    "published_capacity_ratings": [
+      {
+        "material": "mono",
+        "length": 120,
+        "unit": "yd",
+        "sourceUrl": "https://www.lews.com/en/shop/reels/spinning/kvdess/KVDSS300G2",
+        "sourceMarket": "U.S.",
+        "originalPrinted": {
+          "unit": "yd/lb",
+          "tuple": [
+            120,
+            8
+          ]
+        },
+        "strengthLb": 8
+      },
+      {
+        "material": "braid",
+        "length": 180,
+        "unit": "yd",
+        "sourceUrl": "https://www.lews.com/en/shop/reels/spinning/kvdess/KVDSS300G2",
+        "sourceMarket": "U.S.",
+        "originalPrinted": {
+          "unit": "yd/lb",
+          "tuple": [
+            180,
+            10
+          ]
+        },
+        "strengthLb": 10
+      },
+      {
+        "material": "fluorocarbon",
+        "length": 120,
+        "unit": "yd",
+        "sourceUrl": "https://www.lews.com/en/shop/reels/spinning/kvdess/KVDSS300G2",
+        "sourceMarket": "U.S.",
+        "originalPrinted": {
+          "unit": "yd/lb",
+          "tuple": [
+            120,
+            8
+          ],
+          "label": "Separately stated in manufacturer benefit copy"
+        },
+        "strengthLb": 8
+      }
+    ],
+    "spec_verification_sources": [
+      "https://www.lews.com/en/shop/reels/spinning/kvdess/KVDSS300G2",
+      "https://www.lews.com/en/shop/reels/spinning/kvdess",
+      "https://core-prod.lews.com/globalassets/media---lews/resources/2026_lews_mach_newproducts.pdf#page=11"
+    ],
+    "original_published_specs": [
+      {
+        "AttributeName": "ItemReelBearings",
+        "AttributeDisplayName": "Reel Bearings",
+        "AttributeDefinition": "",
+        "IsSpecification": true,
+        "Values": [
+          "6+1"
+        ],
+        "Order": 1200
+      },
+      {
+        "AttributeName": "ItemGearRatio",
+        "AttributeDisplayName": "Gear Ratio",
+        "AttributeDefinition": "",
+        "IsSpecification": true,
+        "Values": [
+          "6.2:1"
+        ],
+        "Order": 1300
+      },
+      {
+        "AttributeName": "ItemRecoveryPerTurnIn",
+        "AttributeDisplayName": "Recovery Per Turn (in)",
+        "AttributeDefinition": "",
+        "IsSpecification": true,
+        "Values": [
+          "32"
+        ],
+        "Order": 1400
+      },
+      {
+        "AttributeName": "ItemMonoLineCapacityYdsLbs",
+        "AttributeDisplayName": "Mono Line Capacity (Yards/Lbs)",
+        "AttributeDefinition": "",
+        "IsSpecification": true,
+        "Values": [
+          "120/8"
+        ],
+        "Order": 1500
+      },
+      {
+        "AttributeName": "ItemBraidLineCapacityYdsLbs",
+        "AttributeDisplayName": "Braid Line Capacity (Yards/Lbs)",
+        "AttributeDefinition": "",
+        "IsSpecification": true,
+        "Values": [
+          "180/10"
+        ],
+        "Order": 1600
+      },
+      {
+        "AttributeName": "ItemWeightOz",
+        "AttributeDisplayName": "Weight (oz)",
+        "AttributeDefinition": "",
+        "IsSpecification": true,
+        "Values": [
+          "7.7"
+        ],
+        "Order": 1700
+      },
+      {
+        "AttributeName": "ItemMaxDragLbs",
+        "AttributeDisplayName": "Max Drag (lbs)",
+        "AttributeDefinition": "",
+        "IsSpecification": true,
+        "Values": [
+          "18"
+        ],
+        "Order": 1800
+      },
+      {
+        "AttributeName": "ItemHandRetrieve",
+        "AttributeDisplayName": "Retrieve",
+        "AttributeDefinition": "",
+        "IsSpecification": true,
+        "Values": [
+          "Reversible"
+        ],
+        "Order": 1900
+      },
+      {
+        "AttributeName": "ItemSize",
+        "AttributeDisplayName": "Size",
+        "AttributeDefinition": "",
+        "IsSpecification": true,
+        "Values": [
+          "300"
+        ],
+        "Order": 2000
+      },
+      {
+        "AttributeName": "ItemColor",
+        "AttributeDisplayName": "Color",
+        "AttributeDefinition": "",
+        "IsSpecification": true,
+        "Values": [
+          "Red/Black"
+        ],
+        "Order": 2100
+      },
+      {
+        "AttributeName": "ItemModel",
+        "AttributeDisplayName": "Item Model",
+        "AttributeDefinition": "",
+        "IsSpecification": true,
+        "Values": [
+          "KVDSS300G2"
+        ],
+        "Order": 9999
+      },
+      {
+        "AttributeName": "ItemMSRP",
+        "AttributeDisplayName": "Price",
+        "AttributeDefinition": "",
+        "IsSpecification": true,
+        "Values": [
+          "119.99"
+        ],
+        "Order": 9999
       }
     ]
   },
@@ -179468,6 +179648,6121 @@
       "https://fishermenssource.com/products/tsunami-armor-spinning-fishing-reels",
       "https://www.sportsmans.com/fishing-gear-supplies/spinning-reels/tsunami-armr-spinning-reel/p/1774759",
       "https://berniesfishing.com/products/tsunami-armr"
+    ]
+  },
+  {
+    "id": "penn-fathom-200-rh-6-6-1-fth200lp",
+    "brand": "PENN",
+    "model": "Fathom Low Profile",
+    "sku": "FTH200LP",
+    "manufacturer_sku": "FTH200LP",
+    "size_label": "200 RH 6.6:1",
+    "size_class": "200",
+    "recommendation_size_class": 200,
+    "reel_type": "low_profile_baitcast",
+    "baitcaster_class": "saltwater_low_profile",
+    "retrieve_hand": "Right",
+    "capacity_yards": 180,
+    "rated_line_lb": 12,
+    "rated_line_diameter_in": 0.014,
+    "spool_space": 0.03528,
+    "capacity_options": [
+      {
+        "lb": 10,
+        "yards": 225,
+        "diameter_in": 0.012,
+        "spool_space": 0.0324,
+        "raw": "10-225"
+      },
+      {
+        "lb": 12,
+        "yards": 180,
+        "diameter_in": 0.014,
+        "spool_space": 0.03528,
+        "raw": "12-180"
+      },
+      {
+        "lb": 15,
+        "yards": 130,
+        "diameter_in": 0.015,
+        "spool_space": 0.02925,
+        "raw": "15-130"
+      }
+    ],
+    "capacity_note": "10-225, 12-180, 15-130",
+    "braid_capacity_note": "20-235, 30-180, 50-125",
+    "capacity_status": "ready",
+    "capacity_data_source": "Exact-model manufacturer specifications",
+    "source_url": "https://www.pennfishing.com/products/fathom-baitcast-reel-1524835?variant=41966369996940",
+    "source_file": "research/next-batch-2026-12-10/reels-enriched.json",
+    "data_warnings": [],
+    "gear_ratio": "6.6:1",
+    "max_drag_lb": 24,
+    "weight_oz": null,
+    "line_retrieve_in": null,
+    "bearings": "7 total",
+    "reelcalc_recommended_braid": "20-40 lb braid",
+    "reelcalc_recommended_mono_fluoro": "10-15 lb mono/fluoro",
+    "reelcalc_use_case": "Inshore lure casting, light saltwater bait fishing",
+    "market_region": "US",
+    "source_market_notes": "U.S.",
+    "spec_date_checked": "2026-12-10",
+    "spec_verification_status": "manufacturer_verified",
+    "reference_diameter_provenance": "estimated",
+    "notes": "Saltwater low-profile baitcaster. Source is yards first; retain explicit units and exact handedness/gearing. No manufacturer diameter admitted.",
+    "search_text": "penn fathom 200 rh 6.6:1 fth200lp inshore lure casting, light saltwater bait fishing u.s.",
+    "manufacturer_item_number": "1525452",
+    "published_capacity_ratings": [
+      {
+        "material": "mono",
+        "length": 225,
+        "unit": "yd",
+        "sourceUrl": "https://www.pennfishing.com/products/fathom-baitcast-reel-1524835?variant=41966369996940",
+        "sourceMarket": "U.S.",
+        "originalPrinted": {
+          "unit": "yd/lb",
+          "tuple": [
+            225,
+            10
+          ]
+        },
+        "strengthLb": 10
+      },
+      {
+        "material": "mono",
+        "length": 180,
+        "unit": "yd",
+        "sourceUrl": "https://www.pennfishing.com/products/fathom-baitcast-reel-1524835?variant=41966369996940",
+        "sourceMarket": "U.S.",
+        "originalPrinted": {
+          "unit": "yd/lb",
+          "tuple": [
+            180,
+            12
+          ]
+        },
+        "strengthLb": 12
+      },
+      {
+        "material": "mono",
+        "length": 130,
+        "unit": "yd",
+        "sourceUrl": "https://www.pennfishing.com/products/fathom-baitcast-reel-1524835?variant=41966369996940",
+        "sourceMarket": "U.S.",
+        "originalPrinted": {
+          "unit": "yd/lb",
+          "tuple": [
+            130,
+            15
+          ]
+        },
+        "strengthLb": 15
+      },
+      {
+        "material": "braid",
+        "length": 235,
+        "unit": "yd",
+        "sourceUrl": "https://www.pennfishing.com/products/fathom-baitcast-reel-1524835?variant=41966369996940",
+        "sourceMarket": "U.S.",
+        "originalPrinted": {
+          "unit": "yd/lb",
+          "tuple": [
+            235,
+            20
+          ]
+        },
+        "strengthLb": 20
+      },
+      {
+        "material": "braid",
+        "length": 180,
+        "unit": "yd",
+        "sourceUrl": "https://www.pennfishing.com/products/fathom-baitcast-reel-1524835?variant=41966369996940",
+        "sourceMarket": "U.S.",
+        "originalPrinted": {
+          "unit": "yd/lb",
+          "tuple": [
+            180,
+            30
+          ]
+        },
+        "strengthLb": 30
+      },
+      {
+        "material": "braid",
+        "length": 125,
+        "unit": "yd",
+        "sourceUrl": "https://www.pennfishing.com/products/fathom-baitcast-reel-1524835?variant=41966369996940",
+        "sourceMarket": "U.S.",
+        "originalPrinted": {
+          "unit": "yd/lb",
+          "tuple": [
+            125,
+            50
+          ]
+        },
+        "strengthLb": 50
+      }
+    ],
+    "spec_verification_sources": [
+      "https://www.pennfishing.com/products/fathom-baitcast-reel-1524835?variant=41966369996940"
+    ],
+    "original_published_specs": {
+      "header": [
+        "Model Number",
+        "Reel Size",
+        "Gear Ratio",
+        "Retrieve",
+        "Max Drag",
+        "# Ball Bearings",
+        "Mono Capacity (yds/lbs)",
+        "Braid Capacity (yds/lbs)",
+        "Quick View Add To Cart"
+      ],
+      "row": [
+        "FTH200LP",
+        "200",
+        "6.6:1",
+        "Right",
+        "24lb",
+        "7",
+        "225/10 180/12 130/15",
+        "235/20 180/30 125/50",
+        "$319.95 Quick View Add To Cart Notify Me"
+      ]
+    }
+  },
+  {
+    "id": "penn-fathom-300-lh-7-3-1-fth300lplh",
+    "brand": "PENN",
+    "model": "Fathom Low Profile",
+    "sku": "FTH300LPLH",
+    "manufacturer_sku": "FTH300LPLH",
+    "size_label": "300 LH 7.3:1",
+    "size_class": "300",
+    "recommendation_size_class": 300,
+    "reel_type": "low_profile_baitcast",
+    "baitcaster_class": "saltwater_low_profile",
+    "retrieve_hand": "Left",
+    "capacity_yards": 205,
+    "rated_line_lb": 14,
+    "rated_line_diameter_in": 0.014666666666666666,
+    "spool_space": 0.044098,
+    "capacity_options": [
+      {
+        "lb": 12,
+        "yards": 240,
+        "diameter_in": 0.014,
+        "spool_space": 0.04704,
+        "raw": "12-240"
+      },
+      {
+        "lb": 14,
+        "yards": 205,
+        "diameter_in": 0.014666666666666666,
+        "spool_space": 0.044098,
+        "raw": "14-205"
+      },
+      {
+        "lb": 17,
+        "yards": 170,
+        "diameter_in": 0.0162,
+        "spool_space": 0.044615,
+        "raw": "17-170"
+      }
+    ],
+    "capacity_note": "12-240, 14-205, 17-170",
+    "braid_capacity_note": "20-310, 30-235, 50-165",
+    "capacity_status": "ready",
+    "capacity_data_source": "Exact-model manufacturer specifications",
+    "source_url": "https://www.pennfishing.com/products/fathom-baitcast-reel-1524835?variant=41966370160780",
+    "source_file": "research/next-batch-2026-12-10/reels-enriched.json",
+    "data_warnings": [],
+    "gear_ratio": "7.3:1",
+    "max_drag_lb": 30,
+    "weight_oz": null,
+    "line_retrieve_in": null,
+    "bearings": "7 total",
+    "reelcalc_recommended_braid": "30-50 lb braid",
+    "reelcalc_recommended_mono_fluoro": "12-20 lb mono/fluoro",
+    "reelcalc_use_case": "Inshore casting, larger soft plastics, saltwater jig fishing",
+    "market_region": "US",
+    "source_market_notes": "U.S.",
+    "spec_date_checked": "2026-12-10",
+    "spec_verification_status": "manufacturer_verified",
+    "reference_diameter_provenance": "estimated",
+    "notes": "Saltwater low-profile baitcaster. Source is yards first; retain explicit units and exact handedness/gearing. No manufacturer diameter admitted.",
+    "search_text": "penn fathom 300 lh 7.3:1 fth300lplh inshore casting, larger soft plastics, saltwater jig fishing u.s.",
+    "manufacturer_item_number": "1525457",
+    "published_capacity_ratings": [
+      {
+        "material": "mono",
+        "length": 240,
+        "unit": "yd",
+        "sourceUrl": "https://www.pennfishing.com/products/fathom-baitcast-reel-1524835?variant=41966370160780",
+        "sourceMarket": "U.S.",
+        "originalPrinted": {
+          "unit": "yd/lb",
+          "tuple": [
+            240,
+            12
+          ]
+        },
+        "strengthLb": 12
+      },
+      {
+        "material": "mono",
+        "length": 205,
+        "unit": "yd",
+        "sourceUrl": "https://www.pennfishing.com/products/fathom-baitcast-reel-1524835?variant=41966370160780",
+        "sourceMarket": "U.S.",
+        "originalPrinted": {
+          "unit": "yd/lb",
+          "tuple": [
+            205,
+            14
+          ]
+        },
+        "strengthLb": 14
+      },
+      {
+        "material": "mono",
+        "length": 170,
+        "unit": "yd",
+        "sourceUrl": "https://www.pennfishing.com/products/fathom-baitcast-reel-1524835?variant=41966370160780",
+        "sourceMarket": "U.S.",
+        "originalPrinted": {
+          "unit": "yd/lb",
+          "tuple": [
+            170,
+            17
+          ]
+        },
+        "strengthLb": 17
+      },
+      {
+        "material": "braid",
+        "length": 310,
+        "unit": "yd",
+        "sourceUrl": "https://www.pennfishing.com/products/fathom-baitcast-reel-1524835?variant=41966370160780",
+        "sourceMarket": "U.S.",
+        "originalPrinted": {
+          "unit": "yd/lb",
+          "tuple": [
+            310,
+            20
+          ]
+        },
+        "strengthLb": 20
+      },
+      {
+        "material": "braid",
+        "length": 235,
+        "unit": "yd",
+        "sourceUrl": "https://www.pennfishing.com/products/fathom-baitcast-reel-1524835?variant=41966370160780",
+        "sourceMarket": "U.S.",
+        "originalPrinted": {
+          "unit": "yd/lb",
+          "tuple": [
+            235,
+            30
+          ]
+        },
+        "strengthLb": 30
+      },
+      {
+        "material": "braid",
+        "length": 165,
+        "unit": "yd",
+        "sourceUrl": "https://www.pennfishing.com/products/fathom-baitcast-reel-1524835?variant=41966370160780",
+        "sourceMarket": "U.S.",
+        "originalPrinted": {
+          "unit": "yd/lb",
+          "tuple": [
+            165,
+            50
+          ]
+        },
+        "strengthLb": 50
+      }
+    ],
+    "spec_verification_sources": [
+      "https://www.pennfishing.com/products/fathom-baitcast-reel-1524835?variant=41966370160780"
+    ],
+    "original_published_specs": {
+      "header": [
+        "Model Number",
+        "Reel Size",
+        "Gear Ratio",
+        "Retrieve",
+        "Max Drag",
+        "# Ball Bearings",
+        "Mono Capacity (yds/lbs)",
+        "Braid Capacity (yds/lbs)",
+        "Quick View Add To Cart"
+      ],
+      "row": [
+        "FTH300LPLH",
+        "300",
+        "7.3:1",
+        "Left",
+        "30lb",
+        "7",
+        "240/12 205/14 170/17",
+        "310/20 235/30 165/50",
+        "$349.95 Quick View Add To Cart Notify Me"
+      ]
+    }
+  },
+  {
+    "id": "penn-fathom-400-hs-rh-7-6-1-fth400lphs",
+    "brand": "PENN",
+    "model": "Fathom Low Profile",
+    "sku": "FTH400LPHS",
+    "manufacturer_sku": "FTH400LPHS",
+    "size_label": "400 HS RH 7.6:1",
+    "size_class": "400",
+    "recommendation_size_class": 400,
+    "reel_type": "low_profile_baitcast",
+    "baitcaster_class": "saltwater_low_profile",
+    "retrieve_hand": "Right",
+    "capacity_yards": 205,
+    "rated_line_lb": 17,
+    "rated_line_diameter_in": 0.0162,
+    "spool_space": 0.0538,
+    "capacity_options": [
+      {
+        "lb": 14,
+        "yards": 250,
+        "diameter_in": 0.014666666666666666,
+        "spool_space": 0.053778,
+        "raw": "14-250"
+      },
+      {
+        "lb": 17,
+        "yards": 205,
+        "diameter_in": 0.0162,
+        "spool_space": 0.0538,
+        "raw": "17-205"
+      },
+      {
+        "lb": 20,
+        "yards": 175,
+        "diameter_in": 0.018,
+        "spool_space": 0.0567,
+        "raw": "20-175"
+      }
+    ],
+    "capacity_note": "14-250, 17-205, 20-175",
+    "braid_capacity_note": "30-285, 40-235, 50-200",
+    "capacity_status": "ready",
+    "capacity_data_source": "Exact-model manufacturer specifications",
+    "source_url": "https://www.pennfishing.com/products/fathom-baitcast-reel-1524835?variant=41966370259084",
+    "source_file": "research/next-batch-2026-12-10/reels-enriched.json",
+    "data_warnings": [],
+    "gear_ratio": "7.6:1",
+    "max_drag_lb": 25,
+    "weight_oz": null,
+    "line_retrieve_in": null,
+    "bearings": "7 total",
+    "reelcalc_recommended_braid": "40-65 lb braid",
+    "reelcalc_recommended_mono_fluoro": "15-25 lb mono/fluoro",
+    "reelcalc_use_case": "Large coastal lures, heavier saltwater jig fishing",
+    "market_region": "US",
+    "source_market_notes": "U.S.",
+    "spec_date_checked": "2026-12-10",
+    "spec_verification_status": "manufacturer_verified",
+    "reference_diameter_provenance": "estimated",
+    "notes": "Saltwater low-profile baitcaster. Source is yards first; retain explicit units and exact handedness/gearing. No manufacturer diameter admitted.",
+    "search_text": "penn fathom 400 hs rh 7.6:1 fth400lphs large coastal lures, heavier saltwater jig fishing u.s.",
+    "manufacturer_item_number": "1525499",
+    "published_capacity_ratings": [
+      {
+        "material": "mono",
+        "length": 250,
+        "unit": "yd",
+        "sourceUrl": "https://www.pennfishing.com/products/fathom-baitcast-reel-1524835?variant=41966370259084",
+        "sourceMarket": "U.S.",
+        "originalPrinted": {
+          "unit": "yd/lb",
+          "tuple": [
+            250,
+            14
+          ]
+        },
+        "strengthLb": 14
+      },
+      {
+        "material": "mono",
+        "length": 205,
+        "unit": "yd",
+        "sourceUrl": "https://www.pennfishing.com/products/fathom-baitcast-reel-1524835?variant=41966370259084",
+        "sourceMarket": "U.S.",
+        "originalPrinted": {
+          "unit": "yd/lb",
+          "tuple": [
+            205,
+            17
+          ]
+        },
+        "strengthLb": 17
+      },
+      {
+        "material": "mono",
+        "length": 175,
+        "unit": "yd",
+        "sourceUrl": "https://www.pennfishing.com/products/fathom-baitcast-reel-1524835?variant=41966370259084",
+        "sourceMarket": "U.S.",
+        "originalPrinted": {
+          "unit": "yd/lb",
+          "tuple": [
+            175,
+            20
+          ]
+        },
+        "strengthLb": 20
+      },
+      {
+        "material": "braid",
+        "length": 285,
+        "unit": "yd",
+        "sourceUrl": "https://www.pennfishing.com/products/fathom-baitcast-reel-1524835?variant=41966370259084",
+        "sourceMarket": "U.S.",
+        "originalPrinted": {
+          "unit": "yd/lb",
+          "tuple": [
+            285,
+            30
+          ]
+        },
+        "strengthLb": 30
+      },
+      {
+        "material": "braid",
+        "length": 235,
+        "unit": "yd",
+        "sourceUrl": "https://www.pennfishing.com/products/fathom-baitcast-reel-1524835?variant=41966370259084",
+        "sourceMarket": "U.S.",
+        "originalPrinted": {
+          "unit": "yd/lb",
+          "tuple": [
+            235,
+            40
+          ]
+        },
+        "strengthLb": 40
+      },
+      {
+        "material": "braid",
+        "length": 200,
+        "unit": "yd",
+        "sourceUrl": "https://www.pennfishing.com/products/fathom-baitcast-reel-1524835?variant=41966370259084",
+        "sourceMarket": "U.S.",
+        "originalPrinted": {
+          "unit": "yd/lb",
+          "tuple": [
+            200,
+            50
+          ]
+        },
+        "strengthLb": 50
+      }
+    ],
+    "spec_verification_sources": [
+      "https://www.pennfishing.com/products/fathom-baitcast-reel-1524835?variant=41966370259084"
+    ],
+    "original_published_specs": {
+      "header": [
+        "Model Number",
+        "Reel Size",
+        "Gear Ratio",
+        "Retrieve",
+        "Max Drag",
+        "# Ball Bearings",
+        "Mono Capacity (yds/lbs)",
+        "Braid Capacity (yds/lbs)",
+        "Quick View Add To Cart"
+      ],
+      "row": [
+        "FTH400LPHS",
+        "400",
+        "7.6:1",
+        "Right",
+        "25lb",
+        "7",
+        "250/14 205/17 175/20",
+        "285/30 235/40 200/50",
+        "$379.95 Quick View Add To Cart Notify Me"
+      ]
+    }
+  },
+  {
+    "id": "penn-fathom-400-rh-6-2-1-fth400lp",
+    "brand": "PENN",
+    "model": "Fathom Low Profile",
+    "sku": "FTH400LP",
+    "manufacturer_sku": "FTH400LP",
+    "size_label": "400 RH 6.2:1",
+    "size_class": "400",
+    "recommendation_size_class": 400,
+    "reel_type": "low_profile_baitcast",
+    "baitcaster_class": "saltwater_low_profile",
+    "retrieve_hand": "Right",
+    "capacity_yards": 205,
+    "rated_line_lb": 17,
+    "rated_line_diameter_in": 0.0162,
+    "spool_space": 0.0538,
+    "capacity_options": [
+      {
+        "lb": 14,
+        "yards": 250,
+        "diameter_in": 0.014666666666666666,
+        "spool_space": 0.053778,
+        "raw": "14-250"
+      },
+      {
+        "lb": 17,
+        "yards": 205,
+        "diameter_in": 0.0162,
+        "spool_space": 0.0538,
+        "raw": "17-205"
+      },
+      {
+        "lb": 20,
+        "yards": 175,
+        "diameter_in": 0.018,
+        "spool_space": 0.0567,
+        "raw": "20-175"
+      }
+    ],
+    "capacity_note": "14-250, 17-205, 20-175",
+    "braid_capacity_note": "30-285, 40-235, 50-200",
+    "capacity_status": "ready",
+    "capacity_data_source": "Exact-model manufacturer specifications",
+    "source_url": "https://www.pennfishing.com/products/fathom-baitcast-reel-1524835?variant=41966370226316",
+    "source_file": "research/next-batch-2026-12-10/reels-enriched.json",
+    "data_warnings": [],
+    "gear_ratio": "6.2:1",
+    "max_drag_lb": 25,
+    "weight_oz": null,
+    "line_retrieve_in": null,
+    "bearings": "7 total",
+    "reelcalc_recommended_braid": "40-65 lb braid",
+    "reelcalc_recommended_mono_fluoro": "15-25 lb mono/fluoro",
+    "reelcalc_use_case": "Large coastal lures, heavier saltwater jig fishing",
+    "market_region": "US",
+    "source_market_notes": "U.S.",
+    "spec_date_checked": "2026-12-10",
+    "spec_verification_status": "manufacturer_verified",
+    "reference_diameter_provenance": "estimated",
+    "notes": "Saltwater low-profile baitcaster. Source is yards first; retain explicit units and exact handedness/gearing. No manufacturer diameter admitted.",
+    "search_text": "penn fathom 400 rh 6.2:1 fth400lp large coastal lures, heavier saltwater jig fishing u.s.",
+    "manufacturer_item_number": "1525458",
+    "published_capacity_ratings": [
+      {
+        "material": "mono",
+        "length": 250,
+        "unit": "yd",
+        "sourceUrl": "https://www.pennfishing.com/products/fathom-baitcast-reel-1524835?variant=41966370226316",
+        "sourceMarket": "U.S.",
+        "originalPrinted": {
+          "unit": "yd/lb",
+          "tuple": [
+            250,
+            14
+          ]
+        },
+        "strengthLb": 14
+      },
+      {
+        "material": "mono",
+        "length": 205,
+        "unit": "yd",
+        "sourceUrl": "https://www.pennfishing.com/products/fathom-baitcast-reel-1524835?variant=41966370226316",
+        "sourceMarket": "U.S.",
+        "originalPrinted": {
+          "unit": "yd/lb",
+          "tuple": [
+            205,
+            17
+          ]
+        },
+        "strengthLb": 17
+      },
+      {
+        "material": "mono",
+        "length": 175,
+        "unit": "yd",
+        "sourceUrl": "https://www.pennfishing.com/products/fathom-baitcast-reel-1524835?variant=41966370226316",
+        "sourceMarket": "U.S.",
+        "originalPrinted": {
+          "unit": "yd/lb",
+          "tuple": [
+            175,
+            20
+          ]
+        },
+        "strengthLb": 20
+      },
+      {
+        "material": "braid",
+        "length": 285,
+        "unit": "yd",
+        "sourceUrl": "https://www.pennfishing.com/products/fathom-baitcast-reel-1524835?variant=41966370226316",
+        "sourceMarket": "U.S.",
+        "originalPrinted": {
+          "unit": "yd/lb",
+          "tuple": [
+            285,
+            30
+          ]
+        },
+        "strengthLb": 30
+      },
+      {
+        "material": "braid",
+        "length": 235,
+        "unit": "yd",
+        "sourceUrl": "https://www.pennfishing.com/products/fathom-baitcast-reel-1524835?variant=41966370226316",
+        "sourceMarket": "U.S.",
+        "originalPrinted": {
+          "unit": "yd/lb",
+          "tuple": [
+            235,
+            40
+          ]
+        },
+        "strengthLb": 40
+      },
+      {
+        "material": "braid",
+        "length": 200,
+        "unit": "yd",
+        "sourceUrl": "https://www.pennfishing.com/products/fathom-baitcast-reel-1524835?variant=41966370226316",
+        "sourceMarket": "U.S.",
+        "originalPrinted": {
+          "unit": "yd/lb",
+          "tuple": [
+            200,
+            50
+          ]
+        },
+        "strengthLb": 50
+      }
+    ],
+    "spec_verification_sources": [
+      "https://www.pennfishing.com/products/fathom-baitcast-reel-1524835?variant=41966370226316"
+    ],
+    "original_published_specs": {
+      "header": [
+        "Model Number",
+        "Reel Size",
+        "Gear Ratio",
+        "Retrieve",
+        "Max Drag",
+        "# Ball Bearings",
+        "Mono Capacity (yds/lbs)",
+        "Braid Capacity (yds/lbs)",
+        "Quick View Add To Cart"
+      ],
+      "row": [
+        "FTH400LP",
+        "400",
+        "6.2:1",
+        "Right",
+        "25lb",
+        "7",
+        "250/14 205/17 175/20",
+        "285/30 235/40 200/50",
+        "$379.95 Quick View Add To Cart Notify Me"
+      ]
+    }
+  },
+  {
+    "id": "penn-squall-300-hs-rh-9-2-1-sql300lphs",
+    "brand": "PENN",
+    "model": "Squall Low Profile",
+    "sku": "SQL300LPHS",
+    "manufacturer_sku": "SQL300LPHS",
+    "size_label": "300 HS RH 9.2:1",
+    "size_class": "300",
+    "recommendation_size_class": 300,
+    "reel_type": "low_profile_baitcast",
+    "baitcaster_class": "saltwater_low_profile",
+    "retrieve_hand": "Right",
+    "capacity_yards": 205,
+    "rated_line_lb": 14,
+    "rated_line_diameter_in": 0.014666666666666666,
+    "spool_space": 0.044098,
+    "capacity_options": [
+      {
+        "lb": 12,
+        "yards": 240,
+        "diameter_in": 0.014,
+        "spool_space": 0.04704,
+        "raw": "12-240"
+      },
+      {
+        "lb": 14,
+        "yards": 205,
+        "diameter_in": 0.014666666666666666,
+        "spool_space": 0.044098,
+        "raw": "14-205"
+      },
+      {
+        "lb": 17,
+        "yards": 170,
+        "diameter_in": 0.0162,
+        "spool_space": 0.044615,
+        "raw": "17-170"
+      }
+    ],
+    "capacity_note": "12-240, 14-205, 17-170",
+    "braid_capacity_note": "20-310, 30-235, 50-165",
+    "capacity_status": "ready",
+    "capacity_data_source": "Exact-model manufacturer specifications",
+    "source_url": "https://www.pennfishing.com/products/squall-baitcast-reel-1524830?variant=41966370979980",
+    "source_file": "research/next-batch-2026-12-10/reels-enriched.json",
+    "data_warnings": [],
+    "gear_ratio": "9.2:1",
+    "max_drag_lb": 24,
+    "weight_oz": null,
+    "line_retrieve_in": null,
+    "bearings": "6 total",
+    "reelcalc_recommended_braid": "30-50 lb braid",
+    "reelcalc_recommended_mono_fluoro": "12-20 lb mono/fluoro",
+    "reelcalc_use_case": "Inshore casting, larger soft plastics, saltwater jig fishing",
+    "market_region": "US",
+    "source_market_notes": "U.S.",
+    "spec_date_checked": "2026-12-10",
+    "spec_verification_status": "manufacturer_verified",
+    "reference_diameter_provenance": "estimated",
+    "notes": "Exact high-speed variant, not existing SQL300LP; yards-first capacities. No manufacturer diameter admitted.",
+    "search_text": "penn squall 300 hs rh 9.2:1 sql300lphs inshore casting, larger soft plastics, saltwater jig fishing u.s.",
+    "manufacturer_item_number": "1525505",
+    "published_capacity_ratings": [
+      {
+        "material": "mono",
+        "length": 240,
+        "unit": "yd",
+        "sourceUrl": "https://www.pennfishing.com/products/squall-baitcast-reel-1524830?variant=41966370979980",
+        "sourceMarket": "U.S.",
+        "originalPrinted": {
+          "unit": "yd/lb",
+          "tuple": [
+            240,
+            12
+          ]
+        },
+        "strengthLb": 12
+      },
+      {
+        "material": "mono",
+        "length": 205,
+        "unit": "yd",
+        "sourceUrl": "https://www.pennfishing.com/products/squall-baitcast-reel-1524830?variant=41966370979980",
+        "sourceMarket": "U.S.",
+        "originalPrinted": {
+          "unit": "yd/lb",
+          "tuple": [
+            205,
+            14
+          ]
+        },
+        "strengthLb": 14
+      },
+      {
+        "material": "mono",
+        "length": 170,
+        "unit": "yd",
+        "sourceUrl": "https://www.pennfishing.com/products/squall-baitcast-reel-1524830?variant=41966370979980",
+        "sourceMarket": "U.S.",
+        "originalPrinted": {
+          "unit": "yd/lb",
+          "tuple": [
+            170,
+            17
+          ]
+        },
+        "strengthLb": 17
+      },
+      {
+        "material": "braid",
+        "length": 310,
+        "unit": "yd",
+        "sourceUrl": "https://www.pennfishing.com/products/squall-baitcast-reel-1524830?variant=41966370979980",
+        "sourceMarket": "U.S.",
+        "originalPrinted": {
+          "unit": "yd/lb",
+          "tuple": [
+            310,
+            20
+          ]
+        },
+        "strengthLb": 20
+      },
+      {
+        "material": "braid",
+        "length": 235,
+        "unit": "yd",
+        "sourceUrl": "https://www.pennfishing.com/products/squall-baitcast-reel-1524830?variant=41966370979980",
+        "sourceMarket": "U.S.",
+        "originalPrinted": {
+          "unit": "yd/lb",
+          "tuple": [
+            235,
+            30
+          ]
+        },
+        "strengthLb": 30
+      },
+      {
+        "material": "braid",
+        "length": 165,
+        "unit": "yd",
+        "sourceUrl": "https://www.pennfishing.com/products/squall-baitcast-reel-1524830?variant=41966370979980",
+        "sourceMarket": "U.S.",
+        "originalPrinted": {
+          "unit": "yd/lb",
+          "tuple": [
+            165,
+            50
+          ]
+        },
+        "strengthLb": 50
+      }
+    ],
+    "spec_verification_sources": [
+      "https://www.pennfishing.com/products/squall-baitcast-reel-1524830?variant=41966370979980"
+    ],
+    "original_published_specs": {
+      "header": [
+        "Model Number",
+        "Reel Size",
+        "Gear Ratio",
+        "Retrieve",
+        "Max Drag",
+        "# Ball Bearings",
+        "Mono Capacity (yds/lbs)",
+        "Braid Capacity (yds/lbs)",
+        "Quick View Add To Cart"
+      ],
+      "row": [
+        "SQL300LPHS",
+        "300",
+        "9.2:1",
+        "Right",
+        "24lb",
+        "6",
+        "240/12 205/14 170/17",
+        "310/20 235/30 165/50",
+        "$219.95 Quick View Add To Cart Notify Me"
+      ]
+    }
+  },
+  {
+    "id": "daiwa-21-presso-lt1000s-p-4550133188473",
+    "brand": "Daiwa",
+    "model": "21 Presso",
+    "sku": "4550133188473",
+    "manufacturer_sku": "4550133188473",
+    "size_label": "LT1000S-P",
+    "size_class": "1000",
+    "recommendation_size_class": 1000,
+    "reel_type": "Spinning reel",
+    "retrieve_hand": "Reversible",
+    "capacity_yards": 109.36132983377078,
+    "rated_line_lb": 2.5,
+    "rated_line_diameter_in": 0.006500000000000001,
+    "spool_space": 0.004621,
+    "capacity_options": [
+      {
+        "lb": 2.5,
+        "yards": 109.36132983377078,
+        "diameter_in": 0.006500000000000001,
+        "spool_space": 0.004621,
+        "raw": "2.5-109.36"
+      }
+    ],
+    "capacity_note": "2.5-100 m",
+    "braid_capacity_note": "PE 0.3-200 m",
+    "capacity_status": "ready",
+    "capacity_data_source": "Exact-model manufacturer specifications",
+    "source_url": "https://www.daiwa.com/jp/product/uyxy96j",
+    "source_file": "research/next-batch-2026-12-10/reels-enriched.json",
+    "data_warnings": [],
+    "gear_ratio": "4.9:1",
+    "max_drag_lb": 11.02,
+    "weight_oz": 5.11,
+    "line_retrieve_in": 24.02,
+    "bearings": "12/1",
+    "reelcalc_recommended_braid": "4-8 lb braid",
+    "reelcalc_recommended_mono_fluoro": "2-4 lb mono/fluoro",
+    "reelcalc_use_case": "Freshwater area trout, small spoons, light trout plugs",
+    "market_region": "JDM",
+    "source_market_notes": "Japan (JDM)",
+    "spec_date_checked": "2026-12-10",
+    "spec_verification_status": "manufacturer_verified",
+    "reference_diameter_provenance": "estimated",
+    "notes": "JAN identifies exact model. Shallow-spool trout use; not a verified braid diameter.",
+    "search_text": "daiwa 21 presso lt1000s-p 4550133188473 freshwater area trout, small spoons, light trout plugs japan (jdm)",
+    "release_year": 2021,
+    "published_capacity_ratings": [
+      {
+        "material": "mono",
+        "length": 100,
+        "unit": "m",
+        "sourceUrl": "https://www.daiwa.com/jp/product/uyxy96j",
+        "sourceMarket": "Japan (JDM)",
+        "originalPrinted": {
+          "unit": "lb/m",
+          "tuple": [
+            2.5,
+            100
+          ]
+        },
+        "strengthLb": 2.5
+      },
+      {
+        "material": "braid",
+        "length": 200,
+        "unit": "m",
+        "sourceUrl": "https://www.daiwa.com/jp/product/uyxy96j",
+        "sourceMarket": "Japan (JDM)",
+        "originalPrinted": {
+          "unit": "PE#/m",
+          "tuple": [
+            0.3,
+            200
+          ]
+        },
+        "peNumber": 0.3
+      }
+    ],
+    "spec_verification_sources": [
+      "https://www.daiwa.com/jp/product/uyxy96j"
+    ],
+    "original_published_specs": {
+      "header": [
+        "アイテム",
+        "標準自重（ｇ）",
+        "巻き取り長さ（cm/ハンドル1回転）",
+        "ギア比",
+        "標準巻糸量ナイロン（lb-m）",
+        "標準巻糸量PE（号ｰm）",
+        "ハンドルアーム長（mm）",
+        "ベアリング（ボール/ローラー）",
+        "最大ドラグ力（kg）",
+        "スプール寸法（径mm）",
+        "ハンドルノブ仕様",
+        "ボディ素材",
+        "ボディ構成",
+        "ローター",
+        "スプール",
+        "メーカー希望本体価格（円）",
+        "JAN"
+      ],
+      "row": [
+        "２１ＰＲＥＳＳＯ ＬＴ１０００Ｓ－Ｐ",
+        "145",
+        "61",
+        "4.9",
+        "2.5-100",
+        "0.3-200",
+        "40",
+        "12/1",
+        "5",
+        "40",
+        "HG-Iフィネス",
+        "ZAION",
+        "1部品（モノコック）",
+        "ZAION",
+        "薄肉アルミ",
+        "54,200",
+        "4550133188473"
+      ]
+    }
+  },
+  {
+    "id": "daiwa-21-presso-lt2000ss-p-4550133188480",
+    "brand": "Daiwa",
+    "model": "21 Presso",
+    "sku": "4550133188480",
+    "manufacturer_sku": "4550133188480",
+    "size_label": "LT2000SS-P",
+    "size_class": "2000",
+    "recommendation_size_class": 2000,
+    "reel_type": "Spinning reel",
+    "retrieve_hand": "Reversible",
+    "capacity_yards": 109.36132983377078,
+    "rated_line_lb": 2.5,
+    "rated_line_diameter_in": 0.006500000000000001,
+    "spool_space": 0.004621,
+    "capacity_options": [
+      {
+        "lb": 2.5,
+        "yards": 109.36132983377078,
+        "diameter_in": 0.006500000000000001,
+        "spool_space": 0.004621,
+        "raw": "2.5-109.36"
+      }
+    ],
+    "capacity_note": "2.5-100 m",
+    "braid_capacity_note": "PE 0.3-200 m",
+    "capacity_status": "ready",
+    "capacity_data_source": "Exact-model manufacturer specifications",
+    "source_url": "https://www.daiwa.com/jp/product/uyxy96j",
+    "source_file": "research/next-batch-2026-12-10/reels-enriched.json",
+    "data_warnings": [],
+    "gear_ratio": "4.9:1",
+    "max_drag_lb": 11.02,
+    "weight_oz": 5.29,
+    "line_retrieve_in": 25.2,
+    "bearings": "12/1",
+    "reelcalc_recommended_braid": "4-8 lb braid",
+    "reelcalc_recommended_mono_fluoro": "2-4 lb mono/fluoro",
+    "reelcalc_use_case": "Freshwater area trout, small spoons, light trout plugs",
+    "market_region": "JDM",
+    "source_market_notes": "Japan (JDM)",
+    "spec_date_checked": "2026-12-10",
+    "spec_verification_status": "manufacturer_verified",
+    "reference_diameter_provenance": "estimated",
+    "notes": "JAN identifies exact model. Shallow-spool trout use; not a verified braid diameter.",
+    "search_text": "daiwa 21 presso lt2000ss-p 4550133188480 freshwater area trout, small spoons, light trout plugs japan (jdm)",
+    "release_year": 2021,
+    "published_capacity_ratings": [
+      {
+        "material": "mono",
+        "length": 100,
+        "unit": "m",
+        "sourceUrl": "https://www.daiwa.com/jp/product/uyxy96j",
+        "sourceMarket": "Japan (JDM)",
+        "originalPrinted": {
+          "unit": "lb/m",
+          "tuple": [
+            2.5,
+            100
+          ]
+        },
+        "strengthLb": 2.5
+      },
+      {
+        "material": "braid",
+        "length": 200,
+        "unit": "m",
+        "sourceUrl": "https://www.daiwa.com/jp/product/uyxy96j",
+        "sourceMarket": "Japan (JDM)",
+        "originalPrinted": {
+          "unit": "PE#/m",
+          "tuple": [
+            0.3,
+            200
+          ]
+        },
+        "peNumber": 0.3
+      }
+    ],
+    "spec_verification_sources": [
+      "https://www.daiwa.com/jp/product/uyxy96j"
+    ],
+    "original_published_specs": {
+      "header": [
+        "アイテム",
+        "標準自重（ｇ）",
+        "巻き取り長さ（cm/ハンドル1回転）",
+        "ギア比",
+        "標準巻糸量ナイロン（lb-m）",
+        "標準巻糸量PE（号ｰm）",
+        "ハンドルアーム長（mm）",
+        "ベアリング（ボール/ローラー）",
+        "最大ドラグ力（kg）",
+        "スプール寸法（径mm）",
+        "ハンドルノブ仕様",
+        "ボディ素材",
+        "ボディ構成",
+        "ローター",
+        "スプール",
+        "メーカー希望本体価格（円）",
+        "JAN"
+      ],
+      "row": [
+        "２１ＰＲＥＳＳＯ ＬＴ２０００ＳＳ－Ｐ",
+        "150",
+        "64",
+        "4.9",
+        "2.5-100",
+        "0.3-200",
+        "40",
+        "12/1",
+        "5",
+        "42",
+        "HG-Iフィネス",
+        "ZAION",
+        "1部品（モノコック）",
+        "ZAION",
+        "薄肉アルミ",
+        "54,200",
+        "4550133188480"
+      ]
+    }
+  },
+  {
+    "id": "shimano-23-cardiff-xr-c2000s-046550",
+    "brand": "Shimano",
+    "model": "23 Cardiff XR",
+    "sku": "046550",
+    "manufacturer_sku": "046550",
+    "size_label": "C2000S",
+    "size_class": "2000",
+    "recommendation_size_class": 2000,
+    "reel_type": "Spinning reel",
+    "retrieve_hand": "Reversible",
+    "capacity_yards": 109.36132983377078,
+    "rated_line_lb": 4,
+    "rated_line_diameter_in": 0.008,
+    "spool_space": 0.006999,
+    "capacity_options": [
+      {
+        "lb": 3,
+        "yards": 136.70166229221348,
+        "diameter_in": 0.007,
+        "spool_space": 0.006698,
+        "raw": "3-136.7"
+      },
+      {
+        "lb": 4,
+        "yards": 109.36132983377078,
+        "diameter_in": 0.008,
+        "spool_space": 0.006999,
+        "raw": "4-109.36"
+      },
+      {
+        "lb": 5,
+        "yards": 82.02099737532808,
+        "diameter_in": 0.00875,
+        "spool_space": 0.00628,
+        "raw": "5-82.02"
+      }
+    ],
+    "capacity_note": "3-125 m, 4-100 m, 5-75 m",
+    "braid_capacity_note": "PE 0.6-150 m, PE 0.8-110 m, PE 1-80 m",
+    "capacity_status": "ready",
+    "capacity_data_source": "Exact-model manufacturer specifications",
+    "source_url": "https://fish.shimano.com/ja-JP/product/reel/hanyouspinning/a075f00003u1dmbqaa.html",
+    "source_file": "research/next-batch-2026-12-10/reels-enriched.json",
+    "data_warnings": [],
+    "gear_ratio": "5.1:1",
+    "max_drag_lb": 6.61,
+    "weight_oz": 5.47,
+    "line_retrieve_in": 27.17,
+    "bearings": "9/1",
+    "reelcalc_recommended_braid": "6-10 lb braid",
+    "reelcalc_recommended_mono_fluoro": "3-5 lb mono/fluoro",
+    "reelcalc_use_case": "Freshwater trout, stream minnows, area-trout lures",
+    "market_region": "JDM",
+    "source_market_notes": "Japan (JDM)",
+    "spec_date_checked": "2026-12-10",
+    "spec_verification_status": "manufacturer_verified",
+    "reference_diameter_provenance": "estimated",
+    "notes": "Preserve independent nylon-diameter and fluorocarbon ratings; keep leading zero in product code.",
+    "search_text": "shimano 23 cardiff xr c2000s 046550 freshwater trout, stream minnows, area-trout lures japan (jdm)",
+    "release_year": 2023,
+    "jan": "4969363046550",
+    "published_capacity_ratings": [
+      {
+        "material": "mono",
+        "length": 125,
+        "unit": "m",
+        "sourceUrl": "https://fish.shimano.com/ja-JP/product/reel/hanyouspinning/a075f00003u1dmbqaa.html",
+        "sourceMarket": "Japan (JDM)",
+        "originalPrinted": {
+          "unit": "lb/m",
+          "tuple": [
+            3,
+            125
+          ]
+        },
+        "strengthLb": 3
+      },
+      {
+        "material": "mono",
+        "length": 100,
+        "unit": "m",
+        "sourceUrl": "https://fish.shimano.com/ja-JP/product/reel/hanyouspinning/a075f00003u1dmbqaa.html",
+        "sourceMarket": "Japan (JDM)",
+        "originalPrinted": {
+          "unit": "lb/m",
+          "tuple": [
+            4,
+            100
+          ]
+        },
+        "strengthLb": 4
+      },
+      {
+        "material": "mono",
+        "length": 75,
+        "unit": "m",
+        "sourceUrl": "https://fish.shimano.com/ja-JP/product/reel/hanyouspinning/a075f00003u1dmbqaa.html",
+        "sourceMarket": "Japan (JDM)",
+        "originalPrinted": {
+          "unit": "lb/m",
+          "tuple": [
+            5,
+            75
+          ]
+        },
+        "strengthLb": 5
+      },
+      {
+        "material": "mono",
+        "length": 145,
+        "unit": "m",
+        "sourceUrl": "https://fish.shimano.com/ja-JP/product/reel/hanyouspinning/a075f00003u1dmbqaa.html",
+        "sourceMarket": "Japan (JDM)",
+        "originalPrinted": {
+          "unit": "mm/m",
+          "tuple": [
+            0.14,
+            145
+          ]
+        },
+        "diameterMm": 0.14
+      },
+      {
+        "material": "mono",
+        "length": 105,
+        "unit": "m",
+        "sourceUrl": "https://fish.shimano.com/ja-JP/product/reel/hanyouspinning/a075f00003u1dmbqaa.html",
+        "sourceMarket": "Japan (JDM)",
+        "originalPrinted": {
+          "unit": "mm/m",
+          "tuple": [
+            0.16,
+            105
+          ]
+        },
+        "diameterMm": 0.16
+      },
+      {
+        "material": "mono",
+        "length": 80,
+        "unit": "m",
+        "sourceUrl": "https://fish.shimano.com/ja-JP/product/reel/hanyouspinning/a075f00003u1dmbqaa.html",
+        "sourceMarket": "Japan (JDM)",
+        "originalPrinted": {
+          "unit": "mm/m",
+          "tuple": [
+            0.18,
+            80
+          ]
+        },
+        "diameterMm": 0.18
+      },
+      {
+        "material": "fluorocarbon",
+        "length": 110,
+        "unit": "m",
+        "sourceUrl": "https://fish.shimano.com/ja-JP/product/reel/hanyouspinning/a075f00003u1dmbqaa.html",
+        "sourceMarket": "Japan (JDM)",
+        "originalPrinted": {
+          "unit": "lb/m",
+          "tuple": [
+            3,
+            110
+          ]
+        },
+        "strengthLb": 3
+      },
+      {
+        "material": "fluorocarbon",
+        "length": 85,
+        "unit": "m",
+        "sourceUrl": "https://fish.shimano.com/ja-JP/product/reel/hanyouspinning/a075f00003u1dmbqaa.html",
+        "sourceMarket": "Japan (JDM)",
+        "originalPrinted": {
+          "unit": "lb/m",
+          "tuple": [
+            4,
+            85
+          ]
+        },
+        "strengthLb": 4
+      },
+      {
+        "material": "fluorocarbon",
+        "length": 65,
+        "unit": "m",
+        "sourceUrl": "https://fish.shimano.com/ja-JP/product/reel/hanyouspinning/a075f00003u1dmbqaa.html",
+        "sourceMarket": "Japan (JDM)",
+        "originalPrinted": {
+          "unit": "lb/m",
+          "tuple": [
+            5,
+            65
+          ]
+        },
+        "strengthLb": 5
+      },
+      {
+        "material": "braid",
+        "length": 150,
+        "unit": "m",
+        "sourceUrl": "https://fish.shimano.com/ja-JP/product/reel/hanyouspinning/a075f00003u1dmbqaa.html",
+        "sourceMarket": "Japan (JDM)",
+        "originalPrinted": {
+          "unit": "PE#/m",
+          "tuple": [
+            0.6,
+            150
+          ]
+        },
+        "peNumber": 0.6
+      },
+      {
+        "material": "braid",
+        "length": 110,
+        "unit": "m",
+        "sourceUrl": "https://fish.shimano.com/ja-JP/product/reel/hanyouspinning/a075f00003u1dmbqaa.html",
+        "sourceMarket": "Japan (JDM)",
+        "originalPrinted": {
+          "unit": "PE#/m",
+          "tuple": [
+            0.8,
+            110
+          ]
+        },
+        "peNumber": 0.8
+      },
+      {
+        "material": "braid",
+        "length": 80,
+        "unit": "m",
+        "sourceUrl": "https://fish.shimano.com/ja-JP/product/reel/hanyouspinning/a075f00003u1dmbqaa.html",
+        "sourceMarket": "Japan (JDM)",
+        "originalPrinted": {
+          "unit": "PE#/m",
+          "tuple": [
+            1,
+            80
+          ]
+        },
+        "peNumber": 1
+      }
+    ],
+    "spec_verification_sources": [
+      "https://fish.shimano.com/ja-JP/product/reel/hanyouspinning/a075f00003u1dmbqaa.html"
+    ],
+    "original_published_specs": {
+      "header": [
+        "品番",
+        "ギア比",
+        "実用ドラグ力(Kg)",
+        "最大ドラグ力(Kg)",
+        "自重(g)",
+        "スプール 径(ｍｍ)/ストローク(ｍｍ)",
+        "糸巻量ナイロン(lb-m)",
+        "糸巻量ナイロン(mm-m)",
+        "糸巻量フロロ(lb-m)",
+        "糸巻量PE(号-m)",
+        "最大巻上長(cm/ハンドル1回転)",
+        "ハンドル長さ(mm)",
+        "ベアリング数BB/ローラ―",
+        "夢屋スプールタイプ",
+        "夢屋ハンドルノブタイプ",
+        "夢屋ハンドルタイプ",
+        "夢屋ハンドルスクリューキャップタイプ",
+        "夢屋リールスタンドタイプ",
+        "本体価格(円)",
+        "商品コード",
+        "JANコード"
+      ],
+      "row": [
+        "C2000S",
+        "5.1",
+        "1",
+        "3",
+        "155",
+        "43/13.5",
+        "3-125, 4-100, 5-75",
+        "0.14-145, 0.16-105, 0.18-80",
+        "3-110, 4-85, 5-65",
+        "0.6-150, 0.8-110, 1-80",
+        "69",
+        "45",
+        "9/1",
+        "S-27",
+        "A",
+        "H-10",
+        "HC-1",
+        "C",
+        "39,200円",
+        "046550",
+        "4969363046550"
+      ]
+    },
+    "manufacturer_capacity_ratings": [
+      {
+        "id": "diam-114fe57cfa210f0b4e827953",
+        "reel_id": "shimano-23-cardiff-xr-c2000s-046550",
+        "material": "mono",
+        "original": {
+          "diameter": {
+            "value": 0.14,
+            "unit": "mm"
+          },
+          "capacity": {
+            "value": 145,
+            "unit": "m"
+          }
+        },
+        "normalized": {
+          "diameter_mm": 0.14,
+          "capacity_meters": 145
+        },
+        "verification_status": "verified_source",
+        "calculation_eligible": true,
+        "evidence_file": "data/reel-diameter-evidence.json",
+        "source_url": "https://fish.shimano.com/ja-JP/product/reel/hanyouspinning/a075f00003u1dmbqaa.html"
+      },
+      {
+        "id": "diam-8829fdcc3a6febc8cba02652",
+        "reel_id": "shimano-23-cardiff-xr-c2000s-046550",
+        "material": "mono",
+        "original": {
+          "diameter": {
+            "value": 0.16,
+            "unit": "mm"
+          },
+          "capacity": {
+            "value": 105,
+            "unit": "m"
+          }
+        },
+        "normalized": {
+          "diameter_mm": 0.16,
+          "capacity_meters": 105
+        },
+        "verification_status": "verified_source",
+        "calculation_eligible": true,
+        "evidence_file": "data/reel-diameter-evidence.json",
+        "source_url": "https://fish.shimano.com/ja-JP/product/reel/hanyouspinning/a075f00003u1dmbqaa.html"
+      },
+      {
+        "id": "diam-b0c56aac2d15b92581d3fc5c",
+        "reel_id": "shimano-23-cardiff-xr-c2000s-046550",
+        "material": "mono",
+        "original": {
+          "diameter": {
+            "value": 0.18,
+            "unit": "mm"
+          },
+          "capacity": {
+            "value": 80,
+            "unit": "m"
+          }
+        },
+        "normalized": {
+          "diameter_mm": 0.18,
+          "capacity_meters": 80
+        },
+        "verification_status": "verified_source",
+        "calculation_eligible": true,
+        "evidence_file": "data/reel-diameter-evidence.json",
+        "source_url": "https://fish.shimano.com/ja-JP/product/reel/hanyouspinning/a075f00003u1dmbqaa.html"
+      }
+    ]
+  },
+  {
+    "id": "shimano-23-cardiff-xr-c2000shg-046567",
+    "brand": "Shimano",
+    "model": "23 Cardiff XR",
+    "sku": "046567",
+    "manufacturer_sku": "046567",
+    "size_label": "C2000SHG",
+    "size_class": "2000",
+    "recommendation_size_class": 2000,
+    "reel_type": "Spinning reel",
+    "retrieve_hand": "Reversible",
+    "capacity_yards": 109.36132983377078,
+    "rated_line_lb": 4,
+    "rated_line_diameter_in": 0.008,
+    "spool_space": 0.006999,
+    "capacity_options": [
+      {
+        "lb": 3,
+        "yards": 136.70166229221348,
+        "diameter_in": 0.007,
+        "spool_space": 0.006698,
+        "raw": "3-136.7"
+      },
+      {
+        "lb": 4,
+        "yards": 109.36132983377078,
+        "diameter_in": 0.008,
+        "spool_space": 0.006999,
+        "raw": "4-109.36"
+      },
+      {
+        "lb": 5,
+        "yards": 82.02099737532808,
+        "diameter_in": 0.00875,
+        "spool_space": 0.00628,
+        "raw": "5-82.02"
+      }
+    ],
+    "capacity_note": "3-125 m, 4-100 m, 5-75 m",
+    "braid_capacity_note": "PE 0.6-150 m, PE 0.8-110 m, PE 1-80 m",
+    "capacity_status": "ready",
+    "capacity_data_source": "Exact-model manufacturer specifications",
+    "source_url": "https://fish.shimano.com/ja-JP/product/reel/hanyouspinning/a075f00003u1dmbqaa.html",
+    "source_file": "research/next-batch-2026-12-10/reels-enriched.json",
+    "data_warnings": [],
+    "gear_ratio": "6.1:1",
+    "max_drag_lb": 6.61,
+    "weight_oz": 5.47,
+    "line_retrieve_in": 32.28,
+    "bearings": "9/1",
+    "reelcalc_recommended_braid": "6-10 lb braid",
+    "reelcalc_recommended_mono_fluoro": "3-5 lb mono/fluoro",
+    "reelcalc_use_case": "Freshwater trout, stream minnows, area-trout lures",
+    "market_region": "JDM",
+    "source_market_notes": "Japan (JDM)",
+    "spec_date_checked": "2026-12-10",
+    "spec_verification_status": "manufacturer_verified",
+    "reference_diameter_provenance": "estimated",
+    "notes": "Preserve independent nylon-diameter and fluorocarbon ratings; keep leading zero in product code.",
+    "search_text": "shimano 23 cardiff xr c2000shg 046567 freshwater trout, stream minnows, area-trout lures japan (jdm)",
+    "release_year": 2023,
+    "jan": "4969363046567",
+    "published_capacity_ratings": [
+      {
+        "material": "mono",
+        "length": 125,
+        "unit": "m",
+        "sourceUrl": "https://fish.shimano.com/ja-JP/product/reel/hanyouspinning/a075f00003u1dmbqaa.html",
+        "sourceMarket": "Japan (JDM)",
+        "originalPrinted": {
+          "unit": "lb/m",
+          "tuple": [
+            3,
+            125
+          ]
+        },
+        "strengthLb": 3
+      },
+      {
+        "material": "mono",
+        "length": 100,
+        "unit": "m",
+        "sourceUrl": "https://fish.shimano.com/ja-JP/product/reel/hanyouspinning/a075f00003u1dmbqaa.html",
+        "sourceMarket": "Japan (JDM)",
+        "originalPrinted": {
+          "unit": "lb/m",
+          "tuple": [
+            4,
+            100
+          ]
+        },
+        "strengthLb": 4
+      },
+      {
+        "material": "mono",
+        "length": 75,
+        "unit": "m",
+        "sourceUrl": "https://fish.shimano.com/ja-JP/product/reel/hanyouspinning/a075f00003u1dmbqaa.html",
+        "sourceMarket": "Japan (JDM)",
+        "originalPrinted": {
+          "unit": "lb/m",
+          "tuple": [
+            5,
+            75
+          ]
+        },
+        "strengthLb": 5
+      },
+      {
+        "material": "mono",
+        "length": 145,
+        "unit": "m",
+        "sourceUrl": "https://fish.shimano.com/ja-JP/product/reel/hanyouspinning/a075f00003u1dmbqaa.html",
+        "sourceMarket": "Japan (JDM)",
+        "originalPrinted": {
+          "unit": "mm/m",
+          "tuple": [
+            0.14,
+            145
+          ]
+        },
+        "diameterMm": 0.14
+      },
+      {
+        "material": "mono",
+        "length": 105,
+        "unit": "m",
+        "sourceUrl": "https://fish.shimano.com/ja-JP/product/reel/hanyouspinning/a075f00003u1dmbqaa.html",
+        "sourceMarket": "Japan (JDM)",
+        "originalPrinted": {
+          "unit": "mm/m",
+          "tuple": [
+            0.16,
+            105
+          ]
+        },
+        "diameterMm": 0.16
+      },
+      {
+        "material": "mono",
+        "length": 80,
+        "unit": "m",
+        "sourceUrl": "https://fish.shimano.com/ja-JP/product/reel/hanyouspinning/a075f00003u1dmbqaa.html",
+        "sourceMarket": "Japan (JDM)",
+        "originalPrinted": {
+          "unit": "mm/m",
+          "tuple": [
+            0.18,
+            80
+          ]
+        },
+        "diameterMm": 0.18
+      },
+      {
+        "material": "fluorocarbon",
+        "length": 110,
+        "unit": "m",
+        "sourceUrl": "https://fish.shimano.com/ja-JP/product/reel/hanyouspinning/a075f00003u1dmbqaa.html",
+        "sourceMarket": "Japan (JDM)",
+        "originalPrinted": {
+          "unit": "lb/m",
+          "tuple": [
+            3,
+            110
+          ]
+        },
+        "strengthLb": 3
+      },
+      {
+        "material": "fluorocarbon",
+        "length": 85,
+        "unit": "m",
+        "sourceUrl": "https://fish.shimano.com/ja-JP/product/reel/hanyouspinning/a075f00003u1dmbqaa.html",
+        "sourceMarket": "Japan (JDM)",
+        "originalPrinted": {
+          "unit": "lb/m",
+          "tuple": [
+            4,
+            85
+          ]
+        },
+        "strengthLb": 4
+      },
+      {
+        "material": "fluorocarbon",
+        "length": 65,
+        "unit": "m",
+        "sourceUrl": "https://fish.shimano.com/ja-JP/product/reel/hanyouspinning/a075f00003u1dmbqaa.html",
+        "sourceMarket": "Japan (JDM)",
+        "originalPrinted": {
+          "unit": "lb/m",
+          "tuple": [
+            5,
+            65
+          ]
+        },
+        "strengthLb": 5
+      },
+      {
+        "material": "braid",
+        "length": 150,
+        "unit": "m",
+        "sourceUrl": "https://fish.shimano.com/ja-JP/product/reel/hanyouspinning/a075f00003u1dmbqaa.html",
+        "sourceMarket": "Japan (JDM)",
+        "originalPrinted": {
+          "unit": "PE#/m",
+          "tuple": [
+            0.6,
+            150
+          ]
+        },
+        "peNumber": 0.6
+      },
+      {
+        "material": "braid",
+        "length": 110,
+        "unit": "m",
+        "sourceUrl": "https://fish.shimano.com/ja-JP/product/reel/hanyouspinning/a075f00003u1dmbqaa.html",
+        "sourceMarket": "Japan (JDM)",
+        "originalPrinted": {
+          "unit": "PE#/m",
+          "tuple": [
+            0.8,
+            110
+          ]
+        },
+        "peNumber": 0.8
+      },
+      {
+        "material": "braid",
+        "length": 80,
+        "unit": "m",
+        "sourceUrl": "https://fish.shimano.com/ja-JP/product/reel/hanyouspinning/a075f00003u1dmbqaa.html",
+        "sourceMarket": "Japan (JDM)",
+        "originalPrinted": {
+          "unit": "PE#/m",
+          "tuple": [
+            1,
+            80
+          ]
+        },
+        "peNumber": 1
+      }
+    ],
+    "spec_verification_sources": [
+      "https://fish.shimano.com/ja-JP/product/reel/hanyouspinning/a075f00003u1dmbqaa.html"
+    ],
+    "original_published_specs": {
+      "header": [
+        "品番",
+        "ギア比",
+        "実用ドラグ力(Kg)",
+        "最大ドラグ力(Kg)",
+        "自重(g)",
+        "スプール 径(ｍｍ)/ストローク(ｍｍ)",
+        "糸巻量ナイロン(lb-m)",
+        "糸巻量ナイロン(mm-m)",
+        "糸巻量フロロ(lb-m)",
+        "糸巻量PE(号-m)",
+        "最大巻上長(cm/ハンドル1回転)",
+        "ハンドル長さ(mm)",
+        "ベアリング数BB/ローラ―",
+        "夢屋スプールタイプ",
+        "夢屋ハンドルノブタイプ",
+        "夢屋ハンドルタイプ",
+        "夢屋ハンドルスクリューキャップタイプ",
+        "夢屋リールスタンドタイプ",
+        "本体価格(円)",
+        "商品コード",
+        "JANコード"
+      ],
+      "row": [
+        "C2000SHG",
+        "6.1",
+        "1",
+        "3",
+        "155",
+        "43/13.5",
+        "3-125, 4-100, 5-75",
+        "0.14-145, 0.16-105, 0.18-80",
+        "3-110, 4-85, 5-65",
+        "0.6-150, 0.8-110, 1-80",
+        "82",
+        "45",
+        "9/1",
+        "S-27",
+        "A",
+        "H-10",
+        "HC-1",
+        "C",
+        "39,200円",
+        "046567",
+        "4969363046567"
+      ]
+    },
+    "manufacturer_capacity_ratings": [
+      {
+        "id": "diam-2080767ad10db102fa6a60df",
+        "reel_id": "shimano-23-cardiff-xr-c2000shg-046567",
+        "material": "mono",
+        "original": {
+          "diameter": {
+            "value": 0.14,
+            "unit": "mm"
+          },
+          "capacity": {
+            "value": 145,
+            "unit": "m"
+          }
+        },
+        "normalized": {
+          "diameter_mm": 0.14,
+          "capacity_meters": 145
+        },
+        "verification_status": "verified_source",
+        "calculation_eligible": true,
+        "evidence_file": "data/reel-diameter-evidence.json",
+        "source_url": "https://fish.shimano.com/ja-JP/product/reel/hanyouspinning/a075f00003u1dmbqaa.html"
+      },
+      {
+        "id": "diam-d87979b6654358b27df57e61",
+        "reel_id": "shimano-23-cardiff-xr-c2000shg-046567",
+        "material": "mono",
+        "original": {
+          "diameter": {
+            "value": 0.16,
+            "unit": "mm"
+          },
+          "capacity": {
+            "value": 105,
+            "unit": "m"
+          }
+        },
+        "normalized": {
+          "diameter_mm": 0.16,
+          "capacity_meters": 105
+        },
+        "verification_status": "verified_source",
+        "calculation_eligible": true,
+        "evidence_file": "data/reel-diameter-evidence.json",
+        "source_url": "https://fish.shimano.com/ja-JP/product/reel/hanyouspinning/a075f00003u1dmbqaa.html"
+      },
+      {
+        "id": "diam-4cd9832d26d9bdf7a8b7891b",
+        "reel_id": "shimano-23-cardiff-xr-c2000shg-046567",
+        "material": "mono",
+        "original": {
+          "diameter": {
+            "value": 0.18,
+            "unit": "mm"
+          },
+          "capacity": {
+            "value": 80,
+            "unit": "m"
+          }
+        },
+        "normalized": {
+          "diameter_mm": 0.18,
+          "capacity_meters": 80
+        },
+        "verification_status": "verified_source",
+        "calculation_eligible": true,
+        "evidence_file": "data/reel-diameter-evidence.json",
+        "source_url": "https://fish.shimano.com/ja-JP/product/reel/hanyouspinning/a075f00003u1dmbqaa.html"
+      }
+    ]
+  },
+  {
+    "id": "shimano-26-soare-bb-500spg-049940",
+    "brand": "Shimano",
+    "model": "26 Soare BB",
+    "sku": "049940",
+    "manufacturer_sku": "049940",
+    "size_label": "500SPG",
+    "size_class": "500",
+    "recommendation_size_class": 500,
+    "reel_type": "Spinning reel",
+    "retrieve_hand": "Reversible",
+    "capacity_yards": 109.36132983377078,
+    "rated_line_lb": 2.5,
+    "rated_line_diameter_in": 0.006500000000000001,
+    "spool_space": 0.004621,
+    "capacity_options": [
+      {
+        "lb": 2,
+        "yards": 125.76552930883639,
+        "diameter_in": 0.006,
+        "spool_space": 0.004528,
+        "raw": "2-125.77"
+      },
+      {
+        "lb": 2.5,
+        "yards": 109.36132983377078,
+        "diameter_in": 0.006500000000000001,
+        "spool_space": 0.004621,
+        "raw": "2.5-109.36"
+      },
+      {
+        "lb": 3,
+        "yards": 76.55293088363955,
+        "diameter_in": 0.007,
+        "spool_space": 0.003751,
+        "raw": "3-76.55"
+      }
+    ],
+    "capacity_note": "2-115 m, 2.5-100 m, 3-70 m",
+    "braid_capacity_note": "PE 0.3-140 m, PE 0.4-100 m, PE 0.6-80 m",
+    "capacity_status": "ready",
+    "capacity_data_source": "Exact-model manufacturer specifications",
+    "source_url": "https://fish.shimano.com/ja-JP/product/reel/hanyouspinning/a075f00004dgnmqqap.html",
+    "source_file": "research/next-batch-2026-12-10/reels-enriched.json",
+    "data_warnings": [],
+    "gear_ratio": "4.7:1",
+    "max_drag_lb": 6.61,
+    "weight_oz": 5.29,
+    "line_retrieve_in": 22.83,
+    "bearings": "4/1",
+    "reelcalc_recommended_braid": "4-8 lb braid",
+    "reelcalc_recommended_mono_fluoro": "2-3 lb mono/fluoro",
+    "reelcalc_use_case": "Light saltwater, ajing, mebaru and small jighead fishing",
+    "market_region": "JDM",
+    "source_market_notes": "Japan (JDM)",
+    "spec_date_checked": "2026-12-10",
+    "spec_verification_status": "manufacturer_verified",
+    "reference_diameter_provenance": "estimated",
+    "notes": "Light-salt shallow-spool model. PE ratings retained without inventing a numeric diameter; leading zero retained.",
+    "search_text": "shimano 26 soare bb 500spg 049940 light saltwater, ajing, mebaru and small jighead fishing japan (jdm)",
+    "release_year": 2026,
+    "jan": "4969363049940",
+    "published_capacity_ratings": [
+      {
+        "material": "mono",
+        "length": 115,
+        "unit": "m",
+        "sourceUrl": "https://fish.shimano.com/ja-JP/product/reel/hanyouspinning/a075f00004dgnmqqap.html",
+        "sourceMarket": "Japan (JDM)",
+        "originalPrinted": {
+          "unit": "lb/m",
+          "tuple": [
+            2,
+            115
+          ]
+        },
+        "strengthLb": 2
+      },
+      {
+        "material": "mono",
+        "length": 100,
+        "unit": "m",
+        "sourceUrl": "https://fish.shimano.com/ja-JP/product/reel/hanyouspinning/a075f00004dgnmqqap.html",
+        "sourceMarket": "Japan (JDM)",
+        "originalPrinted": {
+          "unit": "lb/m",
+          "tuple": [
+            2.5,
+            100
+          ]
+        },
+        "strengthLb": 2.5
+      },
+      {
+        "material": "mono",
+        "length": 70,
+        "unit": "m",
+        "sourceUrl": "https://fish.shimano.com/ja-JP/product/reel/hanyouspinning/a075f00004dgnmqqap.html",
+        "sourceMarket": "Japan (JDM)",
+        "originalPrinted": {
+          "unit": "lb/m",
+          "tuple": [
+            3,
+            70
+          ]
+        },
+        "strengthLb": 3
+      },
+      {
+        "material": "braid",
+        "length": 140,
+        "unit": "m",
+        "sourceUrl": "https://fish.shimano.com/ja-JP/product/reel/hanyouspinning/a075f00004dgnmqqap.html",
+        "sourceMarket": "Japan (JDM)",
+        "originalPrinted": {
+          "unit": "PE#/m",
+          "tuple": [
+            0.3,
+            140
+          ]
+        },
+        "peNumber": 0.3
+      },
+      {
+        "material": "braid",
+        "length": 100,
+        "unit": "m",
+        "sourceUrl": "https://fish.shimano.com/ja-JP/product/reel/hanyouspinning/a075f00004dgnmqqap.html",
+        "sourceMarket": "Japan (JDM)",
+        "originalPrinted": {
+          "unit": "PE#/m",
+          "tuple": [
+            0.4,
+            100
+          ]
+        },
+        "peNumber": 0.4
+      },
+      {
+        "material": "braid",
+        "length": 80,
+        "unit": "m",
+        "sourceUrl": "https://fish.shimano.com/ja-JP/product/reel/hanyouspinning/a075f00004dgnmqqap.html",
+        "sourceMarket": "Japan (JDM)",
+        "originalPrinted": {
+          "unit": "PE#/m",
+          "tuple": [
+            0.6,
+            80
+          ]
+        },
+        "peNumber": 0.6
+      },
+      {
+        "material": "fluorocarbon",
+        "length": 90,
+        "unit": "m",
+        "sourceUrl": "https://fish.shimano.com/ja-JP/product/reel/hanyouspinning/a075f00004dgnmqqap.html",
+        "sourceMarket": "Japan (JDM)",
+        "originalPrinted": {
+          "unit": "lb/m",
+          "tuple": [
+            2,
+            90
+          ]
+        },
+        "strengthLb": 2
+      },
+      {
+        "material": "fluorocarbon",
+        "length": 80,
+        "unit": "m",
+        "sourceUrl": "https://fish.shimano.com/ja-JP/product/reel/hanyouspinning/a075f00004dgnmqqap.html",
+        "sourceMarket": "Japan (JDM)",
+        "originalPrinted": {
+          "unit": "lb/m",
+          "tuple": [
+            2.5,
+            80
+          ]
+        },
+        "strengthLb": 2.5
+      },
+      {
+        "material": "fluorocarbon",
+        "length": 65,
+        "unit": "m",
+        "sourceUrl": "https://fish.shimano.com/ja-JP/product/reel/hanyouspinning/a075f00004dgnmqqap.html",
+        "sourceMarket": "Japan (JDM)",
+        "originalPrinted": {
+          "unit": "lb/m",
+          "tuple": [
+            3,
+            65
+          ]
+        },
+        "strengthLb": 3
+      }
+    ],
+    "spec_verification_sources": [
+      "https://fish.shimano.com/ja-JP/product/reel/hanyouspinning/a075f00004dgnmqqap.html"
+    ],
+    "original_published_specs": {
+      "header": [
+        "品番",
+        "ギア比",
+        "実用ドラグ力(Kg)",
+        "最大ドラグ力(Kg)",
+        "自重(g)",
+        "スプール 径(ｍｍ)/ストローク(ｍｍ)",
+        "糸巻量ナイロン(lb-m)",
+        "糸巻量フロロ(lb-m)",
+        "糸巻量PE(号-m)",
+        "最大巻上長(cm/ハンドル1回転)",
+        "ハンドル長さ(mm)",
+        "ベアリング数BB/ローラ―",
+        "夢屋ハンドルノブタイプ",
+        "夢屋ハンドルタイプ",
+        "夢屋ハンドルスクリューキャップタイプ",
+        "夢屋リールスタンドタイプ",
+        "本体価格(円)",
+        "商品コード",
+        "JANコード"
+      ],
+      "row": [
+        "500SPG",
+        "4.7",
+        "1",
+        "3",
+        "150",
+        "39.5/8",
+        "2-115, 2.5-100, 3-70",
+        "2-90, 2.5-80, 3-65",
+        "0.3-140, 0.4-100, 0.6-80",
+        "58",
+        "45",
+        "4/1",
+        "A",
+        "H-10",
+        "HC-1",
+        "C",
+        "20,500円",
+        "049940",
+        "4969363049940"
+      ]
+    }
+  },
+  {
+    "id": "shimano-26-soare-bb-c2000sshg-049964",
+    "brand": "Shimano",
+    "model": "26 Soare BB",
+    "sku": "049964",
+    "manufacturer_sku": "049964",
+    "size_label": "C2000SSHG",
+    "size_class": "2000",
+    "recommendation_size_class": 2000,
+    "reel_type": "Spinning reel",
+    "retrieve_hand": "Reversible",
+    "capacity_yards": 109.36132983377078,
+    "rated_line_lb": 3,
+    "rated_line_diameter_in": 0.007,
+    "spool_space": 0.005359,
+    "capacity_options": [
+      {
+        "lb": 2.5,
+        "yards": 153.1058617672791,
+        "diameter_in": 0.006500000000000001,
+        "spool_space": 0.006469,
+        "raw": "2.5-153.11"
+      },
+      {
+        "lb": 3,
+        "yards": 109.36132983377078,
+        "diameter_in": 0.007,
+        "spool_space": 0.005359,
+        "raw": "3-109.36"
+      },
+      {
+        "lb": 4,
+        "yards": 98.4251968503937,
+        "diameter_in": 0.008,
+        "spool_space": 0.006299,
+        "raw": "4-98.43"
+      }
+    ],
+    "capacity_note": "2.5-140 m, 3-100 m, 4-90 m",
+    "braid_capacity_note": "PE 0.6-140 m, PE 0.8-100 m, PE 1-70 m",
+    "capacity_status": "ready",
+    "capacity_data_source": "Exact-model manufacturer specifications",
+    "source_url": "https://fish.shimano.com/ja-JP/product/reel/hanyouspinning/a075f00004dgnmqqap.html",
+    "source_file": "research/next-batch-2026-12-10/reels-enriched.json",
+    "data_warnings": [],
+    "gear_ratio": "6:1",
+    "max_drag_lb": 6.61,
+    "weight_oz": 6.35,
+    "line_retrieve_in": 31.89,
+    "bearings": "5/1",
+    "reelcalc_recommended_braid": "4-8 lb braid",
+    "reelcalc_recommended_mono_fluoro": "2-4 lb mono/fluoro",
+    "reelcalc_use_case": "Light saltwater, ajing, mebaru and small jighead fishing",
+    "market_region": "JDM",
+    "source_market_notes": "Japan (JDM)",
+    "spec_date_checked": "2026-12-10",
+    "spec_verification_status": "manufacturer_verified",
+    "reference_diameter_provenance": "estimated",
+    "notes": "Light-salt shallow-spool model. PE ratings retained without inventing a numeric diameter; leading zero retained.",
+    "search_text": "shimano 26 soare bb c2000sshg 049964 light saltwater, ajing, mebaru and small jighead fishing japan (jdm)",
+    "release_year": 2026,
+    "jan": "4969363049964",
+    "published_capacity_ratings": [
+      {
+        "material": "mono",
+        "length": 140,
+        "unit": "m",
+        "sourceUrl": "https://fish.shimano.com/ja-JP/product/reel/hanyouspinning/a075f00004dgnmqqap.html",
+        "sourceMarket": "Japan (JDM)",
+        "originalPrinted": {
+          "unit": "lb/m",
+          "tuple": [
+            2.5,
+            140
+          ]
+        },
+        "strengthLb": 2.5
+      },
+      {
+        "material": "mono",
+        "length": 100,
+        "unit": "m",
+        "sourceUrl": "https://fish.shimano.com/ja-JP/product/reel/hanyouspinning/a075f00004dgnmqqap.html",
+        "sourceMarket": "Japan (JDM)",
+        "originalPrinted": {
+          "unit": "lb/m",
+          "tuple": [
+            3,
+            100
+          ]
+        },
+        "strengthLb": 3
+      },
+      {
+        "material": "mono",
+        "length": 90,
+        "unit": "m",
+        "sourceUrl": "https://fish.shimano.com/ja-JP/product/reel/hanyouspinning/a075f00004dgnmqqap.html",
+        "sourceMarket": "Japan (JDM)",
+        "originalPrinted": {
+          "unit": "lb/m",
+          "tuple": [
+            4,
+            90
+          ]
+        },
+        "strengthLb": 4
+      },
+      {
+        "material": "braid",
+        "length": 140,
+        "unit": "m",
+        "sourceUrl": "https://fish.shimano.com/ja-JP/product/reel/hanyouspinning/a075f00004dgnmqqap.html",
+        "sourceMarket": "Japan (JDM)",
+        "originalPrinted": {
+          "unit": "PE#/m",
+          "tuple": [
+            0.6,
+            140
+          ]
+        },
+        "peNumber": 0.6
+      },
+      {
+        "material": "braid",
+        "length": 100,
+        "unit": "m",
+        "sourceUrl": "https://fish.shimano.com/ja-JP/product/reel/hanyouspinning/a075f00004dgnmqqap.html",
+        "sourceMarket": "Japan (JDM)",
+        "originalPrinted": {
+          "unit": "PE#/m",
+          "tuple": [
+            0.8,
+            100
+          ]
+        },
+        "peNumber": 0.8
+      },
+      {
+        "material": "braid",
+        "length": 70,
+        "unit": "m",
+        "sourceUrl": "https://fish.shimano.com/ja-JP/product/reel/hanyouspinning/a075f00004dgnmqqap.html",
+        "sourceMarket": "Japan (JDM)",
+        "originalPrinted": {
+          "unit": "PE#/m",
+          "tuple": [
+            1,
+            70
+          ]
+        },
+        "peNumber": 1
+      },
+      {
+        "material": "fluorocarbon",
+        "length": 170,
+        "unit": "m",
+        "sourceUrl": "https://fish.shimano.com/ja-JP/product/reel/hanyouspinning/a075f00004dgnmqqap.html",
+        "sourceMarket": "Japan (JDM)",
+        "originalPrinted": {
+          "unit": "lb/m",
+          "tuple": [
+            2,
+            170
+          ]
+        },
+        "strengthLb": 2
+      },
+      {
+        "material": "fluorocarbon",
+        "length": 95,
+        "unit": "m",
+        "sourceUrl": "https://fish.shimano.com/ja-JP/product/reel/hanyouspinning/a075f00004dgnmqqap.html",
+        "sourceMarket": "Japan (JDM)",
+        "originalPrinted": {
+          "unit": "lb/m",
+          "tuple": [
+            3,
+            95
+          ]
+        },
+        "strengthLb": 3
+      },
+      {
+        "material": "fluorocarbon",
+        "length": 75,
+        "unit": "m",
+        "sourceUrl": "https://fish.shimano.com/ja-JP/product/reel/hanyouspinning/a075f00004dgnmqqap.html",
+        "sourceMarket": "Japan (JDM)",
+        "originalPrinted": {
+          "unit": "lb/m",
+          "tuple": [
+            4,
+            75
+          ]
+        },
+        "strengthLb": 4
+      }
+    ],
+    "spec_verification_sources": [
+      "https://fish.shimano.com/ja-JP/product/reel/hanyouspinning/a075f00004dgnmqqap.html"
+    ],
+    "original_published_specs": {
+      "header": [
+        "品番",
+        "ギア比",
+        "実用ドラグ力(Kg)",
+        "最大ドラグ力(Kg)",
+        "自重(g)",
+        "スプール 径(ｍｍ)/ストローク(ｍｍ)",
+        "糸巻量ナイロン(lb-m)",
+        "糸巻量フロロ(lb-m)",
+        "糸巻量PE(号-m)",
+        "最大巻上長(cm/ハンドル1回転)",
+        "ハンドル長さ(mm)",
+        "ベアリング数BB/ローラ―",
+        "夢屋ハンドルノブタイプ",
+        "夢屋ハンドルタイプ",
+        "夢屋ハンドルスクリューキャップタイプ",
+        "夢屋リールスタンドタイプ",
+        "本体価格(円)",
+        "商品コード",
+        "JANコード"
+      ],
+      "row": [
+        "C2000SSHG",
+        "6",
+        "1",
+        "3",
+        "180",
+        "43/13.5",
+        "2.5-140, 3-100, 4-90",
+        "2-170, 3-95, 4-75",
+        "0.6-140, 0.8-100, 1-70",
+        "81",
+        "45",
+        "5/1",
+        "A",
+        "H-10",
+        "HC-3",
+        "C, D",
+        "21,500円",
+        "049964",
+        "4969363049964"
+      ]
+    }
+  },
+  {
+    "id": "shimano-26-soare-bb-c2000sspg-049957",
+    "brand": "Shimano",
+    "model": "26 Soare BB",
+    "sku": "049957",
+    "manufacturer_sku": "049957",
+    "size_label": "C2000SSPG",
+    "size_class": "2000",
+    "recommendation_size_class": 2000,
+    "reel_type": "Spinning reel",
+    "retrieve_hand": "Reversible",
+    "capacity_yards": 109.36132983377078,
+    "rated_line_lb": 3,
+    "rated_line_diameter_in": 0.007,
+    "spool_space": 0.005359,
+    "capacity_options": [
+      {
+        "lb": 2.5,
+        "yards": 153.1058617672791,
+        "diameter_in": 0.006500000000000001,
+        "spool_space": 0.006469,
+        "raw": "2.5-153.11"
+      },
+      {
+        "lb": 3,
+        "yards": 109.36132983377078,
+        "diameter_in": 0.007,
+        "spool_space": 0.005359,
+        "raw": "3-109.36"
+      },
+      {
+        "lb": 4,
+        "yards": 98.4251968503937,
+        "diameter_in": 0.008,
+        "spool_space": 0.006299,
+        "raw": "4-98.43"
+      }
+    ],
+    "capacity_note": "2.5-140 m, 3-100 m, 4-90 m",
+    "braid_capacity_note": "PE 0.6-140 m, PE 0.8-100 m, PE 1-70 m",
+    "capacity_status": "ready",
+    "capacity_data_source": "Exact-model manufacturer specifications",
+    "source_url": "https://fish.shimano.com/ja-JP/product/reel/hanyouspinning/a075f00004dgnmqqap.html",
+    "source_file": "research/next-batch-2026-12-10/reels-enriched.json",
+    "data_warnings": [],
+    "gear_ratio": "4.4:1",
+    "max_drag_lb": 6.61,
+    "weight_oz": 6.35,
+    "line_retrieve_in": 23.23,
+    "bearings": "5/1",
+    "reelcalc_recommended_braid": "4-8 lb braid",
+    "reelcalc_recommended_mono_fluoro": "2-4 lb mono/fluoro",
+    "reelcalc_use_case": "Light saltwater, ajing, mebaru and small jighead fishing",
+    "market_region": "JDM",
+    "source_market_notes": "Japan (JDM)",
+    "spec_date_checked": "2026-12-10",
+    "spec_verification_status": "manufacturer_verified",
+    "reference_diameter_provenance": "estimated",
+    "notes": "Light-salt shallow-spool model. PE ratings retained without inventing a numeric diameter; leading zero retained.",
+    "search_text": "shimano 26 soare bb c2000sspg 049957 light saltwater, ajing, mebaru and small jighead fishing japan (jdm)",
+    "release_year": 2026,
+    "jan": "4969363049957",
+    "published_capacity_ratings": [
+      {
+        "material": "mono",
+        "length": 140,
+        "unit": "m",
+        "sourceUrl": "https://fish.shimano.com/ja-JP/product/reel/hanyouspinning/a075f00004dgnmqqap.html",
+        "sourceMarket": "Japan (JDM)",
+        "originalPrinted": {
+          "unit": "lb/m",
+          "tuple": [
+            2.5,
+            140
+          ]
+        },
+        "strengthLb": 2.5
+      },
+      {
+        "material": "mono",
+        "length": 100,
+        "unit": "m",
+        "sourceUrl": "https://fish.shimano.com/ja-JP/product/reel/hanyouspinning/a075f00004dgnmqqap.html",
+        "sourceMarket": "Japan (JDM)",
+        "originalPrinted": {
+          "unit": "lb/m",
+          "tuple": [
+            3,
+            100
+          ]
+        },
+        "strengthLb": 3
+      },
+      {
+        "material": "mono",
+        "length": 90,
+        "unit": "m",
+        "sourceUrl": "https://fish.shimano.com/ja-JP/product/reel/hanyouspinning/a075f00004dgnmqqap.html",
+        "sourceMarket": "Japan (JDM)",
+        "originalPrinted": {
+          "unit": "lb/m",
+          "tuple": [
+            4,
+            90
+          ]
+        },
+        "strengthLb": 4
+      },
+      {
+        "material": "braid",
+        "length": 140,
+        "unit": "m",
+        "sourceUrl": "https://fish.shimano.com/ja-JP/product/reel/hanyouspinning/a075f00004dgnmqqap.html",
+        "sourceMarket": "Japan (JDM)",
+        "originalPrinted": {
+          "unit": "PE#/m",
+          "tuple": [
+            0.6,
+            140
+          ]
+        },
+        "peNumber": 0.6
+      },
+      {
+        "material": "braid",
+        "length": 100,
+        "unit": "m",
+        "sourceUrl": "https://fish.shimano.com/ja-JP/product/reel/hanyouspinning/a075f00004dgnmqqap.html",
+        "sourceMarket": "Japan (JDM)",
+        "originalPrinted": {
+          "unit": "PE#/m",
+          "tuple": [
+            0.8,
+            100
+          ]
+        },
+        "peNumber": 0.8
+      },
+      {
+        "material": "braid",
+        "length": 70,
+        "unit": "m",
+        "sourceUrl": "https://fish.shimano.com/ja-JP/product/reel/hanyouspinning/a075f00004dgnmqqap.html",
+        "sourceMarket": "Japan (JDM)",
+        "originalPrinted": {
+          "unit": "PE#/m",
+          "tuple": [
+            1,
+            70
+          ]
+        },
+        "peNumber": 1
+      },
+      {
+        "material": "fluorocarbon",
+        "length": 170,
+        "unit": "m",
+        "sourceUrl": "https://fish.shimano.com/ja-JP/product/reel/hanyouspinning/a075f00004dgnmqqap.html",
+        "sourceMarket": "Japan (JDM)",
+        "originalPrinted": {
+          "unit": "lb/m",
+          "tuple": [
+            2,
+            170
+          ]
+        },
+        "strengthLb": 2
+      },
+      {
+        "material": "fluorocarbon",
+        "length": 95,
+        "unit": "m",
+        "sourceUrl": "https://fish.shimano.com/ja-JP/product/reel/hanyouspinning/a075f00004dgnmqqap.html",
+        "sourceMarket": "Japan (JDM)",
+        "originalPrinted": {
+          "unit": "lb/m",
+          "tuple": [
+            3,
+            95
+          ]
+        },
+        "strengthLb": 3
+      },
+      {
+        "material": "fluorocarbon",
+        "length": 75,
+        "unit": "m",
+        "sourceUrl": "https://fish.shimano.com/ja-JP/product/reel/hanyouspinning/a075f00004dgnmqqap.html",
+        "sourceMarket": "Japan (JDM)",
+        "originalPrinted": {
+          "unit": "lb/m",
+          "tuple": [
+            4,
+            75
+          ]
+        },
+        "strengthLb": 4
+      }
+    ],
+    "spec_verification_sources": [
+      "https://fish.shimano.com/ja-JP/product/reel/hanyouspinning/a075f00004dgnmqqap.html"
+    ],
+    "original_published_specs": {
+      "header": [
+        "品番",
+        "ギア比",
+        "実用ドラグ力(Kg)",
+        "最大ドラグ力(Kg)",
+        "自重(g)",
+        "スプール 径(ｍｍ)/ストローク(ｍｍ)",
+        "糸巻量ナイロン(lb-m)",
+        "糸巻量フロロ(lb-m)",
+        "糸巻量PE(号-m)",
+        "最大巻上長(cm/ハンドル1回転)",
+        "ハンドル長さ(mm)",
+        "ベアリング数BB/ローラ―",
+        "夢屋ハンドルノブタイプ",
+        "夢屋ハンドルタイプ",
+        "夢屋ハンドルスクリューキャップタイプ",
+        "夢屋リールスタンドタイプ",
+        "本体価格(円)",
+        "商品コード",
+        "JANコード"
+      ],
+      "row": [
+        "C2000SSPG",
+        "4.4",
+        "1",
+        "3",
+        "180",
+        "43/13.5",
+        "2.5-140, 3-100, 4-90",
+        "2-170, 3-95, 4-75",
+        "0.6-140, 0.8-100, 1-70",
+        "59",
+        "45",
+        "5/1",
+        "A",
+        "H-10",
+        "HC-3",
+        "C, D",
+        "21,500円",
+        "049957",
+        "4969363049957"
+      ]
+    }
+  },
+  {
+    "id": "shimano-speedmaster-surf-xt-14000-xtd-spm14000xtd",
+    "brand": "Shimano",
+    "model": "Speedmaster Surf XT",
+    "sku": "SPM14000XTD",
+    "manufacturer_sku": "SPM14000XTD",
+    "size_label": "14000XTD",
+    "size_class": "14000",
+    "recommendation_size_class": 14000,
+    "reel_type": "Spinning reel",
+    "retrieve_hand": "Reversible",
+    "capacity_yards": 440,
+    "rated_line_lb": 16,
+    "rated_line_diameter_in": 0.0156,
+    "spool_space": 0.107078,
+    "capacity_options": [
+      {
+        "lb": 12,
+        "yards": 600,
+        "diameter_in": 0.014,
+        "spool_space": 0.1176,
+        "raw": "12-600"
+      },
+      {
+        "lb": 16,
+        "yards": 440,
+        "diameter_in": 0.0156,
+        "spool_space": 0.107078,
+        "raw": "16-440"
+      },
+      {
+        "lb": 20,
+        "yards": 330,
+        "diameter_in": 0.018,
+        "spool_space": 0.10692,
+        "raw": "20-330"
+      }
+    ],
+    "capacity_note": "12-600, 16-440, 20-330",
+    "braid_capacity_note": "PE 6-350 m, PE 8-250 m, PE 10-200 m",
+    "capacity_status": "ready",
+    "capacity_data_source": "Exact-model manufacturer specifications",
+    "source_url": "https://fish.shimano.com/en-US/product/reels/spinning/surf/a075f00003tn1utqai_t.html",
+    "source_file": "research/next-batch-2026-12-10/reels-enriched.json",
+    "data_warnings": [],
+    "gear_ratio": "4.3:1",
+    "max_drag_lb": 44,
+    "weight_oz": 20.8,
+    "line_retrieve_in": 41,
+    "bearings": "3/1",
+    "reelcalc_recommended_braid": "30-50 lb braid",
+    "reelcalc_recommended_mono_fluoro": "12-20 lb mono",
+    "reelcalc_use_case": "Surf casting, distance casting, beach bait fishing",
+    "market_region": "US",
+    "source_market_notes": "U.S.; exact-SKU UK supplemental chart",
+    "spec_date_checked": "2026-12-10",
+    "spec_verification_status": "manufacturer_verified",
+    "reference_diameter_provenance": "estimated",
+    "notes": "Keep mm/m and lb/yd as independent published rows. PE numbers are not verified diameters. Exact U.S./UK SKU and Shimano product identifier agree; retain UK source market. Do not claim regional spare-spool packages are identical or use reducer capacities.",
+    "search_text": "shimano speedmaster surf xt 14000 xtd spm14000xtd surf casting, distance casting, beach bait fishing u.s.; exact-sku uk supplemental chart",
+    "published_capacity_ratings": [
+      {
+        "material": "mono",
+        "length": 600,
+        "unit": "yd",
+        "sourceUrl": "https://fish.shimano.com/en-US/product/reels/spinning/surf/a075f00003tn1utqai_t.html",
+        "sourceMarket": "U.S.; exact-SKU UK supplemental chart",
+        "originalPrinted": {
+          "unit": "lb/yd",
+          "tuple": [
+            12,
+            600
+          ]
+        },
+        "strengthLb": 12
+      },
+      {
+        "material": "mono",
+        "length": 440,
+        "unit": "yd",
+        "sourceUrl": "https://fish.shimano.com/en-US/product/reels/spinning/surf/a075f00003tn1utqai_t.html",
+        "sourceMarket": "U.S.; exact-SKU UK supplemental chart",
+        "originalPrinted": {
+          "unit": "lb/yd",
+          "tuple": [
+            16,
+            440
+          ]
+        },
+        "strengthLb": 16
+      },
+      {
+        "material": "mono",
+        "length": 330,
+        "unit": "yd",
+        "sourceUrl": "https://fish.shimano.com/en-US/product/reels/spinning/surf/a075f00003tn1utqai_t.html",
+        "sourceMarket": "U.S.; exact-SKU UK supplemental chart",
+        "originalPrinted": {
+          "unit": "lb/yd",
+          "tuple": [
+            20,
+            330
+          ]
+        },
+        "strengthLb": 20
+      },
+      {
+        "material": "mono",
+        "length": 550,
+        "unit": "m",
+        "sourceUrl": "https://fish.shimano.com/en-GB/product/reels/bigpit_carp/a075f00003tn1utqai_t.html",
+        "sourceMarket": "UK",
+        "originalPrinted": {
+          "unit": "mm/m",
+          "tuple": [
+            0.35,
+            550
+          ]
+        },
+        "diameterMm": 0.35
+      },
+      {
+        "material": "mono",
+        "length": 400,
+        "unit": "m",
+        "sourceUrl": "https://fish.shimano.com/en-GB/product/reels/bigpit_carp/a075f00003tn1utqai_t.html",
+        "sourceMarket": "UK",
+        "originalPrinted": {
+          "unit": "mm/m",
+          "tuple": [
+            0.4,
+            400
+          ]
+        },
+        "diameterMm": 0.4
+      },
+      {
+        "material": "mono",
+        "length": 300,
+        "unit": "m",
+        "sourceUrl": "https://fish.shimano.com/en-GB/product/reels/bigpit_carp/a075f00003tn1utqai_t.html",
+        "sourceMarket": "UK",
+        "originalPrinted": {
+          "unit": "mm/m",
+          "tuple": [
+            0.45,
+            300
+          ]
+        },
+        "diameterMm": 0.45
+      },
+      {
+        "material": "braid",
+        "length": 350,
+        "unit": "m",
+        "sourceUrl": "https://fish.shimano.com/en-GB/product/reels/bigpit_carp/a075f00003tn1utqai_t.html",
+        "sourceMarket": "UK",
+        "originalPrinted": {
+          "unit": "PE#/m",
+          "tuple": [
+            6,
+            350
+          ]
+        },
+        "peNumber": 6
+      },
+      {
+        "material": "braid",
+        "length": 250,
+        "unit": "m",
+        "sourceUrl": "https://fish.shimano.com/en-GB/product/reels/bigpit_carp/a075f00003tn1utqai_t.html",
+        "sourceMarket": "UK",
+        "originalPrinted": {
+          "unit": "PE#/m",
+          "tuple": [
+            8,
+            250
+          ]
+        },
+        "peNumber": 8
+      },
+      {
+        "material": "braid",
+        "length": 200,
+        "unit": "m",
+        "sourceUrl": "https://fish.shimano.com/en-GB/product/reels/bigpit_carp/a075f00003tn1utqai_t.html",
+        "sourceMarket": "UK",
+        "originalPrinted": {
+          "unit": "PE#/m",
+          "tuple": [
+            10,
+            200
+          ]
+        },
+        "peNumber": 10
+      }
+    ],
+    "spec_verification_sources": [
+      "https://fish.shimano.com/en-US/product/reels/spinning/surf/a075f00003tn1utqai_t.html",
+      "https://fish.shimano.com/en-GB/product/reels/bigpit_carp/a075f00003tn1utqai_t.html"
+    ],
+    "original_published_specs": {
+      "header": [
+        "SKU NUMBER",
+        "GEAR RATIO",
+        "MAXIMUM DRAG FORCE(KG)",
+        "MAXIMUM DRAG FORCE(LB)",
+        "WEIGHT(G)",
+        "WEIGHT(OZ)",
+        "LINE CAPACITY / NYLON MONO(LB-YD)",
+        "LINE CAPACITY / NYLON MONO(MM-M)",
+        "LINE CAPACITY / PE(NO.-M)",
+        "LINE RETRIEVE CRANK(CM)",
+        "LINE RETRIEVE CRANK(INCH)",
+        "HANDLE LENGTH (MM)",
+        "BALL BEARING TOTAL AMOUNT",
+        "SPARE SPOOL CODE"
+      ],
+      "row": [
+        "SPM14000XTD",
+        "4.3",
+        "20",
+        "44",
+        "590",
+        "20.8",
+        "12-600, 16-440, 20-330",
+        "0.35-550, 0.40-400, 0.45-300",
+        "6-350, 8-250, 10-200",
+        "103",
+        "41",
+        "90",
+        "3/1",
+        "1421E"
+      ],
+      "source": "https://fish.shimano.com/en-GB/product/reels/bigpit_carp/a075f00003tn1utqai_t.html"
+    },
+    "manufacturer_capacity_ratings": [
+      {
+        "id": "diam-a5ecf970633fe2b7de7bc8a0",
+        "reel_id": "shimano-speedmaster-surf-xt-14000-xtd-spm14000xtd",
+        "material": "mono",
+        "original": {
+          "diameter": {
+            "value": 0.35,
+            "unit": "mm"
+          },
+          "capacity": {
+            "value": 550,
+            "unit": "m"
+          }
+        },
+        "normalized": {
+          "diameter_mm": 0.35,
+          "capacity_meters": 550
+        },
+        "verification_status": "verified_source",
+        "calculation_eligible": true,
+        "evidence_file": "data/reel-diameter-evidence.json",
+        "source_url": "https://fish.shimano.com/en-GB/product/reels/bigpit_carp/a075f00003tn1utqai_t.html"
+      },
+      {
+        "id": "diam-341fe5361d9866052cc0a0b0",
+        "reel_id": "shimano-speedmaster-surf-xt-14000-xtd-spm14000xtd",
+        "material": "mono",
+        "original": {
+          "diameter": {
+            "value": 0.4,
+            "unit": "mm"
+          },
+          "capacity": {
+            "value": 400,
+            "unit": "m"
+          }
+        },
+        "normalized": {
+          "diameter_mm": 0.4,
+          "capacity_meters": 400
+        },
+        "verification_status": "verified_source",
+        "calculation_eligible": true,
+        "evidence_file": "data/reel-diameter-evidence.json",
+        "source_url": "https://fish.shimano.com/en-GB/product/reels/bigpit_carp/a075f00003tn1utqai_t.html"
+      },
+      {
+        "id": "diam-0435af1c5ca856ae9ef6d2c0",
+        "reel_id": "shimano-speedmaster-surf-xt-14000-xtd-spm14000xtd",
+        "material": "mono",
+        "original": {
+          "diameter": {
+            "value": 0.45,
+            "unit": "mm"
+          },
+          "capacity": {
+            "value": 300,
+            "unit": "m"
+          }
+        },
+        "normalized": {
+          "diameter_mm": 0.45,
+          "capacity_meters": 300
+        },
+        "verification_status": "verified_source",
+        "calculation_eligible": true,
+        "evidence_file": "data/reel-diameter-evidence.json",
+        "source_url": "https://fish.shimano.com/en-GB/product/reels/bigpit_carp/a075f00003tn1utqai_t.html"
+      }
+    ]
+  },
+  {
+    "id": "shimano-ultegra-xr-14000-xsd-ultxr14000xsd",
+    "brand": "Shimano",
+    "model": "Ultegra XR",
+    "sku": "ULTXR14000XSD",
+    "manufacturer_sku": "ULTXR14000XSD",
+    "size_label": "14000 XSD",
+    "size_class": "14000",
+    "recommendation_size_class": 14000,
+    "reel_type": "Spinning reel",
+    "retrieve_hand": "Reversible",
+    "capacity_yards": 440,
+    "rated_line_lb": 16,
+    "rated_line_diameter_in": 0.0156,
+    "spool_space": 0.107078,
+    "capacity_options": [
+      {
+        "lb": 12,
+        "yards": 600,
+        "diameter_in": 0.014,
+        "spool_space": 0.1176,
+        "raw": "12-600"
+      },
+      {
+        "lb": 16,
+        "yards": 440,
+        "diameter_in": 0.0156,
+        "spool_space": 0.107078,
+        "raw": "16-440"
+      },
+      {
+        "lb": 20,
+        "yards": 330,
+        "diameter_in": 0.018,
+        "spool_space": 0.10692,
+        "raw": "20-330"
+      }
+    ],
+    "capacity_note": "12-600, 16-440, 20-330",
+    "braid_capacity_note": "PE 6-350 m, PE 8-250 m, PE 10-200 m",
+    "capacity_status": "ready",
+    "capacity_data_source": "Exact-model manufacturer specifications",
+    "source_url": "https://fish.shimano.com/en-US/product/reels/spinning/surf/a075f00003tn0gzqaq.html",
+    "source_file": "research/next-batch-2026-12-10/reels-enriched.json",
+    "data_warnings": [],
+    "gear_ratio": "4.3:1",
+    "max_drag_lb": 44,
+    "weight_oz": 18.9,
+    "line_retrieve_in": 41,
+    "bearings": "5/1",
+    "reelcalc_recommended_braid": "30-50 lb braid",
+    "reelcalc_recommended_mono_fluoro": "12-20 lb mono",
+    "reelcalc_use_case": "Surf casting, distance casting, beach bait fishing",
+    "market_region": "US",
+    "source_market_notes": "U.S.; exact-SKU UK supplemental chart",
+    "spec_date_checked": "2026-12-10",
+    "spec_verification_status": "manufacturer_verified",
+    "reference_diameter_provenance": "estimated",
+    "notes": "Exact U.S./UK SKU and Shimano product identifier agree; retain UK source market. Do not claim regional spare-spool packages are identical or use reducer capacities.",
+    "search_text": "shimano ultegra xr 14000 xsd ultxr14000xsd surf casting, distance casting, beach bait fishing u.s.; exact-sku uk supplemental chart",
+    "published_capacity_ratings": [
+      {
+        "material": "mono",
+        "length": 600,
+        "unit": "yd",
+        "sourceUrl": "https://fish.shimano.com/en-US/product/reels/spinning/surf/a075f00003tn0gzqaq.html",
+        "sourceMarket": "U.S.; exact-SKU UK supplemental chart",
+        "originalPrinted": {
+          "unit": "lb/yd",
+          "tuple": [
+            12,
+            600
+          ]
+        },
+        "strengthLb": 12
+      },
+      {
+        "material": "mono",
+        "length": 440,
+        "unit": "yd",
+        "sourceUrl": "https://fish.shimano.com/en-US/product/reels/spinning/surf/a075f00003tn0gzqaq.html",
+        "sourceMarket": "U.S.; exact-SKU UK supplemental chart",
+        "originalPrinted": {
+          "unit": "lb/yd",
+          "tuple": [
+            16,
+            440
+          ]
+        },
+        "strengthLb": 16
+      },
+      {
+        "material": "mono",
+        "length": 330,
+        "unit": "yd",
+        "sourceUrl": "https://fish.shimano.com/en-US/product/reels/spinning/surf/a075f00003tn0gzqaq.html",
+        "sourceMarket": "U.S.; exact-SKU UK supplemental chart",
+        "originalPrinted": {
+          "unit": "lb/yd",
+          "tuple": [
+            20,
+            330
+          ]
+        },
+        "strengthLb": 20
+      },
+      {
+        "material": "mono",
+        "length": 550,
+        "unit": "m",
+        "sourceUrl": "https://fish.shimano.com/en-GB/product/reels/bigpit_surf/a075f00003tn0gzqaq.html",
+        "sourceMarket": "UK",
+        "originalPrinted": {
+          "unit": "mm/m",
+          "tuple": [
+            0.35,
+            550
+          ]
+        },
+        "diameterMm": 0.35
+      },
+      {
+        "material": "mono",
+        "length": 400,
+        "unit": "m",
+        "sourceUrl": "https://fish.shimano.com/en-GB/product/reels/bigpit_surf/a075f00003tn0gzqaq.html",
+        "sourceMarket": "UK",
+        "originalPrinted": {
+          "unit": "mm/m",
+          "tuple": [
+            0.4,
+            400
+          ]
+        },
+        "diameterMm": 0.4
+      },
+      {
+        "material": "mono",
+        "length": 300,
+        "unit": "m",
+        "sourceUrl": "https://fish.shimano.com/en-GB/product/reels/bigpit_surf/a075f00003tn0gzqaq.html",
+        "sourceMarket": "UK",
+        "originalPrinted": {
+          "unit": "mm/m",
+          "tuple": [
+            0.45,
+            300
+          ]
+        },
+        "diameterMm": 0.45
+      },
+      {
+        "material": "braid",
+        "length": 350,
+        "unit": "m",
+        "sourceUrl": "https://fish.shimano.com/en-GB/product/reels/bigpit_surf/a075f00003tn0gzqaq.html",
+        "sourceMarket": "UK",
+        "originalPrinted": {
+          "unit": "PE#/m",
+          "tuple": [
+            6,
+            350
+          ]
+        },
+        "peNumber": 6
+      },
+      {
+        "material": "braid",
+        "length": 250,
+        "unit": "m",
+        "sourceUrl": "https://fish.shimano.com/en-GB/product/reels/bigpit_surf/a075f00003tn0gzqaq.html",
+        "sourceMarket": "UK",
+        "originalPrinted": {
+          "unit": "PE#/m",
+          "tuple": [
+            8,
+            250
+          ]
+        },
+        "peNumber": 8
+      },
+      {
+        "material": "braid",
+        "length": 200,
+        "unit": "m",
+        "sourceUrl": "https://fish.shimano.com/en-GB/product/reels/bigpit_surf/a075f00003tn0gzqaq.html",
+        "sourceMarket": "UK",
+        "originalPrinted": {
+          "unit": "PE#/m",
+          "tuple": [
+            10,
+            200
+          ]
+        },
+        "peNumber": 10
+      }
+    ],
+    "spec_verification_sources": [
+      "https://fish.shimano.com/en-US/product/reels/spinning/surf/a075f00003tn0gzqaq.html",
+      "https://fish.shimano.com/en-GB/product/reels/bigpit_surf/a075f00003tn0gzqaq.html"
+    ],
+    "original_published_specs": {
+      "header": [
+        "SKU NUMBER",
+        "GEAR RATIO",
+        "MAXIMUM DRAG FORCE(KG)",
+        "MAXIMUM DRAG FORCE(LB)",
+        "WEIGHT(G)",
+        "WEIGHT(OZ)",
+        "LINE CAPACITY / NYLON MONO(LB-YD)",
+        "LINE CAPACITY / NYLON MONO(MM-M)",
+        "LINE CAPACITY / PE(NO.-M)",
+        "LINE RETRIEVE CRANK(CM)",
+        "LINE RETRIEVE CRANK(INCH)",
+        "HANDLE LENGTH (MM)",
+        "BALL BEARING TOTAL AMOUNT",
+        "SPARE SPOOL CODE"
+      ],
+      "row": [
+        "ULTXR14000XSD",
+        "4.3",
+        "20",
+        "44",
+        "535",
+        "18.9",
+        "12-600, 16-440, 20-330",
+        "0.35-550, 0.40-400, 0.45-300",
+        "6-350, 8-250, 10-200",
+        "103",
+        "41",
+        "90",
+        "5/1",
+        "145AE(Standard), 145AR(Spare)"
+      ],
+      "source": "https://fish.shimano.com/en-GB/product/reels/bigpit_surf/a075f00003tn0gzqaq.html"
+    },
+    "manufacturer_capacity_ratings": [
+      {
+        "id": "diam-3f12de440ebb421a6dbb2377",
+        "reel_id": "shimano-ultegra-xr-14000-xsd-ultxr14000xsd",
+        "material": "mono",
+        "original": {
+          "diameter": {
+            "value": 0.35,
+            "unit": "mm"
+          },
+          "capacity": {
+            "value": 550,
+            "unit": "m"
+          }
+        },
+        "normalized": {
+          "diameter_mm": 0.35,
+          "capacity_meters": 550
+        },
+        "verification_status": "verified_source",
+        "calculation_eligible": true,
+        "evidence_file": "data/reel-diameter-evidence.json",
+        "source_url": "https://fish.shimano.com/en-GB/product/reels/bigpit_surf/a075f00003tn0gzqaq.html"
+      },
+      {
+        "id": "diam-6fb950dc5b28ba473d9a024d",
+        "reel_id": "shimano-ultegra-xr-14000-xsd-ultxr14000xsd",
+        "material": "mono",
+        "original": {
+          "diameter": {
+            "value": 0.4,
+            "unit": "mm"
+          },
+          "capacity": {
+            "value": 400,
+            "unit": "m"
+          }
+        },
+        "normalized": {
+          "diameter_mm": 0.4,
+          "capacity_meters": 400
+        },
+        "verification_status": "verified_source",
+        "calculation_eligible": true,
+        "evidence_file": "data/reel-diameter-evidence.json",
+        "source_url": "https://fish.shimano.com/en-GB/product/reels/bigpit_surf/a075f00003tn0gzqaq.html"
+      },
+      {
+        "id": "diam-c713e760919877dc9adb5698",
+        "reel_id": "shimano-ultegra-xr-14000-xsd-ultxr14000xsd",
+        "material": "mono",
+        "original": {
+          "diameter": {
+            "value": 0.45,
+            "unit": "mm"
+          },
+          "capacity": {
+            "value": 300,
+            "unit": "m"
+          }
+        },
+        "normalized": {
+          "diameter_mm": 0.45,
+          "capacity_meters": 300
+        },
+        "verification_status": "verified_source",
+        "calculation_eligible": true,
+        "evidence_file": "data/reel-diameter-evidence.json",
+        "source_url": "https://fish.shimano.com/en-GB/product/reels/bigpit_surf/a075f00003tn0gzqaq.html"
+      }
+    ]
+  },
+  {
+    "id": "shimano-ultegra-xse-14000-ult14000xse",
+    "brand": "Shimano",
+    "model": "Ultegra XSE",
+    "sku": "ULT14000XSE",
+    "manufacturer_sku": "ULT14000XSE",
+    "size_label": "14000",
+    "size_class": "14000",
+    "recommendation_size_class": 14000,
+    "reel_type": "Spinning reel",
+    "retrieve_hand": "Reversible",
+    "capacity_yards": 440,
+    "rated_line_lb": 16,
+    "rated_line_diameter_in": 0.0156,
+    "spool_space": 0.107078,
+    "capacity_options": [
+      {
+        "lb": 12,
+        "yards": 600,
+        "diameter_in": 0.014,
+        "spool_space": 0.1176,
+        "raw": "12-600"
+      },
+      {
+        "lb": 16,
+        "yards": 440,
+        "diameter_in": 0.0156,
+        "spool_space": 0.107078,
+        "raw": "16-440"
+      },
+      {
+        "lb": 20,
+        "yards": 330,
+        "diameter_in": 0.018,
+        "spool_space": 0.10692,
+        "raw": "20-330"
+      }
+    ],
+    "capacity_note": "12-600, 16-440, 20-330",
+    "braid_capacity_note": "40-550, 50-460, 65-335",
+    "capacity_status": "ready",
+    "capacity_data_source": "Exact-model manufacturer specifications",
+    "source_url": "https://fishshop.shimano.com/products/ultegra-xse",
+    "source_file": "research/next-batch-2026-12-10/reels-enriched.json",
+    "data_warnings": [],
+    "gear_ratio": "4.3:1",
+    "max_drag_lb": 44,
+    "weight_oz": 20.6,
+    "line_retrieve_in": 41,
+    "bearings": "4/1",
+    "reelcalc_recommended_braid": "30-50 lb braid",
+    "reelcalc_recommended_mono_fluoro": "12-20 lb mono",
+    "reelcalc_use_case": "Surf casting, distance casting, beach bait fishing",
+    "market_region": "US",
+    "source_market_notes": "U.S.; exact-SKU UK supplemental chart",
+    "spec_date_checked": "2026-12-10",
+    "spec_verification_status": "manufacturer_verified",
+    "reference_diameter_provenance": "estimated",
+    "notes": "Keep PowerPro pound-test and PE ratings separate; no line diameter inferred. Exact U.S./UK SKU and Shimano product identifier agree; retain UK source market. Do not claim regional spare-spool packages are identical or use reducer capacities.",
+    "search_text": "shimano ultegra xse 14000 ult14000xse surf casting, distance casting, beach bait fishing u.s.; exact-sku uk supplemental chart",
+    "published_capacity_ratings": [
+      {
+        "material": "mono",
+        "length": 600,
+        "unit": "yd",
+        "sourceUrl": "https://fishshop.shimano.com/products/ultegra-xse",
+        "sourceMarket": "U.S.; exact-SKU UK supplemental chart",
+        "originalPrinted": {
+          "unit": "lb/yd",
+          "tuple": [
+            12,
+            600
+          ]
+        },
+        "strengthLb": 12
+      },
+      {
+        "material": "mono",
+        "length": 440,
+        "unit": "yd",
+        "sourceUrl": "https://fishshop.shimano.com/products/ultegra-xse",
+        "sourceMarket": "U.S.; exact-SKU UK supplemental chart",
+        "originalPrinted": {
+          "unit": "lb/yd",
+          "tuple": [
+            16,
+            440
+          ]
+        },
+        "strengthLb": 16
+      },
+      {
+        "material": "mono",
+        "length": 330,
+        "unit": "yd",
+        "sourceUrl": "https://fishshop.shimano.com/products/ultegra-xse",
+        "sourceMarket": "U.S.; exact-SKU UK supplemental chart",
+        "originalPrinted": {
+          "unit": "lb/yd",
+          "tuple": [
+            20,
+            330
+          ]
+        },
+        "strengthLb": 20
+      },
+      {
+        "material": "mono",
+        "length": 550,
+        "unit": "m",
+        "sourceUrl": "https://fish.shimano.com/en-GB/product/reels/bigpit_surf/a075f00003iin43qae.html",
+        "sourceMarket": "UK",
+        "originalPrinted": {
+          "unit": "mm/m",
+          "tuple": [
+            0.35,
+            550
+          ]
+        },
+        "diameterMm": 0.35
+      },
+      {
+        "material": "mono",
+        "length": 400,
+        "unit": "m",
+        "sourceUrl": "https://fish.shimano.com/en-GB/product/reels/bigpit_surf/a075f00003iin43qae.html",
+        "sourceMarket": "UK",
+        "originalPrinted": {
+          "unit": "mm/m",
+          "tuple": [
+            0.4,
+            400
+          ]
+        },
+        "diameterMm": 0.4
+      },
+      {
+        "material": "mono",
+        "length": 300,
+        "unit": "m",
+        "sourceUrl": "https://fish.shimano.com/en-GB/product/reels/bigpit_surf/a075f00003iin43qae.html",
+        "sourceMarket": "UK",
+        "originalPrinted": {
+          "unit": "mm/m",
+          "tuple": [
+            0.45,
+            300
+          ]
+        },
+        "diameterMm": 0.45
+      },
+      {
+        "material": "braid",
+        "length": 350,
+        "unit": "m",
+        "sourceUrl": "https://fish.shimano.com/en-GB/product/reels/bigpit_surf/a075f00003iin43qae.html",
+        "sourceMarket": "UK",
+        "originalPrinted": {
+          "unit": "PE#/m",
+          "tuple": [
+            6,
+            350
+          ]
+        },
+        "peNumber": 6
+      },
+      {
+        "material": "braid",
+        "length": 250,
+        "unit": "m",
+        "sourceUrl": "https://fish.shimano.com/en-GB/product/reels/bigpit_surf/a075f00003iin43qae.html",
+        "sourceMarket": "UK",
+        "originalPrinted": {
+          "unit": "PE#/m",
+          "tuple": [
+            8,
+            250
+          ]
+        },
+        "peNumber": 8
+      },
+      {
+        "material": "braid",
+        "length": 200,
+        "unit": "m",
+        "sourceUrl": "https://fish.shimano.com/en-GB/product/reels/bigpit_surf/a075f00003iin43qae.html",
+        "sourceMarket": "UK",
+        "originalPrinted": {
+          "unit": "PE#/m",
+          "tuple": [
+            10,
+            200
+          ]
+        },
+        "peNumber": 10
+      },
+      {
+        "material": "braid",
+        "length": 550,
+        "unit": "yd",
+        "sourceUrl": "https://fishshop.shimano.com/products/ultegra-xse",
+        "sourceMarket": "U.S.; exact-SKU UK supplemental chart",
+        "originalPrinted": {
+          "unit": "lb/yd",
+          "tuple": [
+            40,
+            550
+          ],
+          "label": "PowerPro"
+        },
+        "strengthLb": 40
+      },
+      {
+        "material": "braid",
+        "length": 460,
+        "unit": "yd",
+        "sourceUrl": "https://fishshop.shimano.com/products/ultegra-xse",
+        "sourceMarket": "U.S.; exact-SKU UK supplemental chart",
+        "originalPrinted": {
+          "unit": "lb/yd",
+          "tuple": [
+            50,
+            460
+          ],
+          "label": "PowerPro"
+        },
+        "strengthLb": 50
+      },
+      {
+        "material": "braid",
+        "length": 335,
+        "unit": "yd",
+        "sourceUrl": "https://fishshop.shimano.com/products/ultegra-xse",
+        "sourceMarket": "U.S.; exact-SKU UK supplemental chart",
+        "originalPrinted": {
+          "unit": "lb/yd",
+          "tuple": [
+            65,
+            335
+          ],
+          "label": "PowerPro"
+        },
+        "strengthLb": 65
+      }
+    ],
+    "spec_verification_sources": [
+      "https://fishshop.shimano.com/products/ultegra-xse",
+      "https://fish.shimano.com/en-GB/product/reels/bigpit_surf/a075f00003iin43qae.html"
+    ],
+    "original_published_specs": {
+      "header": [
+        "SKU NUMBER",
+        "GEAR RATIO",
+        "MAXIMUM DRAG FORCE(KG)",
+        "MAXIMUM DRAG FORCE(LB)",
+        "WEIGHT(G)",
+        "WEIGHT(OZ)",
+        "LINE CAPACITY / NYLON MONO(LB-YD)",
+        "LINE CAPACITY / NYLON MONO(MM-M)",
+        "LINE CAPACITY / PE(NO.-M)",
+        "LINE RETRIEVE CRANK(CM)",
+        "LINE RETRIEVE CRANK(INCH)",
+        "HANDLE LENGTH (MM)",
+        "BALL BEARING TOTAL AMOUNT",
+        "SPARE SPOOL CODE"
+      ],
+      "row": [
+        "ULT14000XSE",
+        "4.3",
+        "20",
+        "44",
+        "585",
+        "20.6",
+        "12-600, 16-440, 20-330",
+        "0.35-550, 0.40-400, 0.45-300",
+        "6-350, 8-250, 10-200",
+        "103",
+        "41",
+        "90",
+        "4/1",
+        "10SU7(Standard), 10SFR(Spare)"
+      ],
+      "source": "https://fish.shimano.com/en-GB/product/reels/bigpit_surf/a075f00003iin43qae.html"
+    },
+    "manufacturer_capacity_ratings": [
+      {
+        "id": "diam-d8a30210b87dede7d6dce37a",
+        "reel_id": "shimano-ultegra-xse-14000-ult14000xse",
+        "material": "mono",
+        "original": {
+          "diameter": {
+            "value": 0.35,
+            "unit": "mm"
+          },
+          "capacity": {
+            "value": 550,
+            "unit": "m"
+          }
+        },
+        "normalized": {
+          "diameter_mm": 0.35,
+          "capacity_meters": 550
+        },
+        "verification_status": "verified_source",
+        "calculation_eligible": true,
+        "evidence_file": "data/reel-diameter-evidence.json",
+        "source_url": "https://fish.shimano.com/en-GB/product/reels/bigpit_surf/a075f00003iin43qae.html"
+      },
+      {
+        "id": "diam-1b7196bd8ce5903ea90a5ad2",
+        "reel_id": "shimano-ultegra-xse-14000-ult14000xse",
+        "material": "mono",
+        "original": {
+          "diameter": {
+            "value": 0.4,
+            "unit": "mm"
+          },
+          "capacity": {
+            "value": 400,
+            "unit": "m"
+          }
+        },
+        "normalized": {
+          "diameter_mm": 0.4,
+          "capacity_meters": 400
+        },
+        "verification_status": "verified_source",
+        "calculation_eligible": true,
+        "evidence_file": "data/reel-diameter-evidence.json",
+        "source_url": "https://fish.shimano.com/en-GB/product/reels/bigpit_surf/a075f00003iin43qae.html"
+      },
+      {
+        "id": "diam-5c7601dbe0d882b2cc14eb93",
+        "reel_id": "shimano-ultegra-xse-14000-ult14000xse",
+        "material": "mono",
+        "original": {
+          "diameter": {
+            "value": 0.45,
+            "unit": "mm"
+          },
+          "capacity": {
+            "value": 300,
+            "unit": "m"
+          }
+        },
+        "normalized": {
+          "diameter_mm": 0.45,
+          "capacity_meters": 300
+        },
+        "verification_status": "verified_source",
+        "calculation_eligible": true,
+        "evidence_file": "data/reel-diameter-evidence.json",
+        "source_url": "https://fish.shimano.com/en-GB/product/reels/bigpit_surf/a075f00003iin43qae.html"
+      }
+    ]
+  },
+  {
+    "id": "shimano-ultegra-xtd-5500-ult5500xtd",
+    "brand": "Shimano",
+    "model": "Ultegra XTD",
+    "sku": "ULT5500XTD",
+    "manufacturer_sku": "ULT5500XTD",
+    "size_label": "5500",
+    "size_class": "5500",
+    "recommendation_size_class": 5500,
+    "reel_type": "Spinning reel",
+    "retrieve_hand": "Reversible",
+    "capacity_yards": 315,
+    "rated_line_lb": 12,
+    "rated_line_diameter_in": 0.014,
+    "spool_space": 0.06174,
+    "capacity_options": [
+      {
+        "lb": 10,
+        "yards": 425,
+        "diameter_in": 0.012,
+        "spool_space": 0.0612,
+        "raw": "10-425"
+      },
+      {
+        "lb": 12,
+        "yards": 315,
+        "diameter_in": 0.014,
+        "spool_space": 0.06174,
+        "raw": "12-315"
+      },
+      {
+        "lb": 16,
+        "yards": 230,
+        "diameter_in": 0.0156,
+        "spool_space": 0.055973,
+        "raw": "16-230"
+      }
+    ],
+    "capacity_note": "10-425, 12-315, 16-230",
+    "braid_capacity_note": "30-360, 40-270, 50-220",
+    "capacity_status": "ready",
+    "capacity_data_source": "Exact-model manufacturer specifications",
+    "source_url": "https://fishshop.shimano.com/products/ultegra-xtd",
+    "source_file": "research/next-batch-2026-12-10/reels-enriched.json",
+    "data_warnings": [],
+    "gear_ratio": "5.3:1",
+    "max_drag_lb": 33,
+    "weight_oz": 17.3,
+    "line_retrieve_in": 41,
+    "bearings": "4/1",
+    "reelcalc_recommended_braid": "20-40 lb braid",
+    "reelcalc_recommended_mono_fluoro": "10-16 lb mono",
+    "reelcalc_use_case": "Surf casting, distance casting, beach bait fishing",
+    "market_region": "US",
+    "source_market_notes": "U.S.; exact-SKU UK supplemental chart",
+    "spec_date_checked": "2026-12-10",
+    "spec_verification_status": "manufacturer_verified",
+    "reference_diameter_provenance": "estimated",
+    "notes": "Exact U.S./UK SKU and Shimano product identifier agree; retain UK source market. Do not claim regional spare-spool packages are identical or use reducer capacities.",
+    "search_text": "shimano ultegra xtd 5500 ult5500xtd surf casting, distance casting, beach bait fishing u.s.; exact-sku uk supplemental chart",
+    "published_capacity_ratings": [
+      {
+        "material": "mono",
+        "length": 425,
+        "unit": "yd",
+        "sourceUrl": "https://fishshop.shimano.com/products/ultegra-xtd",
+        "sourceMarket": "U.S.; exact-SKU UK supplemental chart",
+        "originalPrinted": {
+          "unit": "lb/yd",
+          "tuple": [
+            10,
+            425
+          ]
+        },
+        "strengthLb": 10
+      },
+      {
+        "material": "mono",
+        "length": 315,
+        "unit": "yd",
+        "sourceUrl": "https://fishshop.shimano.com/products/ultegra-xtd",
+        "sourceMarket": "U.S.; exact-SKU UK supplemental chart",
+        "originalPrinted": {
+          "unit": "lb/yd",
+          "tuple": [
+            12,
+            315
+          ]
+        },
+        "strengthLb": 12
+      },
+      {
+        "material": "mono",
+        "length": 230,
+        "unit": "yd",
+        "sourceUrl": "https://fishshop.shimano.com/products/ultegra-xtd",
+        "sourceMarket": "U.S.; exact-SKU UK supplemental chart",
+        "originalPrinted": {
+          "unit": "lb/yd",
+          "tuple": [
+            16,
+            230
+          ]
+        },
+        "strengthLb": 16
+      },
+      {
+        "material": "mono",
+        "length": 390,
+        "unit": "m",
+        "sourceUrl": "https://fish.shimano.com/en-GB/product/reels/bigpit_carp/a071000002b2cfdaav_t.html",
+        "sourceMarket": "UK",
+        "originalPrinted": {
+          "unit": "mm/m",
+          "tuple": [
+            0.3,
+            390
+          ]
+        },
+        "diameterMm": 0.3
+      },
+      {
+        "material": "mono",
+        "length": 290,
+        "unit": "m",
+        "sourceUrl": "https://fish.shimano.com/en-GB/product/reels/bigpit_carp/a071000002b2cfdaav_t.html",
+        "sourceMarket": "UK",
+        "originalPrinted": {
+          "unit": "mm/m",
+          "tuple": [
+            0.35,
+            290
+          ]
+        },
+        "diameterMm": 0.35
+      },
+      {
+        "material": "mono",
+        "length": 210,
+        "unit": "m",
+        "sourceUrl": "https://fish.shimano.com/en-GB/product/reels/bigpit_carp/a071000002b2cfdaav_t.html",
+        "sourceMarket": "UK",
+        "originalPrinted": {
+          "unit": "mm/m",
+          "tuple": [
+            0.4,
+            210
+          ]
+        },
+        "diameterMm": 0.4
+      },
+      {
+        "material": "braid",
+        "length": 360,
+        "unit": "yd",
+        "sourceUrl": "https://fishshop.shimano.com/products/ultegra-xtd",
+        "sourceMarket": "U.S.; exact-SKU UK supplemental chart",
+        "originalPrinted": {
+          "unit": "lb/yd",
+          "tuple": [
+            30,
+            360
+          ],
+          "label": "PowerPro"
+        },
+        "strengthLb": 30
+      },
+      {
+        "material": "braid",
+        "length": 270,
+        "unit": "yd",
+        "sourceUrl": "https://fishshop.shimano.com/products/ultegra-xtd",
+        "sourceMarket": "U.S.; exact-SKU UK supplemental chart",
+        "originalPrinted": {
+          "unit": "lb/yd",
+          "tuple": [
+            40,
+            270
+          ],
+          "label": "PowerPro"
+        },
+        "strengthLb": 40
+      },
+      {
+        "material": "braid",
+        "length": 220,
+        "unit": "yd",
+        "sourceUrl": "https://fishshop.shimano.com/products/ultegra-xtd",
+        "sourceMarket": "U.S.; exact-SKU UK supplemental chart",
+        "originalPrinted": {
+          "unit": "lb/yd",
+          "tuple": [
+            50,
+            220
+          ],
+          "label": "PowerPro"
+        },
+        "strengthLb": 50
+      },
+      {
+        "material": "braid",
+        "length": 370,
+        "unit": "m",
+        "sourceUrl": "https://fish.shimano.com/en-GB/product/reels/bigpit_carp/a071000002b2cfdaav_t.html",
+        "sourceMarket": "UK",
+        "originalPrinted": {
+          "unit": "PE#/m",
+          "tuple": [
+            3,
+            370
+          ]
+        },
+        "peNumber": 3
+      },
+      {
+        "material": "braid",
+        "length": 280,
+        "unit": "m",
+        "sourceUrl": "https://fish.shimano.com/en-GB/product/reels/bigpit_carp/a071000002b2cfdaav_t.html",
+        "sourceMarket": "UK",
+        "originalPrinted": {
+          "unit": "PE#/m",
+          "tuple": [
+            4,
+            280
+          ]
+        },
+        "peNumber": 4
+      },
+      {
+        "material": "braid",
+        "length": 220,
+        "unit": "m",
+        "sourceUrl": "https://fish.shimano.com/en-GB/product/reels/bigpit_carp/a071000002b2cfdaav_t.html",
+        "sourceMarket": "UK",
+        "originalPrinted": {
+          "unit": "PE#/m",
+          "tuple": [
+            5,
+            220
+          ]
+        },
+        "peNumber": 5
+      }
+    ],
+    "spec_verification_sources": [
+      "https://fishshop.shimano.com/products/ultegra-xtd",
+      "https://fish.shimano.com/en-GB/product/reels/bigpit_carp/a071000002b2cfdaav_t.html"
+    ],
+    "original_published_specs": {
+      "header": [
+        "SKU NUMBER",
+        "GEAR RATIO",
+        "MAXIMUM DRAG FORCE(KG)",
+        "MAXIMUM DRAG FORCE(LB)",
+        "WEIGHT(G)",
+        "WEIGHT(OZ)",
+        "LINE CAPACITY / NYLON MONO(LB-YD)",
+        "LINE CAPACITY / NYLON MONO(MM-M)",
+        "LINE CAPACITY / PE(NO.-M)",
+        "LINE RETRIEVE CRANK(CM)",
+        "LINE RETRIEVE CRANK(INCH)",
+        "HANDLE LENGTH (MM)",
+        "BALL BEARING TOTAL AMOUNT",
+        "SPARE SPOOL CODE"
+      ],
+      "row": [
+        "ULT5500XTD",
+        "5.3",
+        "15",
+        "33",
+        "490",
+        "17.3",
+        "10-425, 12-315, 16-230",
+        "0.30-390, 0.35-290, 0.40-210",
+        "3-370, 4-280, 5-220",
+        "105",
+        "41",
+        "80",
+        "4/1",
+        "101FV(Standard), 1027Q(Spare)"
+      ],
+      "source": "https://fish.shimano.com/en-GB/product/reels/bigpit_carp/a071000002b2cfdaav_t.html"
+    },
+    "manufacturer_capacity_ratings": [
+      {
+        "id": "diam-7409c8cfaa18af9dded4b5c1",
+        "reel_id": "shimano-ultegra-xtd-5500-ult5500xtd",
+        "material": "mono",
+        "original": {
+          "diameter": {
+            "value": 0.3,
+            "unit": "mm"
+          },
+          "capacity": {
+            "value": 390,
+            "unit": "m"
+          }
+        },
+        "normalized": {
+          "diameter_mm": 0.3,
+          "capacity_meters": 390
+        },
+        "verification_status": "verified_source",
+        "calculation_eligible": true,
+        "evidence_file": "data/reel-diameter-evidence.json",
+        "source_url": "https://fish.shimano.com/en-GB/product/reels/bigpit_carp/a071000002b2cfdaav_t.html"
+      },
+      {
+        "id": "diam-91a8d6a6a2e06bd1f9cd2832",
+        "reel_id": "shimano-ultegra-xtd-5500-ult5500xtd",
+        "material": "mono",
+        "original": {
+          "diameter": {
+            "value": 0.35,
+            "unit": "mm"
+          },
+          "capacity": {
+            "value": 290,
+            "unit": "m"
+          }
+        },
+        "normalized": {
+          "diameter_mm": 0.35,
+          "capacity_meters": 290
+        },
+        "verification_status": "verified_source",
+        "calculation_eligible": true,
+        "evidence_file": "data/reel-diameter-evidence.json",
+        "source_url": "https://fish.shimano.com/en-GB/product/reels/bigpit_carp/a071000002b2cfdaav_t.html"
+      },
+      {
+        "id": "diam-e1b4b2c8510f898553f24cf4",
+        "reel_id": "shimano-ultegra-xtd-5500-ult5500xtd",
+        "material": "mono",
+        "original": {
+          "diameter": {
+            "value": 0.4,
+            "unit": "mm"
+          },
+          "capacity": {
+            "value": 210,
+            "unit": "m"
+          }
+        },
+        "normalized": {
+          "diameter_mm": 0.4,
+          "capacity_meters": 210
+        },
+        "verification_status": "verified_source",
+        "calculation_eligible": true,
+        "evidence_file": "data/reel-diameter-evidence.json",
+        "source_url": "https://fish.shimano.com/en-GB/product/reels/bigpit_carp/a071000002b2cfdaav_t.html"
+      }
+    ]
+  },
+  {
+    "id": "quantum-accurist-100-rh-7-0-1-at100hpta",
+    "brand": "Quantum",
+    "model": "Accurist",
+    "sku": "AT100HPTA",
+    "manufacturer_sku": "AT100HPTA",
+    "size_label": "100 RH 7.0:1",
+    "size_class": "100",
+    "recommendation_size_class": 100,
+    "reel_type": "low_profile_baitcast",
+    "baitcaster_class": "standard",
+    "retrieve_hand": "Right",
+    "capacity_yards": 135,
+    "rated_line_lb": 12,
+    "rated_line_diameter_in": 0.014,
+    "spool_space": 0.02646,
+    "capacity_options": [
+      {
+        "lb": 12,
+        "yards": 135,
+        "diameter_in": 0.014,
+        "spool_space": 0.02646,
+        "raw": "12-135"
+      }
+    ],
+    "capacity_note": "12-135",
+    "braid_capacity_note": "30-170",
+    "capacity_status": "ready",
+    "capacity_data_source": "Exact-model manufacturer specifications",
+    "source_url": "https://www.quantumfishing.com/contentassets/c199c43376d34f1188bb60458a395dfe/quantum_2024.pdf#page=5",
+    "source_file": "research/next-batch-2026-12-10/reels-enriched.json",
+    "data_warnings": [],
+    "gear_ratio": "7.0:1",
+    "max_drag_lb": 18,
+    "weight_oz": 7.5,
+    "line_retrieve_in": 29,
+    "bearings": "8+1",
+    "reelcalc_recommended_braid": "30-50 lb braid",
+    "reelcalc_recommended_mono_fluoro": "10-17 lb mono/fluoro",
+    "reelcalc_use_case": "Freshwater bass, pitching, jig and soft-plastic fishing",
+    "market_region": "US",
+    "source_market_notes": "U.S.",
+    "spec_date_checked": "2026-12-10",
+    "spec_verification_status": "manufacturer_verified",
+    "reference_diameter_provenance": "estimated",
+    "notes": "Official 2024 U.S. catalog visually checked, PDF page 5 (printed page 2), and corroborated by 2023 catalog; historical evidence, not proof of current production. UPC 032784639404. Do not count color or box suffixes as additional models.",
+    "search_text": "quantum accurist 100 rh 7.0:1 at100hpta freshwater bass, pitching, jig and soft-plastic fishing u.s.",
+    "published_capacity_ratings": [
+      {
+        "material": "mono",
+        "length": 135,
+        "unit": "yd",
+        "sourceUrl": "https://www.quantumfishing.com/contentassets/c199c43376d34f1188bb60458a395dfe/quantum_2024.pdf#page=5",
+        "sourceMarket": "U.S.",
+        "originalPrinted": {
+          "unit": "yd/lb",
+          "tuple": [
+            135,
+            12
+          ]
+        },
+        "strengthLb": 12
+      },
+      {
+        "material": "braid",
+        "length": 170,
+        "unit": "yd",
+        "sourceUrl": "https://www.quantumfishing.com/contentassets/c199c43376d34f1188bb60458a395dfe/quantum_2024.pdf#page=5",
+        "sourceMarket": "U.S.",
+        "originalPrinted": {
+          "unit": "yd/lb",
+          "tuple": [
+            170,
+            30
+          ]
+        },
+        "strengthLb": 30
+      }
+    ],
+    "spec_verification_sources": [
+      "https://www.quantumfishing.com/contentassets/c199c43376d34f1188bb60458a395dfe/quantum_2024.pdf#page=5",
+      "https://www.quantumfishing.com/contentassets/c199c43376d34f1188bb60458a395dfe/quantum_2023_fnl.pdf#page=5"
+    ],
+    "original_published_specs": {
+      "page": 5,
+      "printedPage": 2,
+      "columns": "MODEL | RETRIEVE | GEAR RATIO | MONO CAP (yd/lb) | BRAID CAP (yd/lb) | MAX DRAG (lb) | IPT | BEARINGS | WEIGHT (oz)",
+      "row": [
+        "AT100HPTA",
+        "Right",
+        "7.0:1",
+        "135 / 12",
+        "170 / 30",
+        "18",
+        "29",
+        "8 + 1",
+        "7.5"
+      ]
+    }
+  },
+  {
+    "id": "quantum-accurist-101-lh-7-0-1-at101hpta",
+    "brand": "Quantum",
+    "model": "Accurist",
+    "sku": "AT101HPTA",
+    "manufacturer_sku": "AT101HPTA",
+    "size_label": "101 LH 7.0:1",
+    "size_class": "101",
+    "recommendation_size_class": 101,
+    "reel_type": "low_profile_baitcast",
+    "baitcaster_class": "standard",
+    "retrieve_hand": "Left",
+    "capacity_yards": 135,
+    "rated_line_lb": 12,
+    "rated_line_diameter_in": 0.014,
+    "spool_space": 0.02646,
+    "capacity_options": [
+      {
+        "lb": 12,
+        "yards": 135,
+        "diameter_in": 0.014,
+        "spool_space": 0.02646,
+        "raw": "12-135"
+      }
+    ],
+    "capacity_note": "12-135",
+    "braid_capacity_note": "30-170",
+    "capacity_status": "ready",
+    "capacity_data_source": "Exact-model manufacturer specifications",
+    "source_url": "https://www.quantumfishing.com/contentassets/c199c43376d34f1188bb60458a395dfe/quantum_2024.pdf#page=5",
+    "source_file": "research/next-batch-2026-12-10/reels-enriched.json",
+    "data_warnings": [],
+    "gear_ratio": "7.0:1",
+    "max_drag_lb": 18,
+    "weight_oz": 7.5,
+    "line_retrieve_in": 29,
+    "bearings": "8+1",
+    "reelcalc_recommended_braid": "30-50 lb braid",
+    "reelcalc_recommended_mono_fluoro": "10-17 lb mono/fluoro",
+    "reelcalc_use_case": "Freshwater bass, pitching, jig and soft-plastic fishing",
+    "market_region": "US",
+    "source_market_notes": "U.S.",
+    "spec_date_checked": "2026-12-10",
+    "spec_verification_status": "manufacturer_verified",
+    "reference_diameter_provenance": "estimated",
+    "notes": "Official 2024 U.S. catalog visually checked, PDF page 5 (printed page 2), and corroborated by 2023 catalog; historical evidence, not proof of current production. UPC 032784639442. Do not count color or box suffixes as additional models.",
+    "search_text": "quantum accurist 101 lh 7.0:1 at101hpta freshwater bass, pitching, jig and soft-plastic fishing u.s.",
+    "published_capacity_ratings": [
+      {
+        "material": "mono",
+        "length": 135,
+        "unit": "yd",
+        "sourceUrl": "https://www.quantumfishing.com/contentassets/c199c43376d34f1188bb60458a395dfe/quantum_2024.pdf#page=5",
+        "sourceMarket": "U.S.",
+        "originalPrinted": {
+          "unit": "yd/lb",
+          "tuple": [
+            135,
+            12
+          ]
+        },
+        "strengthLb": 12
+      },
+      {
+        "material": "braid",
+        "length": 170,
+        "unit": "yd",
+        "sourceUrl": "https://www.quantumfishing.com/contentassets/c199c43376d34f1188bb60458a395dfe/quantum_2024.pdf#page=5",
+        "sourceMarket": "U.S.",
+        "originalPrinted": {
+          "unit": "yd/lb",
+          "tuple": [
+            170,
+            30
+          ]
+        },
+        "strengthLb": 30
+      }
+    ],
+    "spec_verification_sources": [
+      "https://www.quantumfishing.com/contentassets/c199c43376d34f1188bb60458a395dfe/quantum_2024.pdf#page=5",
+      "https://www.quantumfishing.com/contentassets/c199c43376d34f1188bb60458a395dfe/quantum_2023_fnl.pdf#page=5"
+    ],
+    "original_published_specs": {
+      "page": 5,
+      "printedPage": 2,
+      "columns": "MODEL | RETRIEVE | GEAR RATIO | MONO CAP (yd/lb) | BRAID CAP (yd/lb) | MAX DRAG (lb) | IPT | BEARINGS | WEIGHT (oz)",
+      "row": [
+        "AT101HPTA",
+        "Left",
+        "7.0:1",
+        "135 / 12",
+        "170 / 30",
+        "18",
+        "29",
+        "8 + 1",
+        "7.5"
+      ]
+    }
+  },
+  {
+    "id": "shimano-saragosa-sw-bfc-a-14000xg-srg14swbfcxga",
+    "brand": "Shimano",
+    "model": "Saragosa SW BFC A",
+    "sku": "SRG14SWBFCXGA",
+    "manufacturer_sku": "SRG14SWBFCXGA",
+    "size_label": "14000XG",
+    "size_class": "14000",
+    "recommendation_size_class": 14000,
+    "reel_type": "Spinning reel",
+    "retrieve_hand": "Reversible",
+    "capacity_yards": 190,
+    "rated_line_lb": 25,
+    "rated_line_diameter_in": 0.019,
+    "spool_space": 0.06859,
+    "capacity_options": [
+      {
+        "lb": 16,
+        "yards": 360,
+        "diameter_in": 0.0156,
+        "spool_space": 0.08761,
+        "raw": "16-360"
+      },
+      {
+        "lb": 20,
+        "yards": 260,
+        "diameter_in": 0.018,
+        "spool_space": 0.08424,
+        "raw": "20-260"
+      },
+      {
+        "lb": 25,
+        "yards": 190,
+        "diameter_in": 0.019,
+        "spool_space": 0.06859,
+        "raw": "25-190"
+      },
+      {
+        "lb": 12,
+        "yards": 550,
+        "diameter_in": 0.014,
+        "spool_space": 0.1078,
+        "raw": "12-550"
+      }
+    ],
+    "capacity_note": "16-360, 20-260, 25-190, 12-550",
+    "braid_capacity_note": "",
+    "capacity_status": "ready",
+    "capacity_data_source": "Exact-model manufacturer specifications",
+    "source_url": "https://fish.shimano.com/en-US/product/reels/spinning/swspinning/a075f00003ehuafqai.html",
+    "source_file": "research/next-batch-2026-12-10/reels-enriched.json",
+    "data_warnings": [],
+    "gear_ratio": "6.2:1",
+    "max_drag_lb": 26,
+    "weight_oz": 24.9,
+    "line_retrieve_in": 56,
+    "bearings": "7/1",
+    "reelcalc_recommended_braid": "30-50 lb braid",
+    "reelcalc_recommended_mono_fluoro": "12-25 lb mono",
+    "reelcalc_use_case": "Billfish, light-line offshore fishing",
+    "market_region": "US",
+    "source_market_notes": "U.S.",
+    "spec_date_checked": "2026-12-10",
+    "spec_verification_status": "manufacturer_verified",
+    "reference_diameter_provenance": "estimated",
+    "notes": "Billfish specialist; no braid rating admitted. Not the ordinary Saragosa 14000.",
+    "search_text": "shimano saragosa sw bfc a 14000xg srg14swbfcxga billfish, light-line offshore fishing u.s.",
+    "published_capacity_ratings": [
+      {
+        "material": "mono",
+        "length": 360,
+        "unit": "yd",
+        "sourceUrl": "https://fish.shimano.com/en-US/product/reels/spinning/swspinning/a075f00003ehuafqai.html",
+        "sourceMarket": "U.S.",
+        "originalPrinted": {
+          "unit": "lb/yd",
+          "tuple": [
+            16,
+            360
+          ]
+        },
+        "strengthLb": 16
+      },
+      {
+        "material": "mono",
+        "length": 260,
+        "unit": "yd",
+        "sourceUrl": "https://fish.shimano.com/en-US/product/reels/spinning/swspinning/a075f00003ehuafqai.html",
+        "sourceMarket": "U.S.",
+        "originalPrinted": {
+          "unit": "lb/yd",
+          "tuple": [
+            20,
+            260
+          ]
+        },
+        "strengthLb": 20
+      },
+      {
+        "material": "mono",
+        "length": 190,
+        "unit": "yd",
+        "sourceUrl": "https://fish.shimano.com/en-US/product/reels/spinning/swspinning/a075f00003ehuafqai.html",
+        "sourceMarket": "U.S.",
+        "originalPrinted": {
+          "unit": "lb/yd",
+          "tuple": [
+            25,
+            190
+          ]
+        },
+        "strengthLb": 25
+      },
+      {
+        "material": "mono",
+        "length": 550,
+        "unit": "yd",
+        "sourceUrl": "https://fishshop.shimano.com/products/saragosa-sw-bfc-a",
+        "sourceMarket": "U.S.",
+        "originalPrinted": {
+          "unit": "lb/yd",
+          "tuple": [
+            12,
+            550
+          ],
+          "label": "Additional official shop row"
+        },
+        "strengthLb": 12
+      }
+    ],
+    "spec_verification_sources": [
+      "https://fish.shimano.com/en-US/product/reels/spinning/swspinning/a075f00003ehuafqai.html",
+      "https://fishshop.shimano.com/products/saragosa-sw-bfc-a"
+    ],
+    "original_published_specs": {
+      "header": [
+        "SKU",
+        "GEAR RATIO",
+        "MAX DRAG (LB)",
+        "WEIGHT (OZ)",
+        "MONO LINE CAPACITY (LB-YD)",
+        "LINE RETRIEVE PER CRANK (IN)",
+        "BALL BEARINGS",
+        "MSRP USD"
+      ],
+      "row": [
+        "SRG14SWBFCXGA",
+        "6.2",
+        "26",
+        "24.9",
+        "16-360, 20-260, 25-190",
+        "56",
+        "7/1",
+        "404.99"
+      ],
+      "source": "https://fish.shimano.com/en-US/product/reels/spinning/swspinning/a075f00003ehuafqai.html"
+    }
+  },
+  {
+    "id": "daiwa-23-gekkabijin-lt1000s-4550133304514",
+    "brand": "Daiwa",
+    "model": "23 Gekkabijin",
+    "sku": "4550133304514",
+    "manufacturer_sku": "4550133304514",
+    "size_label": "LT1000S",
+    "size_class": "1000",
+    "recommendation_size_class": 1000,
+    "reel_type": "Spinning reel",
+    "retrieve_hand": "Reversible",
+    "capacity_yards": 109.36132983377078,
+    "rated_line_lb": 2.5,
+    "rated_line_diameter_in": 0.006500000000000001,
+    "spool_space": 0.004621,
+    "capacity_options": [
+      {
+        "lb": 2.5,
+        "yards": 109.36132983377078,
+        "diameter_in": 0.006500000000000001,
+        "spool_space": 0.004621,
+        "raw": "2.5-109.36"
+      }
+    ],
+    "capacity_note": "2.5-100 m",
+    "braid_capacity_note": "PE 0.3-200 m",
+    "capacity_status": "ready",
+    "capacity_data_source": "Exact-model manufacturer specifications",
+    "source_url": "https://www.daiwa.com/jp/product/2023/06/28/06/26/kfw5101",
+    "source_file": "research/next-batch-2026-12-10/reels-enriched.json",
+    "data_warnings": [],
+    "gear_ratio": "5.1:1",
+    "max_drag_lb": 11.02,
+    "weight_oz": 5.82,
+    "line_retrieve_in": 25.2,
+    "bearings": "7/1",
+    "reelcalc_recommended_braid": "4-8 lb braid",
+    "reelcalc_recommended_mono_fluoro": "2-3 lb mono/fluoro",
+    "reelcalc_use_case": "Light saltwater, ajing, mebaru and small jighead fishing",
+    "market_region": "JDM",
+    "source_market_notes": "Japan (JDM)",
+    "spec_date_checked": "2026-12-10",
+    "spec_verification_status": "manufacturer_verified",
+    "reference_diameter_provenance": "estimated",
+    "notes": "Exact-generation light-salt model. JAN is not a U.S. SKU; PE is not diameter.",
+    "search_text": "daiwa 23 gekkabijin lt1000s 4550133304514 light saltwater, ajing, mebaru and small jighead fishing japan (jdm)",
+    "release_year": 2023,
+    "published_capacity_ratings": [
+      {
+        "material": "mono",
+        "length": 100,
+        "unit": "m",
+        "sourceUrl": "https://www.daiwa.com/jp/product/2023/06/28/06/26/kfw5101",
+        "sourceMarket": "Japan (JDM)",
+        "originalPrinted": {
+          "unit": "lb/m",
+          "tuple": [
+            2.5,
+            100
+          ]
+        },
+        "strengthLb": 2.5
+      },
+      {
+        "material": "braid",
+        "length": 200,
+        "unit": "m",
+        "sourceUrl": "https://www.daiwa.com/jp/product/2023/06/28/06/26/kfw5101",
+        "sourceMarket": "Japan (JDM)",
+        "originalPrinted": {
+          "unit": "PE#/m",
+          "tuple": [
+            0.3,
+            200
+          ]
+        },
+        "peNumber": 0.3
+      }
+    ],
+    "spec_verification_sources": [
+      "https://www.daiwa.com/jp/product/2023/06/28/06/26/kfw5101"
+    ],
+    "original_published_specs": {
+      "header": [
+        "アイテム",
+        "標準自重（ｇ）",
+        "巻き取り長さ（cm/ハンドル1回転）",
+        "ギア比",
+        "標準巻糸量ナイロン（lb-m）",
+        "標準巻糸量PE（号ｰm）",
+        "ハンドルアーム長（mm）",
+        "ベアリング（ボール/ローラー）",
+        "最大ドラグ力（kg）",
+        "ハンドルノブ仕様",
+        "メーカー希望本体価格（円）",
+        "JAN"
+      ],
+      "row": [
+        "２３月下美人 ＬＴ１０００Ｓ",
+        "165",
+        "64",
+        "5.1",
+        "2.5-100",
+        "0.3-200",
+        "40",
+        "7/1",
+        "5",
+        "HG-I型フィネス",
+        "31,100",
+        "4550133304514"
+      ]
+    }
+  },
+  {
+    "id": "daiwa-23-gekkabijin-lt2000s-4550133304521",
+    "brand": "Daiwa",
+    "model": "23 Gekkabijin",
+    "sku": "4550133304521",
+    "manufacturer_sku": "4550133304521",
+    "size_label": "LT2000S",
+    "size_class": "2000",
+    "recommendation_size_class": 2000,
+    "reel_type": "Spinning reel",
+    "retrieve_hand": "Reversible",
+    "capacity_yards": 164.04199475065616,
+    "rated_line_lb": 3,
+    "rated_line_diameter_in": 0.007,
+    "spool_space": 0.008038,
+    "capacity_options": [
+      {
+        "lb": 3,
+        "yards": 164.04199475065616,
+        "diameter_in": 0.007,
+        "spool_space": 0.008038,
+        "raw": "3-164.04"
+      }
+    ],
+    "capacity_note": "3-150 m",
+    "braid_capacity_note": "PE 0.4-200 m",
+    "capacity_status": "ready",
+    "capacity_data_source": "Exact-model manufacturer specifications",
+    "source_url": "https://www.daiwa.com/jp/product/2023/06/28/06/26/kfw5101",
+    "source_file": "research/next-batch-2026-12-10/reels-enriched.json",
+    "data_warnings": [],
+    "gear_ratio": "5.1:1",
+    "max_drag_lb": 11.02,
+    "weight_oz": 5.82,
+    "line_retrieve_in": 26.38,
+    "bearings": "7/1",
+    "reelcalc_recommended_braid": "4-8 lb braid",
+    "reelcalc_recommended_mono_fluoro": "2-4 lb mono/fluoro",
+    "reelcalc_use_case": "Light saltwater, ajing, mebaru and small jighead fishing",
+    "market_region": "JDM",
+    "source_market_notes": "Japan (JDM)",
+    "spec_date_checked": "2026-12-10",
+    "spec_verification_status": "manufacturer_verified",
+    "reference_diameter_provenance": "estimated",
+    "notes": "Exact-generation light-salt model. JAN is not a U.S. SKU; PE is not diameter.",
+    "search_text": "daiwa 23 gekkabijin lt2000s 4550133304521 light saltwater, ajing, mebaru and small jighead fishing japan (jdm)",
+    "release_year": 2023,
+    "published_capacity_ratings": [
+      {
+        "material": "mono",
+        "length": 150,
+        "unit": "m",
+        "sourceUrl": "https://www.daiwa.com/jp/product/2023/06/28/06/26/kfw5101",
+        "sourceMarket": "Japan (JDM)",
+        "originalPrinted": {
+          "unit": "lb/m",
+          "tuple": [
+            3,
+            150
+          ]
+        },
+        "strengthLb": 3
+      },
+      {
+        "material": "braid",
+        "length": 200,
+        "unit": "m",
+        "sourceUrl": "https://www.daiwa.com/jp/product/2023/06/28/06/26/kfw5101",
+        "sourceMarket": "Japan (JDM)",
+        "originalPrinted": {
+          "unit": "PE#/m",
+          "tuple": [
+            0.4,
+            200
+          ]
+        },
+        "peNumber": 0.4
+      }
+    ],
+    "spec_verification_sources": [
+      "https://www.daiwa.com/jp/product/2023/06/28/06/26/kfw5101"
+    ],
+    "original_published_specs": {
+      "header": [
+        "アイテム",
+        "標準自重（ｇ）",
+        "巻き取り長さ（cm/ハンドル1回転）",
+        "ギア比",
+        "標準巻糸量ナイロン（lb-m）",
+        "標準巻糸量PE（号ｰm）",
+        "ハンドルアーム長（mm）",
+        "ベアリング（ボール/ローラー）",
+        "最大ドラグ力（kg）",
+        "ハンドルノブ仕様",
+        "メーカー希望本体価格（円）",
+        "JAN"
+      ],
+      "row": [
+        "２３月下美人 ＬＴ２０００Ｓ",
+        "165",
+        "67",
+        "5.1",
+        "3-150",
+        "0.4-200",
+        "45",
+        "7/1",
+        "5",
+        "HG-I型フィネス",
+        "31,100",
+        "4550133304521"
+      ]
+    }
+  },
+  {
+    "id": "daiwa-23-gekkabijin-lt2000s-h-4550133304538",
+    "brand": "Daiwa",
+    "model": "23 Gekkabijin",
+    "sku": "4550133304538",
+    "manufacturer_sku": "4550133304538",
+    "size_label": "LT2000S-H",
+    "size_class": "2000",
+    "recommendation_size_class": 2000,
+    "reel_type": "Spinning reel",
+    "retrieve_hand": "Reversible",
+    "capacity_yards": 164.04199475065616,
+    "rated_line_lb": 3,
+    "rated_line_diameter_in": 0.007,
+    "spool_space": 0.008038,
+    "capacity_options": [
+      {
+        "lb": 3,
+        "yards": 164.04199475065616,
+        "diameter_in": 0.007,
+        "spool_space": 0.008038,
+        "raw": "3-164.04"
+      }
+    ],
+    "capacity_note": "3-150 m",
+    "braid_capacity_note": "PE 0.4-200 m",
+    "capacity_status": "ready",
+    "capacity_data_source": "Exact-model manufacturer specifications",
+    "source_url": "https://www.daiwa.com/jp/product/2023/06/28/06/26/kfw5101",
+    "source_file": "research/next-batch-2026-12-10/reels-enriched.json",
+    "data_warnings": [],
+    "gear_ratio": "5.8:1",
+    "max_drag_lb": 11.02,
+    "weight_oz": 5.82,
+    "line_retrieve_in": 29.92,
+    "bearings": "7/1",
+    "reelcalc_recommended_braid": "4-8 lb braid",
+    "reelcalc_recommended_mono_fluoro": "2-4 lb mono/fluoro",
+    "reelcalc_use_case": "Light saltwater, ajing, mebaru and small jighead fishing",
+    "market_region": "JDM",
+    "source_market_notes": "Japan (JDM)",
+    "spec_date_checked": "2026-12-10",
+    "spec_verification_status": "manufacturer_verified",
+    "reference_diameter_provenance": "estimated",
+    "notes": "Exact-generation light-salt model. JAN is not a U.S. SKU; PE is not diameter.",
+    "search_text": "daiwa 23 gekkabijin lt2000s-h 4550133304538 light saltwater, ajing, mebaru and small jighead fishing japan (jdm)",
+    "release_year": 2023,
+    "published_capacity_ratings": [
+      {
+        "material": "mono",
+        "length": 150,
+        "unit": "m",
+        "sourceUrl": "https://www.daiwa.com/jp/product/2023/06/28/06/26/kfw5101",
+        "sourceMarket": "Japan (JDM)",
+        "originalPrinted": {
+          "unit": "lb/m",
+          "tuple": [
+            3,
+            150
+          ]
+        },
+        "strengthLb": 3
+      },
+      {
+        "material": "braid",
+        "length": 200,
+        "unit": "m",
+        "sourceUrl": "https://www.daiwa.com/jp/product/2023/06/28/06/26/kfw5101",
+        "sourceMarket": "Japan (JDM)",
+        "originalPrinted": {
+          "unit": "PE#/m",
+          "tuple": [
+            0.4,
+            200
+          ]
+        },
+        "peNumber": 0.4
+      }
+    ],
+    "spec_verification_sources": [
+      "https://www.daiwa.com/jp/product/2023/06/28/06/26/kfw5101"
+    ],
+    "original_published_specs": {
+      "header": [
+        "アイテム",
+        "標準自重（ｇ）",
+        "巻き取り長さ（cm/ハンドル1回転）",
+        "ギア比",
+        "標準巻糸量ナイロン（lb-m）",
+        "標準巻糸量PE（号ｰm）",
+        "ハンドルアーム長（mm）",
+        "ベアリング（ボール/ローラー）",
+        "最大ドラグ力（kg）",
+        "ハンドルノブ仕様",
+        "メーカー希望本体価格（円）",
+        "JAN"
+      ],
+      "row": [
+        "２３月下美人 ＬＴ２０００Ｓ－Ｈ",
+        "165",
+        "76",
+        "5.8",
+        "3-150",
+        "0.4-200",
+        "50",
+        "7/1",
+        "5",
+        "HG-I型フィネス",
+        "31,100",
+        "4550133304538"
+      ]
+    }
+  },
+  {
+    "id": "daiwa-24-gekkabijin-x-lt1000s-p-4550133393280",
+    "brand": "Daiwa",
+    "model": "24 Gekkabijin X",
+    "sku": "4550133393280",
+    "manufacturer_sku": "4550133393280",
+    "size_label": "LT1000S-P",
+    "size_class": "1000",
+    "recommendation_size_class": 1000,
+    "reel_type": "Spinning reel",
+    "retrieve_hand": "Reversible",
+    "capacity_yards": 109.36132983377078,
+    "rated_line_lb": 2.5,
+    "rated_line_diameter_in": 0.006500000000000001,
+    "spool_space": 0.004621,
+    "capacity_options": [
+      {
+        "lb": 2.5,
+        "yards": 109.36132983377078,
+        "diameter_in": 0.006500000000000001,
+        "spool_space": 0.004621,
+        "raw": "2.5-109.36"
+      }
+    ],
+    "capacity_note": "2.5-100 m",
+    "braid_capacity_note": "PE 0.3-200 m",
+    "capacity_status": "ready",
+    "capacity_data_source": "Exact-model manufacturer specifications",
+    "source_url": "https://www.daiwa.com/jp/product/pcd8uxg",
+    "source_file": "research/next-batch-2026-12-10/reels-enriched.json",
+    "data_warnings": [],
+    "gear_ratio": "4.8:1",
+    "max_drag_lb": 11.02,
+    "weight_oz": 6.53,
+    "line_retrieve_in": 23.62,
+    "bearings": "5/1",
+    "reelcalc_recommended_braid": "4-8 lb braid",
+    "reelcalc_recommended_mono_fluoro": "2-3 lb mono/fluoro",
+    "reelcalc_use_case": "Light saltwater, ajing, mebaru and small jighead fishing",
+    "market_region": "JDM",
+    "source_market_notes": "Japan (JDM)",
+    "spec_date_checked": "2026-12-10",
+    "spec_verification_status": "manufacturer_verified",
+    "reference_diameter_provenance": "estimated",
+    "notes": "Exact-generation light-salt model. JAN is not a U.S. SKU; PE is not diameter.",
+    "search_text": "daiwa 24 gekkabijin x lt1000s-p 4550133393280 light saltwater, ajing, mebaru and small jighead fishing japan (jdm)",
+    "release_year": 2024,
+    "published_capacity_ratings": [
+      {
+        "material": "mono",
+        "length": 100,
+        "unit": "m",
+        "sourceUrl": "https://www.daiwa.com/jp/product/pcd8uxg",
+        "sourceMarket": "Japan (JDM)",
+        "originalPrinted": {
+          "unit": "lb/m",
+          "tuple": [
+            2.5,
+            100
+          ]
+        },
+        "strengthLb": 2.5
+      },
+      {
+        "material": "braid",
+        "length": 200,
+        "unit": "m",
+        "sourceUrl": "https://www.daiwa.com/jp/product/pcd8uxg",
+        "sourceMarket": "Japan (JDM)",
+        "originalPrinted": {
+          "unit": "PE#/m",
+          "tuple": [
+            0.3,
+            200
+          ]
+        },
+        "peNumber": 0.3
+      }
+    ],
+    "spec_verification_sources": [
+      "https://www.daiwa.com/jp/product/pcd8uxg"
+    ],
+    "original_published_specs": {
+      "header": [
+        "アイテム",
+        "標準自重（ｇ）",
+        "巻き取り長さ（cm/ハンドル1回転）",
+        "ギア比",
+        "標準巻糸量ナイロン（lb-m）",
+        "標準巻糸量PE（号ｰm）",
+        "ハンドルアーム長（mm）",
+        "ベアリング（ボール/ローラー）",
+        "最大ドラグ力（kg）",
+        "ハンドルノブ仕様",
+        "メーカー希望本体価格（円）",
+        "JAN"
+      ],
+      "row": [
+        "２４月下美人Ｘ ＬＴ１０００Ｓ－Ｐ",
+        "185",
+        "60",
+        "4.8",
+        "2.5-100",
+        "0.3-200",
+        "40",
+        "5/1",
+        "5",
+        "HG-I型フィネス",
+        "18,700",
+        "4550133393280"
+      ]
+    }
+  },
+  {
+    "id": "daiwa-24-gekkabijin-x-lt2000s-4550133393303",
+    "brand": "Daiwa",
+    "model": "24 Gekkabijin X",
+    "sku": "4550133393303",
+    "manufacturer_sku": "4550133393303",
+    "size_label": "LT2000S",
+    "size_class": "2000",
+    "recommendation_size_class": 2000,
+    "reel_type": "Spinning reel",
+    "retrieve_hand": "Reversible",
+    "capacity_yards": 164.04199475065616,
+    "rated_line_lb": 3,
+    "rated_line_diameter_in": 0.007,
+    "spool_space": 0.008038,
+    "capacity_options": [
+      {
+        "lb": 3,
+        "yards": 164.04199475065616,
+        "diameter_in": 0.007,
+        "spool_space": 0.008038,
+        "raw": "3-164.04"
+      }
+    ],
+    "capacity_note": "3-150 m",
+    "braid_capacity_note": "PE 0.4-200 m",
+    "capacity_status": "ready",
+    "capacity_data_source": "Exact-model manufacturer specifications",
+    "source_url": "https://www.daiwa.com/jp/product/pcd8uxg",
+    "source_file": "research/next-batch-2026-12-10/reels-enriched.json",
+    "data_warnings": [],
+    "gear_ratio": "5.2:1",
+    "max_drag_lb": 11.02,
+    "weight_oz": 6.7,
+    "line_retrieve_in": 26.77,
+    "bearings": "5/1",
+    "reelcalc_recommended_braid": "4-8 lb braid",
+    "reelcalc_recommended_mono_fluoro": "2-4 lb mono/fluoro",
+    "reelcalc_use_case": "Light saltwater, ajing, mebaru and small jighead fishing",
+    "market_region": "JDM",
+    "source_market_notes": "Japan (JDM)",
+    "spec_date_checked": "2026-12-10",
+    "spec_verification_status": "manufacturer_verified",
+    "reference_diameter_provenance": "estimated",
+    "notes": "Exact-generation light-salt model. JAN is not a U.S. SKU; PE is not diameter.",
+    "search_text": "daiwa 24 gekkabijin x lt2000s 4550133393303 light saltwater, ajing, mebaru and small jighead fishing japan (jdm)",
+    "release_year": 2024,
+    "published_capacity_ratings": [
+      {
+        "material": "mono",
+        "length": 150,
+        "unit": "m",
+        "sourceUrl": "https://www.daiwa.com/jp/product/pcd8uxg",
+        "sourceMarket": "Japan (JDM)",
+        "originalPrinted": {
+          "unit": "lb/m",
+          "tuple": [
+            3,
+            150
+          ]
+        },
+        "strengthLb": 3
+      },
+      {
+        "material": "braid",
+        "length": 200,
+        "unit": "m",
+        "sourceUrl": "https://www.daiwa.com/jp/product/pcd8uxg",
+        "sourceMarket": "Japan (JDM)",
+        "originalPrinted": {
+          "unit": "PE#/m",
+          "tuple": [
+            0.4,
+            200
+          ]
+        },
+        "peNumber": 0.4
+      }
+    ],
+    "spec_verification_sources": [
+      "https://www.daiwa.com/jp/product/pcd8uxg"
+    ],
+    "original_published_specs": {
+      "header": [
+        "アイテム",
+        "標準自重（ｇ）",
+        "巻き取り長さ（cm/ハンドル1回転）",
+        "ギア比",
+        "標準巻糸量ナイロン（lb-m）",
+        "標準巻糸量PE（号ｰm）",
+        "ハンドルアーム長（mm）",
+        "ベアリング（ボール/ローラー）",
+        "最大ドラグ力（kg）",
+        "ハンドルノブ仕様",
+        "メーカー希望本体価格（円）",
+        "JAN"
+      ],
+      "row": [
+        "２４月下美人Ｘ ＬＴ２０００Ｓ",
+        "190",
+        "68",
+        "5.2",
+        "3-150",
+        "0.4-200",
+        "45",
+        "5/1",
+        "5",
+        "HG-I型フィネス",
+        "18,700",
+        "4550133393303"
+      ]
+    }
+  },
+  {
+    "id": "daiwa-24-gekkabijin-x-lt2000s-p-4550133393297",
+    "brand": "Daiwa",
+    "model": "24 Gekkabijin X",
+    "sku": "4550133393297",
+    "manufacturer_sku": "4550133393297",
+    "size_label": "LT2000S-P",
+    "size_class": "2000",
+    "recommendation_size_class": 2000,
+    "reel_type": "Spinning reel",
+    "retrieve_hand": "Reversible",
+    "capacity_yards": 164.04199475065616,
+    "rated_line_lb": 3,
+    "rated_line_diameter_in": 0.007,
+    "spool_space": 0.008038,
+    "capacity_options": [
+      {
+        "lb": 3,
+        "yards": 164.04199475065616,
+        "diameter_in": 0.007,
+        "spool_space": 0.008038,
+        "raw": "3-164.04"
+      }
+    ],
+    "capacity_note": "3-150 m",
+    "braid_capacity_note": "PE 0.4-200 m",
+    "capacity_status": "ready",
+    "capacity_data_source": "Exact-model manufacturer specifications",
+    "source_url": "https://www.daiwa.com/jp/product/pcd8uxg",
+    "source_file": "research/next-batch-2026-12-10/reels-enriched.json",
+    "data_warnings": [],
+    "gear_ratio": "4.8:1",
+    "max_drag_lb": 11.02,
+    "weight_oz": 6.7,
+    "line_retrieve_in": 24.8,
+    "bearings": "5/1",
+    "reelcalc_recommended_braid": "4-8 lb braid",
+    "reelcalc_recommended_mono_fluoro": "2-4 lb mono/fluoro",
+    "reelcalc_use_case": "Light saltwater, ajing, mebaru and small jighead fishing",
+    "market_region": "JDM",
+    "source_market_notes": "Japan (JDM)",
+    "spec_date_checked": "2026-12-10",
+    "spec_verification_status": "manufacturer_verified",
+    "reference_diameter_provenance": "estimated",
+    "notes": "Exact-generation light-salt model. JAN is not a U.S. SKU; PE is not diameter.",
+    "search_text": "daiwa 24 gekkabijin x lt2000s-p 4550133393297 light saltwater, ajing, mebaru and small jighead fishing japan (jdm)",
+    "release_year": 2024,
+    "published_capacity_ratings": [
+      {
+        "material": "mono",
+        "length": 150,
+        "unit": "m",
+        "sourceUrl": "https://www.daiwa.com/jp/product/pcd8uxg",
+        "sourceMarket": "Japan (JDM)",
+        "originalPrinted": {
+          "unit": "lb/m",
+          "tuple": [
+            3,
+            150
+          ]
+        },
+        "strengthLb": 3
+      },
+      {
+        "material": "braid",
+        "length": 200,
+        "unit": "m",
+        "sourceUrl": "https://www.daiwa.com/jp/product/pcd8uxg",
+        "sourceMarket": "Japan (JDM)",
+        "originalPrinted": {
+          "unit": "PE#/m",
+          "tuple": [
+            0.4,
+            200
+          ]
+        },
+        "peNumber": 0.4
+      }
+    ],
+    "spec_verification_sources": [
+      "https://www.daiwa.com/jp/product/pcd8uxg"
+    ],
+    "original_published_specs": {
+      "header": [
+        "アイテム",
+        "標準自重（ｇ）",
+        "巻き取り長さ（cm/ハンドル1回転）",
+        "ギア比",
+        "標準巻糸量ナイロン（lb-m）",
+        "標準巻糸量PE（号ｰm）",
+        "ハンドルアーム長（mm）",
+        "ベアリング（ボール/ローラー）",
+        "最大ドラグ力（kg）",
+        "ハンドルノブ仕様",
+        "メーカー希望本体価格（円）",
+        "JAN"
+      ],
+      "row": [
+        "２４月下美人Ｘ ＬＴ２０００Ｓ－Ｐ",
+        "190",
+        "63",
+        "4.8",
+        "3-150",
+        "0.4-200",
+        "40",
+        "5/1",
+        "5",
+        "HG-I型フィネス",
+        "18,700",
+        "4550133393297"
+      ]
+    }
+  },
+  {
+    "id": "shimano-25-soare-xr-500spg-048950",
+    "brand": "Shimano",
+    "model": "25 Soare XR",
+    "sku": "048950",
+    "manufacturer_sku": "048950",
+    "size_label": "500SPG",
+    "size_class": "500",
+    "recommendation_size_class": 500,
+    "reel_type": "Spinning reel",
+    "retrieve_hand": "Reversible",
+    "capacity_yards": 109.36132983377078,
+    "rated_line_lb": 2.5,
+    "rated_line_diameter_in": 0.006500000000000001,
+    "spool_space": 0.004621,
+    "capacity_options": [
+      {
+        "lb": 2,
+        "yards": 125.76552930883639,
+        "diameter_in": 0.006,
+        "spool_space": 0.004528,
+        "raw": "2-125.77"
+      },
+      {
+        "lb": 2.5,
+        "yards": 109.36132983377078,
+        "diameter_in": 0.006500000000000001,
+        "spool_space": 0.004621,
+        "raw": "2.5-109.36"
+      },
+      {
+        "lb": 3,
+        "yards": 76.55293088363955,
+        "diameter_in": 0.007,
+        "spool_space": 0.003751,
+        "raw": "3-76.55"
+      }
+    ],
+    "capacity_note": "2-115 m, 2.5-100 m, 3-70 m",
+    "braid_capacity_note": "PE 0.3-140 m, PE 0.4-100 m, PE 0.6-80 m",
+    "capacity_status": "ready",
+    "capacity_data_source": "Exact-model manufacturer specifications",
+    "source_url": "https://fish.shimano.com/ja-JP/product/reel/hanyouspinning/a075f000049ovsuqay.html",
+    "source_file": "research/next-batch-2026-12-10/reels-enriched.json",
+    "data_warnings": [],
+    "gear_ratio": "4.7:1",
+    "max_drag_lb": 6.61,
+    "weight_oz": 4.76,
+    "line_retrieve_in": 22.83,
+    "bearings": "8/1",
+    "reelcalc_recommended_braid": "4-8 lb braid",
+    "reelcalc_recommended_mono_fluoro": "2-3 lb mono/fluoro",
+    "reelcalc_use_case": "Light saltwater, ajing, mebaru and small jighead fishing",
+    "market_region": "JDM",
+    "source_market_notes": "Japan (JDM)",
+    "spec_date_checked": "2026-12-10",
+    "spec_verification_status": "manufacturer_verified",
+    "reference_diameter_provenance": "estimated",
+    "notes": "Light-salt shallow-spool model. PE ratings retained without inventing a numeric diameter; leading zero retained.",
+    "search_text": "shimano 25 soare xr 500spg 048950 light saltwater, ajing, mebaru and small jighead fishing japan (jdm)",
+    "release_year": 2025,
+    "jan": "4969363048950",
+    "published_capacity_ratings": [
+      {
+        "material": "mono",
+        "length": 115,
+        "unit": "m",
+        "sourceUrl": "https://fish.shimano.com/ja-JP/product/reel/hanyouspinning/a075f000049ovsuqay.html",
+        "sourceMarket": "Japan (JDM)",
+        "originalPrinted": {
+          "unit": "lb/m",
+          "tuple": [
+            2,
+            115
+          ]
+        },
+        "strengthLb": 2
+      },
+      {
+        "material": "mono",
+        "length": 100,
+        "unit": "m",
+        "sourceUrl": "https://fish.shimano.com/ja-JP/product/reel/hanyouspinning/a075f000049ovsuqay.html",
+        "sourceMarket": "Japan (JDM)",
+        "originalPrinted": {
+          "unit": "lb/m",
+          "tuple": [
+            2.5,
+            100
+          ]
+        },
+        "strengthLb": 2.5
+      },
+      {
+        "material": "mono",
+        "length": 70,
+        "unit": "m",
+        "sourceUrl": "https://fish.shimano.com/ja-JP/product/reel/hanyouspinning/a075f000049ovsuqay.html",
+        "sourceMarket": "Japan (JDM)",
+        "originalPrinted": {
+          "unit": "lb/m",
+          "tuple": [
+            3,
+            70
+          ]
+        },
+        "strengthLb": 3
+      },
+      {
+        "material": "braid",
+        "length": 140,
+        "unit": "m",
+        "sourceUrl": "https://fish.shimano.com/ja-JP/product/reel/hanyouspinning/a075f000049ovsuqay.html",
+        "sourceMarket": "Japan (JDM)",
+        "originalPrinted": {
+          "unit": "PE#/m",
+          "tuple": [
+            0.3,
+            140
+          ]
+        },
+        "peNumber": 0.3
+      },
+      {
+        "material": "braid",
+        "length": 100,
+        "unit": "m",
+        "sourceUrl": "https://fish.shimano.com/ja-JP/product/reel/hanyouspinning/a075f000049ovsuqay.html",
+        "sourceMarket": "Japan (JDM)",
+        "originalPrinted": {
+          "unit": "PE#/m",
+          "tuple": [
+            0.4,
+            100
+          ]
+        },
+        "peNumber": 0.4
+      },
+      {
+        "material": "braid",
+        "length": 80,
+        "unit": "m",
+        "sourceUrl": "https://fish.shimano.com/ja-JP/product/reel/hanyouspinning/a075f000049ovsuqay.html",
+        "sourceMarket": "Japan (JDM)",
+        "originalPrinted": {
+          "unit": "PE#/m",
+          "tuple": [
+            0.6,
+            80
+          ]
+        },
+        "peNumber": 0.6
+      },
+      {
+        "material": "fluorocarbon",
+        "length": 90,
+        "unit": "m",
+        "sourceUrl": "https://fish.shimano.com/ja-JP/product/reel/hanyouspinning/a075f000049ovsuqay.html",
+        "sourceMarket": "Japan (JDM)",
+        "originalPrinted": {
+          "unit": "lb/m",
+          "tuple": [
+            2,
+            90
+          ]
+        },
+        "strengthLb": 2
+      },
+      {
+        "material": "fluorocarbon",
+        "length": 80,
+        "unit": "m",
+        "sourceUrl": "https://fish.shimano.com/ja-JP/product/reel/hanyouspinning/a075f000049ovsuqay.html",
+        "sourceMarket": "Japan (JDM)",
+        "originalPrinted": {
+          "unit": "lb/m",
+          "tuple": [
+            2.5,
+            80
+          ]
+        },
+        "strengthLb": 2.5
+      },
+      {
+        "material": "fluorocarbon",
+        "length": 65,
+        "unit": "m",
+        "sourceUrl": "https://fish.shimano.com/ja-JP/product/reel/hanyouspinning/a075f000049ovsuqay.html",
+        "sourceMarket": "Japan (JDM)",
+        "originalPrinted": {
+          "unit": "lb/m",
+          "tuple": [
+            3,
+            65
+          ]
+        },
+        "strengthLb": 3
+      }
+    ],
+    "spec_verification_sources": [
+      "https://fish.shimano.com/ja-JP/product/reel/hanyouspinning/a075f000049ovsuqay.html"
+    ],
+    "original_published_specs": {
+      "header": [
+        "品番",
+        "ギア比",
+        "実用ドラグ力(Kg)",
+        "最大ドラグ力(Kg)",
+        "自重(g)",
+        "スプール 径(ｍｍ)/ストローク(ｍｍ)",
+        "糸巻量ナイロン(lb-m)",
+        "糸巻量ナイロン(mm-m)",
+        "糸巻量フロロ(lb-m)",
+        "糸巻量PE(号-m)",
+        "最大巻上長(cm/ハンドル1回転)",
+        "ハンドル長さ(mm)",
+        "ベアリング数BB/ローラ―",
+        "夢屋スプールタイプ",
+        "夢屋ハンドルノブタイプ",
+        "夢屋ハンドルタイプ",
+        "夢屋ハンドルスクリューキャップタイプ",
+        "夢屋リールスタンドタイプ",
+        "本体価格(円)",
+        "商品コード",
+        "JANコード"
+      ],
+      "row": [
+        "500SPG",
+        "4.7",
+        "2",
+        "3",
+        "135",
+        "39.5/8",
+        "2-115, 2.5-100, 3-70",
+        "-",
+        "2-90, 2.5-80, 3-65",
+        "0.3-140, 0.4-100, 0.6-80",
+        "58",
+        "45",
+        "8/1",
+        "-",
+        "A",
+        "H-10",
+        "HC-1",
+        "C",
+        "39,000円",
+        "048950",
+        "4969363048950"
+      ]
+    }
+  },
+  {
+    "id": "shimano-25-soare-xr-c2000sshg-048974",
+    "brand": "Shimano",
+    "model": "25 Soare XR",
+    "sku": "048974",
+    "manufacturer_sku": "048974",
+    "size_label": "C2000SSHG",
+    "size_class": "2000",
+    "recommendation_size_class": 2000,
+    "reel_type": "Spinning reel",
+    "retrieve_hand": "Reversible",
+    "capacity_yards": 109.36132983377078,
+    "rated_line_lb": 3,
+    "rated_line_diameter_in": 0.007,
+    "spool_space": 0.005359,
+    "capacity_options": [
+      {
+        "lb": 2.5,
+        "yards": 153.1058617672791,
+        "diameter_in": 0.006500000000000001,
+        "spool_space": 0.006469,
+        "raw": "2.5-153.11"
+      },
+      {
+        "lb": 3,
+        "yards": 109.36132983377078,
+        "diameter_in": 0.007,
+        "spool_space": 0.005359,
+        "raw": "3-109.36"
+      },
+      {
+        "lb": 4,
+        "yards": 98.4251968503937,
+        "diameter_in": 0.008,
+        "spool_space": 0.006299,
+        "raw": "4-98.43"
+      }
+    ],
+    "capacity_note": "2.5-140 m, 3-100 m, 4-90 m",
+    "braid_capacity_note": "PE 0.6-140 m, PE 0.8-100 m, PE 1-70 m",
+    "capacity_status": "ready",
+    "capacity_data_source": "Exact-model manufacturer specifications",
+    "source_url": "https://fish.shimano.com/ja-JP/product/reel/hanyouspinning/a075f000049ovsuqay.html",
+    "source_file": "research/next-batch-2026-12-10/reels-enriched.json",
+    "data_warnings": [],
+    "gear_ratio": "6:1",
+    "max_drag_lb": 6.61,
+    "weight_oz": 5.29,
+    "line_retrieve_in": 31.89,
+    "bearings": "9/1",
+    "reelcalc_recommended_braid": "4-8 lb braid",
+    "reelcalc_recommended_mono_fluoro": "2-4 lb mono/fluoro",
+    "reelcalc_use_case": "Light saltwater, ajing, mebaru and small jighead fishing",
+    "market_region": "JDM",
+    "source_market_notes": "Japan (JDM)",
+    "spec_date_checked": "2026-12-10",
+    "spec_verification_status": "manufacturer_verified",
+    "reference_diameter_provenance": "estimated",
+    "notes": "Light-salt shallow-spool model. PE ratings retained without inventing a numeric diameter; leading zero retained.",
+    "search_text": "shimano 25 soare xr c2000sshg 048974 light saltwater, ajing, mebaru and small jighead fishing japan (jdm)",
+    "release_year": 2025,
+    "jan": "4969363048974",
+    "published_capacity_ratings": [
+      {
+        "material": "mono",
+        "length": 140,
+        "unit": "m",
+        "sourceUrl": "https://fish.shimano.com/ja-JP/product/reel/hanyouspinning/a075f000049ovsuqay.html",
+        "sourceMarket": "Japan (JDM)",
+        "originalPrinted": {
+          "unit": "lb/m",
+          "tuple": [
+            2.5,
+            140
+          ]
+        },
+        "strengthLb": 2.5
+      },
+      {
+        "material": "mono",
+        "length": 100,
+        "unit": "m",
+        "sourceUrl": "https://fish.shimano.com/ja-JP/product/reel/hanyouspinning/a075f000049ovsuqay.html",
+        "sourceMarket": "Japan (JDM)",
+        "originalPrinted": {
+          "unit": "lb/m",
+          "tuple": [
+            3,
+            100
+          ]
+        },
+        "strengthLb": 3
+      },
+      {
+        "material": "mono",
+        "length": 90,
+        "unit": "m",
+        "sourceUrl": "https://fish.shimano.com/ja-JP/product/reel/hanyouspinning/a075f000049ovsuqay.html",
+        "sourceMarket": "Japan (JDM)",
+        "originalPrinted": {
+          "unit": "lb/m",
+          "tuple": [
+            4,
+            90
+          ]
+        },
+        "strengthLb": 4
+      },
+      {
+        "material": "braid",
+        "length": 140,
+        "unit": "m",
+        "sourceUrl": "https://fish.shimano.com/ja-JP/product/reel/hanyouspinning/a075f000049ovsuqay.html",
+        "sourceMarket": "Japan (JDM)",
+        "originalPrinted": {
+          "unit": "PE#/m",
+          "tuple": [
+            0.6,
+            140
+          ]
+        },
+        "peNumber": 0.6
+      },
+      {
+        "material": "braid",
+        "length": 100,
+        "unit": "m",
+        "sourceUrl": "https://fish.shimano.com/ja-JP/product/reel/hanyouspinning/a075f000049ovsuqay.html",
+        "sourceMarket": "Japan (JDM)",
+        "originalPrinted": {
+          "unit": "PE#/m",
+          "tuple": [
+            0.8,
+            100
+          ]
+        },
+        "peNumber": 0.8
+      },
+      {
+        "material": "braid",
+        "length": 70,
+        "unit": "m",
+        "sourceUrl": "https://fish.shimano.com/ja-JP/product/reel/hanyouspinning/a075f000049ovsuqay.html",
+        "sourceMarket": "Japan (JDM)",
+        "originalPrinted": {
+          "unit": "PE#/m",
+          "tuple": [
+            1,
+            70
+          ]
+        },
+        "peNumber": 1
+      },
+      {
+        "material": "fluorocarbon",
+        "length": 170,
+        "unit": "m",
+        "sourceUrl": "https://fish.shimano.com/ja-JP/product/reel/hanyouspinning/a075f000049ovsuqay.html",
+        "sourceMarket": "Japan (JDM)",
+        "originalPrinted": {
+          "unit": "lb/m",
+          "tuple": [
+            2,
+            170
+          ]
+        },
+        "strengthLb": 2
+      },
+      {
+        "material": "fluorocarbon",
+        "length": 95,
+        "unit": "m",
+        "sourceUrl": "https://fish.shimano.com/ja-JP/product/reel/hanyouspinning/a075f000049ovsuqay.html",
+        "sourceMarket": "Japan (JDM)",
+        "originalPrinted": {
+          "unit": "lb/m",
+          "tuple": [
+            3,
+            95
+          ]
+        },
+        "strengthLb": 3
+      },
+      {
+        "material": "fluorocarbon",
+        "length": 75,
+        "unit": "m",
+        "sourceUrl": "https://fish.shimano.com/ja-JP/product/reel/hanyouspinning/a075f000049ovsuqay.html",
+        "sourceMarket": "Japan (JDM)",
+        "originalPrinted": {
+          "unit": "lb/m",
+          "tuple": [
+            4,
+            75
+          ]
+        },
+        "strengthLb": 4
+      }
+    ],
+    "spec_verification_sources": [
+      "https://fish.shimano.com/ja-JP/product/reel/hanyouspinning/a075f000049ovsuqay.html"
+    ],
+    "original_published_specs": {
+      "header": [
+        "品番",
+        "ギア比",
+        "実用ドラグ力(Kg)",
+        "最大ドラグ力(Kg)",
+        "自重(g)",
+        "スプール 径(ｍｍ)/ストローク(ｍｍ)",
+        "糸巻量ナイロン(lb-m)",
+        "糸巻量ナイロン(mm-m)",
+        "糸巻量フロロ(lb-m)",
+        "糸巻量PE(号-m)",
+        "最大巻上長(cm/ハンドル1回転)",
+        "ハンドル長さ(mm)",
+        "ベアリング数BB/ローラ―",
+        "夢屋スプールタイプ",
+        "夢屋ハンドルノブタイプ",
+        "夢屋ハンドルタイプ",
+        "夢屋ハンドルスクリューキャップタイプ",
+        "夢屋リールスタンドタイプ",
+        "本体価格(円)",
+        "商品コード",
+        "JANコード"
+      ],
+      "row": [
+        "C2000SSHG",
+        "6",
+        "2",
+        "3",
+        "150",
+        "43/13.5",
+        "2.5-140, 3-100, 4-90",
+        "-",
+        "2-170, 3-95, 4-75",
+        "0.6-140, 0.8-100, 1-70",
+        "81",
+        "45",
+        "9/1",
+        "S-31, 32",
+        "A",
+        "H-10",
+        "HC-3",
+        "C, E",
+        "40,000円",
+        "048974",
+        "4969363048974"
+      ]
+    }
+  },
+  {
+    "id": "shimano-25-soare-xr-c2000sspg-048967",
+    "brand": "Shimano",
+    "model": "25 Soare XR",
+    "sku": "048967",
+    "manufacturer_sku": "048967",
+    "size_label": "C2000SSPG",
+    "size_class": "2000",
+    "recommendation_size_class": 2000,
+    "reel_type": "Spinning reel",
+    "retrieve_hand": "Reversible",
+    "capacity_yards": 109.36132983377078,
+    "rated_line_lb": 3,
+    "rated_line_diameter_in": 0.007,
+    "spool_space": 0.005359,
+    "capacity_options": [
+      {
+        "lb": 2.5,
+        "yards": 153.1058617672791,
+        "diameter_in": 0.006500000000000001,
+        "spool_space": 0.006469,
+        "raw": "2.5-153.11"
+      },
+      {
+        "lb": 3,
+        "yards": 109.36132983377078,
+        "diameter_in": 0.007,
+        "spool_space": 0.005359,
+        "raw": "3-109.36"
+      },
+      {
+        "lb": 4,
+        "yards": 98.4251968503937,
+        "diameter_in": 0.008,
+        "spool_space": 0.006299,
+        "raw": "4-98.43"
+      }
+    ],
+    "capacity_note": "2.5-140 m, 3-100 m, 4-90 m",
+    "braid_capacity_note": "PE 0.6-140 m, PE 0.8-100 m, PE 1-70 m",
+    "capacity_status": "ready",
+    "capacity_data_source": "Exact-model manufacturer specifications",
+    "source_url": "https://fish.shimano.com/ja-JP/product/reel/hanyouspinning/a075f000049ovsuqay.html",
+    "source_file": "research/next-batch-2026-12-10/reels-enriched.json",
+    "data_warnings": [],
+    "gear_ratio": "4.4:1",
+    "max_drag_lb": 6.61,
+    "weight_oz": 5.29,
+    "line_retrieve_in": 23.23,
+    "bearings": "9/1",
+    "reelcalc_recommended_braid": "4-8 lb braid",
+    "reelcalc_recommended_mono_fluoro": "2-4 lb mono/fluoro",
+    "reelcalc_use_case": "Light saltwater, ajing, mebaru and small jighead fishing",
+    "market_region": "JDM",
+    "source_market_notes": "Japan (JDM)",
+    "spec_date_checked": "2026-12-10",
+    "spec_verification_status": "manufacturer_verified",
+    "reference_diameter_provenance": "estimated",
+    "notes": "Light-salt shallow-spool model. PE ratings retained without inventing a numeric diameter; leading zero retained.",
+    "search_text": "shimano 25 soare xr c2000sspg 048967 light saltwater, ajing, mebaru and small jighead fishing japan (jdm)",
+    "release_year": 2025,
+    "jan": "4969363048967",
+    "published_capacity_ratings": [
+      {
+        "material": "mono",
+        "length": 140,
+        "unit": "m",
+        "sourceUrl": "https://fish.shimano.com/ja-JP/product/reel/hanyouspinning/a075f000049ovsuqay.html",
+        "sourceMarket": "Japan (JDM)",
+        "originalPrinted": {
+          "unit": "lb/m",
+          "tuple": [
+            2.5,
+            140
+          ]
+        },
+        "strengthLb": 2.5
+      },
+      {
+        "material": "mono",
+        "length": 100,
+        "unit": "m",
+        "sourceUrl": "https://fish.shimano.com/ja-JP/product/reel/hanyouspinning/a075f000049ovsuqay.html",
+        "sourceMarket": "Japan (JDM)",
+        "originalPrinted": {
+          "unit": "lb/m",
+          "tuple": [
+            3,
+            100
+          ]
+        },
+        "strengthLb": 3
+      },
+      {
+        "material": "mono",
+        "length": 90,
+        "unit": "m",
+        "sourceUrl": "https://fish.shimano.com/ja-JP/product/reel/hanyouspinning/a075f000049ovsuqay.html",
+        "sourceMarket": "Japan (JDM)",
+        "originalPrinted": {
+          "unit": "lb/m",
+          "tuple": [
+            4,
+            90
+          ]
+        },
+        "strengthLb": 4
+      },
+      {
+        "material": "braid",
+        "length": 140,
+        "unit": "m",
+        "sourceUrl": "https://fish.shimano.com/ja-JP/product/reel/hanyouspinning/a075f000049ovsuqay.html",
+        "sourceMarket": "Japan (JDM)",
+        "originalPrinted": {
+          "unit": "PE#/m",
+          "tuple": [
+            0.6,
+            140
+          ]
+        },
+        "peNumber": 0.6
+      },
+      {
+        "material": "braid",
+        "length": 100,
+        "unit": "m",
+        "sourceUrl": "https://fish.shimano.com/ja-JP/product/reel/hanyouspinning/a075f000049ovsuqay.html",
+        "sourceMarket": "Japan (JDM)",
+        "originalPrinted": {
+          "unit": "PE#/m",
+          "tuple": [
+            0.8,
+            100
+          ]
+        },
+        "peNumber": 0.8
+      },
+      {
+        "material": "braid",
+        "length": 70,
+        "unit": "m",
+        "sourceUrl": "https://fish.shimano.com/ja-JP/product/reel/hanyouspinning/a075f000049ovsuqay.html",
+        "sourceMarket": "Japan (JDM)",
+        "originalPrinted": {
+          "unit": "PE#/m",
+          "tuple": [
+            1,
+            70
+          ]
+        },
+        "peNumber": 1
+      },
+      {
+        "material": "fluorocarbon",
+        "length": 170,
+        "unit": "m",
+        "sourceUrl": "https://fish.shimano.com/ja-JP/product/reel/hanyouspinning/a075f000049ovsuqay.html",
+        "sourceMarket": "Japan (JDM)",
+        "originalPrinted": {
+          "unit": "lb/m",
+          "tuple": [
+            2,
+            170
+          ]
+        },
+        "strengthLb": 2
+      },
+      {
+        "material": "fluorocarbon",
+        "length": 95,
+        "unit": "m",
+        "sourceUrl": "https://fish.shimano.com/ja-JP/product/reel/hanyouspinning/a075f000049ovsuqay.html",
+        "sourceMarket": "Japan (JDM)",
+        "originalPrinted": {
+          "unit": "lb/m",
+          "tuple": [
+            3,
+            95
+          ]
+        },
+        "strengthLb": 3
+      },
+      {
+        "material": "fluorocarbon",
+        "length": 75,
+        "unit": "m",
+        "sourceUrl": "https://fish.shimano.com/ja-JP/product/reel/hanyouspinning/a075f000049ovsuqay.html",
+        "sourceMarket": "Japan (JDM)",
+        "originalPrinted": {
+          "unit": "lb/m",
+          "tuple": [
+            4,
+            75
+          ]
+        },
+        "strengthLb": 4
+      }
+    ],
+    "spec_verification_sources": [
+      "https://fish.shimano.com/ja-JP/product/reel/hanyouspinning/a075f000049ovsuqay.html"
+    ],
+    "original_published_specs": {
+      "header": [
+        "品番",
+        "ギア比",
+        "実用ドラグ力(Kg)",
+        "最大ドラグ力(Kg)",
+        "自重(g)",
+        "スプール 径(ｍｍ)/ストローク(ｍｍ)",
+        "糸巻量ナイロン(lb-m)",
+        "糸巻量ナイロン(mm-m)",
+        "糸巻量フロロ(lb-m)",
+        "糸巻量PE(号-m)",
+        "最大巻上長(cm/ハンドル1回転)",
+        "ハンドル長さ(mm)",
+        "ベアリング数BB/ローラ―",
+        "夢屋スプールタイプ",
+        "夢屋ハンドルノブタイプ",
+        "夢屋ハンドルタイプ",
+        "夢屋ハンドルスクリューキャップタイプ",
+        "夢屋リールスタンドタイプ",
+        "本体価格(円)",
+        "商品コード",
+        "JANコード"
+      ],
+      "row": [
+        "C2000SSPG",
+        "4.4",
+        "2",
+        "3",
+        "150",
+        "43/13.5",
+        "2.5-140, 3-100, 4-90",
+        "-",
+        "2-170, 3-95, 4-75",
+        "0.6-140, 0.8-100, 1-70",
+        "59",
+        "45",
+        "9/1",
+        "S-31, 32",
+        "A",
+        "H-10",
+        "HC-3",
+        "C, E",
+        "40,000円",
+        "048967",
+        "4969363048967"
+      ]
+    }
+  },
+  {
+    "id": "shimano-25-soare-xr-c2500shg-048981",
+    "brand": "Shimano",
+    "model": "25 Soare XR",
+    "sku": "048981",
+    "manufacturer_sku": "048981",
+    "size_label": "C2500SHG",
+    "size_class": "2500",
+    "recommendation_size_class": 2500,
+    "reel_type": "Spinning reel",
+    "retrieve_hand": "Reversible",
+    "capacity_yards": 103.89326334208224,
+    "rated_line_lb": 6,
+    "rated_line_diameter_in": 0.0095,
+    "spool_space": 0.009376,
+    "capacity_options": [
+      {
+        "lb": 5,
+        "yards": 120.29746281714786,
+        "diameter_in": 0.00875,
+        "spool_space": 0.00921,
+        "raw": "5-120.3"
+      },
+      {
+        "lb": 6,
+        "yards": 103.89326334208224,
+        "diameter_in": 0.0095,
+        "spool_space": 0.009376,
+        "raw": "6-103.89"
+      },
+      {
+        "lb": 8,
+        "yards": 76.55293088363955,
+        "diameter_in": 0.011,
+        "spool_space": 0.009263,
+        "raw": "8-76.55"
+      }
+    ],
+    "capacity_note": "5-110 m, 6-95 m, 8-70 m",
+    "braid_capacity_note": "PE 0.6-200 m, PE 0.8-150 m, PE 1-120 m",
+    "capacity_status": "ready",
+    "capacity_data_source": "Exact-model manufacturer specifications",
+    "source_url": "https://fish.shimano.com/ja-JP/product/reel/hanyouspinning/a075f000049ovsuqay.html",
+    "source_file": "research/next-batch-2026-12-10/reels-enriched.json",
+    "data_warnings": [],
+    "gear_ratio": "6:1",
+    "max_drag_lb": 6.61,
+    "weight_oz": 5.29,
+    "line_retrieve_in": 32.68,
+    "bearings": "9/1",
+    "reelcalc_recommended_braid": "6-12 lb braid",
+    "reelcalc_recommended_mono_fluoro": "4-8 lb mono/fluoro",
+    "reelcalc_use_case": "Light saltwater, ajing, mebaru and small jighead fishing",
+    "market_region": "JDM",
+    "source_market_notes": "Japan (JDM)",
+    "spec_date_checked": "2026-12-10",
+    "spec_verification_status": "manufacturer_verified",
+    "reference_diameter_provenance": "estimated",
+    "notes": "Light-salt shallow-spool model. PE ratings retained without inventing a numeric diameter; leading zero retained.",
+    "search_text": "shimano 25 soare xr c2500shg 048981 light saltwater, ajing, mebaru and small jighead fishing japan (jdm)",
+    "release_year": 2025,
+    "jan": "4969363048981",
+    "published_capacity_ratings": [
+      {
+        "material": "mono",
+        "length": 110,
+        "unit": "m",
+        "sourceUrl": "https://fish.shimano.com/ja-JP/product/reel/hanyouspinning/a075f000049ovsuqay.html",
+        "sourceMarket": "Japan (JDM)",
+        "originalPrinted": {
+          "unit": "lb/m",
+          "tuple": [
+            5,
+            110
+          ]
+        },
+        "strengthLb": 5
+      },
+      {
+        "material": "mono",
+        "length": 95,
+        "unit": "m",
+        "sourceUrl": "https://fish.shimano.com/ja-JP/product/reel/hanyouspinning/a075f000049ovsuqay.html",
+        "sourceMarket": "Japan (JDM)",
+        "originalPrinted": {
+          "unit": "lb/m",
+          "tuple": [
+            6,
+            95
+          ]
+        },
+        "strengthLb": 6
+      },
+      {
+        "material": "mono",
+        "length": 70,
+        "unit": "m",
+        "sourceUrl": "https://fish.shimano.com/ja-JP/product/reel/hanyouspinning/a075f000049ovsuqay.html",
+        "sourceMarket": "Japan (JDM)",
+        "originalPrinted": {
+          "unit": "lb/m",
+          "tuple": [
+            8,
+            70
+          ]
+        },
+        "strengthLb": 8
+      },
+      {
+        "material": "braid",
+        "length": 200,
+        "unit": "m",
+        "sourceUrl": "https://fish.shimano.com/ja-JP/product/reel/hanyouspinning/a075f000049ovsuqay.html",
+        "sourceMarket": "Japan (JDM)",
+        "originalPrinted": {
+          "unit": "PE#/m",
+          "tuple": [
+            0.6,
+            200
+          ]
+        },
+        "peNumber": 0.6
+      },
+      {
+        "material": "braid",
+        "length": 150,
+        "unit": "m",
+        "sourceUrl": "https://fish.shimano.com/ja-JP/product/reel/hanyouspinning/a075f000049ovsuqay.html",
+        "sourceMarket": "Japan (JDM)",
+        "originalPrinted": {
+          "unit": "PE#/m",
+          "tuple": [
+            0.8,
+            150
+          ]
+        },
+        "peNumber": 0.8
+      },
+      {
+        "material": "braid",
+        "length": 120,
+        "unit": "m",
+        "sourceUrl": "https://fish.shimano.com/ja-JP/product/reel/hanyouspinning/a075f000049ovsuqay.html",
+        "sourceMarket": "Japan (JDM)",
+        "originalPrinted": {
+          "unit": "PE#/m",
+          "tuple": [
+            1,
+            120
+          ]
+        },
+        "peNumber": 1
+      },
+      {
+        "material": "mono",
+        "length": 150,
+        "unit": "m",
+        "sourceUrl": "https://fish.shimano.com/ja-JP/product/reel/hanyouspinning/a075f000049ovsuqay.html",
+        "sourceMarket": "Japan (JDM)",
+        "originalPrinted": {
+          "unit": "mm/m",
+          "tuple": [
+            0.16,
+            150
+          ]
+        },
+        "diameterMm": 0.16
+      },
+      {
+        "material": "mono",
+        "length": 120,
+        "unit": "m",
+        "sourceUrl": "https://fish.shimano.com/ja-JP/product/reel/hanyouspinning/a075f000049ovsuqay.html",
+        "sourceMarket": "Japan (JDM)",
+        "originalPrinted": {
+          "unit": "mm/m",
+          "tuple": [
+            0.18,
+            120
+          ]
+        },
+        "diameterMm": 0.18
+      },
+      {
+        "material": "mono",
+        "length": 95,
+        "unit": "m",
+        "sourceUrl": "https://fish.shimano.com/ja-JP/product/reel/hanyouspinning/a075f000049ovsuqay.html",
+        "sourceMarket": "Japan (JDM)",
+        "originalPrinted": {
+          "unit": "mm/m",
+          "tuple": [
+            0.2,
+            95
+          ]
+        },
+        "diameterMm": 0.2
+      },
+      {
+        "material": "fluorocarbon",
+        "length": 130,
+        "unit": "m",
+        "sourceUrl": "https://fish.shimano.com/ja-JP/product/reel/hanyouspinning/a075f000049ovsuqay.html",
+        "sourceMarket": "Japan (JDM)",
+        "originalPrinted": {
+          "unit": "lb/m",
+          "tuple": [
+            4,
+            130
+          ]
+        },
+        "strengthLb": 4
+      },
+      {
+        "material": "fluorocarbon",
+        "length": 100,
+        "unit": "m",
+        "sourceUrl": "https://fish.shimano.com/ja-JP/product/reel/hanyouspinning/a075f000049ovsuqay.html",
+        "sourceMarket": "Japan (JDM)",
+        "originalPrinted": {
+          "unit": "lb/m",
+          "tuple": [
+            5,
+            100
+          ]
+        },
+        "strengthLb": 5
+      },
+      {
+        "material": "fluorocarbon",
+        "length": 80,
+        "unit": "m",
+        "sourceUrl": "https://fish.shimano.com/ja-JP/product/reel/hanyouspinning/a075f000049ovsuqay.html",
+        "sourceMarket": "Japan (JDM)",
+        "originalPrinted": {
+          "unit": "lb/m",
+          "tuple": [
+            6,
+            80
+          ]
+        },
+        "strengthLb": 6
+      }
+    ],
+    "spec_verification_sources": [
+      "https://fish.shimano.com/ja-JP/product/reel/hanyouspinning/a075f000049ovsuqay.html"
+    ],
+    "original_published_specs": {
+      "header": [
+        "品番",
+        "ギア比",
+        "実用ドラグ力(Kg)",
+        "最大ドラグ力(Kg)",
+        "自重(g)",
+        "スプール 径(ｍｍ)/ストローク(ｍｍ)",
+        "糸巻量ナイロン(lb-m)",
+        "糸巻量ナイロン(mm-m)",
+        "糸巻量フロロ(lb-m)",
+        "糸巻量PE(号-m)",
+        "最大巻上長(cm/ハンドル1回転)",
+        "ハンドル長さ(mm)",
+        "ベアリング数BB/ローラ―",
+        "夢屋スプールタイプ",
+        "夢屋ハンドルノブタイプ",
+        "夢屋ハンドルタイプ",
+        "夢屋ハンドルスクリューキャップタイプ",
+        "夢屋リールスタンドタイプ",
+        "本体価格(円)",
+        "商品コード",
+        "JANコード"
+      ],
+      "row": [
+        "C2500SHG",
+        "6",
+        "2",
+        "3",
+        "150",
+        "44/13.5",
+        "5-110, 6-95, 8-70",
+        "0.16-150, 0.18-120, 0.20-95",
+        "4-130, 5-100, 6-80",
+        "0.6-200, 0.8-150, 1-120",
+        "83",
+        "45",
+        "9/1",
+        "S-31, 32",
+        "A",
+        "H-10",
+        "HC-3",
+        "C, E",
+        "40,000円",
+        "048981",
+        "4969363048981"
+      ]
+    },
+    "manufacturer_capacity_ratings": [
+      {
+        "id": "diam-f426bbb45e92c3711891ae97",
+        "reel_id": "shimano-25-soare-xr-c2500shg-048981",
+        "material": "mono",
+        "original": {
+          "diameter": {
+            "value": 0.16,
+            "unit": "mm"
+          },
+          "capacity": {
+            "value": 150,
+            "unit": "m"
+          }
+        },
+        "normalized": {
+          "diameter_mm": 0.16,
+          "capacity_meters": 150
+        },
+        "verification_status": "verified_source",
+        "calculation_eligible": true,
+        "evidence_file": "data/reel-diameter-evidence.json",
+        "source_url": "https://fish.shimano.com/ja-JP/product/reel/hanyouspinning/a075f000049ovsuqay.html"
+      },
+      {
+        "id": "diam-fe17d27346edbaf9bf2210e9",
+        "reel_id": "shimano-25-soare-xr-c2500shg-048981",
+        "material": "mono",
+        "original": {
+          "diameter": {
+            "value": 0.18,
+            "unit": "mm"
+          },
+          "capacity": {
+            "value": 120,
+            "unit": "m"
+          }
+        },
+        "normalized": {
+          "diameter_mm": 0.18,
+          "capacity_meters": 120
+        },
+        "verification_status": "verified_source",
+        "calculation_eligible": true,
+        "evidence_file": "data/reel-diameter-evidence.json",
+        "source_url": "https://fish.shimano.com/ja-JP/product/reel/hanyouspinning/a075f000049ovsuqay.html"
+      },
+      {
+        "id": "diam-d0e8ea0409927a55f5b4f934",
+        "reel_id": "shimano-25-soare-xr-c2500shg-048981",
+        "material": "mono",
+        "original": {
+          "diameter": {
+            "value": 0.2,
+            "unit": "mm"
+          },
+          "capacity": {
+            "value": 95,
+            "unit": "m"
+          }
+        },
+        "normalized": {
+          "diameter_mm": 0.2,
+          "capacity_meters": 95
+        },
+        "verification_status": "verified_source",
+        "calculation_eligible": true,
+        "evidence_file": "data/reel-diameter-evidence.json",
+        "source_url": "https://fish.shimano.com/ja-JP/product/reel/hanyouspinning/a075f000049ovsuqay.html"
+      }
     ]
   }
 ]

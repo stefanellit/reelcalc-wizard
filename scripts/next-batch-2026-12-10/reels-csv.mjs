@@ -1,0 +1,36 @@
+import {Workbook} from '@oai/artifact-tool';
+import fs from 'node:fs';
+import path from 'node:path';
+import assert from 'node:assert/strict';
+import {fileURLToPath} from 'node:url';
+const root=path.resolve(path.dirname(fileURLToPath(import.meta.url)),'../..');
+const output=path.join(root,'outputs/next-batch-2026-12-10');
+const matrix=JSON.parse(fs.readFileSync(path.join(output,'reels-csv-matrix.json'),'utf8'));
+assert.equal(matrix.length,31);assert.equal(matrix[0].length,28);
+const workbook=Workbook.create(),sheet=workbook.worksheets.add('Squarespace import');
+const range=sheet.getRangeByIndexes(0,0,31,28);range.setNumberFormat('@');range.values=matrix;
+sheet.getRange('A1:AB1').format.font={bold:true};sheet.getRange('A1:E1').format.columnWidth=32;
+sheet.getRange('A1:E1').format.rowHeight=45;sheet.getRange('A1:E1').format.wrapText=true;
+workbook.recalculate();
+const values=range.values.map(r=>r.map(v=>v==null?'':String(v)));assert.deepEqual(values,matrix);
+const cell=v=>/[",\r\n]/.test(v)?'"'+v.replaceAll('"','""')+'"':v;
+const file=path.join(output,'reels-UPLOAD-30-NEW-REEL-GUIDES-HIDDEN.csv');
+fs.writeFileSync(file,values.map(r=>r.map(cell).join(',')).join('\r\n')+'\r\n','utf8');
+const check=await Workbook.fromCSV(fs.readFileSync(file,'utf8'),{sheetName:'Check'});
+const restored=check.worksheets.getItem('Check').getRangeByIndexes(0,0,31,28).values.map(r=>r.map(v=>v==null?'':String(v)));
+assert.deepEqual(restored,matrix,'CSV roundtrip changed content');
+for(const row of matrix.slice(1)){
+  const r=Object.fromEntries(matrix[0].map((h,i)=>[h,row[i]]));
+  assert.equal(r['Product ID [Non Editable]'],'');assert.equal(r['Variant ID [Non Editable]'],'');
+  assert.equal(r['Product Type [Non Editable]'],'SERVICE');assert.equal(r.Visible,'No');
+  assert.equal(r.Stock,'Unlimited');assert.equal(r.Price,'0');assert.equal(r['On Sale'],'No');
+  assert.equal(r['Product Page'],'reel-pages');assert(r.Description.includes('Line Capacity'));
+}
+assert.equal(new Set(matrix.slice(1).map(r=>r[4])).size,30);
+assert.equal(new Set(matrix.slice(1).map(r=>r[7])).size,30);
+assert(!fs.readFileSync(file).subarray(0,3).equals(Buffer.from([239,187,191])));
+const preview=await workbook.render({sheetName:'Squarespace import',range:'A1:E3',scale:1,format:'png'});
+fs.writeFileSync(path.join(output,'reels-csv-preview.png'),new Uint8Array(await preview.arrayBuffer()));
+const result={file,rows:30,columns:28,hidden:true,blankProductAndVariantIds:true,noExistingQuantityUpdates:true,roundTripPassed:true,uniqueUrls:true,uniqueSkus:true,bytes:fs.statSync(file).size};
+fs.writeFileSync(path.join(output,'reels-csv-validation.json'),JSON.stringify(result,null,2)+'\n');
+console.log(JSON.stringify(result));

@@ -1,0 +1,1102 @@
+{
+  "id": "sufix-revolve",
+  "status": "source-reviewed; parent browser QA and publication approval pending",
+  "sourceCheckedAt": "2026-12-10",
+  "product": {
+    "presentation": "gold",
+    "role": "mainline",
+    "brand": "Sufix",
+    "model": "Revolve",
+    "lineType": "Braid",
+    "slug": "sufix-revolve-diameter-capacity-guide",
+    "h1": "Sufix Revolve",
+    "shortName": "Revolve",
+    "seoTitle": "Sufix Revolve Diameter Chart & Capacity | ReelCalc",
+    "metaDescription": "Sufix Revolve specifications for 4 to 14 lb: compare published diameters and verified spool lengths and estimate how much line will fit your reel.",
+    "construction": "Finesse braided main line",
+    "quickSummary": "Sufix Revolve is a finesse braid for spinning and bait-finesse setups. The verified 4 through 14 lb sizes come in 200-yard packages. Its 100-yard midpoint marker is an optional dividing point, not proof that half the package will fit your particular shallow spool.",
+    "suitabilityTitle": "Plan each shallow-spool fill separately",
+    "suitabilitySummary": "A small reel may need only part of a 200-yard package. Choose strength for the lure and cover, then check how much working line and reserve the spool can carry. Do not equate a high capacity number with a better finesse setup.",
+    "strengthGuide": [
+      "The verified US inch chart runs from .003 inch at 4 lb to .008 inch at 14 lb. Each strength is an exact catalog choice.",
+      "At 6 and 8 lb, .004 and .005 inch produce different estimated capacities. Use the selected row rather than a generic finesse-braid diameter.",
+      "A 100-yard section may suit one reel and be too much or too little for another. The midpoint marker is a convenience, not a fill-level measurement."
+    ],
+    "spoolingGuide": [
+      {
+        "title": "Marker versus reel capacity",
+        "text": "Check the actual fill before cutting at a marker. The line below the fishing section must still leave room for the fresh braid."
+      },
+      {
+        "title": "No assumed lab match",
+        "text": "This guide uses the manufacturer chart. It does not claim that every Revolve strength has an independently measured diameter."
+      },
+      {
+        "title": "Full spool or a working section",
+        "text": "You can fill the reel entirely with Revolve, or keep suitable backing under a working section. Leave enough fresh line for your longest presentation, fish runs and future retying."
+      },
+      {
+        "title": "Check the last part of the fill",
+        "text": "Wind under steady tension and stop at the reel manufacturer's fill level. A calculated yardage is an estimate, not a reason to keep winding once the spool is full."
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Will switching from 4 to 8 lb halve the yardage?",
+        "answer": "No. The verified diameters are .003 and .005 inch. Pound-test ratios do not describe spool volume; use the exact diameter and treat the result as an estimate."
+      },
+      {
+        "question": "Does the midpoint marker guarantee two fills?",
+        "answer": "No. Two reels need to be planned individually. The marker divides package length, not the capacity of an unknown pair of spools."
+      }
+    ],
+    "chartNote": "U.S.. The manufacturer publishes inches; the millimeter values are labeled unit conversions. Only reviewed strength-and-package combinations are included; unlisted combinations are not inferred.",
+    "chartCaption": "Manufacturer diameter specifications and verified package lengths; availability may change.",
+    "convertedMm": true,
+    "convertedInches": false,
+    "sourceNote": "Specifications checked December 10, 2026. 200 yd each. us-691-{504,506,508,510,512,514}{CC,L,G}; Coastal Camo/Neon Lime/Green (Green vs Lo-Vis Green label varies by strength). 18 actual variants. Existing public reference page has verified inch specifications. Prior November exclusion protected generic braid inputs, not a diameter-evidence failure. Picker integration must preserve calibration/recommendation behavior and the existing URL.",
+    "reviewNote": "This is a specification-based line setup guide, not a ReelCalc hands-on performance or filled-spool test.",
+    "defaultLineId": "sufix-revolve-braid-6",
+    "defaultMode": "capacity",
+    "defaultSpoolYards": 200,
+    "defaultReelType": "spinning",
+    "defaultBackingLineId": null,
+    "excludedLineIds": [],
+    "localImagePath": "assets/line-pages/sufix-revolve.jpg",
+    "imageUrl": "https://www.rapala.eu/img/940/940/resize/catalog/product/4/3/43ac9f53ab0b85_o9pjqsb1ah5r32mq6ogknaag38_77f2d6ad.png",
+    "imageAlt": "Representative Sufix Revolve package, 4 lb, Coastal Camo",
+    "imageCaption": "Manufacturer product image. The pictured strength, color or length does not represent every option in the chart.",
+    "sources": [
+      {
+        "label": "Sufix Revolve: manufacturer specifications",
+        "url": "https://www.rapala.com/us_en/revolve",
+        "note": "Exact family, published physical diameters and strength-specific package evidence."
+      }
+    ],
+    "exampleSetups": [
+      {
+        "reelId": "shimano-vanford-fa-2500hga-vf2500hga-691",
+        "lineId": "sufix-revolve-braid-6",
+        "workingYards": 75,
+        "spoolYards": 200
+      },
+      {
+        "reelId": "shimano-stradic-fm-c3000xg-stc3000xgfm-686",
+        "lineId": "sufix-revolve-braid-6",
+        "workingYards": 75,
+        "spoolYards": 200
+      }
+    ],
+    "verifiedLineIds": [
+      "sufix-revolve-braid-4",
+      "sufix-revolve-braid-6",
+      "sufix-revolve-braid-8",
+      "sufix-revolve-braid-10",
+      "sufix-revolve-braid-12",
+      "sufix-revolve-braid-14"
+    ],
+    "relatedReels": [
+      {
+        "reelId": "shimano-vanford-fa-2500hga-vf2500hga-691",
+        "label": "Shimano Vanford FA 2500",
+        "url": "https://www.reelcalc.com/reel-pages/p/shimano-vanford-2500",
+        "verification": "data/reel-pages.json verifiedLive=true; exact-model reference, not a tested line pairing."
+      },
+      {
+        "reelId": "shimano-stradic-fm-c3000xg-stc3000xgfm-686",
+        "label": "Shimano Stradic FM C3000XG",
+        "url": "https://www.reelcalc.com/reel-pages/p/shimano-stradic-3000",
+        "verification": "data/reel-pages.json verifiedLive=true; exact-model reference, not a tested line pairing."
+      }
+    ],
+    "nativeGuide": {
+      "schemaVersion": 1,
+      "authoringSource": "scripts/next-batch-2026-12-10/line-pages-editorial.mjs",
+      "renderer": "scripts/next-batch-2026-12-10/line-pages-build.mjs",
+      "useCase": "light-braid",
+      "printedDiameterPrecision": true,
+      "verifiedPackages": true,
+      "automaticQuantityRecommendation": false,
+      "manufacturerMeasurementOnly": true,
+      "noLabMatchClaim": true
+    }
+  },
+  "verifiedRows": [
+    {
+      "id": "sufix-revolve-braid-4",
+      "brand": "Sufix",
+      "model": "Revolve",
+      "type": "Braid",
+      "role": "mainline",
+      "lb": 4,
+      "dia_in": 0.003,
+      "dia_mm": 0.0762,
+      "published_diameter": {
+        "inches": "0.003",
+        "millimeters": null
+      },
+      "diameter_basis": "published-inches",
+      "diameter_source": "manufacturer",
+      "market": "U.S.",
+      "diameter_unit_conversion": {
+        "source_unit": "in",
+        "derived_unit": "mm",
+        "factor": 25.4,
+        "note": "Exact unit conversion for runtime; not an additional manufacturer-published specification."
+      },
+      "source_note": "Verified 2026-12-10 from exact manufacturer physical diameter evidence. Not independently measured; no PE or mono-equivalent diameter inferred. Existing public reference page has verified inch specifications. Prior November exclusion protected generic braid inputs, not a diameter-evidence failure. Picker integration must preserve calibration/recommendation behavior and the existing URL. Listed packages are verified source examples, not stock or retailer-match claims. Automatic recommendations and generic calibration are excluded.",
+      "source_scope_label": "U.S.; verified mainline product",
+      "search_text": "Sufix Revolve Braid 4 lb",
+      "product_source_url": "https://www.rapala.com/us_en/revolve",
+      "diameter_source_url": "https://www.rapala.com/us_en/revolve",
+      "product_image_url": "https://www.rapala.eu/img/940/940/resize/catalog/product/4/3/43ac9f53ab0b85_o9pjqsb1ah5r32mq6ogknaag38_77f2d6ad.png",
+      "evidence_review": {
+        "file": "research/next-batch-2026-12-10/lines-catalog-evidence.json",
+        "row_id": "sufix-revolve-braid-4"
+      },
+      "recommendation_eligible": false,
+      "calibration_eligible": false,
+      "retail_packages": [
+        {
+          "yards": 200,
+          "source_length_unit": "yd",
+          "published_length": "200 Yd. Spools",
+          "color": "Neon Lime",
+          "sku": "us-691-504L",
+          "variant_id": "191670",
+          "source_url": "https://www.rapala.com/us_en/revolve?childSku=us-691-504L",
+          "evidence_file": "research/next-batch-2026-12-10/sources/lines-catalog-011d9f7968d5763b.html",
+          "evidence_sha256": "e97d05133c5a84812980e678aa1c5f6f62c2d56d357698e6464cc7dc5be32360",
+          "evidence_kind": "manufacturer-exact-child-sku"
+        },
+        {
+          "yards": 200,
+          "source_length_unit": "yd",
+          "published_length": "200 Yd. Spools",
+          "color": "Green",
+          "sku": "us-691-504G",
+          "variant_id": "191688",
+          "source_url": "https://www.rapala.com/us_en/revolve?childSku=us-691-504G",
+          "evidence_file": "research/next-batch-2026-12-10/sources/lines-catalog-011d9f7968d5763b.html",
+          "evidence_sha256": "e97d05133c5a84812980e678aa1c5f6f62c2d56d357698e6464cc7dc5be32360",
+          "evidence_kind": "manufacturer-exact-child-sku"
+        },
+        {
+          "yards": 200,
+          "source_length_unit": "yd",
+          "published_length": "200 Yd. Spools",
+          "color": "Coastal Camo",
+          "sku": "us-691-504CC",
+          "variant_id": "203013",
+          "source_url": "https://www.rapala.com/us_en/revolve?childSku=us-691-504CC",
+          "evidence_file": "research/next-batch-2026-12-10/sources/lines-catalog-011d9f7968d5763b.html",
+          "evidence_sha256": "e97d05133c5a84812980e678aa1c5f6f62c2d56d357698e6464cc7dc5be32360",
+          "evidence_kind": "manufacturer-exact-child-sku"
+        }
+      ],
+      "spool_sizes_yd": [
+        200
+      ],
+      "retail_spools_verified": true
+    },
+    {
+      "id": "sufix-revolve-braid-6",
+      "brand": "Sufix",
+      "model": "Revolve",
+      "type": "Braid",
+      "role": "mainline",
+      "lb": 6,
+      "dia_in": 0.004,
+      "dia_mm": 0.1016,
+      "published_diameter": {
+        "inches": "0.004",
+        "millimeters": null
+      },
+      "diameter_basis": "published-inches",
+      "diameter_source": "manufacturer",
+      "market": "U.S.",
+      "diameter_unit_conversion": {
+        "source_unit": "in",
+        "derived_unit": "mm",
+        "factor": 25.4,
+        "note": "Exact unit conversion for runtime; not an additional manufacturer-published specification."
+      },
+      "source_note": "Verified 2026-12-10 from exact manufacturer physical diameter evidence. Not independently measured; no PE or mono-equivalent diameter inferred. Existing public reference page has verified inch specifications. Prior November exclusion protected generic braid inputs, not a diameter-evidence failure. Picker integration must preserve calibration/recommendation behavior and the existing URL. Listed packages are verified source examples, not stock or retailer-match claims. Automatic recommendations and generic calibration are excluded.",
+      "source_scope_label": "U.S.; verified mainline product",
+      "search_text": "Sufix Revolve Braid 6 lb",
+      "product_source_url": "https://www.rapala.com/us_en/revolve",
+      "diameter_source_url": "https://www.rapala.com/us_en/revolve",
+      "product_image_url": "https://www.rapala.eu/img/940/940/resize/catalog/product/4/3/43ac9f53ab0b85_o9pjqsb1ah5r32mq6ogknaag38_77f2d6ad.png",
+      "evidence_review": {
+        "file": "research/next-batch-2026-12-10/lines-catalog-evidence.json",
+        "row_id": "sufix-revolve-braid-6"
+      },
+      "recommendation_eligible": false,
+      "calibration_eligible": false,
+      "retail_packages": [
+        {
+          "yards": 200,
+          "source_length_unit": "yd",
+          "published_length": "200 Yd. Spools",
+          "color": "Neon Lime",
+          "sku": "us-691-506L",
+          "variant_id": "191673",
+          "source_url": "https://www.rapala.com/us_en/revolve?childSku=us-691-506L",
+          "evidence_file": "research/next-batch-2026-12-10/sources/lines-catalog-011d9f7968d5763b.html",
+          "evidence_sha256": "e97d05133c5a84812980e678aa1c5f6f62c2d56d357698e6464cc7dc5be32360",
+          "evidence_kind": "manufacturer-exact-child-sku"
+        },
+        {
+          "yards": 200,
+          "source_length_unit": "yd",
+          "published_length": "200 Yd. Spools",
+          "color": "Lo-Vis Green",
+          "sku": "us-691-506G",
+          "variant_id": "191691",
+          "source_url": "https://www.rapala.com/us_en/revolve?childSku=us-691-506G",
+          "evidence_file": "research/next-batch-2026-12-10/sources/lines-catalog-011d9f7968d5763b.html",
+          "evidence_sha256": "e97d05133c5a84812980e678aa1c5f6f62c2d56d357698e6464cc7dc5be32360",
+          "evidence_kind": "manufacturer-exact-child-sku"
+        },
+        {
+          "yards": 200,
+          "source_length_unit": "yd",
+          "published_length": "200 Yd. Spools",
+          "color": "Coastal Camo",
+          "sku": "us-691-506CC",
+          "variant_id": "203010",
+          "source_url": "https://www.rapala.com/us_en/revolve?childSku=us-691-506CC",
+          "evidence_file": "research/next-batch-2026-12-10/sources/lines-catalog-011d9f7968d5763b.html",
+          "evidence_sha256": "e97d05133c5a84812980e678aa1c5f6f62c2d56d357698e6464cc7dc5be32360",
+          "evidence_kind": "manufacturer-exact-child-sku"
+        }
+      ],
+      "spool_sizes_yd": [
+        200
+      ],
+      "retail_spools_verified": true
+    },
+    {
+      "id": "sufix-revolve-braid-8",
+      "brand": "Sufix",
+      "model": "Revolve",
+      "type": "Braid",
+      "role": "mainline",
+      "lb": 8,
+      "dia_in": 0.005,
+      "dia_mm": 0.127,
+      "published_diameter": {
+        "inches": "0.005",
+        "millimeters": null
+      },
+      "diameter_basis": "published-inches",
+      "diameter_source": "manufacturer",
+      "market": "U.S.",
+      "diameter_unit_conversion": {
+        "source_unit": "in",
+        "derived_unit": "mm",
+        "factor": 25.4,
+        "note": "Exact unit conversion for runtime; not an additional manufacturer-published specification."
+      },
+      "source_note": "Verified 2026-12-10 from exact manufacturer physical diameter evidence. Not independently measured; no PE or mono-equivalent diameter inferred. Existing public reference page has verified inch specifications. Prior November exclusion protected generic braid inputs, not a diameter-evidence failure. Picker integration must preserve calibration/recommendation behavior and the existing URL. Listed packages are verified source examples, not stock or retailer-match claims. Automatic recommendations and generic calibration are excluded.",
+      "source_scope_label": "U.S.; verified mainline product",
+      "search_text": "Sufix Revolve Braid 8 lb",
+      "product_source_url": "https://www.rapala.com/us_en/revolve",
+      "diameter_source_url": "https://www.rapala.com/us_en/revolve",
+      "product_image_url": "https://www.rapala.eu/img/940/940/resize/catalog/product/4/3/43ac9f53ab0b85_o9pjqsb1ah5r32mq6ogknaag38_77f2d6ad.png",
+      "evidence_review": {
+        "file": "research/next-batch-2026-12-10/lines-catalog-evidence.json",
+        "row_id": "sufix-revolve-braid-8"
+      },
+      "recommendation_eligible": false,
+      "calibration_eligible": false,
+      "retail_packages": [
+        {
+          "yards": 200,
+          "source_length_unit": "yd",
+          "published_length": "200 Yd. Spools",
+          "color": "Neon Lime",
+          "sku": "us-691-508L",
+          "variant_id": "191676",
+          "source_url": "https://www.rapala.com/us_en/revolve?childSku=us-691-508L",
+          "evidence_file": "research/next-batch-2026-12-10/sources/lines-catalog-011d9f7968d5763b.html",
+          "evidence_sha256": "e97d05133c5a84812980e678aa1c5f6f62c2d56d357698e6464cc7dc5be32360",
+          "evidence_kind": "manufacturer-exact-child-sku"
+        },
+        {
+          "yards": 200,
+          "source_length_unit": "yd",
+          "published_length": "200 Yd. Spools",
+          "color": "Lo-Vis Green",
+          "sku": "us-691-508G",
+          "variant_id": "191694",
+          "source_url": "https://www.rapala.com/us_en/revolve?childSku=us-691-508G",
+          "evidence_file": "research/next-batch-2026-12-10/sources/lines-catalog-011d9f7968d5763b.html",
+          "evidence_sha256": "e97d05133c5a84812980e678aa1c5f6f62c2d56d357698e6464cc7dc5be32360",
+          "evidence_kind": "manufacturer-exact-child-sku"
+        },
+        {
+          "yards": 200,
+          "source_length_unit": "yd",
+          "published_length": "200 Yd. Spools",
+          "color": "Coastal Camo",
+          "sku": "us-691-508CC",
+          "variant_id": "203007",
+          "source_url": "https://www.rapala.com/us_en/revolve?childSku=us-691-508CC",
+          "evidence_file": "research/next-batch-2026-12-10/sources/lines-catalog-011d9f7968d5763b.html",
+          "evidence_sha256": "e97d05133c5a84812980e678aa1c5f6f62c2d56d357698e6464cc7dc5be32360",
+          "evidence_kind": "manufacturer-exact-child-sku"
+        }
+      ],
+      "spool_sizes_yd": [
+        200
+      ],
+      "retail_spools_verified": true
+    },
+    {
+      "id": "sufix-revolve-braid-10",
+      "brand": "Sufix",
+      "model": "Revolve",
+      "type": "Braid",
+      "role": "mainline",
+      "lb": 10,
+      "dia_in": 0.006,
+      "dia_mm": 0.1524,
+      "published_diameter": {
+        "inches": "0.006",
+        "millimeters": null
+      },
+      "diameter_basis": "published-inches",
+      "diameter_source": "manufacturer",
+      "market": "U.S.",
+      "diameter_unit_conversion": {
+        "source_unit": "in",
+        "derived_unit": "mm",
+        "factor": 25.4,
+        "note": "Exact unit conversion for runtime; not an additional manufacturer-published specification."
+      },
+      "source_note": "Verified 2026-12-10 from exact manufacturer physical diameter evidence. Not independently measured; no PE or mono-equivalent diameter inferred. Existing public reference page has verified inch specifications. Prior November exclusion protected generic braid inputs, not a diameter-evidence failure. Picker integration must preserve calibration/recommendation behavior and the existing URL. Listed packages are verified source examples, not stock or retailer-match claims. Automatic recommendations and generic calibration are excluded.",
+      "source_scope_label": "U.S.; verified mainline product",
+      "search_text": "Sufix Revolve Braid 10 lb",
+      "product_source_url": "https://www.rapala.com/us_en/revolve",
+      "diameter_source_url": "https://www.rapala.com/us_en/revolve",
+      "product_image_url": "https://www.rapala.eu/img/940/940/resize/catalog/product/4/3/43ac9f53ab0b85_o9pjqsb1ah5r32mq6ogknaag38_77f2d6ad.png",
+      "evidence_review": {
+        "file": "research/next-batch-2026-12-10/lines-catalog-evidence.json",
+        "row_id": "sufix-revolve-braid-10"
+      },
+      "recommendation_eligible": false,
+      "calibration_eligible": false,
+      "retail_packages": [
+        {
+          "yards": 200,
+          "source_length_unit": "yd",
+          "published_length": "200 Yd. Spools",
+          "color": "Neon Lime",
+          "sku": "us-691-510L",
+          "variant_id": "191679",
+          "source_url": "https://www.rapala.com/us_en/revolve?childSku=us-691-510L",
+          "evidence_file": "research/next-batch-2026-12-10/sources/lines-catalog-011d9f7968d5763b.html",
+          "evidence_sha256": "e97d05133c5a84812980e678aa1c5f6f62c2d56d357698e6464cc7dc5be32360",
+          "evidence_kind": "manufacturer-exact-child-sku"
+        },
+        {
+          "yards": 200,
+          "source_length_unit": "yd",
+          "published_length": "200 Yd. Spools",
+          "color": "Lo-Vis Green",
+          "sku": "us-691-510G",
+          "variant_id": "191697",
+          "source_url": "https://www.rapala.com/us_en/revolve?childSku=us-691-510G",
+          "evidence_file": "research/next-batch-2026-12-10/sources/lines-catalog-011d9f7968d5763b.html",
+          "evidence_sha256": "e97d05133c5a84812980e678aa1c5f6f62c2d56d357698e6464cc7dc5be32360",
+          "evidence_kind": "manufacturer-exact-child-sku"
+        },
+        {
+          "yards": 200,
+          "source_length_unit": "yd",
+          "published_length": "200 Yd. Spools",
+          "color": "Coastal Camo",
+          "sku": "us-691-510CC",
+          "variant_id": "203004",
+          "source_url": "https://www.rapala.com/us_en/revolve?childSku=us-691-510CC",
+          "evidence_file": "research/next-batch-2026-12-10/sources/lines-catalog-011d9f7968d5763b.html",
+          "evidence_sha256": "e97d05133c5a84812980e678aa1c5f6f62c2d56d357698e6464cc7dc5be32360",
+          "evidence_kind": "manufacturer-exact-child-sku"
+        }
+      ],
+      "spool_sizes_yd": [
+        200
+      ],
+      "retail_spools_verified": true
+    },
+    {
+      "id": "sufix-revolve-braid-12",
+      "brand": "Sufix",
+      "model": "Revolve",
+      "type": "Braid",
+      "role": "mainline",
+      "lb": 12,
+      "dia_in": 0.007,
+      "dia_mm": 0.17779999999999999,
+      "published_diameter": {
+        "inches": "0.007",
+        "millimeters": null
+      },
+      "diameter_basis": "published-inches",
+      "diameter_source": "manufacturer",
+      "market": "U.S.",
+      "diameter_unit_conversion": {
+        "source_unit": "in",
+        "derived_unit": "mm",
+        "factor": 25.4,
+        "note": "Exact unit conversion for runtime; not an additional manufacturer-published specification."
+      },
+      "source_note": "Verified 2026-12-10 from exact manufacturer physical diameter evidence. Not independently measured; no PE or mono-equivalent diameter inferred. Existing public reference page has verified inch specifications. Prior November exclusion protected generic braid inputs, not a diameter-evidence failure. Picker integration must preserve calibration/recommendation behavior and the existing URL. Listed packages are verified source examples, not stock or retailer-match claims. Automatic recommendations and generic calibration are excluded.",
+      "source_scope_label": "U.S.; verified mainline product",
+      "search_text": "Sufix Revolve Braid 12 lb",
+      "product_source_url": "https://www.rapala.com/us_en/revolve",
+      "diameter_source_url": "https://www.rapala.com/us_en/revolve",
+      "product_image_url": "https://www.rapala.eu/img/940/940/resize/catalog/product/4/3/43ac9f53ab0b85_o9pjqsb1ah5r32mq6ogknaag38_77f2d6ad.png",
+      "evidence_review": {
+        "file": "research/next-batch-2026-12-10/lines-catalog-evidence.json",
+        "row_id": "sufix-revolve-braid-12"
+      },
+      "recommendation_eligible": false,
+      "calibration_eligible": false,
+      "retail_packages": [
+        {
+          "yards": 200,
+          "source_length_unit": "yd",
+          "published_length": "200 Yd. Spools",
+          "color": "Neon Lime",
+          "sku": "us-691-512L",
+          "variant_id": "191682",
+          "source_url": "https://www.rapala.com/us_en/revolve?childSku=us-691-512L",
+          "evidence_file": "research/next-batch-2026-12-10/sources/lines-catalog-011d9f7968d5763b.html",
+          "evidence_sha256": "e97d05133c5a84812980e678aa1c5f6f62c2d56d357698e6464cc7dc5be32360",
+          "evidence_kind": "manufacturer-exact-child-sku"
+        },
+        {
+          "yards": 200,
+          "source_length_unit": "yd",
+          "published_length": "200 Yd. Spools",
+          "color": "Lo-Vis Green",
+          "sku": "us-691-512G",
+          "variant_id": "191700",
+          "source_url": "https://www.rapala.com/us_en/revolve?childSku=us-691-512G",
+          "evidence_file": "research/next-batch-2026-12-10/sources/lines-catalog-011d9f7968d5763b.html",
+          "evidence_sha256": "e97d05133c5a84812980e678aa1c5f6f62c2d56d357698e6464cc7dc5be32360",
+          "evidence_kind": "manufacturer-exact-child-sku"
+        },
+        {
+          "yards": 200,
+          "source_length_unit": "yd",
+          "published_length": "200 Yd. Spools",
+          "color": "Coastal Camo",
+          "sku": "us-691-512CC",
+          "variant_id": "203001",
+          "source_url": "https://www.rapala.com/us_en/revolve?childSku=us-691-512CC",
+          "evidence_file": "research/next-batch-2026-12-10/sources/lines-catalog-011d9f7968d5763b.html",
+          "evidence_sha256": "e97d05133c5a84812980e678aa1c5f6f62c2d56d357698e6464cc7dc5be32360",
+          "evidence_kind": "manufacturer-exact-child-sku"
+        }
+      ],
+      "spool_sizes_yd": [
+        200
+      ],
+      "retail_spools_verified": true
+    },
+    {
+      "id": "sufix-revolve-braid-14",
+      "brand": "Sufix",
+      "model": "Revolve",
+      "type": "Braid",
+      "role": "mainline",
+      "lb": 14,
+      "dia_in": 0.008,
+      "dia_mm": 0.2032,
+      "published_diameter": {
+        "inches": "0.008",
+        "millimeters": null
+      },
+      "diameter_basis": "published-inches",
+      "diameter_source": "manufacturer",
+      "market": "U.S.",
+      "diameter_unit_conversion": {
+        "source_unit": "in",
+        "derived_unit": "mm",
+        "factor": 25.4,
+        "note": "Exact unit conversion for runtime; not an additional manufacturer-published specification."
+      },
+      "source_note": "Verified 2026-12-10 from exact manufacturer physical diameter evidence. Not independently measured; no PE or mono-equivalent diameter inferred. Existing public reference page has verified inch specifications. Prior November exclusion protected generic braid inputs, not a diameter-evidence failure. Picker integration must preserve calibration/recommendation behavior and the existing URL. Listed packages are verified source examples, not stock or retailer-match claims. Automatic recommendations and generic calibration are excluded.",
+      "source_scope_label": "U.S.; verified mainline product",
+      "search_text": "Sufix Revolve Braid 14 lb",
+      "product_source_url": "https://www.rapala.com/us_en/revolve",
+      "diameter_source_url": "https://www.rapala.com/us_en/revolve",
+      "product_image_url": "https://www.rapala.eu/img/940/940/resize/catalog/product/4/3/43ac9f53ab0b85_o9pjqsb1ah5r32mq6ogknaag38_77f2d6ad.png",
+      "evidence_review": {
+        "file": "research/next-batch-2026-12-10/lines-catalog-evidence.json",
+        "row_id": "sufix-revolve-braid-14"
+      },
+      "recommendation_eligible": false,
+      "calibration_eligible": false,
+      "retail_packages": [
+        {
+          "yards": 200,
+          "source_length_unit": "yd",
+          "published_length": "200 Yd. Spools",
+          "color": "Neon Lime",
+          "sku": "us-691-514L",
+          "variant_id": "191685",
+          "source_url": "https://www.rapala.com/us_en/revolve?childSku=us-691-514L",
+          "evidence_file": "research/next-batch-2026-12-10/sources/lines-catalog-011d9f7968d5763b.html",
+          "evidence_sha256": "e97d05133c5a84812980e678aa1c5f6f62c2d56d357698e6464cc7dc5be32360",
+          "evidence_kind": "manufacturer-exact-child-sku"
+        },
+        {
+          "yards": 200,
+          "source_length_unit": "yd",
+          "published_length": "200 Yd. Spools",
+          "color": "Green",
+          "sku": "us-691-514G",
+          "variant_id": "191703",
+          "source_url": "https://www.rapala.com/us_en/revolve?childSku=us-691-514G",
+          "evidence_file": "research/next-batch-2026-12-10/sources/lines-catalog-011d9f7968d5763b.html",
+          "evidence_sha256": "e97d05133c5a84812980e678aa1c5f6f62c2d56d357698e6464cc7dc5be32360",
+          "evidence_kind": "manufacturer-exact-child-sku"
+        },
+        {
+          "yards": 200,
+          "source_length_unit": "yd",
+          "published_length": "200 Yd. Spools",
+          "color": "Coastal Camo",
+          "sku": "us-691-514CC",
+          "variant_id": "202998",
+          "source_url": "https://www.rapala.com/us_en/revolve?childSku=us-691-514CC",
+          "evidence_file": "research/next-batch-2026-12-10/sources/lines-catalog-011d9f7968d5763b.html",
+          "evidence_sha256": "e97d05133c5a84812980e678aa1c5f6f62c2d56d357698e6464cc7dc5be32360",
+          "evidence_kind": "manufacturer-exact-child-sku"
+        }
+      ],
+      "spool_sizes_yd": [
+        200
+      ],
+      "retail_spools_verified": true
+    }
+  ],
+  "affiliateSearches": [
+    {
+      "lineId": "sufix-revolve-braid-4",
+      "lb": 4,
+      "package": {
+        "yards": 200,
+        "source_length_unit": "yd",
+        "published_length": "200 Yd. Spools",
+        "color": "Neon Lime",
+        "sku": "us-691-504L",
+        "variant_id": "191670",
+        "source_url": "https://www.rapala.com/us_en/revolve?childSku=us-691-504L",
+        "evidence_file": "research/next-batch-2026-12-10/sources/lines-catalog-011d9f7968d5763b.html",
+        "evidence_sha256": "e97d05133c5a84812980e678aa1c5f6f62c2d56d357698e6464cc7dc5be32360",
+        "evidence_kind": "manufacturer-exact-child-sku"
+      },
+      "label": "Search Amazon for Sufix Revolve 4 lb (U.S.; verified mainline product) - 200 yd",
+      "url": "https://www.amazon.com/s?k=Sufix+Revolve+4+lb+braided+fishing+line+200+yard+spool&tag=reelcalc-20",
+      "query": "Sufix Revolve 4 lb braided fishing line 200 yard spool",
+      "retailerName": "Amazon",
+      "matchType": "generic_search",
+      "disclosure": "ReelCalc may earn a commission from purchases made through these links, at no extra cost to you. As an Amazon Associate, ReelCalc earns from qualifying purchases.",
+      "reminder": "Confirm the model, strength, and spool size on the retailer's page before buying. Search results may include other options.",
+      "automaticQuantityRecommendation": false,
+      "intent": "Search this explicitly verified package configuration, not a calculated purchase quantity."
+    },
+    {
+      "lineId": "sufix-revolve-braid-4",
+      "lb": 4,
+      "package": {
+        "yards": 200,
+        "source_length_unit": "yd",
+        "published_length": "200 Yd. Spools",
+        "color": "Green",
+        "sku": "us-691-504G",
+        "variant_id": "191688",
+        "source_url": "https://www.rapala.com/us_en/revolve?childSku=us-691-504G",
+        "evidence_file": "research/next-batch-2026-12-10/sources/lines-catalog-011d9f7968d5763b.html",
+        "evidence_sha256": "e97d05133c5a84812980e678aa1c5f6f62c2d56d357698e6464cc7dc5be32360",
+        "evidence_kind": "manufacturer-exact-child-sku"
+      },
+      "label": "Search Amazon for Sufix Revolve 4 lb (U.S.; verified mainline product) - 200 yd",
+      "url": "https://www.amazon.com/s?k=Sufix+Revolve+4+lb+braided+fishing+line+200+yard+spool&tag=reelcalc-20",
+      "query": "Sufix Revolve 4 lb braided fishing line 200 yard spool",
+      "retailerName": "Amazon",
+      "matchType": "generic_search",
+      "disclosure": "ReelCalc may earn a commission from purchases made through these links, at no extra cost to you. As an Amazon Associate, ReelCalc earns from qualifying purchases.",
+      "reminder": "Confirm the model, strength, and spool size on the retailer's page before buying. Search results may include other options.",
+      "automaticQuantityRecommendation": false,
+      "intent": "Search this explicitly verified package configuration, not a calculated purchase quantity."
+    },
+    {
+      "lineId": "sufix-revolve-braid-4",
+      "lb": 4,
+      "package": {
+        "yards": 200,
+        "source_length_unit": "yd",
+        "published_length": "200 Yd. Spools",
+        "color": "Coastal Camo",
+        "sku": "us-691-504CC",
+        "variant_id": "203013",
+        "source_url": "https://www.rapala.com/us_en/revolve?childSku=us-691-504CC",
+        "evidence_file": "research/next-batch-2026-12-10/sources/lines-catalog-011d9f7968d5763b.html",
+        "evidence_sha256": "e97d05133c5a84812980e678aa1c5f6f62c2d56d357698e6464cc7dc5be32360",
+        "evidence_kind": "manufacturer-exact-child-sku"
+      },
+      "label": "Search Amazon for Sufix Revolve 4 lb (U.S.; verified mainline product) - 200 yd",
+      "url": "https://www.amazon.com/s?k=Sufix+Revolve+4+lb+braided+fishing+line+200+yard+spool&tag=reelcalc-20",
+      "query": "Sufix Revolve 4 lb braided fishing line 200 yard spool",
+      "retailerName": "Amazon",
+      "matchType": "generic_search",
+      "disclosure": "ReelCalc may earn a commission from purchases made through these links, at no extra cost to you. As an Amazon Associate, ReelCalc earns from qualifying purchases.",
+      "reminder": "Confirm the model, strength, and spool size on the retailer's page before buying. Search results may include other options.",
+      "automaticQuantityRecommendation": false,
+      "intent": "Search this explicitly verified package configuration, not a calculated purchase quantity."
+    },
+    {
+      "lineId": "sufix-revolve-braid-6",
+      "lb": 6,
+      "package": {
+        "yards": 200,
+        "source_length_unit": "yd",
+        "published_length": "200 Yd. Spools",
+        "color": "Neon Lime",
+        "sku": "us-691-506L",
+        "variant_id": "191673",
+        "source_url": "https://www.rapala.com/us_en/revolve?childSku=us-691-506L",
+        "evidence_file": "research/next-batch-2026-12-10/sources/lines-catalog-011d9f7968d5763b.html",
+        "evidence_sha256": "e97d05133c5a84812980e678aa1c5f6f62c2d56d357698e6464cc7dc5be32360",
+        "evidence_kind": "manufacturer-exact-child-sku"
+      },
+      "label": "Search Amazon for Sufix Revolve 6 lb (U.S.; verified mainline product) - 200 yd",
+      "url": "https://www.amazon.com/s?k=Sufix+Revolve+6+lb+braided+fishing+line+200+yard+spool&tag=reelcalc-20",
+      "query": "Sufix Revolve 6 lb braided fishing line 200 yard spool",
+      "retailerName": "Amazon",
+      "matchType": "generic_search",
+      "disclosure": "ReelCalc may earn a commission from purchases made through these links, at no extra cost to you. As an Amazon Associate, ReelCalc earns from qualifying purchases.",
+      "reminder": "Confirm the model, strength, and spool size on the retailer's page before buying. Search results may include other options.",
+      "automaticQuantityRecommendation": false,
+      "intent": "Search this explicitly verified package configuration, not a calculated purchase quantity."
+    },
+    {
+      "lineId": "sufix-revolve-braid-6",
+      "lb": 6,
+      "package": {
+        "yards": 200,
+        "source_length_unit": "yd",
+        "published_length": "200 Yd. Spools",
+        "color": "Lo-Vis Green",
+        "sku": "us-691-506G",
+        "variant_id": "191691",
+        "source_url": "https://www.rapala.com/us_en/revolve?childSku=us-691-506G",
+        "evidence_file": "research/next-batch-2026-12-10/sources/lines-catalog-011d9f7968d5763b.html",
+        "evidence_sha256": "e97d05133c5a84812980e678aa1c5f6f62c2d56d357698e6464cc7dc5be32360",
+        "evidence_kind": "manufacturer-exact-child-sku"
+      },
+      "label": "Search Amazon for Sufix Revolve 6 lb (U.S.; verified mainline product) - 200 yd",
+      "url": "https://www.amazon.com/s?k=Sufix+Revolve+6+lb+braided+fishing+line+200+yard+spool&tag=reelcalc-20",
+      "query": "Sufix Revolve 6 lb braided fishing line 200 yard spool",
+      "retailerName": "Amazon",
+      "matchType": "generic_search",
+      "disclosure": "ReelCalc may earn a commission from purchases made through these links, at no extra cost to you. As an Amazon Associate, ReelCalc earns from qualifying purchases.",
+      "reminder": "Confirm the model, strength, and spool size on the retailer's page before buying. Search results may include other options.",
+      "automaticQuantityRecommendation": false,
+      "intent": "Search this explicitly verified package configuration, not a calculated purchase quantity."
+    },
+    {
+      "lineId": "sufix-revolve-braid-6",
+      "lb": 6,
+      "package": {
+        "yards": 200,
+        "source_length_unit": "yd",
+        "published_length": "200 Yd. Spools",
+        "color": "Coastal Camo",
+        "sku": "us-691-506CC",
+        "variant_id": "203010",
+        "source_url": "https://www.rapala.com/us_en/revolve?childSku=us-691-506CC",
+        "evidence_file": "research/next-batch-2026-12-10/sources/lines-catalog-011d9f7968d5763b.html",
+        "evidence_sha256": "e97d05133c5a84812980e678aa1c5f6f62c2d56d357698e6464cc7dc5be32360",
+        "evidence_kind": "manufacturer-exact-child-sku"
+      },
+      "label": "Search Amazon for Sufix Revolve 6 lb (U.S.; verified mainline product) - 200 yd",
+      "url": "https://www.amazon.com/s?k=Sufix+Revolve+6+lb+braided+fishing+line+200+yard+spool&tag=reelcalc-20",
+      "query": "Sufix Revolve 6 lb braided fishing line 200 yard spool",
+      "retailerName": "Amazon",
+      "matchType": "generic_search",
+      "disclosure": "ReelCalc may earn a commission from purchases made through these links, at no extra cost to you. As an Amazon Associate, ReelCalc earns from qualifying purchases.",
+      "reminder": "Confirm the model, strength, and spool size on the retailer's page before buying. Search results may include other options.",
+      "automaticQuantityRecommendation": false,
+      "intent": "Search this explicitly verified package configuration, not a calculated purchase quantity."
+    },
+    {
+      "lineId": "sufix-revolve-braid-8",
+      "lb": 8,
+      "package": {
+        "yards": 200,
+        "source_length_unit": "yd",
+        "published_length": "200 Yd. Spools",
+        "color": "Neon Lime",
+        "sku": "us-691-508L",
+        "variant_id": "191676",
+        "source_url": "https://www.rapala.com/us_en/revolve?childSku=us-691-508L",
+        "evidence_file": "research/next-batch-2026-12-10/sources/lines-catalog-011d9f7968d5763b.html",
+        "evidence_sha256": "e97d05133c5a84812980e678aa1c5f6f62c2d56d357698e6464cc7dc5be32360",
+        "evidence_kind": "manufacturer-exact-child-sku"
+      },
+      "label": "Search Amazon for Sufix Revolve 8 lb (U.S.; verified mainline product) - 200 yd",
+      "url": "https://www.amazon.com/s?k=Sufix+Revolve+8+lb+braided+fishing+line+200+yard+spool&tag=reelcalc-20",
+      "query": "Sufix Revolve 8 lb braided fishing line 200 yard spool",
+      "retailerName": "Amazon",
+      "matchType": "generic_search",
+      "disclosure": "ReelCalc may earn a commission from purchases made through these links, at no extra cost to you. As an Amazon Associate, ReelCalc earns from qualifying purchases.",
+      "reminder": "Confirm the model, strength, and spool size on the retailer's page before buying. Search results may include other options.",
+      "automaticQuantityRecommendation": false,
+      "intent": "Search this explicitly verified package configuration, not a calculated purchase quantity."
+    },
+    {
+      "lineId": "sufix-revolve-braid-8",
+      "lb": 8,
+      "package": {
+        "yards": 200,
+        "source_length_unit": "yd",
+        "published_length": "200 Yd. Spools",
+        "color": "Lo-Vis Green",
+        "sku": "us-691-508G",
+        "variant_id": "191694",
+        "source_url": "https://www.rapala.com/us_en/revolve?childSku=us-691-508G",
+        "evidence_file": "research/next-batch-2026-12-10/sources/lines-catalog-011d9f7968d5763b.html",
+        "evidence_sha256": "e97d05133c5a84812980e678aa1c5f6f62c2d56d357698e6464cc7dc5be32360",
+        "evidence_kind": "manufacturer-exact-child-sku"
+      },
+      "label": "Search Amazon for Sufix Revolve 8 lb (U.S.; verified mainline product) - 200 yd",
+      "url": "https://www.amazon.com/s?k=Sufix+Revolve+8+lb+braided+fishing+line+200+yard+spool&tag=reelcalc-20",
+      "query": "Sufix Revolve 8 lb braided fishing line 200 yard spool",
+      "retailerName": "Amazon",
+      "matchType": "generic_search",
+      "disclosure": "ReelCalc may earn a commission from purchases made through these links, at no extra cost to you. As an Amazon Associate, ReelCalc earns from qualifying purchases.",
+      "reminder": "Confirm the model, strength, and spool size on the retailer's page before buying. Search results may include other options.",
+      "automaticQuantityRecommendation": false,
+      "intent": "Search this explicitly verified package configuration, not a calculated purchase quantity."
+    },
+    {
+      "lineId": "sufix-revolve-braid-8",
+      "lb": 8,
+      "package": {
+        "yards": 200,
+        "source_length_unit": "yd",
+        "published_length": "200 Yd. Spools",
+        "color": "Coastal Camo",
+        "sku": "us-691-508CC",
+        "variant_id": "203007",
+        "source_url": "https://www.rapala.com/us_en/revolve?childSku=us-691-508CC",
+        "evidence_file": "research/next-batch-2026-12-10/sources/lines-catalog-011d9f7968d5763b.html",
+        "evidence_sha256": "e97d05133c5a84812980e678aa1c5f6f62c2d56d357698e6464cc7dc5be32360",
+        "evidence_kind": "manufacturer-exact-child-sku"
+      },
+      "label": "Search Amazon for Sufix Revolve 8 lb (U.S.; verified mainline product) - 200 yd",
+      "url": "https://www.amazon.com/s?k=Sufix+Revolve+8+lb+braided+fishing+line+200+yard+spool&tag=reelcalc-20",
+      "query": "Sufix Revolve 8 lb braided fishing line 200 yard spool",
+      "retailerName": "Amazon",
+      "matchType": "generic_search",
+      "disclosure": "ReelCalc may earn a commission from purchases made through these links, at no extra cost to you. As an Amazon Associate, ReelCalc earns from qualifying purchases.",
+      "reminder": "Confirm the model, strength, and spool size on the retailer's page before buying. Search results may include other options.",
+      "automaticQuantityRecommendation": false,
+      "intent": "Search this explicitly verified package configuration, not a calculated purchase quantity."
+    },
+    {
+      "lineId": "sufix-revolve-braid-10",
+      "lb": 10,
+      "package": {
+        "yards": 200,
+        "source_length_unit": "yd",
+        "published_length": "200 Yd. Spools",
+        "color": "Neon Lime",
+        "sku": "us-691-510L",
+        "variant_id": "191679",
+        "source_url": "https://www.rapala.com/us_en/revolve?childSku=us-691-510L",
+        "evidence_file": "research/next-batch-2026-12-10/sources/lines-catalog-011d9f7968d5763b.html",
+        "evidence_sha256": "e97d05133c5a84812980e678aa1c5f6f62c2d56d357698e6464cc7dc5be32360",
+        "evidence_kind": "manufacturer-exact-child-sku"
+      },
+      "label": "Search Amazon for Sufix Revolve 10 lb (U.S.; verified mainline product) - 200 yd",
+      "url": "https://www.amazon.com/s?k=Sufix+Revolve+10+lb+braided+fishing+line+200+yard+spool&tag=reelcalc-20",
+      "query": "Sufix Revolve 10 lb braided fishing line 200 yard spool",
+      "retailerName": "Amazon",
+      "matchType": "generic_search",
+      "disclosure": "ReelCalc may earn a commission from purchases made through these links, at no extra cost to you. As an Amazon Associate, ReelCalc earns from qualifying purchases.",
+      "reminder": "Confirm the model, strength, and spool size on the retailer's page before buying. Search results may include other options.",
+      "automaticQuantityRecommendation": false,
+      "intent": "Search this explicitly verified package configuration, not a calculated purchase quantity."
+    },
+    {
+      "lineId": "sufix-revolve-braid-10",
+      "lb": 10,
+      "package": {
+        "yards": 200,
+        "source_length_unit": "yd",
+        "published_length": "200 Yd. Spools",
+        "color": "Lo-Vis Green",
+        "sku": "us-691-510G",
+        "variant_id": "191697",
+        "source_url": "https://www.rapala.com/us_en/revolve?childSku=us-691-510G",
+        "evidence_file": "research/next-batch-2026-12-10/sources/lines-catalog-011d9f7968d5763b.html",
+        "evidence_sha256": "e97d05133c5a84812980e678aa1c5f6f62c2d56d357698e6464cc7dc5be32360",
+        "evidence_kind": "manufacturer-exact-child-sku"
+      },
+      "label": "Search Amazon for Sufix Revolve 10 lb (U.S.; verified mainline product) - 200 yd",
+      "url": "https://www.amazon.com/s?k=Sufix+Revolve+10+lb+braided+fishing+line+200+yard+spool&tag=reelcalc-20",
+      "query": "Sufix Revolve 10 lb braided fishing line 200 yard spool",
+      "retailerName": "Amazon",
+      "matchType": "generic_search",
+      "disclosure": "ReelCalc may earn a commission from purchases made through these links, at no extra cost to you. As an Amazon Associate, ReelCalc earns from qualifying purchases.",
+      "reminder": "Confirm the model, strength, and spool size on the retailer's page before buying. Search results may include other options.",
+      "automaticQuantityRecommendation": false,
+      "intent": "Search this explicitly verified package configuration, not a calculated purchase quantity."
+    },
+    {
+      "lineId": "sufix-revolve-braid-10",
+      "lb": 10,
+      "package": {
+        "yards": 200,
+        "source_length_unit": "yd",
+        "published_length": "200 Yd. Spools",
+        "color": "Coastal Camo",
+        "sku": "us-691-510CC",
+        "variant_id": "203004",
+        "source_url": "https://www.rapala.com/us_en/revolve?childSku=us-691-510CC",
+        "evidence_file": "research/next-batch-2026-12-10/sources/lines-catalog-011d9f7968d5763b.html",
+        "evidence_sha256": "e97d05133c5a84812980e678aa1c5f6f62c2d56d357698e6464cc7dc5be32360",
+        "evidence_kind": "manufacturer-exact-child-sku"
+      },
+      "label": "Search Amazon for Sufix Revolve 10 lb (U.S.; verified mainline product) - 200 yd",
+      "url": "https://www.amazon.com/s?k=Sufix+Revolve+10+lb+braided+fishing+line+200+yard+spool&tag=reelcalc-20",
+      "query": "Sufix Revolve 10 lb braided fishing line 200 yard spool",
+      "retailerName": "Amazon",
+      "matchType": "generic_search",
+      "disclosure": "ReelCalc may earn a commission from purchases made through these links, at no extra cost to you. As an Amazon Associate, ReelCalc earns from qualifying purchases.",
+      "reminder": "Confirm the model, strength, and spool size on the retailer's page before buying. Search results may include other options.",
+      "automaticQuantityRecommendation": false,
+      "intent": "Search this explicitly verified package configuration, not a calculated purchase quantity."
+    },
+    {
+      "lineId": "sufix-revolve-braid-12",
+      "lb": 12,
+      "package": {
+        "yards": 200,
+        "source_length_unit": "yd",
+        "published_length": "200 Yd. Spools",
+        "color": "Neon Lime",
+        "sku": "us-691-512L",
+        "variant_id": "191682",
+        "source_url": "https://www.rapala.com/us_en/revolve?childSku=us-691-512L",
+        "evidence_file": "research/next-batch-2026-12-10/sources/lines-catalog-011d9f7968d5763b.html",
+        "evidence_sha256": "e97d05133c5a84812980e678aa1c5f6f62c2d56d357698e6464cc7dc5be32360",
+        "evidence_kind": "manufacturer-exact-child-sku"
+      },
+      "label": "Search Amazon for Sufix Revolve 12 lb (U.S.; verified mainline product) - 200 yd",
+      "url": "https://www.amazon.com/s?k=Sufix+Revolve+12+lb+braided+fishing+line+200+yard+spool&tag=reelcalc-20",
+      "query": "Sufix Revolve 12 lb braided fishing line 200 yard spool",
+      "retailerName": "Amazon",
+      "matchType": "generic_search",
+      "disclosure": "ReelCalc may earn a commission from purchases made through these links, at no extra cost to you. As an Amazon Associate, ReelCalc earns from qualifying purchases.",
+      "reminder": "Confirm the model, strength, and spool size on the retailer's page before buying. Search results may include other options.",
+      "automaticQuantityRecommendation": false,
+      "intent": "Search this explicitly verified package configuration, not a calculated purchase quantity."
+    },
+    {
+      "lineId": "sufix-revolve-braid-12",
+      "lb": 12,
+      "package": {
+        "yards": 200,
+        "source_length_unit": "yd",
+        "published_length": "200 Yd. Spools",
+        "color": "Lo-Vis Green",
+        "sku": "us-691-512G",
+        "variant_id": "191700",
+        "source_url": "https://www.rapala.com/us_en/revolve?childSku=us-691-512G",
+        "evidence_file": "research/next-batch-2026-12-10/sources/lines-catalog-011d9f7968d5763b.html",
+        "evidence_sha256": "e97d05133c5a84812980e678aa1c5f6f62c2d56d357698e6464cc7dc5be32360",
+        "evidence_kind": "manufacturer-exact-child-sku"
+      },
+      "label": "Search Amazon for Sufix Revolve 12 lb (U.S.; verified mainline product) - 200 yd",
+      "url": "https://www.amazon.com/s?k=Sufix+Revolve+12+lb+braided+fishing+line+200+yard+spool&tag=reelcalc-20",
+      "query": "Sufix Revolve 12 lb braided fishing line 200 yard spool",
+      "retailerName": "Amazon",
+      "matchType": "generic_search",
+      "disclosure": "ReelCalc may earn a commission from purchases made through these links, at no extra cost to you. As an Amazon Associate, ReelCalc earns from qualifying purchases.",
+      "reminder": "Confirm the model, strength, and spool size on the retailer's page before buying. Search results may include other options.",
+      "automaticQuantityRecommendation": false,
+      "intent": "Search this explicitly verified package configuration, not a calculated purchase quantity."
+    },
+    {
+      "lineId": "sufix-revolve-braid-12",
+      "lb": 12,
+      "package": {
+        "yards": 200,
+        "source_length_unit": "yd",
+        "published_length": "200 Yd. Spools",
+        "color": "Coastal Camo",
+        "sku": "us-691-512CC",
+        "variant_id": "203001",
+        "source_url": "https://www.rapala.com/us_en/revolve?childSku=us-691-512CC",
+        "evidence_file": "research/next-batch-2026-12-10/sources/lines-catalog-011d9f7968d5763b.html",
+        "evidence_sha256": "e97d05133c5a84812980e678aa1c5f6f62c2d56d357698e6464cc7dc5be32360",
+        "evidence_kind": "manufacturer-exact-child-sku"
+      },
+      "label": "Search Amazon for Sufix Revolve 12 lb (U.S.; verified mainline product) - 200 yd",
+      "url": "https://www.amazon.com/s?k=Sufix+Revolve+12+lb+braided+fishing+line+200+yard+spool&tag=reelcalc-20",
+      "query": "Sufix Revolve 12 lb braided fishing line 200 yard spool",
+      "retailerName": "Amazon",
+      "matchType": "generic_search",
+      "disclosure": "ReelCalc may earn a commission from purchases made through these links, at no extra cost to you. As an Amazon Associate, ReelCalc earns from qualifying purchases.",
+      "reminder": "Confirm the model, strength, and spool size on the retailer's page before buying. Search results may include other options.",
+      "automaticQuantityRecommendation": false,
+      "intent": "Search this explicitly verified package configuration, not a calculated purchase quantity."
+    },
+    {
+      "lineId": "sufix-revolve-braid-14",
+      "lb": 14,
+      "package": {
+        "yards": 200,
+        "source_length_unit": "yd",
+        "published_length": "200 Yd. Spools",
+        "color": "Neon Lime",
+        "sku": "us-691-514L",
+        "variant_id": "191685",
+        "source_url": "https://www.rapala.com/us_en/revolve?childSku=us-691-514L",
+        "evidence_file": "research/next-batch-2026-12-10/sources/lines-catalog-011d9f7968d5763b.html",
+        "evidence_sha256": "e97d05133c5a84812980e678aa1c5f6f62c2d56d357698e6464cc7dc5be32360",
+        "evidence_kind": "manufacturer-exact-child-sku"
+      },
+      "label": "Search Amazon for Sufix Revolve 14 lb (U.S.; verified mainline product) - 200 yd",
+      "url": "https://www.amazon.com/s?k=Sufix+Revolve+14+lb+braided+fishing+line+200+yard+spool&tag=reelcalc-20",
+      "query": "Sufix Revolve 14 lb braided fishing line 200 yard spool",
+      "retailerName": "Amazon",
+      "matchType": "generic_search",
+      "disclosure": "ReelCalc may earn a commission from purchases made through these links, at no extra cost to you. As an Amazon Associate, ReelCalc earns from qualifying purchases.",
+      "reminder": "Confirm the model, strength, and spool size on the retailer's page before buying. Search results may include other options.",
+      "automaticQuantityRecommendation": false,
+      "intent": "Search this explicitly verified package configuration, not a calculated purchase quantity."
+    },
+    {
+      "lineId": "sufix-revolve-braid-14",
+      "lb": 14,
+      "package": {
+        "yards": 200,
+        "source_length_unit": "yd",
+        "published_length": "200 Yd. Spools",
+        "color": "Green",
+        "sku": "us-691-514G",
+        "variant_id": "191703",
+        "source_url": "https://www.rapala.com/us_en/revolve?childSku=us-691-514G",
+        "evidence_file": "research/next-batch-2026-12-10/sources/lines-catalog-011d9f7968d5763b.html",
+        "evidence_sha256": "e97d05133c5a84812980e678aa1c5f6f62c2d56d357698e6464cc7dc5be32360",
+        "evidence_kind": "manufacturer-exact-child-sku"
+      },
+      "label": "Search Amazon for Sufix Revolve 14 lb (U.S.; verified mainline product) - 200 yd",
+      "url": "https://www.amazon.com/s?k=Sufix+Revolve+14+lb+braided+fishing+line+200+yard+spool&tag=reelcalc-20",
+      "query": "Sufix Revolve 14 lb braided fishing line 200 yard spool",
+      "retailerName": "Amazon",
+      "matchType": "generic_search",
+      "disclosure": "ReelCalc may earn a commission from purchases made through these links, at no extra cost to you. As an Amazon Associate, ReelCalc earns from qualifying purchases.",
+      "reminder": "Confirm the model, strength, and spool size on the retailer's page before buying. Search results may include other options.",
+      "automaticQuantityRecommendation": false,
+      "intent": "Search this explicitly verified package configuration, not a calculated purchase quantity."
+    },
+    {
+      "lineId": "sufix-revolve-braid-14",
+      "lb": 14,
+      "package": {
+        "yards": 200,
+        "source_length_unit": "yd",
+        "published_length": "200 Yd. Spools",
+        "color": "Coastal Camo",
+        "sku": "us-691-514CC",
+        "variant_id": "202998",
+        "source_url": "https://www.rapala.com/us_en/revolve?childSku=us-691-514CC",
+        "evidence_file": "research/next-batch-2026-12-10/sources/lines-catalog-011d9f7968d5763b.html",
+        "evidence_sha256": "e97d05133c5a84812980e678aa1c5f6f62c2d56d357698e6464cc7dc5be32360",
+        "evidence_kind": "manufacturer-exact-child-sku"
+      },
+      "label": "Search Amazon for Sufix Revolve 14 lb (U.S.; verified mainline product) - 200 yd",
+      "url": "https://www.amazon.com/s?k=Sufix+Revolve+14+lb+braided+fishing+line+200+yard+spool&tag=reelcalc-20",
+      "query": "Sufix Revolve 14 lb braided fishing line 200 yard spool",
+      "retailerName": "Amazon",
+      "matchType": "generic_search",
+      "disclosure": "ReelCalc may earn a commission from purchases made through these links, at no extra cost to you. As an Amazon Associate, ReelCalc earns from qualifying purchases.",
+      "reminder": "Confirm the model, strength, and spool size on the retailer's page before buying. Search results may include other options.",
+      "automaticQuantityRecommendation": false,
+      "intent": "Search this explicitly verified package configuration, not a calculated purchase quantity."
+    }
+  ],
+  "sourceEvidence": [
+    {
+      "file": "research/next-batch-2026-12-10/lines-catalog-evidence.json",
+      "sha256": "2064401b6ad02c65dc9b1b7b6eb2e9873b9995ab40870c0833eb7da61c1b76dc"
+    }
+  ],
+  "capturedSourceFiles": [
+    {
+      "file": "research/next-batch-2026-12-10/line-pages-sources/sufix-revolve.html",
+      "sha256": "2f25b59aa7467ef47eeb1013aa501260628c60b528bcdaa88ead5f68c2f4d26e",
+      "url": "https://www.rapala.com/us_en/revolve",
+      "status": 200
+    },
+    {
+      "file": "research/next-batch-2026-12-10/sources/lines-catalog-011d9f7968d5763b.html",
+      "sha256": "e97d05133c5a84812980e678aa1c5f6f62c2d56d357698e6464cc7dc5be32360",
+      "url": "https://www.rapala.com/us_en/revolve",
+      "status": 200
+    }
+  ],
+  "independentResearch": {
+    "file": "research/next-batch-2026-12-10/lines-catalog-evidence.json",
+    "sha256": "2064401b6ad02c65dc9b1b7b6eb2e9873b9995ab40870c0833eb7da61c1b76dc"
+  },
+  "independentContextReview": {
+    "file": "research/next-batch-2026-12-10/lines-catalog-page-review.json",
+    "context": "Existing imported Sufix identity. 200 yd packages; 100 yd marker does not guarantee two fills. Published inches, derived millimeters.",
+    "note": "Independent catalog reviewer supplied context rules. Final config review remains a separate parent gate; no human sign-off claimed."
+  },
+  "reviewAttribution": "Page authoring and source/asset checking by the line-page worker; catalog verification by the separate catalog researcher. Parent owns browser QA and review-status approval.",
+  "originalImage": {
+    "url": "https://www.rapala.eu/img/940/940/resize/catalog/product/4/3/43ac9f53ab0b85_o9pjqsb1ah5r32mq6ogknaag38_77f2d6ad.png",
+    "finalUrl": "https://www.rapala.eu/img/940/940/resize/catalog/product/4/3/43ac9f53ab0b85_o9pjqsb1ah5r32mq6ogknaag38_77f2d6ad.png",
+    "status": 200,
+    "contentType": "image/png",
+    "file": "assets/line-products/sufix-revolve/manufacturer.png",
+    "bytes": 722467,
+    "sha256": "51c86b04cb1e66940aa261ed27cadd09ba2cc602fffd7846b51a56934f28ab65",
+    "retrievedAt": "2026-12-10T23:37:50.925Z",
+    "originalUnmodifiedBytes": true,
+    "sourceUrl": "https://www.rapala.com/us_en/revolve",
+    "visualReview": "Assistant visually inspected the product photo on December 10, 2026. FireLine and Tasline default gallery mismatches were replaced and rechecked. Representative family image only.",
+    "localPath": "assets/line-products/sufix-revolve/manufacturer.png"
+  },
+  "displayedImage": {
+    "file": "assets/line-pages/sufix-revolve.jpg",
+    "sha256": "ccf28073d01edd33b4228452a61a27d23c75a72fe3f5b2a7544ed913037ad507",
+    "existingRegistryIdentityPreserved": true
+  },
+  "sourceConstraints": {
+    "admissionNotes": "Existing public reference page has verified inch specifications. Prior November exclusion protected generic braid inputs, not a diameter-evidence failure. Picker integration must preserve calibration/recommendation behavior and the existing URL.",
+    "packageScope": "200 yd each. us-691-{504,506,508,510,512,514}{CC,L,G}; Coastal Camo/Neon Lime/Green (Green vs Lo-Vis Green label varies by strength). 18 actual variants.",
+    "units": "U.S.. The manufacturer publishes inches; the millimeter values are labeled unit conversions. Only reviewed strength-and-package combinations are included; unlisted combinations are not inferred.",
+    "noMeasuredLabMatchAdded": true,
+    "noRealWorldTestClaim": true
+  },
+  "heldRows": [],
+  "publication": {
+    "performed": false,
+    "importVisibility": "existing public guide; no new import",
+    "csvOwner": "parent"
+  }
+}

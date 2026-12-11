@@ -7,7 +7,10 @@ import { buildGoldLinePage } from "./line-page-gold-template.mjs";
 import { parse } from "./line-page-publishing/node_modules/parse5/dist/index.js";
 
 const root = path.resolve(path.dirname(fileURLToPath(import.meta.url)), "..");
-const reels = JSON.parse(fs.readFileSync(path.join(root, "data", "reels.json"), "utf8"));
+const reels = [
+  ...JSON.parse(fs.readFileSync(path.join(root, "data", "reels.json"), "utf8")),
+  ...JSON.parse(fs.readFileSync(path.join(root, "data", "conventional-guide-reels.json"), "utf8"))
+];
 const lines = JSON.parse(fs.readFileSync(path.join(root, "data", "lines.json"), "utf8"));
 const products = JSON.parse(fs.readFileSync(path.join(root, "data", "line-page-products.json"), "utf8")).products;
 
@@ -137,7 +140,7 @@ for (const [group, wording] of [
 ]) {
   assert.match(linePageEngine, new RegExp(`key: "${group}", label: "[^"]+", comparison: "${wording}"`), `${group} comparisons need a group-specific description.`);
 }
-assert(linePageEngine.includes("<caption>Other ' + cleanNumber(selected.lb, 0) + ' lb lines ' + group.comparison + ' ' + escapeHtml(lineLabel(selected))"), "Comparison captions must name the selected strength and line.");
+assert(linePageEngine.includes("<caption>Other ' + Number(selected.lb) + ' lb lines ' + group.comparison + ' ' + escapeHtml(lineLabel(selected))"), "Comparison captions must name the exact selected strength and line.");
 assert(!linePageEngine.includes("lb lines compared with"), "Comparison groups must not use the old generic caption.");
 const xlExpected = [
   [2,.005,.12,330],[4,.008,.20,330],[6,.009,.22,330],[8,.010,.25,330],

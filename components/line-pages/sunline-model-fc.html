@@ -1,0 +1,121 @@
+<article class="rc-line-page rc-line-gold" data-reelcalc-line-page="" data-product-id="sunline-model-fc" data-asset-base="https://stefanellit.github.io/reelcalc-wizard/" data-native-guide-source="scripts/next-batch-2026-12-10/line-pages-build.mjs" data-mainline-material="fluorocarbon">
+  <header class="rc-product-header">
+    <div class="rc-line-inner">
+      <nav class="rc-breadcrumbs" aria-label="Breadcrumb"><a href="https://www.reelcalc.com/">ReelCalc</a><span>/</span><a href="https://www.reelcalc.com/line-database">Line guides</a><span>/</span>Sunline Model FC</nav>
+      <h2 class="rc-product-title">Sunline Model FC</h2>
+      <p class="rc-product-subtitle">Diameter chart, reel capacity &amp; backing guide</p>
+      <div class="rc-product-overview">
+        <figure class="rc-product-figure"><img src="https://stefanellit.github.io/reelcalc-wizard/assets/line-products/sunline-model-fc/manufacturer.jpg" alt="Sunline Model FC manufacturer product photograph; representative package" width="160" height="160" loading="eager" data-line-page-image="assets/line-products/sunline-model-fc/manufacturer.jpg"><figcaption>Manufacturer product image. The pictured strength, color or length does not represent every option in the chart.</figcaption></figure>
+        <div><p class="rc-product-summary">Model FC is Sunline fluorocarbon main line in four strengths: 10, 12, 15 and 20 lb. Every verified package contains 110 yards. That can be a useful working section, but it is not a promise to fill every reel. Compare your reel's capacity before deciding whether to use backing or a full fluorocarbon fill.</p><dl class="rc-product-specs"><div><dt>Construction</dt><dd>100% fluorocarbon</dd></div><div><dt>Listed strengths</dt><dd>10-20 lb</dd></div><div><dt>Line type</dt><dd>Fluorocarbon main line</dd></div></dl></div>
+      </div>
+      <section class="rc-product-fit" aria-labelledby="product-fit-title"><h2 id="product-fit-title">Make a 110-yard package fit the fishing</h2><p>This is a practical family to compare when moving to fluorocarbon main line on suitable spinning or casting tackle. The right fill depends on the reel and diameter, while lure load, cover and handling still determine whether the selected strength fits your fishing.</p></section>
+      <nav class="rc-page-nav" aria-label="On this page"><a href="#use-this-line">Calculator</a><a href="#diameter-chart">Diameter chart</a><a href="#line-guide">Choosing your setup</a><a href="#compare-lines">Compare lines</a><a href="#verified-packages">Verified packages</a></nav>
+    </div>
+  </header>
+
+  <section class="rc-section rc-calculator-section" id="use-this-line" aria-labelledby="line-tool-title">
+    <div class="rc-line-inner">
+      <div class="rc-section-heading rc-tool-heading"><div><span class="rc-eyebrow">Your line. Your reel.</span><h2 id="line-tool-title">How much Model FC will fit?</h2></div><span class="rc-tool-status" id="rcToolStatus" role="status">Loading line data</span></div>
+      <div class="rc-tool-shell">
+        <div class="rc-loading" id="rcLoading" role="status">Loading reel and line data...</div>
+        <div id="rcInteractive" hidden="">
+          <div class="rc-control-grid">
+            <fieldset class="rc-control-step"><legend><span class="rc-step-number">1</span>Your line</legend>
+              <label class="rc-field"><span>Sunline Model FC strength</span><select id="rcStrength"></select></label>
+              <div class="rc-selected-line" id="rcSelectedLine" aria-live="polite"></div>
+              <label class="rc-field"><span>Retail spool length</span><select id="rcSpool"></select></label>
+              <div class="rc-selected-line-offer" id="rcSelectedLineOffer" hidden=""></div>
+              <a class="rc-inline-link" href="#diameter-chart">Full diameter chart</a>
+            </fieldset>
+            <fieldset class="rc-control-step"><legend><span class="rc-step-number">2</span>Your reel</legend>
+              <div class="rc-segmented" id="rcReelSource" role="group" aria-label="Reel details"><button type="button" data-reel-source="database" aria-pressed="true">Find my reel</button><button type="button" data-reel-source="manual" aria-pressed="false" aria-controls="rcManualReel">My reel isn't listed</button></div>
+              <div id="rcCatalogReel">
+              <div class="rc-segmented" id="rcReelType" role="group" aria-label="Reel type"><button type="button" data-reel-type="spinning" aria-pressed="true">Spinning</button><button type="button" data-reel-type="baitcasting" aria-pressed="false">Baitcasting</button></div>
+              <label class="rc-field"><span>Brand</span><select id="rcReelBrand"></select></label>
+              <label class="rc-field"><span>Series</span><select id="rcReelModel" disabled=""></select></label>
+              <label class="rc-field"><span>Exact model / size</span><select id="rcReelSize" disabled=""></select></label>
+              </div>
+              <div id="rcManualReel" hidden="">
+                <p class="rc-manual-guide">Enter the capacity printed on your reel. Use its mono rating for this fluorocarbon line.</p>
+                <label class="rc-field" hidden=""><span>Rating on the reel</span><select id="rcManualType"><option value="mono">Mono rating</option></select></label>
+                <label class="rc-field"><span>Rated strength (lb)</span><input id="rcManualStrength" type="number" min="0.1" max="1000" step="any" inputmode="decimal" placeholder="10" aria-describedby="rcManualHelp rcManualError"></label>
+                <div class="rc-unit-fields"><label class="rc-field"><span>Rated capacity</span><input id="rcManualCapacity" type="number" min="0.1" max="100000" step="any" inputmode="decimal" placeholder="200" aria-describedby="rcManualError"></label><label class="rc-field"><span>Unit</span><select id="rcManualCapacityUnit" aria-label="Rated capacity unit"><option value="yd">Yards</option><option value="m">Meters</option></select></label></div>
+                <div class="rc-unit-fields"><label class="rc-field"><span>Printed diameter (optional)</span><input id="rcManualDiameter" type="number" min="0" step="any" inputmode="decimal" aria-describedby="rcManualHelp rcManualError"></label><label class="rc-field"><span>Unit</span><select id="rcManualDiameterUnit" aria-label="Printed diameter unit"><option value="mm">mm</option><option value="in">in</option></select></label></div>
+                <p class="rc-manual-guide" id="rcManualHelp">Use one matching capacity entry from the reel. If it lists a diameter for that entry, enter it instead of, or alongside, the lb test.</p>
+                <p class="rc-manual-guide" id="rcManualError" role="status"></p>
+              </div>
+            </fieldset>
+            <fieldset class="rc-control-step"><legend><span class="rc-step-number">3</span>Your spool plan</legend>
+              <label class="rc-field" id="rcWorkingYardsField"><span id="rcWorkingYardsLabel">Main line to put on the reel (yards)</span><input id="rcWorkingYards" type="number" min="0.1" max="10000" step="any" inputmode="decimal"></label>
+              <div class="rc-full-spool-result" id="rcFullSpoolResult" hidden=""><span id="rcFullSpoolLabel">Estimated full-spool capacity</span><output id="rcFullSpoolAmount" aria-labelledby="rcFullSpoolLabel" aria-describedby="rcFullSpoolHelp">Choose a reel</output></div>
+              <p id="rcFullSpoolHelp" class="rc-manual-guide" hidden=""></p>
+              <div class="rc-backing-mode-row"><button type="button" class="rc-button rc-button-secondary rc-backing-mode-button" id="rcBackingModeButton" aria-pressed="false" aria-controls="rcBackingControls">I don't want to use backing</button><span id="rcBackingModeStatus" class="rc-backing-mode-status" hidden="">Full-spool capacity</span></div>
+              <div id="rcBackingControls"><label class="rc-field"><span>Backing brand</span><select id="rcBackingBrand"></select></label><div class="rc-inline-fields"><label class="rc-field"><span>Backing model</span><select id="rcBackingModel" disabled=""></select></label><label class="rc-field"><span>Backing strength</span><select id="rcBackingLb" disabled=""></select></label></div></div>
+            </fieldset>
+          </div>
+          <div class="rc-tool-action"><button type="button" class="rc-button rc-button-primary" id="rcCalculate">Calculate my setup</button><span id="rcCalculationHelp" role="status">Choose an exact reel to continue.</span></div>
+          <div class="rc-results" id="rcResults" aria-live="polite" hidden=""></div>
+        </div>
+        <noscript><p class="rc-error">The calculator needs JavaScript. The diameter chart and line guide below are still available.</p></noscript>
+      </div>
+      <p class="rc-tool-footnote">Calculated estimates, not measured fills. Stop at the reel manufacturer's fill level even if some line remains.</p>
+    </div>
+  </section>
+
+  <section class="rc-section" id="diameter-chart" aria-labelledby="diameter-chart-title"><div class="rc-line-inner">
+    <div class="rc-section-heading"><span class="rc-eyebrow">The numbers behind the setup</span><h2 id="diameter-chart-title">Sunline Model FC diameter chart</h2><p>U.S.. Both original printed diameter columns are retained, including their stated precision. Slight differences may reflect rounding. Only reviewed strength-and-package combinations are included; unlisted combinations are not inferred. For 10 lb MODEL FC, the manufacturer package photo prints .0104 inch, while the current manufacturer chart prints .0102 inch; both print .260 mm. This guide retains the chart pair (.0102 inch/.260 mm). The photo identifies the product but does not independently confirm the chart's inch value.</p></div>
+    <div class="rc-table-wrap rc-static-chart"><table class="rc-table rc-diameter-chart"><caption>Manufacturer diameter specifications and verified package lengths; availability may change.</caption><thead><tr><th scope="col">Strength</th><th scope="col">Inches</th><th scope="col">mm</th><th scope="col">Verified package lengths</th></tr></thead><tbody><tr data-chart-line="sunline-model-fc-fluorocarbon-10">
+    <th scope="row"><button type="button" class="rc-chart-pick" data-select-line="sunline-model-fc-fluorocarbon-10" aria-label="Use Sunline Model FC 10 lb" aria-pressed="false" disabled="">10 lb</button></th>
+    <td>0.0102</td><td>0.260</td>
+    <td>110 yd</td>
+  </tr>
+<tr data-chart-line="sunline-model-fc-fluorocarbon-12">
+    <th scope="row"><button type="button" class="rc-chart-pick" data-select-line="sunline-model-fc-fluorocarbon-12" aria-label="Use Sunline Model FC 12 lb" aria-pressed="false" disabled="">12 lb</button></th>
+    <td>0.0112</td><td>0.285</td>
+    <td>110 yd</td>
+  </tr>
+<tr data-chart-line="sunline-model-fc-fluorocarbon-15">
+    <th scope="row"><button type="button" class="rc-chart-pick" data-select-line="sunline-model-fc-fluorocarbon-15" aria-label="Use Sunline Model FC 15 lb" aria-pressed="false" disabled="">15 lb</button></th>
+    <td>0.0130</td><td>0.330</td>
+    <td>110 yd</td>
+  </tr>
+<tr data-chart-line="sunline-model-fc-fluorocarbon-20">
+    <th scope="row"><button type="button" class="rc-chart-pick" data-select-line="sunline-model-fc-fluorocarbon-20" aria-label="Use Sunline Model FC 20 lb" aria-pressed="false" disabled="">20 lb</button></th>
+    <td>0.0146</td><td>0.370</td>
+    <td>110 yd</td>
+  </tr></tbody></table></div>
+  </div></section>
+
+  <section class="rc-section rc-guide-section" id="line-guide" aria-labelledby="guide-title"><div class="rc-line-inner">
+    <div class="rc-section-heading"><span class="rc-eyebrow">Choosing your setup</span><h2 id="guide-title">Choosing your Model FC strength</h2></div>
+    <div class="rc-strength-guide"><div class="rc-editorial-copy"><p>The 10 and 12 lb rows are .0102 and .0112 inch. Use the exact diameter when comparing them with a line you already fish.</p>
+<p>The verified middle option is 15 lb at .0130 inch/.330 mm. Do not substitute a 14 or 16 lb row from another Sunline family.</p>
+<p>At 20 lb, the .0146 inch/.370 mm diameter takes more room per yard. A larger reel may hold more than the 110-yard package, even with a perfectly valid calculation.</p><p class="rc-editorial-note">This is a specification-based line setup guide, not a ReelCalc hands-on performance or filled-spool test.</p></div><div class="rc-strength-next"><h3>Reel capacity references</h3><p>Exact-model references, not physically tested line pairings or strength recommendations.</p><ul><li><a href="https://www.reelcalc.com/reel-pages/p/shimano-vanford-2500">Shimano Vanford FA 2500</a></li><li><a href="https://www.reelcalc.com/reel-pages/p/shimano-stradic-3000">Shimano Stradic FM C3000XG</a></li></ul><a class="rc-inline-link" id="rcStrengthWizard" href="https://www.reelcalc.com/reelcalc-wizard">Open this line in the Setup Wizard</a></div></div>
+  </div></section>
+
+  <section class="rc-section" id="compare-lines" aria-labelledby="diameter-intelligence-title"><div class="rc-line-inner">
+    <div class="rc-section-heading"><span class="rc-eyebrow">Compare actual diameters</span><h2 id="diameter-intelligence-title">Same pound test, different diameters</h2></div>
+    <div class="rc-intelligence-grid"><div id="rcDiameterSummary" class="rc-intelligence-summary" aria-live="polite"><h3>At your selected strength</h3><p>Loading diameter comparisons...</p></div><div class="rc-switch-tool"><h3>What changes with another line?</h3><label class="rc-field"><span>Compare with</span><select id="rcReplacement"></select></label><div class="rc-switch-result" id="rcSwitchResult" aria-live="polite">Select a replacement line to compare.</div><a class="rc-inline-link" id="rcReplacementWizard" href="https://www.reelcalc.com/reelcalc-wizard" hidden="">Use this alternative in the Wizard</a></div></div>
+    <h3 class="rc-alternatives-title">Nearby diameters in the line database</h3><div class="rc-table-wrap"><table class="rc-table rc-alternatives-table"><thead><tr><th scope="col">Line</th><th scope="col">Strength</th><th scope="col">Inches</th><th scope="col">Difference</th></tr></thead><tbody id="rcAlternatives"><tr><td colspan="4">Loading line database...</td></tr></tbody></table></div>
+  </div></section>
+
+  <section class="rc-section rc-guide-section" aria-labelledby="spooling-title"><div class="rc-line-inner"><div class="rc-section-heading"><span class="rc-eyebrow">At the spooling bench</span><h2 id="spooling-title">Backing, working line &amp; leaders</h2></div><div class="rc-spooling-grid"><div><h3>Do not stretch the package</h3><p>If the required full fill exceeds 110 yards, plan a suitable backing layer or another verified package supply. Do not overfill a smaller spool just to use every yard.</p></div>
+<div><h3>A short leader is different</h3><p>When Model FC is only a short leader on braid, use the braid as the mainline capacity input instead.</p></div>
+<div><h3>Full spool or a working section</h3><p>You can fill the reel entirely with Model FC, or keep suitable backing under a working section. Leave enough fresh line for your longest presentation, fish runs and future retying.</p></div>
+<div><h3>Check the last part of the fill</h3><p>Wind under steady tension and stop at the reel manufacturer's fill level. A calculated yardage is an estimate, not a reason to keep winding once the spool is full.</p></div></div></div></section>
+
+  <section class="rc-section" aria-labelledby="examples-title"><div class="rc-line-inner"><div class="rc-section-heading"><span class="rc-eyebrow">Calculated examples</span><h2 id="examples-title">How Much Fits on These Reels?</h2><p>Estimated full-spool capacity for the Model FC strength selected above, with no backing. These are calculated examples, not physical tests or recommendations for every pairing.</p></div><div id="rcExamples" class="rc-example-grid" data-example-mode="capacity" aria-live="polite"><p>Loading capacity estimates...</p></div></div></section>
+
+  <section class="rc-section rc-guide-section" aria-labelledby="faq-title"><div class="rc-line-inner"><div class="rc-section-heading"><h2 id="faq-title">Model FC questions, answered</h2></div><div class="rc-faq-list"><details><summary>Will 110 yards always fill one reel?</summary><p>No. The manufacturer package length is fixed, but reel capacity varies with diameter and spool size. The calculator shows the difference.</p></details>
+<details><summary>Is this the same as FC Sniper?</summary><p>No. Model FC is a separate Sunline family. Even when a diameter agrees, that does not establish identical handling or construction.</p></details></div></div></section>
+
+  <section class="rc-section rc-sources-section" id="sources" aria-labelledby="sources-title"><div class="rc-line-inner"><h2 id="sources-title">Specifications &amp; sources</h2><p>Specifications checked December 10, 2026. 110 yd at each admitted strength; four exact variants.  For 10 lb MODEL FC, the manufacturer package photo prints .0104 inch, while the current manufacturer chart prints .0102 inch; both print .260 mm. This guide retains the chart pair (.0102 inch/.260 mm). The photo identifies the product but does not independently confirm the chart's inch value.</p><p>The chart retains the original manufacturer inch and millimeter values. Their printed rounding is not an independent laboratory measurement. Calculations use the exact catalog record for the selected strength.</p><ul class="rc-source-list"><li><a href="https://sunlineamerica.com/products/model-fc" target="_blank" rel="noopener">Sunline Model FC: manufacturer specifications</a><small>Exact family, published physical diameters and strength-specific package evidence.</small></li>
+<li><a href="https://cdn.shopify.com/s/files/1/0532/9777/4771/files/Dia_Model_FC.jpg?v=1744596915" target="_blank" rel="noopener">Sunline additional manufacturer specifications</a><small>Product or physical-diameter evidence; no generic pound-test or PE conversion used.</small></li></ul><p class="rc-footer-links"><a href="https://www.reelcalc.com/line-database" data-internal-destination="line_database">Browse all lines</a><a href="https://www.reelcalc.com/reel-comparison" data-internal-destination="reel_comparison">Compare reels</a><a href="#use-this-line">Back to calculator</a></p></div></section>
+<section class="rc-section" id="verified-packages" aria-labelledby="packages-title"><div class="rc-line-inner"><h2 id="packages-title">Verified packages by strength</h2>
+    <p>These are reviewed package choices, not current retailer stock or a required purchase quantity. Confirm the exact product, strength, color and spool length at the retailer. Search results may include other lines.</p>
+    <p class="rc-editorial-note">ReelCalc may earn a commission from purchases made through these links, at no extra cost to you. As an Amazon Associate, ReelCalc earns from qualifying purchases.</p>
+    <details class="rc-package-group"><summary>10 lb: 110 yd</summary><ul><li><strong>110 yd</strong> (source SKU 63042160)<br><a href="https://sunlineamerica.com/products/model-fc?variant=42550883352755" target="_blank" rel="noopener noreferrer">Package source</a> | <a href="https://www.amazon.com/s?k=Sunline+Model+FC+10+lb+fluorocarbon+fishing+line+110+yard+spool&amp;tag=reelcalc-20" target="_blank" rel="sponsored noopener noreferrer" aria-label="Search Amazon for Sunline Model FC 10 lb (U.S.; verified mainline product) - 110 yd">Search Amazon for Sunline Model FC 10 lb, 110 yd</a></li></ul></details>
+<details class="rc-package-group"><summary>12 lb: 110 yd</summary><ul><li><strong>110 yd</strong> (source SKU 63042162)<br><a href="https://sunlineamerica.com/products/model-fc?variant=42550883385523" target="_blank" rel="noopener noreferrer">Package source</a> | <a href="https://www.amazon.com/s?k=Sunline+Model+FC+12+lb+fluorocarbon+fishing+line+110+yard+spool&amp;tag=reelcalc-20" target="_blank" rel="sponsored noopener noreferrer" aria-label="Search Amazon for Sunline Model FC 12 lb (U.S.; verified mainline product) - 110 yd">Search Amazon for Sunline Model FC 12 lb, 110 yd</a></li></ul></details>
+<details class="rc-package-group"><summary>15 lb: 110 yd</summary><ul><li><strong>110 yd</strong> (source SKU 63042164)<br><a href="https://sunlineamerica.com/products/model-fc?variant=42550883418291" target="_blank" rel="noopener noreferrer">Package source</a> | <a href="https://www.amazon.com/s?k=Sunline+Model+FC+15+lb+fluorocarbon+fishing+line+110+yard+spool&amp;tag=reelcalc-20" target="_blank" rel="sponsored noopener noreferrer" aria-label="Search Amazon for Sunline Model FC 15 lb (U.S.; verified mainline product) - 110 yd">Search Amazon for Sunline Model FC 15 lb, 110 yd</a></li></ul></details>
+<details class="rc-package-group"><summary>20 lb: 110 yd</summary><ul><li><strong>110 yd</strong> (source SKU 63042166)<br><a href="https://sunlineamerica.com/products/model-fc?variant=42550883451059" target="_blank" rel="noopener noreferrer">Package source</a> | <a href="https://www.amazon.com/s?k=Sunline+Model+FC+20+lb+fluorocarbon+fishing+line+110+yard+spool&amp;tag=reelcalc-20" target="_blank" rel="sponsored noopener noreferrer" aria-label="Search Amazon for Sunline Model FC 20 lb (U.S.; verified mainline product) - 110 yd">Search Amazon for Sunline Model FC 20 lb, 110 yd</a></li></ul></details>
+    </div></section><script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"WebPage","@id":"https://www.reelcalc.com/lines/p/sunline-model-fc-diameter-capacity-guide#webpage","url":"https://www.reelcalc.com/lines/p/sunline-model-fc-diameter-capacity-guide","name":"Sunline Model FC Diameter & Capacity | ReelCalc","description":"Compare Sunline Model FC diameters and verified packages by strength. Plan a full reel fill or main line over backing.","isPartOf":{"@id":"https://www.reelcalc.com/#website"}},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://www.reelcalc.com/"},{"@type":"ListItem","position":2,"name":"Fishing Line Database","item":"https://www.reelcalc.com/line-database"},{"@type":"ListItem","position":3,"name":"Sunline Model FC","item":"https://www.reelcalc.com/lines/p/sunline-model-fc-diameter-capacity-guide"}]},{"@type":"FAQPage","mainEntity":[{"@type":"Question","name":"Will 110 yards always fill one reel?","acceptedAnswer":{"@type":"Answer","text":"No. The manufacturer package length is fixed, but reel capacity varies with diameter and spool size. The calculator shows the difference."}},{"@type":"Question","name":"Is this the same as FC Sniper?","acceptedAnswer":{"@type":"Answer","text":"No. Model FC is a separate Sunline family. Even when a diameter agrees, that does not establish identical handling or construction."}}]}]}</script></article>

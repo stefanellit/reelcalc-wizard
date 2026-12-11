@@ -1,0 +1,710 @@
+{
+  "id": "tuf-line-xp",
+  "status": "source-reviewed; parent browser QA and publication approval pending",
+  "sourceCheckedAt": "2026-12-10",
+  "product": {
+    "presentation": "gold",
+    "role": "mainline",
+    "brand": "TUF-Line",
+    "model": "XP Braided Line",
+    "lineType": "Braid",
+    "slug": "tuf-line-xp-diameter-capacity-guide",
+    "h1": "TUF-Line XP Braided Line",
+    "shortName": "TUF-Line XP",
+    "seoTitle": "TUF-Line XP Diameter & Capacity | ReelCalc",
+    "metaDescription": "Compare TUF-Line XP diameters and verified packages by strength. Plan a full reel fill or main line over backing.",
+    "construction": "Solid braided main line",
+    "quickSummary": "This TUF-Line XP guide covers only the Green strength-and-package combinations that could be verified. The admitted range includes 6, 15, 20, 30, 40, 65 and 100 lb, but it is not the maker's entire XP lineup. Choose the exact row and package before planning a fill; XP+, XP Indicator and Guide's Choice Hollow are different products.",
+    "suitabilityTitle": "Match the XP variant, not only the brand",
+    "suitabilitySummary": "The lighter admitted sizes can be compared for spinning tackle, while the heavier sizes call for more appropriate casting or conventional outfits. A broad product range is not one all-purpose setup. Match strength to the rod, cover and fishing before using capacity to choose the working length.",
+    "strengthGuide": [
+      "The 6 lb row is printed at .0024 inch/.061 mm. Keep the physical diameter rather than replacing it with a mono-equivalent label.",
+      "The verified 15 through 65 lb Green entries here use 150-yard packages. Unlisted intermediate strengths are not calculated from their neighbors.",
+      "The 100 lb Green row has 300- and 2,500-yard packages. Neither package is evidence that the same lengths or colors apply at every strength."
+    ],
+    "spoolingGuide": [
+      {
+        "title": "A partial chart is deliberate",
+        "text": "Missing sizes remain unverified for this batch. Do not interpret the gaps as proof the manufacturer never offered those products."
+      },
+      {
+        "title": "Check the exact name",
+        "text": "Retail searches may include XP+, XP Indicator or hollow TUF-Line products. Confirm XP, Green, the strength and package length."
+      },
+      {
+        "title": "Full spool or a working section",
+        "text": "You can fill the reel entirely with TUF-Line XP, or keep suitable backing under a working section. Leave enough fresh line for your longest presentation, fish runs and future retying."
+      },
+      {
+        "title": "Check the last part of the fill",
+        "text": "Wind under steady tension and stop at the reel manufacturer's fill level. A calculated yardage is an estimate, not a reason to keep winding once the spool is full."
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Why does the chart skip several strengths?",
+        "answer": "Only exact rows with confirmed physical diameters and package evidence are included. The gaps are not filled with inferred values."
+      },
+      {
+        "question": "Can I use a Guide's Choice Hollow splice?",
+        "answer": "No such compatibility is claimed. XP is a separate solid braid; use a connection appropriate to that exact construction."
+      }
+    ],
+    "chartNote": "U.S.. Both original printed diameter columns are retained, including their stated precision. Slight differences may reflect rounding. Only reviewed strength-and-package combinations are included; unlisted combinations are not inferred.",
+    "chartCaption": "Manufacturer diameter specifications and verified package lengths; availability may change.",
+    "convertedMm": false,
+    "convertedInches": false,
+    "sourceNote": "Specifications checked December 10, 2026. Green only: 6/15/20/30/40/65 lb at 150 yd (XP6150GN, XP15150GN, XP20150GN, XP30150GN, XP40150GN, XP65150GN); 100 lb at 300 yd XP100300GN and 2,500 yd XP1002500GN. Partial family admission: other colors/strengths/packages remain unverified. Not XP+, XP Indicator, or Guide's Choice Hollow.",
+    "reviewNote": "This is a specification-based line setup guide, not a ReelCalc hands-on performance or filled-spool test.",
+    "defaultLineId": "tuf-line-xp-braid-20",
+    "defaultMode": "capacity",
+    "defaultSpoolYards": 150,
+    "defaultReelType": "baitcasting",
+    "defaultBackingLineId": null,
+    "excludedLineIds": [],
+    "localImagePath": "assets/line-products/tuf-line-xp/manufacturer.png",
+    "imageUrl": "https://cdn.shopify.com/s/files/1/3103/9224/products/9962.png?v=1709559255",
+    "imageAlt": "TUF-Line XP Braided Line manufacturer product photograph; representative package",
+    "imageCaption": "Manufacturer product image. The pictured strength, color or length does not represent every option in the chart.",
+    "sources": [
+      {
+        "label": "TUF-Line XP Braided Line: manufacturer specifications",
+        "url": "https://mustad-fishing.com/tuf-line/us/products/xp",
+        "note": "Exact family, published physical diameters and strength-specific package evidence."
+      }
+    ],
+    "exampleSetups": [
+      {
+        "reelId": "shimano-curado-300-k-cu300k",
+        "lineId": "tuf-line-xp-braid-20",
+        "workingYards": 75,
+        "spoolYards": 150
+      },
+      {
+        "reelId": "daiwa-tatula-200-tatu200",
+        "lineId": "tuf-line-xp-braid-20",
+        "workingYards": 75,
+        "spoolYards": 150
+      }
+    ],
+    "verifiedLineIds": [
+      "tuf-line-xp-braid-6",
+      "tuf-line-xp-braid-15",
+      "tuf-line-xp-braid-20",
+      "tuf-line-xp-braid-30",
+      "tuf-line-xp-braid-40",
+      "tuf-line-xp-braid-65",
+      "tuf-line-xp-braid-100"
+    ],
+    "relatedReels": [
+      {
+        "reelId": "shimano-curado-300-k-cu300k",
+        "label": "Shimano Curado 300 K",
+        "url": "https://www.reelcalc.com/reel-pages/p/shimano-curado-300-k-cu300k",
+        "verification": "data/reel-pages.json verifiedLive=true; exact-model reference, not a tested line pairing."
+      },
+      {
+        "reelId": "daiwa-tatula-200-tatu200",
+        "label": "Daiwa Tatula 200",
+        "url": "https://www.reelcalc.com/reel-pages/p/daiwa-tatula-200-tatu200",
+        "verification": "data/reel-pages.json verifiedLive=true; exact-model reference, not a tested line pairing."
+      }
+    ],
+    "nativeGuide": {
+      "schemaVersion": 1,
+      "authoringSource": "scripts/next-batch-2026-12-10/line-pages-editorial.mjs",
+      "renderer": "scripts/next-batch-2026-12-10/line-pages-build.mjs",
+      "useCase": "heavy-braid",
+      "printedDiameterPrecision": true,
+      "verifiedPackages": true,
+      "automaticQuantityRecommendation": false,
+      "manufacturerMeasurementOnly": true,
+      "noLabMatchClaim": true
+    }
+  },
+  "verifiedRows": [
+    {
+      "id": "tuf-line-xp-braid-6",
+      "brand": "TUF-Line",
+      "model": "XP Braided Line",
+      "type": "Braid",
+      "role": "mainline",
+      "lb": 6,
+      "dia_in": 0.0024,
+      "dia_mm": 0.061,
+      "published_diameter": {
+        "inches": "0.0024",
+        "millimeters": "0.061"
+      },
+      "diameter_basis": "published-pair",
+      "diameter_source": "manufacturer",
+      "market": "U.S.",
+      "source_note": "Verified 2026-12-10 from exact manufacturer physical diameter evidence. Not independently measured; no PE or mono-equivalent diameter inferred. Partial family admission: other colors/strengths/packages remain unverified. Not XP+, XP Indicator, or Guide's Choice Hollow. Listed packages are verified source examples, not stock or retailer-match claims. Automatic recommendations and generic calibration are excluded.",
+      "source_scope_label": "U.S.; verified mainline product",
+      "search_text": "TUF-Line XP Braided Line Braid 6 lb",
+      "product_source_url": "https://mustad-fishing.com/tuf-line/us/products/xp",
+      "diameter_source_url": "https://mustad-fishing.com/tuf-line/us/products/xp",
+      "evidence_review": {
+        "file": "research/next-batch-2026-12-10/lines-catalog-evidence.json",
+        "row_id": "tuf-line-xp-braid-6"
+      },
+      "recommendation_eligible": false,
+      "calibration_eligible": false,
+      "retail_packages": [
+        {
+          "yards": 150,
+          "source_length_unit": "yd",
+          "published_length": "150yd | 137.2m",
+          "color": "Green",
+          "sku": "XP6150GN",
+          "source_url": "https://mustad-fishing.com/tuf-line/us/products/xp",
+          "evidence_file": "research/next-batch-2026-12-10/sources/lines-catalog-674198e56faaaccd.html",
+          "evidence_sha256": "e8947f29ebab95f5851e07d619a0ae70ceb82e19dd1197efec50a5826fc5cba4",
+          "evidence_kind": "manufacturer-exact-sku-table"
+        }
+      ],
+      "spool_sizes_yd": [
+        150
+      ],
+      "retail_spools_verified": true
+    },
+    {
+      "id": "tuf-line-xp-braid-15",
+      "brand": "TUF-Line",
+      "model": "XP Braided Line",
+      "type": "Braid",
+      "role": "mainline",
+      "lb": 15,
+      "dia_in": 0.006,
+      "dia_mm": 0.152,
+      "published_diameter": {
+        "inches": "0.006",
+        "millimeters": "0.152"
+      },
+      "diameter_basis": "published-pair",
+      "diameter_source": "manufacturer",
+      "market": "U.S.",
+      "source_note": "Verified 2026-12-10 from exact manufacturer physical diameter evidence. Not independently measured; no PE or mono-equivalent diameter inferred. Partial family admission: other colors/strengths/packages remain unverified. Not XP+, XP Indicator, or Guide's Choice Hollow. Listed packages are verified source examples, not stock or retailer-match claims. Automatic recommendations and generic calibration are excluded.",
+      "source_scope_label": "U.S.; verified mainline product",
+      "search_text": "TUF-Line XP Braided Line Braid 15 lb",
+      "product_source_url": "https://mustad-fishing.com/tuf-line/us/products/xp",
+      "diameter_source_url": "https://mustad-fishing.com/tuf-line/us/products/xp",
+      "evidence_review": {
+        "file": "research/next-batch-2026-12-10/lines-catalog-evidence.json",
+        "row_id": "tuf-line-xp-braid-15"
+      },
+      "recommendation_eligible": false,
+      "calibration_eligible": false,
+      "retail_packages": [
+        {
+          "yards": 150,
+          "source_length_unit": "yd",
+          "published_length": "150yd | 137.2m",
+          "color": "Green",
+          "sku": "XP15150GN",
+          "source_url": "https://mustad-fishing.com/tuf-line/us/products/xp",
+          "evidence_file": "research/next-batch-2026-12-10/sources/lines-catalog-674198e56faaaccd.html",
+          "evidence_sha256": "e8947f29ebab95f5851e07d619a0ae70ceb82e19dd1197efec50a5826fc5cba4",
+          "evidence_kind": "manufacturer-exact-sku-table"
+        }
+      ],
+      "spool_sizes_yd": [
+        150
+      ],
+      "retail_spools_verified": true
+    },
+    {
+      "id": "tuf-line-xp-braid-20",
+      "brand": "TUF-Line",
+      "model": "XP Braided Line",
+      "type": "Braid",
+      "role": "mainline",
+      "lb": 20,
+      "dia_in": 0.008,
+      "dia_mm": 0.203,
+      "published_diameter": {
+        "inches": "0.008",
+        "millimeters": "0.203"
+      },
+      "diameter_basis": "published-pair",
+      "diameter_source": "manufacturer",
+      "market": "U.S.",
+      "source_note": "Verified 2026-12-10 from exact manufacturer physical diameter evidence. Not independently measured; no PE or mono-equivalent diameter inferred. Partial family admission: other colors/strengths/packages remain unverified. Not XP+, XP Indicator, or Guide's Choice Hollow. Listed packages are verified source examples, not stock or retailer-match claims. Automatic recommendations and generic calibration are excluded.",
+      "source_scope_label": "U.S.; verified mainline product",
+      "search_text": "TUF-Line XP Braided Line Braid 20 lb",
+      "product_source_url": "https://mustad-fishing.com/tuf-line/us/products/xp",
+      "diameter_source_url": "https://mustad-fishing.com/tuf-line/us/products/xp",
+      "evidence_review": {
+        "file": "research/next-batch-2026-12-10/lines-catalog-evidence.json",
+        "row_id": "tuf-line-xp-braid-20"
+      },
+      "recommendation_eligible": false,
+      "calibration_eligible": false,
+      "retail_packages": [
+        {
+          "yards": 150,
+          "source_length_unit": "yd",
+          "published_length": "150yd | 137.2m",
+          "color": "Green",
+          "sku": "XP20150GN",
+          "source_url": "https://mustad-fishing.com/tuf-line/us/products/xp",
+          "evidence_file": "research/next-batch-2026-12-10/sources/lines-catalog-674198e56faaaccd.html",
+          "evidence_sha256": "e8947f29ebab95f5851e07d619a0ae70ceb82e19dd1197efec50a5826fc5cba4",
+          "evidence_kind": "manufacturer-exact-sku-table"
+        }
+      ],
+      "spool_sizes_yd": [
+        150
+      ],
+      "retail_spools_verified": true
+    },
+    {
+      "id": "tuf-line-xp-braid-30",
+      "brand": "TUF-Line",
+      "model": "XP Braided Line",
+      "type": "Braid",
+      "role": "mainline",
+      "lb": 30,
+      "dia_in": 0.011,
+      "dia_mm": 0.279,
+      "published_diameter": {
+        "inches": "0.011",
+        "millimeters": "0.279"
+      },
+      "diameter_basis": "published-pair",
+      "diameter_source": "manufacturer",
+      "market": "U.S.",
+      "source_note": "Verified 2026-12-10 from exact manufacturer physical diameter evidence. Not independently measured; no PE or mono-equivalent diameter inferred. Partial family admission: other colors/strengths/packages remain unverified. Not XP+, XP Indicator, or Guide's Choice Hollow. Listed packages are verified source examples, not stock or retailer-match claims. Automatic recommendations and generic calibration are excluded.",
+      "source_scope_label": "U.S.; verified mainline product",
+      "search_text": "TUF-Line XP Braided Line Braid 30 lb",
+      "product_source_url": "https://mustad-fishing.com/tuf-line/us/products/xp",
+      "diameter_source_url": "https://mustad-fishing.com/tuf-line/us/products/xp",
+      "evidence_review": {
+        "file": "research/next-batch-2026-12-10/lines-catalog-evidence.json",
+        "row_id": "tuf-line-xp-braid-30"
+      },
+      "recommendation_eligible": false,
+      "calibration_eligible": false,
+      "retail_packages": [
+        {
+          "yards": 150,
+          "source_length_unit": "yd",
+          "published_length": "150yd | 137.2m",
+          "color": "Green",
+          "sku": "XP30150GN",
+          "source_url": "https://mustad-fishing.com/tuf-line/us/products/xp",
+          "evidence_file": "research/next-batch-2026-12-10/sources/lines-catalog-674198e56faaaccd.html",
+          "evidence_sha256": "e8947f29ebab95f5851e07d619a0ae70ceb82e19dd1197efec50a5826fc5cba4",
+          "evidence_kind": "manufacturer-exact-sku-table"
+        }
+      ],
+      "spool_sizes_yd": [
+        150
+      ],
+      "retail_spools_verified": true
+    },
+    {
+      "id": "tuf-line-xp-braid-40",
+      "brand": "TUF-Line",
+      "model": "XP Braided Line",
+      "type": "Braid",
+      "role": "mainline",
+      "lb": 40,
+      "dia_in": 0.012,
+      "dia_mm": 0.305,
+      "published_diameter": {
+        "inches": "0.012",
+        "millimeters": "0.305"
+      },
+      "diameter_basis": "published-pair",
+      "diameter_source": "manufacturer",
+      "market": "U.S.",
+      "source_note": "Verified 2026-12-10 from exact manufacturer physical diameter evidence. Not independently measured; no PE or mono-equivalent diameter inferred. Partial family admission: other colors/strengths/packages remain unverified. Not XP+, XP Indicator, or Guide's Choice Hollow. Listed packages are verified source examples, not stock or retailer-match claims. Automatic recommendations and generic calibration are excluded.",
+      "source_scope_label": "U.S.; verified mainline product",
+      "search_text": "TUF-Line XP Braided Line Braid 40 lb",
+      "product_source_url": "https://mustad-fishing.com/tuf-line/us/products/xp",
+      "diameter_source_url": "https://mustad-fishing.com/tuf-line/us/products/xp",
+      "evidence_review": {
+        "file": "research/next-batch-2026-12-10/lines-catalog-evidence.json",
+        "row_id": "tuf-line-xp-braid-40"
+      },
+      "recommendation_eligible": false,
+      "calibration_eligible": false,
+      "retail_packages": [
+        {
+          "yards": 150,
+          "source_length_unit": "yd",
+          "published_length": "150yd | 137.2m",
+          "color": "Green",
+          "sku": "XP40150GN",
+          "source_url": "https://mustad-fishing.com/tuf-line/us/products/xp",
+          "evidence_file": "research/next-batch-2026-12-10/sources/lines-catalog-674198e56faaaccd.html",
+          "evidence_sha256": "e8947f29ebab95f5851e07d619a0ae70ceb82e19dd1197efec50a5826fc5cba4",
+          "evidence_kind": "manufacturer-exact-sku-table"
+        }
+      ],
+      "spool_sizes_yd": [
+        150
+      ],
+      "retail_spools_verified": true
+    },
+    {
+      "id": "tuf-line-xp-braid-65",
+      "brand": "TUF-Line",
+      "model": "XP Braided Line",
+      "type": "Braid",
+      "role": "mainline",
+      "lb": 65,
+      "dia_in": 0.016,
+      "dia_mm": 0.407,
+      "published_diameter": {
+        "inches": "0.016",
+        "millimeters": "0.407"
+      },
+      "diameter_basis": "published-pair",
+      "diameter_source": "manufacturer",
+      "market": "U.S.",
+      "source_note": "Verified 2026-12-10 from exact manufacturer physical diameter evidence. Not independently measured; no PE or mono-equivalent diameter inferred. Partial family admission: other colors/strengths/packages remain unverified. Not XP+, XP Indicator, or Guide's Choice Hollow. Listed packages are verified source examples, not stock or retailer-match claims. Automatic recommendations and generic calibration are excluded.",
+      "source_scope_label": "U.S.; verified mainline product",
+      "search_text": "TUF-Line XP Braided Line Braid 65 lb",
+      "product_source_url": "https://mustad-fishing.com/tuf-line/us/products/xp",
+      "diameter_source_url": "https://mustad-fishing.com/tuf-line/us/products/xp",
+      "evidence_review": {
+        "file": "research/next-batch-2026-12-10/lines-catalog-evidence.json",
+        "row_id": "tuf-line-xp-braid-65"
+      },
+      "recommendation_eligible": false,
+      "calibration_eligible": false,
+      "retail_packages": [
+        {
+          "yards": 150,
+          "source_length_unit": "yd",
+          "published_length": "150yd | 137.2m",
+          "color": "Green",
+          "sku": "XP65150GN",
+          "source_url": "https://mustad-fishing.com/tuf-line/us/products/xp",
+          "evidence_file": "research/next-batch-2026-12-10/sources/lines-catalog-674198e56faaaccd.html",
+          "evidence_sha256": "e8947f29ebab95f5851e07d619a0ae70ceb82e19dd1197efec50a5826fc5cba4",
+          "evidence_kind": "manufacturer-exact-sku-table"
+        }
+      ],
+      "spool_sizes_yd": [
+        150
+      ],
+      "retail_spools_verified": true
+    },
+    {
+      "id": "tuf-line-xp-braid-100",
+      "brand": "TUF-Line",
+      "model": "XP Braided Line",
+      "type": "Braid",
+      "role": "mainline",
+      "lb": 100,
+      "dia_in": 0.019,
+      "dia_mm": 0.483,
+      "published_diameter": {
+        "inches": "0.019",
+        "millimeters": "0.483"
+      },
+      "diameter_basis": "published-pair",
+      "diameter_source": "manufacturer",
+      "market": "U.S.",
+      "source_note": "Verified 2026-12-10 from exact manufacturer physical diameter evidence. Not independently measured; no PE or mono-equivalent diameter inferred. Partial family admission: other colors/strengths/packages remain unverified. Not XP+, XP Indicator, or Guide's Choice Hollow. Listed packages are verified source examples, not stock or retailer-match claims. Automatic recommendations and generic calibration are excluded.",
+      "source_scope_label": "U.S.; verified mainline product",
+      "search_text": "TUF-Line XP Braided Line Braid 100 lb",
+      "product_source_url": "https://mustad-fishing.com/tuf-line/us/products/xp",
+      "diameter_source_url": "https://mustad-fishing.com/tuf-line/us/products/xp",
+      "evidence_review": {
+        "file": "research/next-batch-2026-12-10/lines-catalog-evidence.json",
+        "row_id": "tuf-line-xp-braid-100"
+      },
+      "recommendation_eligible": false,
+      "calibration_eligible": false,
+      "retail_packages": [
+        {
+          "yards": 2500,
+          "source_length_unit": "yd",
+          "published_length": "2500yd | 2286m",
+          "color": "Green",
+          "sku": "XP1002500GN",
+          "source_url": "https://mustad-fishing.com/tuf-line/us/products/xp",
+          "evidence_file": "research/next-batch-2026-12-10/sources/lines-catalog-674198e56faaaccd.html",
+          "evidence_sha256": "e8947f29ebab95f5851e07d619a0ae70ceb82e19dd1197efec50a5826fc5cba4",
+          "evidence_kind": "manufacturer-exact-sku-table"
+        },
+        {
+          "yards": 300,
+          "source_length_unit": "yd",
+          "published_length": "300yd | 274.3m",
+          "color": "Green",
+          "sku": "XP100300GN",
+          "source_url": "https://mustad-fishing.com/tuf-line/us/products/xp",
+          "evidence_file": "research/next-batch-2026-12-10/sources/lines-catalog-674198e56faaaccd.html",
+          "evidence_sha256": "e8947f29ebab95f5851e07d619a0ae70ceb82e19dd1197efec50a5826fc5cba4",
+          "evidence_kind": "manufacturer-exact-sku-table"
+        }
+      ],
+      "spool_sizes_yd": [
+        300,
+        2500
+      ],
+      "retail_spools_verified": true
+    }
+  ],
+  "affiliateSearches": [
+    {
+      "lineId": "tuf-line-xp-braid-6",
+      "lb": 6,
+      "package": {
+        "yards": 150,
+        "source_length_unit": "yd",
+        "published_length": "150yd | 137.2m",
+        "color": "Green",
+        "sku": "XP6150GN",
+        "source_url": "https://mustad-fishing.com/tuf-line/us/products/xp",
+        "evidence_file": "research/next-batch-2026-12-10/sources/lines-catalog-674198e56faaaccd.html",
+        "evidence_sha256": "e8947f29ebab95f5851e07d619a0ae70ceb82e19dd1197efec50a5826fc5cba4",
+        "evidence_kind": "manufacturer-exact-sku-table"
+      },
+      "label": "Search Amazon for TUF-Line XP Braided Line 6 lb (U.S.; verified mainline product) - 150 yd",
+      "url": "https://www.amazon.com/s?k=TUF-Line+XP+Braided+Line+6+lb+braided+fishing+line+150+yard+spool&tag=reelcalc-20",
+      "query": "TUF-Line XP Braided Line 6 lb braided fishing line 150 yard spool",
+      "retailerName": "Amazon",
+      "matchType": "generic_search",
+      "disclosure": "ReelCalc may earn a commission from purchases made through these links, at no extra cost to you. As an Amazon Associate, ReelCalc earns from qualifying purchases.",
+      "reminder": "Confirm the model, strength, and spool size on the retailer's page before buying. Search results may include other options.",
+      "automaticQuantityRecommendation": false,
+      "intent": "Search this explicitly verified package configuration, not a calculated purchase quantity."
+    },
+    {
+      "lineId": "tuf-line-xp-braid-15",
+      "lb": 15,
+      "package": {
+        "yards": 150,
+        "source_length_unit": "yd",
+        "published_length": "150yd | 137.2m",
+        "color": "Green",
+        "sku": "XP15150GN",
+        "source_url": "https://mustad-fishing.com/tuf-line/us/products/xp",
+        "evidence_file": "research/next-batch-2026-12-10/sources/lines-catalog-674198e56faaaccd.html",
+        "evidence_sha256": "e8947f29ebab95f5851e07d619a0ae70ceb82e19dd1197efec50a5826fc5cba4",
+        "evidence_kind": "manufacturer-exact-sku-table"
+      },
+      "label": "Search Amazon for TUF-Line XP Braided Line 15 lb (U.S.; verified mainline product) - 150 yd",
+      "url": "https://www.amazon.com/s?k=TUF-Line+XP+Braided+Line+15+lb+braided+fishing+line+150+yard+spool&tag=reelcalc-20",
+      "query": "TUF-Line XP Braided Line 15 lb braided fishing line 150 yard spool",
+      "retailerName": "Amazon",
+      "matchType": "generic_search",
+      "disclosure": "ReelCalc may earn a commission from purchases made through these links, at no extra cost to you. As an Amazon Associate, ReelCalc earns from qualifying purchases.",
+      "reminder": "Confirm the model, strength, and spool size on the retailer's page before buying. Search results may include other options.",
+      "automaticQuantityRecommendation": false,
+      "intent": "Search this explicitly verified package configuration, not a calculated purchase quantity."
+    },
+    {
+      "lineId": "tuf-line-xp-braid-20",
+      "lb": 20,
+      "package": {
+        "yards": 150,
+        "source_length_unit": "yd",
+        "published_length": "150yd | 137.2m",
+        "color": "Green",
+        "sku": "XP20150GN",
+        "source_url": "https://mustad-fishing.com/tuf-line/us/products/xp",
+        "evidence_file": "research/next-batch-2026-12-10/sources/lines-catalog-674198e56faaaccd.html",
+        "evidence_sha256": "e8947f29ebab95f5851e07d619a0ae70ceb82e19dd1197efec50a5826fc5cba4",
+        "evidence_kind": "manufacturer-exact-sku-table"
+      },
+      "label": "Search Amazon for TUF-Line XP Braided Line 20 lb (U.S.; verified mainline product) - 150 yd",
+      "url": "https://www.amazon.com/s?k=TUF-Line+XP+Braided+Line+20+lb+braided+fishing+line+150+yard+spool&tag=reelcalc-20",
+      "query": "TUF-Line XP Braided Line 20 lb braided fishing line 150 yard spool",
+      "retailerName": "Amazon",
+      "matchType": "generic_search",
+      "disclosure": "ReelCalc may earn a commission from purchases made through these links, at no extra cost to you. As an Amazon Associate, ReelCalc earns from qualifying purchases.",
+      "reminder": "Confirm the model, strength, and spool size on the retailer's page before buying. Search results may include other options.",
+      "automaticQuantityRecommendation": false,
+      "intent": "Search this explicitly verified package configuration, not a calculated purchase quantity."
+    },
+    {
+      "lineId": "tuf-line-xp-braid-30",
+      "lb": 30,
+      "package": {
+        "yards": 150,
+        "source_length_unit": "yd",
+        "published_length": "150yd | 137.2m",
+        "color": "Green",
+        "sku": "XP30150GN",
+        "source_url": "https://mustad-fishing.com/tuf-line/us/products/xp",
+        "evidence_file": "research/next-batch-2026-12-10/sources/lines-catalog-674198e56faaaccd.html",
+        "evidence_sha256": "e8947f29ebab95f5851e07d619a0ae70ceb82e19dd1197efec50a5826fc5cba4",
+        "evidence_kind": "manufacturer-exact-sku-table"
+      },
+      "label": "Search Amazon for TUF-Line XP Braided Line 30 lb (U.S.; verified mainline product) - 150 yd",
+      "url": "https://www.amazon.com/s?k=TUF-Line+XP+Braided+Line+30+lb+braided+fishing+line+150+yard+spool&tag=reelcalc-20",
+      "query": "TUF-Line XP Braided Line 30 lb braided fishing line 150 yard spool",
+      "retailerName": "Amazon",
+      "matchType": "generic_search",
+      "disclosure": "ReelCalc may earn a commission from purchases made through these links, at no extra cost to you. As an Amazon Associate, ReelCalc earns from qualifying purchases.",
+      "reminder": "Confirm the model, strength, and spool size on the retailer's page before buying. Search results may include other options.",
+      "automaticQuantityRecommendation": false,
+      "intent": "Search this explicitly verified package configuration, not a calculated purchase quantity."
+    },
+    {
+      "lineId": "tuf-line-xp-braid-40",
+      "lb": 40,
+      "package": {
+        "yards": 150,
+        "source_length_unit": "yd",
+        "published_length": "150yd | 137.2m",
+        "color": "Green",
+        "sku": "XP40150GN",
+        "source_url": "https://mustad-fishing.com/tuf-line/us/products/xp",
+        "evidence_file": "research/next-batch-2026-12-10/sources/lines-catalog-674198e56faaaccd.html",
+        "evidence_sha256": "e8947f29ebab95f5851e07d619a0ae70ceb82e19dd1197efec50a5826fc5cba4",
+        "evidence_kind": "manufacturer-exact-sku-table"
+      },
+      "label": "Search Amazon for TUF-Line XP Braided Line 40 lb (U.S.; verified mainline product) - 150 yd",
+      "url": "https://www.amazon.com/s?k=TUF-Line+XP+Braided+Line+40+lb+braided+fishing+line+150+yard+spool&tag=reelcalc-20",
+      "query": "TUF-Line XP Braided Line 40 lb braided fishing line 150 yard spool",
+      "retailerName": "Amazon",
+      "matchType": "generic_search",
+      "disclosure": "ReelCalc may earn a commission from purchases made through these links, at no extra cost to you. As an Amazon Associate, ReelCalc earns from qualifying purchases.",
+      "reminder": "Confirm the model, strength, and spool size on the retailer's page before buying. Search results may include other options.",
+      "automaticQuantityRecommendation": false,
+      "intent": "Search this explicitly verified package configuration, not a calculated purchase quantity."
+    },
+    {
+      "lineId": "tuf-line-xp-braid-65",
+      "lb": 65,
+      "package": {
+        "yards": 150,
+        "source_length_unit": "yd",
+        "published_length": "150yd | 137.2m",
+        "color": "Green",
+        "sku": "XP65150GN",
+        "source_url": "https://mustad-fishing.com/tuf-line/us/products/xp",
+        "evidence_file": "research/next-batch-2026-12-10/sources/lines-catalog-674198e56faaaccd.html",
+        "evidence_sha256": "e8947f29ebab95f5851e07d619a0ae70ceb82e19dd1197efec50a5826fc5cba4",
+        "evidence_kind": "manufacturer-exact-sku-table"
+      },
+      "label": "Search Amazon for TUF-Line XP Braided Line 65 lb (U.S.; verified mainline product) - 150 yd",
+      "url": "https://www.amazon.com/s?k=TUF-Line+XP+Braided+Line+65+lb+braided+fishing+line+150+yard+spool&tag=reelcalc-20",
+      "query": "TUF-Line XP Braided Line 65 lb braided fishing line 150 yard spool",
+      "retailerName": "Amazon",
+      "matchType": "generic_search",
+      "disclosure": "ReelCalc may earn a commission from purchases made through these links, at no extra cost to you. As an Amazon Associate, ReelCalc earns from qualifying purchases.",
+      "reminder": "Confirm the model, strength, and spool size on the retailer's page before buying. Search results may include other options.",
+      "automaticQuantityRecommendation": false,
+      "intent": "Search this explicitly verified package configuration, not a calculated purchase quantity."
+    },
+    {
+      "lineId": "tuf-line-xp-braid-100",
+      "lb": 100,
+      "package": {
+        "yards": 2500,
+        "source_length_unit": "yd",
+        "published_length": "2500yd | 2286m",
+        "color": "Green",
+        "sku": "XP1002500GN",
+        "source_url": "https://mustad-fishing.com/tuf-line/us/products/xp",
+        "evidence_file": "research/next-batch-2026-12-10/sources/lines-catalog-674198e56faaaccd.html",
+        "evidence_sha256": "e8947f29ebab95f5851e07d619a0ae70ceb82e19dd1197efec50a5826fc5cba4",
+        "evidence_kind": "manufacturer-exact-sku-table"
+      },
+      "label": "Search Amazon for TUF-Line XP Braided Line 100 lb (U.S.; verified mainline product) - 2500 yd",
+      "url": "https://www.amazon.com/s?k=TUF-Line+XP+Braided+Line+100+lb+braided+fishing+line+2500+yard+spool&tag=reelcalc-20",
+      "query": "TUF-Line XP Braided Line 100 lb braided fishing line 2500 yard spool",
+      "retailerName": "Amazon",
+      "matchType": "generic_search",
+      "disclosure": "ReelCalc may earn a commission from purchases made through these links, at no extra cost to you. As an Amazon Associate, ReelCalc earns from qualifying purchases.",
+      "reminder": "Confirm the model, strength, and spool size on the retailer's page before buying. Search results may include other options.",
+      "automaticQuantityRecommendation": false,
+      "intent": "Search this explicitly verified package configuration, not a calculated purchase quantity."
+    },
+    {
+      "lineId": "tuf-line-xp-braid-100",
+      "lb": 100,
+      "package": {
+        "yards": 300,
+        "source_length_unit": "yd",
+        "published_length": "300yd | 274.3m",
+        "color": "Green",
+        "sku": "XP100300GN",
+        "source_url": "https://mustad-fishing.com/tuf-line/us/products/xp",
+        "evidence_file": "research/next-batch-2026-12-10/sources/lines-catalog-674198e56faaaccd.html",
+        "evidence_sha256": "e8947f29ebab95f5851e07d619a0ae70ceb82e19dd1197efec50a5826fc5cba4",
+        "evidence_kind": "manufacturer-exact-sku-table"
+      },
+      "label": "Search Amazon for TUF-Line XP Braided Line 100 lb (U.S.; verified mainline product) - 300 yd",
+      "url": "https://www.amazon.com/s?k=TUF-Line+XP+Braided+Line+100+lb+braided+fishing+line+300+yard+spool&tag=reelcalc-20",
+      "query": "TUF-Line XP Braided Line 100 lb braided fishing line 300 yard spool",
+      "retailerName": "Amazon",
+      "matchType": "generic_search",
+      "disclosure": "ReelCalc may earn a commission from purchases made through these links, at no extra cost to you. As an Amazon Associate, ReelCalc earns from qualifying purchases.",
+      "reminder": "Confirm the model, strength, and spool size on the retailer's page before buying. Search results may include other options.",
+      "automaticQuantityRecommendation": false,
+      "intent": "Search this explicitly verified package configuration, not a calculated purchase quantity."
+    }
+  ],
+  "sourceEvidence": [
+    {
+      "file": "research/next-batch-2026-12-10/lines-catalog-evidence.json",
+      "sha256": "2064401b6ad02c65dc9b1b7b6eb2e9873b9995ab40870c0833eb7da61c1b76dc"
+    }
+  ],
+  "capturedSourceFiles": [
+    {
+      "file": "research/next-batch-2026-12-10/line-pages-sources/tuf-line-xp.html",
+      "sha256": "5aa444ed8f0dbdef419d43c8e2b04dd93e222fac0a61eb75f640e662aa455fb3",
+      "url": "https://mustad-fishing.com/tuf-line/us/products/xp",
+      "status": 200
+    },
+    {
+      "file": "research/next-batch-2026-12-10/sources/lines-catalog-674198e56faaaccd.html",
+      "sha256": "e8947f29ebab95f5851e07d619a0ae70ceb82e19dd1197efec50a5826fc5cba4",
+      "url": "https://mustad-fishing.com/tuf-line/us/products/xp",
+      "status": 200
+    }
+  ],
+  "independentResearch": {
+    "file": "research/next-batch-2026-12-10/lines-catalog-evidence.json",
+    "sha256": "2064401b6ad02c65dc9b1b7b6eb2e9873b9995ab40870c0833eb7da61c1b76dc"
+  },
+  "independentContextReview": {
+    "file": "research/next-batch-2026-12-10/lines-catalog-page-review.json",
+    "context": "Only eight approved exact Green SKUs: 6/15/20/30/40/65 lb at 150 yd, 100 lb at 300/2500 yd. Not full manufacturer range, XP+, Indicator, or Hollow.",
+    "note": "Independent catalog reviewer supplied context rules. Final config review remains a separate parent gate; no human sign-off claimed."
+  },
+  "reviewAttribution": "Page authoring and source/asset checking by the line-page worker; catalog verification by the separate catalog researcher. Parent owns browser QA and review-status approval.",
+  "originalImage": {
+    "url": "https://cdn.shopify.com/s/files/1/3103/9224/products/9962.png?v=1709559255",
+    "finalUrl": "https://cdn.shopify.com/s/files/1/3103/9224/products/9962.png?v=1709559255",
+    "status": 200,
+    "contentType": "image/png",
+    "file": "assets/line-products/tuf-line-xp/manufacturer.png",
+    "bytes": 2077283,
+    "sha256": "2e7878991e0de308d840fc090188c594ce15169673080a4842f635e2baa74fcf",
+    "retrievedAt": "2026-12-10T23:37:54.396Z",
+    "originalUnmodifiedBytes": true,
+    "sourceUrl": "https://mustad-fishing.com/tuf-line/us/products/xp",
+    "visualReview": "Assistant visually inspected the product photo on December 10, 2026. FireLine and Tasline default gallery mismatches were replaced and rechecked. Representative family image only.",
+    "localPath": "assets/line-products/tuf-line-xp/manufacturer.png"
+  },
+  "displayedImage": {
+    "file": "assets/line-products/tuf-line-xp/manufacturer.png",
+    "sha256": "2e7878991e0de308d840fc090188c594ce15169673080a4842f635e2baa74fcf",
+    "existingRegistryIdentityPreserved": false
+  },
+  "sourceConstraints": {
+    "admissionNotes": "Partial family admission: other colors/strengths/packages remain unverified. Not XP+, XP Indicator, or Guide's Choice Hollow.",
+    "packageScope": "Green only: 6/15/20/30/40/65 lb at 150 yd (XP6150GN, XP15150GN, XP20150GN, XP30150GN, XP40150GN, XP65150GN); 100 lb at 300 yd XP100300GN and 2,500 yd XP1002500GN.",
+    "units": "U.S.. Both original printed diameter columns are retained, including their stated precision. Slight differences may reflect rounding. Only reviewed strength-and-package combinations are included; unlisted combinations are not inferred.",
+    "noMeasuredLabMatchAdded": true,
+    "noRealWorldTestClaim": true
+  },
+  "heldRows": [],
+  "publication": {
+    "performed": false,
+    "importVisibility": "Hidden",
+    "csvOwner": "parent"
+  }
+}

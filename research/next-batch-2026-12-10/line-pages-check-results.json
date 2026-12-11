@@ -1,0 +1,766 @@
+{
+  "date": "2026-12-10",
+  "passed": true,
+  "scope": "23 new guides + 2 existing Sufix catalog connections; static/source checks only",
+  "checks": [
+    {
+      "name": "Exactly 23 new guides, two updates, no duplicate family IDs or URLs",
+      "pass": true
+    },
+    {
+      "name": "All previously existing unrelated configs preserved",
+      "pass": true
+    },
+    {
+      "name": "Existing Sufix import identity fields unchanged",
+      "pass": true
+    },
+    {
+      "name": "berkley-fireline-current: exact catalog and source-pack identities",
+      "pass": true
+    },
+    {
+      "name": "berkley-fireline-current: raw printed diameters and native package units",
+      "pass": true
+    },
+    {
+      "name": "berkley-fireline-current: original source captures and image hashes",
+      "pass": true
+    },
+    {
+      "name": "berkley-fireline-current: native content, schema, controls and package searches",
+      "pass": true
+    },
+    {
+      "name": "berkley-fireline-current: internal related guides already public",
+      "pass": true
+    },
+    {
+      "name": "berkley-fluoroshield: exact catalog and source-pack identities",
+      "pass": true
+    },
+    {
+      "name": "berkley-fluoroshield: raw printed diameters and native package units",
+      "pass": true
+    },
+    {
+      "name": "berkley-fluoroshield: original source captures and image hashes",
+      "pass": true
+    },
+    {
+      "name": "berkley-fluoroshield: native content, schema, controls and package searches",
+      "pass": true
+    },
+    {
+      "name": "berkley-fluoroshield: internal related guides already public",
+      "pass": true
+    },
+    {
+      "name": "berkley-prospec-chrome-braid: exact catalog and source-pack identities",
+      "pass": true
+    },
+    {
+      "name": "berkley-prospec-chrome-braid: raw printed diameters and native package units",
+      "pass": true
+    },
+    {
+      "name": "berkley-prospec-chrome-braid: original source captures and image hashes",
+      "pass": true
+    },
+    {
+      "name": "berkley-prospec-chrome-braid: native content, schema, controls and package searches",
+      "pass": true
+    },
+    {
+      "name": "berkley-prospec-chrome-braid: internal related guides already public",
+      "pass": true
+    },
+    {
+      "name": "berkley-prospec-chrome-monofilament: exact catalog and source-pack identities",
+      "pass": true
+    },
+    {
+      "name": "berkley-prospec-chrome-monofilament: raw printed diameters and native package units",
+      "pass": true
+    },
+    {
+      "name": "berkley-prospec-chrome-monofilament: original source captures and image hashes",
+      "pass": true
+    },
+    {
+      "name": "berkley-prospec-chrome-monofilament: native content, schema, controls and package searches",
+      "pass": true
+    },
+    {
+      "name": "berkley-prospec-chrome-monofilament: internal related guides already public",
+      "pass": true
+    },
+    {
+      "name": "berkley-prospec-chrome-premium-hollow-braid: exact catalog and source-pack identities",
+      "pass": true
+    },
+    {
+      "name": "berkley-prospec-chrome-premium-hollow-braid: raw printed diameters and native package units",
+      "pass": true
+    },
+    {
+      "name": "berkley-prospec-chrome-premium-hollow-braid: original source captures and image hashes",
+      "pass": true
+    },
+    {
+      "name": "berkley-prospec-chrome-premium-hollow-braid: native content, schema, controls and package searches",
+      "pass": true
+    },
+    {
+      "name": "berkley-prospec-chrome-premium-hollow-braid: internal related guides already public",
+      "pass": true
+    },
+    {
+      "name": "berkley-prospec-chrome-premium-hollow-braid: hollow-core warning and no automatic bulk selection",
+      "pass": true
+    },
+    {
+      "name": "berkley-trilene-big-game-braid: exact catalog and source-pack identities",
+      "pass": true
+    },
+    {
+      "name": "berkley-trilene-big-game-braid: raw printed diameters and native package units",
+      "pass": true
+    },
+    {
+      "name": "berkley-trilene-big-game-braid: original source captures and image hashes",
+      "pass": true
+    },
+    {
+      "name": "berkley-trilene-big-game-braid: native content, schema, controls and package searches",
+      "pass": true
+    },
+    {
+      "name": "berkley-trilene-big-game-braid: internal related guides already public",
+      "pass": true
+    },
+    {
+      "name": "berkley-trilene-sensation: exact catalog and source-pack identities",
+      "pass": true
+    },
+    {
+      "name": "berkley-trilene-sensation: raw printed diameters and native package units",
+      "pass": true
+    },
+    {
+      "name": "berkley-trilene-sensation: original source captures and image hashes",
+      "pass": true
+    },
+    {
+      "name": "berkley-trilene-sensation: native content, schema, controls and package searches",
+      "pass": true
+    },
+    {
+      "name": "berkley-trilene-sensation: internal related guides already public",
+      "pass": true
+    },
+    {
+      "name": "fins-icetamer: exact catalog and source-pack identities",
+      "pass": true
+    },
+    {
+      "name": "fins-icetamer: raw printed diameters and native package units",
+      "pass": true
+    },
+    {
+      "name": "fins-icetamer: original source captures and image hashes",
+      "pass": true
+    },
+    {
+      "name": "fins-icetamer: native content, schema, controls and package searches",
+      "pass": true
+    },
+    {
+      "name": "fins-icetamer: internal related guides already public",
+      "pass": true
+    },
+    {
+      "name": "jerry-brown-line-one-hollow: exact catalog and source-pack identities",
+      "pass": true
+    },
+    {
+      "name": "jerry-brown-line-one-hollow: raw printed diameters and native package units",
+      "pass": true
+    },
+    {
+      "name": "jerry-brown-line-one-hollow: original source captures and image hashes",
+      "pass": true
+    },
+    {
+      "name": "jerry-brown-line-one-hollow: native content, schema, controls and package searches",
+      "pass": true
+    },
+    {
+      "name": "jerry-brown-line-one-hollow: internal related guides already public",
+      "pass": true
+    },
+    {
+      "name": "jerry-brown-line-one-hollow: hollow-core warning and no automatic bulk selection",
+      "pass": true
+    },
+    {
+      "name": "jerry-brown-standard-braid: exact catalog and source-pack identities",
+      "pass": true
+    },
+    {
+      "name": "jerry-brown-standard-braid: raw printed diameters and native package units",
+      "pass": true
+    },
+    {
+      "name": "jerry-brown-standard-braid: original source captures and image hashes",
+      "pass": true
+    },
+    {
+      "name": "jerry-brown-standard-braid: native content, schema, controls and package searches",
+      "pass": true
+    },
+    {
+      "name": "jerry-brown-standard-braid: internal related guides already public",
+      "pass": true
+    },
+    {
+      "name": "momoi-hi-catch-diamond-monofilament: exact catalog and source-pack identities",
+      "pass": true
+    },
+    {
+      "name": "momoi-hi-catch-diamond-monofilament: raw printed diameters and native package units",
+      "pass": true
+    },
+    {
+      "name": "momoi-hi-catch-diamond-monofilament: original source captures and image hashes",
+      "pass": true
+    },
+    {
+      "name": "momoi-hi-catch-diamond-monofilament: native content, schema, controls and package searches",
+      "pass": true
+    },
+    {
+      "name": "momoi-hi-catch-diamond-monofilament: internal related guides already public",
+      "pass": true
+    },
+    {
+      "name": "sunline-big-bait-fc: exact catalog and source-pack identities",
+      "pass": true
+    },
+    {
+      "name": "sunline-big-bait-fc: raw printed diameters and native package units",
+      "pass": true
+    },
+    {
+      "name": "sunline-big-bait-fc: original source captures and image hashes",
+      "pass": true
+    },
+    {
+      "name": "sunline-big-bait-fc: native content, schema, controls and package searches",
+      "pass": true
+    },
+    {
+      "name": "sunline-big-bait-fc: internal related guides already public",
+      "pass": true
+    },
+    {
+      "name": "sunline-fc-ice-premium: exact catalog and source-pack identities",
+      "pass": true
+    },
+    {
+      "name": "sunline-fc-ice-premium: raw printed diameters and native package units",
+      "pass": true
+    },
+    {
+      "name": "sunline-fc-ice-premium: original source captures and image hashes",
+      "pass": true
+    },
+    {
+      "name": "sunline-fc-ice-premium: native content, schema, controls and package searches",
+      "pass": true
+    },
+    {
+      "name": "sunline-fc-ice-premium: internal related guides already public",
+      "pass": true
+    },
+    {
+      "name": "sunline-model-fc: exact catalog and source-pack identities",
+      "pass": true
+    },
+    {
+      "name": "sunline-model-fc: raw printed diameters and native package units",
+      "pass": true
+    },
+    {
+      "name": "sunline-model-fc: original source captures and image hashes",
+      "pass": true
+    },
+    {
+      "name": "sunline-model-fc: native content, schema, controls and package searches",
+      "pass": true
+    },
+    {
+      "name": "sunline-model-fc: internal related guides already public",
+      "pass": true
+    },
+    {
+      "name": "tasline-x12-hollow-elite-braid: exact catalog and source-pack identities",
+      "pass": true
+    },
+    {
+      "name": "tasline-x12-hollow-elite-braid: raw printed diameters and native package units",
+      "pass": true
+    },
+    {
+      "name": "tasline-x12-hollow-elite-braid: original source captures and image hashes",
+      "pass": true
+    },
+    {
+      "name": "tasline-x12-hollow-elite-braid: native content, schema, controls and package searches",
+      "pass": true
+    },
+    {
+      "name": "tasline-x12-hollow-elite-braid: internal related guides already public",
+      "pass": true
+    },
+    {
+      "name": "tasline-x12-hollow-elite-braid: hollow-core warning and no automatic bulk selection",
+      "pass": true
+    },
+    {
+      "name": "tuf-line-xp: exact catalog and source-pack identities",
+      "pass": true
+    },
+    {
+      "name": "tuf-line-xp: raw printed diameters and native package units",
+      "pass": true
+    },
+    {
+      "name": "tuf-line-xp: original source captures and image hashes",
+      "pass": true
+    },
+    {
+      "name": "tuf-line-xp: native content, schema, controls and package searches",
+      "pass": true
+    },
+    {
+      "name": "tuf-line-xp: internal related guides already public",
+      "pass": true
+    },
+    {
+      "name": "varivas-super-trout-advance: exact catalog and source-pack identities",
+      "pass": true
+    },
+    {
+      "name": "varivas-super-trout-advance: raw printed diameters and native package units",
+      "pass": true
+    },
+    {
+      "name": "varivas-super-trout-advance: original source captures and image hashes",
+      "pass": true
+    },
+    {
+      "name": "varivas-super-trout-advance: native content, schema, controls and package searches",
+      "pass": true
+    },
+    {
+      "name": "varivas-super-trout-advance: internal related guides already public",
+      "pass": true
+    },
+    {
+      "name": "varivas-super-trout-advance-twitch-master-marking: exact catalog and source-pack identities",
+      "pass": true
+    },
+    {
+      "name": "varivas-super-trout-advance-twitch-master-marking: raw printed diameters and native package units",
+      "pass": true
+    },
+    {
+      "name": "varivas-super-trout-advance-twitch-master-marking: original source captures and image hashes",
+      "pass": true
+    },
+    {
+      "name": "varivas-super-trout-advance-twitch-master-marking: native content, schema, controls and package searches",
+      "pass": true
+    },
+    {
+      "name": "varivas-super-trout-advance-twitch-master-marking: internal related guides already public",
+      "pass": true
+    },
+    {
+      "name": "berkley-trilene-fluorocarbon-ice: exact catalog and source-pack identities",
+      "pass": true
+    },
+    {
+      "name": "berkley-trilene-fluorocarbon-ice: raw printed diameters and native package units",
+      "pass": true
+    },
+    {
+      "name": "berkley-trilene-fluorocarbon-ice: original source captures and image hashes",
+      "pass": true
+    },
+    {
+      "name": "berkley-trilene-fluorocarbon-ice: native content, schema, controls and package searches",
+      "pass": true
+    },
+    {
+      "name": "berkley-trilene-fluorocarbon-ice: internal related guides already public",
+      "pass": true
+    },
+    {
+      "name": "berkley-trilene-micro-ice: exact catalog and source-pack identities",
+      "pass": true
+    },
+    {
+      "name": "berkley-trilene-micro-ice: raw printed diameters and native package units",
+      "pass": true
+    },
+    {
+      "name": "berkley-trilene-micro-ice: original source captures and image hashes",
+      "pass": true
+    },
+    {
+      "name": "berkley-trilene-micro-ice: native content, schema, controls and package searches",
+      "pass": true
+    },
+    {
+      "name": "berkley-trilene-micro-ice: internal related guides already public",
+      "pass": true
+    },
+    {
+      "name": "seaguar-tactx: exact catalog and source-pack identities",
+      "pass": true
+    },
+    {
+      "name": "seaguar-tactx: raw printed diameters and native package units",
+      "pass": true
+    },
+    {
+      "name": "seaguar-tactx: original source captures and image hashes",
+      "pass": true
+    },
+    {
+      "name": "seaguar-tactx: native content, schema, controls and package searches",
+      "pass": true
+    },
+    {
+      "name": "seaguar-tactx: internal related guides already public",
+      "pass": true
+    },
+    {
+      "name": "sufix-832-advanced-ice-braid: exact catalog and source-pack identities",
+      "pass": true
+    },
+    {
+      "name": "sufix-832-advanced-ice-braid: raw printed diameters and native package units",
+      "pass": true
+    },
+    {
+      "name": "sufix-832-advanced-ice-braid: original source captures and image hashes",
+      "pass": true
+    },
+    {
+      "name": "sufix-832-advanced-ice-braid: native content, schema, controls and package searches",
+      "pass": true
+    },
+    {
+      "name": "sufix-832-advanced-ice-braid: internal related guides already public",
+      "pass": true
+    },
+    {
+      "name": "toray-trout-real-fighter-fluoro: exact catalog and source-pack identities",
+      "pass": true
+    },
+    {
+      "name": "toray-trout-real-fighter-fluoro: raw printed diameters and native package units",
+      "pass": true
+    },
+    {
+      "name": "toray-trout-real-fighter-fluoro: original source captures and image hashes",
+      "pass": true
+    },
+    {
+      "name": "toray-trout-real-fighter-fluoro: native content, schema, controls and package searches",
+      "pass": true
+    },
+    {
+      "name": "toray-trout-real-fighter-fluoro: internal related guides already public",
+      "pass": true
+    },
+    {
+      "name": "sufix-revolve: exact catalog and source-pack identities",
+      "pass": true
+    },
+    {
+      "name": "sufix-revolve: raw printed diameters and native package units",
+      "pass": true
+    },
+    {
+      "name": "sufix-revolve: original source captures and image hashes",
+      "pass": true
+    },
+    {
+      "name": "sufix-revolve: native content, schema, controls and package searches",
+      "pass": true
+    },
+    {
+      "name": "sufix-revolve: internal related guides already public",
+      "pass": true
+    },
+    {
+      "name": "sufix-performance-ice-braid: exact catalog and source-pack identities",
+      "pass": true
+    },
+    {
+      "name": "sufix-performance-ice-braid: raw printed diameters and native package units",
+      "pass": true
+    },
+    {
+      "name": "sufix-performance-ice-braid: original source captures and image hashes",
+      "pass": true
+    },
+    {
+      "name": "sufix-performance-ice-braid: native content, schema, controls and package searches",
+      "pass": true
+    },
+    {
+      "name": "sufix-performance-ice-braid: internal related guides already public",
+      "pass": true
+    }
+  ],
+  "pages": [
+    {
+      "id": "berkley-fireline-current",
+      "rows": 10,
+      "packages": 89,
+      "componentBytes": 71480,
+      "words": 2834,
+      "sourcePackSha256": "f51ce24c354a26df4aaf9b4060e5c6992f8c3d48ca69026d502f4ba563bcd631",
+      "preview": "previews/line-pages/berkley-fireline-current-hosted.html"
+    },
+    {
+      "id": "berkley-fluoroshield",
+      "rows": 8,
+      "packages": 12,
+      "componentBytes": 28513,
+      "words": 1245,
+      "sourcePackSha256": "cb34f9fc4ca268c7b38ed5fd289a9f9caa51e01e273e2b2f507222461f80f691",
+      "preview": "previews/line-pages/berkley-fluoroshield-hosted.html"
+    },
+    {
+      "id": "berkley-prospec-chrome-braid",
+      "rows": 7,
+      "packages": 35,
+      "componentBytes": 43522,
+      "words": 1824,
+      "sourcePackSha256": "3449d7186bdd859f6f7fd45ba4bfd8b584b32fb3762af06e5b646eb31c6e3202",
+      "preview": "previews/line-pages/berkley-prospec-chrome-braid-hosted.html"
+    },
+    {
+      "id": "berkley-prospec-chrome-monofilament",
+      "rows": 12,
+      "packages": 94,
+      "componentBytes": 84222,
+      "words": 3134,
+      "sourcePackSha256": "acf46718ea06fb1181ffc9b796c238b196527f31959600693e4221931d30105d",
+      "preview": "previews/line-pages/berkley-prospec-chrome-monofilament-hosted.html"
+    },
+    {
+      "id": "berkley-prospec-chrome-premium-hollow-braid",
+      "rows": 5,
+      "packages": 14,
+      "componentBytes": 31496,
+      "words": 1442,
+      "sourcePackSha256": "1f9c330c83d460809d44579320980775e005050e6efca2443d5a48d251a641c0",
+      "preview": "previews/line-pages/berkley-prospec-chrome-premium-hollow-braid-hosted.html"
+    },
+    {
+      "id": "berkley-trilene-big-game-braid",
+      "rows": 6,
+      "packages": 22,
+      "componentBytes": 34329,
+      "words": 1532,
+      "sourcePackSha256": "6da0c88254c37013186f0932127230c0ad982d97aa5e6501a0afc3fb90931271",
+      "preview": "previews/line-pages/berkley-trilene-big-game-braid-hosted.html"
+    },
+    {
+      "id": "berkley-trilene-sensation",
+      "rows": 8,
+      "packages": 23,
+      "componentBytes": 35584,
+      "words": 1465,
+      "sourcePackSha256": "e284db115ea07ab433989798eaabf21b26195a19bda895790f671021a1088e36",
+      "preview": "previews/line-pages/berkley-trilene-sensation-hosted.html"
+    },
+    {
+      "id": "fins-icetamer",
+      "rows": 6,
+      "packages": 48,
+      "componentBytes": 46476,
+      "words": 1960,
+      "sourcePackSha256": "495b6194698588c6fe045c33b0e7c36d89d40142d7a82e54fb4edc47c86714fd",
+      "preview": "previews/line-pages/fins-icetamer-hosted.html"
+    },
+    {
+      "id": "jerry-brown-line-one-hollow",
+      "rows": 8,
+      "packages": 232,
+      "componentBytes": 170569,
+      "words": 6272,
+      "sourcePackSha256": "259d18a1f70e9bf5730086e5521fcfa848a8596c3f750d8a6d462fab5b3ba9c7",
+      "preview": "previews/line-pages/jerry-brown-line-one-hollow-hosted.html"
+    },
+    {
+      "id": "jerry-brown-standard-braid",
+      "rows": 6,
+      "packages": 198,
+      "componentBytes": 143824,
+      "words": 5660,
+      "sourcePackSha256": "6e2f4b8b96ad10b32446d09711d6ac23e61da1e72f51c9a254443d4ce7546a5e",
+      "preview": "previews/line-pages/jerry-brown-standard-braid-hosted.html"
+    },
+    {
+      "id": "momoi-hi-catch-diamond-monofilament",
+      "rows": 12,
+      "packages": 30,
+      "componentBytes": 42925,
+      "words": 1658,
+      "sourcePackSha256": "b7350c3a3a7b8623d2a33d2aff8e22b1cf659c9de33bb6162df7dd7c3633a24f",
+      "preview": "previews/line-pages/momoi-hi-catch-diamond-monofilament-hosted.html"
+    },
+    {
+      "id": "sunline-big-bait-fc",
+      "rows": 4,
+      "packages": 8,
+      "componentBytes": 24515,
+      "words": 1201,
+      "sourcePackSha256": "e064b6caf8f7ed0d309a29570161a582b41641ae8f0589cbd06632aabcabc8d8",
+      "preview": "previews/line-pages/sunline-big-bait-fc-hosted.html"
+    },
+    {
+      "id": "sunline-fc-ice-premium",
+      "rows": 6,
+      "packages": 9,
+      "componentBytes": 26075,
+      "words": 1219,
+      "sourcePackSha256": "fa504cb5bf6a164f82116e108331eaf7af31c3507cc273e979e5d012cedd6f81",
+      "preview": "previews/line-pages/sunline-fc-ice-premium-hosted.html"
+    },
+    {
+      "id": "sunline-model-fc",
+      "rows": 4,
+      "packages": 4,
+      "componentBytes": 22762,
+      "words": 1161,
+      "sourcePackSha256": "9e2f03119e8b9e7e6bab6671c3615ca572accd0ed79d3977555a75b4221f4bf8",
+      "preview": "previews/line-pages/sunline-model-fc-hosted.html"
+    },
+    {
+      "id": "tasline-x12-hollow-elite-braid",
+      "rows": 4,
+      "packages": 16,
+      "componentBytes": 31969,
+      "words": 1560,
+      "sourcePackSha256": "1ef03941d95c07a5fdc88db8a161e81e2c4a331ebdc7ec815a90aa049b1cdda7",
+      "preview": "previews/line-pages/tasline-x12-hollow-elite-braid-hosted.html"
+    },
+    {
+      "id": "tuf-line-xp",
+      "rows": 7,
+      "packages": 8,
+      "componentBytes": 25574,
+      "words": 1193,
+      "sourcePackSha256": "2a6ac8e48aa18d3ec8b878cc04288ce69a7ff03620ece7034da6dab40a5be844",
+      "preview": "previews/line-pages/tuf-line-xp-hosted.html"
+    },
+    {
+      "id": "varivas-super-trout-advance",
+      "rows": 9,
+      "packages": 9,
+      "componentBytes": 28671,
+      "words": 1333,
+      "sourcePackSha256": "ebf0d78305d3b17528169682a9e35eecded6adc0de5d2e95313db423fd7c2bc9",
+      "preview": "previews/line-pages/varivas-super-trout-advance-hosted.html"
+    },
+    {
+      "id": "varivas-super-trout-advance-twitch-master-marking",
+      "rows": 5,
+      "packages": 5,
+      "componentBytes": 25537,
+      "words": 1233,
+      "sourcePackSha256": "73874e4a0a3cdf15f07b0d492b11cc997eaec53d7041913bc9500e446abff884",
+      "preview": "previews/line-pages/varivas-super-trout-advance-twitch-master-marking-hosted.html"
+    },
+    {
+      "id": "berkley-trilene-fluorocarbon-ice",
+      "rows": 5,
+      "packages": 5,
+      "componentBytes": 23939,
+      "words": 1100,
+      "sourcePackSha256": "406156bf986c45c50d1961e5172ef69bbe946e065bfe0beb7939a807b0bd71e5",
+      "preview": "previews/line-pages/berkley-trilene-fluorocarbon-ice-hosted.html"
+    },
+    {
+      "id": "berkley-trilene-micro-ice",
+      "rows": 5,
+      "packages": 9,
+      "componentBytes": 25728,
+      "words": 1175,
+      "sourcePackSha256": "3652fb942c25de920d5eb2fada999bd6beb04bac0b916a3a145b08aab8f524b3",
+      "preview": "previews/line-pages/berkley-trilene-micro-ice-hosted.html"
+    },
+    {
+      "id": "seaguar-tactx",
+      "rows": 6,
+      "packages": 12,
+      "componentBytes": 26777,
+      "words": 1233,
+      "sourcePackSha256": "9868fc52806c2b53660ba26c68d61cdf92c9c89db8946046713bcc73794cfd07",
+      "preview": "previews/line-pages/seaguar-tactx-hosted.html"
+    },
+    {
+      "id": "sufix-832-advanced-ice-braid",
+      "rows": 6,
+      "packages": 24,
+      "componentBytes": 34781,
+      "words": 1569,
+      "sourcePackSha256": "c7dbf6e1bce2d15cdd81ec16ff8b66b179e060f00c9789d9ac793faffba233e5",
+      "preview": "previews/line-pages/sufix-832-advanced-ice-braid-hosted.html"
+    },
+    {
+      "id": "toray-trout-real-fighter-fluoro",
+      "rows": 5,
+      "packages": 5,
+      "componentBytes": 23910,
+      "words": 1163,
+      "sourcePackSha256": "bad5db67c560ab1554f5cca1278088be510c1847145f08fa91ee9e1e98cb1d7d",
+      "preview": "previews/line-pages/toray-trout-real-fighter-fluoro-hosted.html"
+    },
+    {
+      "id": "sufix-revolve",
+      "rows": 6,
+      "packages": 18,
+      "componentBytes": 29978,
+      "words": 1365,
+      "sourcePackSha256": "8fe926e3e0e212b316c5fee834753ebe869287131c23c183530ad3b3ea0f750b",
+      "preview": "previews/line-pages/sufix-revolve-hosted.html"
+    },
+    {
+      "id": "sufix-performance-ice-braid",
+      "rows": 6,
+      "packages": 6,
+      "componentBytes": 24533,
+      "words": 1165,
+      "sourcePackSha256": "4489d9a9e9274ae8cc9dc7b737c6c9ab6da96d671d915d6c0517e3af1ad29257",
+      "preview": "previews/line-pages/sufix-performance-ice-braid-hosted.html"
+    }
+  ],
+  "browserQA": "Parent-owned; not claimed by this report",
+  "publicationPerformed": false,
+  "totals": {
+    "pages": 25,
+    "rows": 166,
+    "packages": 935,
+    "assertionsGrouped": 131
+  }
+}

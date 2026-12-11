@@ -131,7 +131,7 @@
 
     var priority = Array.isArray(data.retailerPriority) ? data.retailerPriority : [];
     var strength = Number(line.lb);
-    var strengthLabel = Number.isInteger(strength) ? String(strength) : String(Number(strength.toFixed(1)));
+    var strengthLabel = String(strength);
     var isActualProduct = line.custom_line !== true && line.generic_recommendation !== true && line.brand && line.model;
     var productName = isActualProduct
       ? String(line.brand).trim() + " " + String(line.model).trim()

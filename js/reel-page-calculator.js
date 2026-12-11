@@ -299,7 +299,7 @@
     function strengthLabel(line) {
       return state.unit === "metric"
         ? formatNumber(core.lbToKg(line.lb), 1) + " kg"
-        : formatNumber(line.lb, 0) + " lb";
+        : String(Number(line.lb)) + " lb";
     }
 
     function lineLabel(line) {
@@ -1029,17 +1029,17 @@
       return;
     }
     var reelsUrl = new URL(mount.dataset.reelsUrl || assetUrl("data/reels.json"), document.baseURI);
-    reelsUrl.searchParams.set("v", "10");
+    reelsUrl.searchParams.set("v", "next-batch-20261210");
     reelsUrl = reelsUrl.href;
-    var linesUrl = mount.dataset.linesUrl ? new URL(mount.dataset.linesUrl, document.baseURI).href : assetUrl("data/lines.json?v=hollow-core-20261210");
-    var affiliatesUrl = mount.dataset.affiliatesUrl ? new URL(mount.dataset.affiliatesUrl, document.baseURI).href : assetUrl("data/reel-affiliates.json");
+    var linesUrl = mount.dataset.linesUrl ? new URL(mount.dataset.linesUrl, document.baseURI).href : assetUrl("data/lines.json?v=next-batch-20261210");
+    var affiliatesUrl = mount.dataset.affiliatesUrl ? new URL(mount.dataset.affiliatesUrl, document.baseURI).href : assetUrl("data/reel-affiliates.json?v=next-batch-20261210");
 
     // Auto-start and the page loader can both call initialize before data is ready.
     mount.dataset.reelcalcLoading = "true";
     Promise.all([
       loadScript("js/calculator-core.js?v=hollow-core-20261210", "ReelCalcCore"),
       loadScript("js/line-selector.js", "ReelCalcLineSelector"),
-      loadScript("js/affiliate-links.js?v=hollow-core-20261210", "ReelCalcAffiliateLinks"),
+      loadScript("js/affiliate-links.js?v=next-batch-20261210", "ReelCalcAffiliateLinks"),
       loadJson(reelsUrl),
       loadJson(linesUrl),
       loadJson(affiliatesUrl)

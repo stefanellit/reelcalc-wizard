@@ -134,7 +134,7 @@
     document.head.appendChild(link);
   }
   function catalog() {
-    if (!lineDataPromise) lineDataPromise = fetch(new URL("data/lines.json?v=hollow-core-20261210", assetBase).href, { credentials: "omit" })
+    if (!lineDataPromise) lineDataPromise = fetch(new URL("data/lines.json?v=next-batch-20261210", assetBase).href, { credentials: "omit" })
       .then(function(response) { if (!response.ok) throw new Error("Line catalog unavailable"); return response.json(); })
       .then(function(data) { if (!Array.isArray(data)) throw new Error("Invalid line catalog"); return data; })
       .catch(function() { return []; });

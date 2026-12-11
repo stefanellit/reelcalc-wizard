@@ -1,0 +1,889 @@
+{
+  "id": "seaguar-tactx",
+  "status": "source-reviewed; parent browser QA and publication approval pending",
+  "sourceCheckedAt": "2026-12-10",
+  "product": {
+    "presentation": "gold",
+    "role": "mainline",
+    "brand": "Seaguar",
+    "model": "TactX",
+    "lineType": "Braid",
+    "slug": "seaguar-tactx-diameter-capacity-guide",
+    "h1": "Seaguar TactX",
+    "shortName": "TactX",
+    "seoTitle": "Seaguar TactX Diameter & Capacity | ReelCalc",
+    "metaDescription": "Compare Seaguar TactX diameters and verified packages by strength. Plan a full reel fill or main line over backing.",
+    "construction": "Four-strand Camo braid",
+    "quickSummary": "Seaguar TactX is a four-strand Camo braid, not Smackdown or hollow Threadlock. This guide includes the verified 15, 20, 30, 40, 50 and 65 lb rows in 150- and 300-yard packages. The 10 and 80 lb entries remain excluded because their printed inch and millimeter values conflict.",
+    "suitabilityTitle": "Compare the exact TactX diameter",
+    "suitabilitySummary": "For spinning or casting with braid, start with the lure, cover and rod before choosing strength. TactX's textured four-strand construction is a product distinction, not a measured packing correction. A line with the same pound-test label from another Seaguar family can occupy different spool space.",
+    "strengthGuide": [
+      "The 15, 20 and 30 lb rows are .009, .010 and .011 inch. Choose one of those verified rows rather than guessing a diameter from the label.",
+      "The heavier 40, 50 and 65 lb sizes need appropriate tackle. Greater capacity at a lighter diameter does not determine the right line for heavy cover.",
+      "No silent correction has been made to the 10 or 80 lb source values. Those strengths stay outside the selector until the conflict is resolved."
+    ],
+    "spoolingGuide": [
+      {
+        "title": "A leader is an optional part of the rig",
+        "text": "Plan the reel with TactX when it is the working line. A short mono or fluorocarbon leader does not occupy the same volume as a full topshot."
+      },
+      {
+        "title": "Read the retailer result",
+        "text": "A search can return another Seaguar braid or a different package. Confirm TactX, the selected strength and 150 or 300 yards."
+      },
+      {
+        "title": "Full spool or a working section",
+        "text": "You can fill the reel entirely with TactX, or keep suitable backing under a working section. Leave enough fresh line for your longest presentation, fish runs and future retying."
+      },
+      {
+        "title": "Check the last part of the fill",
+        "text": "Wind under steady tension and stop at the reel manufacturer's fill level. A calculated yardage is an estimate, not a reason to keep winding once the spool is full."
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Why are 10 and 80 lb missing?",
+        "answer": "Their published inch and millimeter pairs disagree beyond their printed rounding precision. The guide leaves them on hold rather than choosing a convenient value."
+      },
+      {
+        "question": "Is TactX the same as Smackdown?",
+        "answer": "No. TactX is a separate four-strand Camo family. Keep its own physical diameter selected for capacity planning."
+      }
+    ],
+    "chartNote": "U.S.. Both original printed diameter columns are retained, including their stated precision. Slight differences may reflect rounding. Only reviewed strength-and-package combinations are included; unlisted combinations are not inferred.",
+    "chartCaption": "Manufacturer diameter specifications and verified package lengths; availability may change.",
+    "convertedMm": false,
+    "convertedInches": false,
+    "sourceNote": "Specifications checked December 10, 2026. Each admitted strength: 150 and 300 yd; SKUs <lb>TCX150 and <lb>TCX300. 12 admitted packages. Partial family admission only. Hold 10 lb (.007 in/.203 mm) and 80 lb (.016 in/.432 mm) for conflicting printed units; retain originals without silent correction. Camo, four-strand braid.",
+    "reviewNote": "This is a specification-based line setup guide, not a ReelCalc hands-on performance or filled-spool test.",
+    "defaultLineId": "seaguar-tactx-braid-20",
+    "defaultMode": "capacity",
+    "defaultSpoolYards": 150,
+    "defaultReelType": "baitcasting",
+    "defaultBackingLineId": null,
+    "excludedLineIds": [],
+    "localImagePath": "assets/line-products/seaguar-tactx/manufacturer.png",
+    "imageUrl": "https://cdn.shopify.com/s/files/1/0646/6548/5531/products/Seaguar_pkg_TactX-detail.png?v=1740031508",
+    "imageAlt": "Seaguar TactX manufacturer product photograph; representative package",
+    "imageCaption": "Manufacturer product image. The pictured strength, color or length does not represent every option in the chart.",
+    "sources": [
+      {
+        "label": "Seaguar TactX: manufacturer specifications",
+        "url": "https://seaguar.com/products/tactx",
+        "note": "Exact family, published physical diameters and strength-specific package evidence."
+      }
+    ],
+    "exampleSetups": [
+      {
+        "reelId": "shimano-curado-300-k-cu300k",
+        "lineId": "seaguar-tactx-braid-20",
+        "workingYards": 75,
+        "spoolYards": 150
+      },
+      {
+        "reelId": "daiwa-tatula-200-tatu200",
+        "lineId": "seaguar-tactx-braid-20",
+        "workingYards": 75,
+        "spoolYards": 150
+      }
+    ],
+    "verifiedLineIds": [
+      "seaguar-tactx-braid-15",
+      "seaguar-tactx-braid-20",
+      "seaguar-tactx-braid-30",
+      "seaguar-tactx-braid-40",
+      "seaguar-tactx-braid-50",
+      "seaguar-tactx-braid-65"
+    ],
+    "relatedReels": [
+      {
+        "reelId": "shimano-curado-300-k-cu300k",
+        "label": "Shimano Curado 300 K",
+        "url": "https://www.reelcalc.com/reel-pages/p/shimano-curado-300-k-cu300k",
+        "verification": "data/reel-pages.json verifiedLive=true; exact-model reference, not a tested line pairing."
+      },
+      {
+        "reelId": "daiwa-tatula-200-tatu200",
+        "label": "Daiwa Tatula 200",
+        "url": "https://www.reelcalc.com/reel-pages/p/daiwa-tatula-200-tatu200",
+        "verification": "data/reel-pages.json verifiedLive=true; exact-model reference, not a tested line pairing."
+      }
+    ],
+    "nativeGuide": {
+      "schemaVersion": 1,
+      "authoringSource": "scripts/next-batch-2026-12-10/line-pages-editorial.mjs",
+      "renderer": "scripts/next-batch-2026-12-10/line-pages-build.mjs",
+      "useCase": "heavy-braid",
+      "printedDiameterPrecision": true,
+      "verifiedPackages": true,
+      "automaticQuantityRecommendation": false,
+      "manufacturerMeasurementOnly": true,
+      "noLabMatchClaim": true
+    }
+  },
+  "verifiedRows": [
+    {
+      "id": "seaguar-tactx-braid-15",
+      "brand": "Seaguar",
+      "model": "TactX",
+      "type": "Braid",
+      "role": "mainline",
+      "lb": 15,
+      "dia_in": 0.009,
+      "dia_mm": 0.229,
+      "published_diameter": {
+        "inches": ".009",
+        "millimeters": ".229"
+      },
+      "diameter_basis": "published-pair",
+      "diameter_source": "manufacturer",
+      "market": "U.S.",
+      "source_note": "Verified 2026-12-10 from exact manufacturer physical diameter evidence. Not independently measured; no PE or mono-equivalent diameter inferred. Partial family admission only. Hold 10 lb (.007 in/.203 mm) and 80 lb (.016 in/.432 mm) for conflicting printed units; retain originals without silent correction. Camo, four-strand braid. Listed packages are verified source examples, not stock or retailer-match claims. Automatic recommendations and generic calibration are excluded.",
+      "source_scope_label": "U.S.; verified mainline product",
+      "search_text": "Seaguar TactX Braid 15 lb",
+      "product_source_url": "https://seaguar.com/products/tactx",
+      "diameter_source_url": "https://seaguar.com/products/tactx.js",
+      "product_image_url": "https://cdn.shopify.com/s/files/1/0646/6548/5531/products/Seaguar_pkg_TactX-detail.png?v=1740031508",
+      "evidence_review": {
+        "file": "research/next-batch-2026-12-10/lines-catalog-evidence.json",
+        "row_id": "seaguar-tactx-braid-15"
+      },
+      "recommendation_eligible": false,
+      "calibration_eligible": false,
+      "retail_packages": [
+        {
+          "yards": 300,
+          "source_length_unit": "yd",
+          "published_length": "300 YDS",
+          "color": null,
+          "sku": "15TCX300",
+          "variant_id": "42982588874971",
+          "source_url": "https://seaguar.com/products/tactx?variant=42982588874971",
+          "evidence_file": "research/next-batch-2026-12-10/sources/lines-catalog-328274166cf4c37c.json",
+          "evidence_sha256": "8260c1dfabc5561e8fc409352909971ff51add9cbf4549fba09eddf121a751cc",
+          "evidence_kind": "manufacturer-exact-variant",
+          "original_variant_title": "15LB .009 in. /.229 mm dia. / 300 YDS"
+        },
+        {
+          "yards": 150,
+          "source_length_unit": "yd",
+          "published_length": "150 YDS",
+          "color": null,
+          "sku": "15TCX150",
+          "variant_id": "42982588612827",
+          "source_url": "https://seaguar.com/products/tactx?variant=42982588612827",
+          "evidence_file": "research/next-batch-2026-12-10/sources/lines-catalog-328274166cf4c37c.json",
+          "evidence_sha256": "8260c1dfabc5561e8fc409352909971ff51add9cbf4549fba09eddf121a751cc",
+          "evidence_kind": "manufacturer-exact-variant",
+          "original_variant_title": "15LB .009 in. /.229 mm dia. / 150 YDS"
+        }
+      ],
+      "spool_sizes_yd": [
+        150,
+        300
+      ],
+      "retail_spools_verified": true
+    },
+    {
+      "id": "seaguar-tactx-braid-20",
+      "brand": "Seaguar",
+      "model": "TactX",
+      "type": "Braid",
+      "role": "mainline",
+      "lb": 20,
+      "dia_in": 0.01,
+      "dia_mm": 0.254,
+      "published_diameter": {
+        "inches": ".010",
+        "millimeters": ".254"
+      },
+      "diameter_basis": "published-pair",
+      "diameter_source": "manufacturer",
+      "market": "U.S.",
+      "source_note": "Verified 2026-12-10 from exact manufacturer physical diameter evidence. Not independently measured; no PE or mono-equivalent diameter inferred. Partial family admission only. Hold 10 lb (.007 in/.203 mm) and 80 lb (.016 in/.432 mm) for conflicting printed units; retain originals without silent correction. Camo, four-strand braid. Listed packages are verified source examples, not stock or retailer-match claims. Automatic recommendations and generic calibration are excluded.",
+      "source_scope_label": "U.S.; verified mainline product",
+      "search_text": "Seaguar TactX Braid 20 lb",
+      "product_source_url": "https://seaguar.com/products/tactx",
+      "diameter_source_url": "https://seaguar.com/products/tactx.js",
+      "product_image_url": "https://cdn.shopify.com/s/files/1/0646/6548/5531/products/Seaguar_pkg_TactX-detail.png?v=1740031508",
+      "evidence_review": {
+        "file": "research/next-batch-2026-12-10/lines-catalog-evidence.json",
+        "row_id": "seaguar-tactx-braid-20"
+      },
+      "recommendation_eligible": false,
+      "calibration_eligible": false,
+      "retail_packages": [
+        {
+          "yards": 300,
+          "source_length_unit": "yd",
+          "published_length": "300 YDS",
+          "color": null,
+          "sku": "20TCX300",
+          "variant_id": "42982588907739",
+          "source_url": "https://seaguar.com/products/tactx?variant=42982588907739",
+          "evidence_file": "research/next-batch-2026-12-10/sources/lines-catalog-328274166cf4c37c.json",
+          "evidence_sha256": "8260c1dfabc5561e8fc409352909971ff51add9cbf4549fba09eddf121a751cc",
+          "evidence_kind": "manufacturer-exact-variant",
+          "original_variant_title": "20LB .010 in. /.254 mm dia. / 300 YDS"
+        },
+        {
+          "yards": 150,
+          "source_length_unit": "yd",
+          "published_length": "150 YDS",
+          "color": null,
+          "sku": "20TCX150",
+          "variant_id": "42982588645595",
+          "source_url": "https://seaguar.com/products/tactx?variant=42982588645595",
+          "evidence_file": "research/next-batch-2026-12-10/sources/lines-catalog-328274166cf4c37c.json",
+          "evidence_sha256": "8260c1dfabc5561e8fc409352909971ff51add9cbf4549fba09eddf121a751cc",
+          "evidence_kind": "manufacturer-exact-variant",
+          "original_variant_title": "20LB .010 in. /.254 mm dia. / 150 YDS"
+        }
+      ],
+      "spool_sizes_yd": [
+        150,
+        300
+      ],
+      "retail_spools_verified": true
+    },
+    {
+      "id": "seaguar-tactx-braid-30",
+      "brand": "Seaguar",
+      "model": "TactX",
+      "type": "Braid",
+      "role": "mainline",
+      "lb": 30,
+      "dia_in": 0.011,
+      "dia_mm": 0.279,
+      "published_diameter": {
+        "inches": ".011",
+        "millimeters": ".279"
+      },
+      "diameter_basis": "published-pair",
+      "diameter_source": "manufacturer",
+      "market": "U.S.",
+      "source_note": "Verified 2026-12-10 from exact manufacturer physical diameter evidence. Not independently measured; no PE or mono-equivalent diameter inferred. Partial family admission only. Hold 10 lb (.007 in/.203 mm) and 80 lb (.016 in/.432 mm) for conflicting printed units; retain originals without silent correction. Camo, four-strand braid. Listed packages are verified source examples, not stock or retailer-match claims. Automatic recommendations and generic calibration are excluded.",
+      "source_scope_label": "U.S.; verified mainline product",
+      "search_text": "Seaguar TactX Braid 30 lb",
+      "product_source_url": "https://seaguar.com/products/tactx",
+      "diameter_source_url": "https://seaguar.com/products/tactx.js",
+      "product_image_url": "https://cdn.shopify.com/s/files/1/0646/6548/5531/products/Seaguar_pkg_TactX-detail.png?v=1740031508",
+      "evidence_review": {
+        "file": "research/next-batch-2026-12-10/lines-catalog-evidence.json",
+        "row_id": "seaguar-tactx-braid-30"
+      },
+      "recommendation_eligible": false,
+      "calibration_eligible": false,
+      "retail_packages": [
+        {
+          "yards": 300,
+          "source_length_unit": "yd",
+          "published_length": "300 YDS",
+          "color": null,
+          "sku": "30TCX300",
+          "variant_id": "42982588940507",
+          "source_url": "https://seaguar.com/products/tactx?variant=42982588940507",
+          "evidence_file": "research/next-batch-2026-12-10/sources/lines-catalog-328274166cf4c37c.json",
+          "evidence_sha256": "8260c1dfabc5561e8fc409352909971ff51add9cbf4549fba09eddf121a751cc",
+          "evidence_kind": "manufacturer-exact-variant",
+          "original_variant_title": "30LB .011 in. /.279 mm dia. / 300 YDS"
+        },
+        {
+          "yards": 150,
+          "source_length_unit": "yd",
+          "published_length": "150 YDS",
+          "color": null,
+          "sku": "30TCX150",
+          "variant_id": "42982588678363",
+          "source_url": "https://seaguar.com/products/tactx?variant=42982588678363",
+          "evidence_file": "research/next-batch-2026-12-10/sources/lines-catalog-328274166cf4c37c.json",
+          "evidence_sha256": "8260c1dfabc5561e8fc409352909971ff51add9cbf4549fba09eddf121a751cc",
+          "evidence_kind": "manufacturer-exact-variant",
+          "original_variant_title": "30LB .011 in. /.279 mm dia. / 150 YDS"
+        }
+      ],
+      "spool_sizes_yd": [
+        150,
+        300
+      ],
+      "retail_spools_verified": true
+    },
+    {
+      "id": "seaguar-tactx-braid-40",
+      "brand": "Seaguar",
+      "model": "TactX",
+      "type": "Braid",
+      "role": "mainline",
+      "lb": 40,
+      "dia_in": 0.012,
+      "dia_mm": 0.305,
+      "published_diameter": {
+        "inches": ".012",
+        "millimeters": ".305"
+      },
+      "diameter_basis": "published-pair",
+      "diameter_source": "manufacturer",
+      "market": "U.S.",
+      "source_note": "Verified 2026-12-10 from exact manufacturer physical diameter evidence. Not independently measured; no PE or mono-equivalent diameter inferred. Partial family admission only. Hold 10 lb (.007 in/.203 mm) and 80 lb (.016 in/.432 mm) for conflicting printed units; retain originals without silent correction. Camo, four-strand braid. Listed packages are verified source examples, not stock or retailer-match claims. Automatic recommendations and generic calibration are excluded.",
+      "source_scope_label": "U.S.; verified mainline product",
+      "search_text": "Seaguar TactX Braid 40 lb",
+      "product_source_url": "https://seaguar.com/products/tactx",
+      "diameter_source_url": "https://seaguar.com/products/tactx.js",
+      "product_image_url": "https://cdn.shopify.com/s/files/1/0646/6548/5531/products/Seaguar_pkg_TactX-detail.png?v=1740031508",
+      "evidence_review": {
+        "file": "research/next-batch-2026-12-10/lines-catalog-evidence.json",
+        "row_id": "seaguar-tactx-braid-40"
+      },
+      "recommendation_eligible": false,
+      "calibration_eligible": false,
+      "retail_packages": [
+        {
+          "yards": 300,
+          "source_length_unit": "yd",
+          "published_length": "300 YDS",
+          "color": null,
+          "sku": "40TCX300",
+          "variant_id": "42982588973275",
+          "source_url": "https://seaguar.com/products/tactx?variant=42982588973275",
+          "evidence_file": "research/next-batch-2026-12-10/sources/lines-catalog-328274166cf4c37c.json",
+          "evidence_sha256": "8260c1dfabc5561e8fc409352909971ff51add9cbf4549fba09eddf121a751cc",
+          "evidence_kind": "manufacturer-exact-variant",
+          "original_variant_title": "40LB .012 in. /.305 mm dia. / 300 YDS"
+        },
+        {
+          "yards": 150,
+          "source_length_unit": "yd",
+          "published_length": "150 YDS",
+          "color": null,
+          "sku": "40TCX150",
+          "variant_id": "42982588711131",
+          "source_url": "https://seaguar.com/products/tactx?variant=42982588711131",
+          "evidence_file": "research/next-batch-2026-12-10/sources/lines-catalog-328274166cf4c37c.json",
+          "evidence_sha256": "8260c1dfabc5561e8fc409352909971ff51add9cbf4549fba09eddf121a751cc",
+          "evidence_kind": "manufacturer-exact-variant",
+          "original_variant_title": "40LB .012 in. /.305 mm dia. / 150 YDS"
+        }
+      ],
+      "spool_sizes_yd": [
+        150,
+        300
+      ],
+      "retail_spools_verified": true
+    },
+    {
+      "id": "seaguar-tactx-braid-50",
+      "brand": "Seaguar",
+      "model": "TactX",
+      "type": "Braid",
+      "role": "mainline",
+      "lb": 50,
+      "dia_in": 0.014,
+      "dia_mm": 0.356,
+      "published_diameter": {
+        "inches": ".014",
+        "millimeters": ".356"
+      },
+      "diameter_basis": "published-pair",
+      "diameter_source": "manufacturer",
+      "market": "U.S.",
+      "source_note": "Verified 2026-12-10 from exact manufacturer physical diameter evidence. Not independently measured; no PE or mono-equivalent diameter inferred. Partial family admission only. Hold 10 lb (.007 in/.203 mm) and 80 lb (.016 in/.432 mm) for conflicting printed units; retain originals without silent correction. Camo, four-strand braid. Listed packages are verified source examples, not stock or retailer-match claims. Automatic recommendations and generic calibration are excluded.",
+      "source_scope_label": "U.S.; verified mainline product",
+      "search_text": "Seaguar TactX Braid 50 lb",
+      "product_source_url": "https://seaguar.com/products/tactx",
+      "diameter_source_url": "https://seaguar.com/products/tactx.js",
+      "product_image_url": "https://cdn.shopify.com/s/files/1/0646/6548/5531/products/Seaguar_pkg_TactX-detail.png?v=1740031508",
+      "evidence_review": {
+        "file": "research/next-batch-2026-12-10/lines-catalog-evidence.json",
+        "row_id": "seaguar-tactx-braid-50"
+      },
+      "recommendation_eligible": false,
+      "calibration_eligible": false,
+      "retail_packages": [
+        {
+          "yards": 300,
+          "source_length_unit": "yd",
+          "published_length": "300 YDS",
+          "color": null,
+          "sku": "50TCX300",
+          "variant_id": "42982589006043",
+          "source_url": "https://seaguar.com/products/tactx?variant=42982589006043",
+          "evidence_file": "research/next-batch-2026-12-10/sources/lines-catalog-328274166cf4c37c.json",
+          "evidence_sha256": "8260c1dfabc5561e8fc409352909971ff51add9cbf4549fba09eddf121a751cc",
+          "evidence_kind": "manufacturer-exact-variant",
+          "original_variant_title": "50LB .014 in. /.356 mm dia. / 300 YDS"
+        },
+        {
+          "yards": 150,
+          "source_length_unit": "yd",
+          "published_length": "150 YDS",
+          "color": null,
+          "sku": "50TCX150",
+          "variant_id": "42982588743899",
+          "source_url": "https://seaguar.com/products/tactx?variant=42982588743899",
+          "evidence_file": "research/next-batch-2026-12-10/sources/lines-catalog-328274166cf4c37c.json",
+          "evidence_sha256": "8260c1dfabc5561e8fc409352909971ff51add9cbf4549fba09eddf121a751cc",
+          "evidence_kind": "manufacturer-exact-variant",
+          "original_variant_title": "50LB .014 in. /.356 mm dia. / 150 YDS"
+        }
+      ],
+      "spool_sizes_yd": [
+        150,
+        300
+      ],
+      "retail_spools_verified": true
+    },
+    {
+      "id": "seaguar-tactx-braid-65",
+      "brand": "Seaguar",
+      "model": "TactX",
+      "type": "Braid",
+      "role": "mainline",
+      "lb": 65,
+      "dia_in": 0.015,
+      "dia_mm": 0.381,
+      "published_diameter": {
+        "inches": ".015",
+        "millimeters": ".381"
+      },
+      "diameter_basis": "published-pair",
+      "diameter_source": "manufacturer",
+      "market": "U.S.",
+      "source_note": "Verified 2026-12-10 from exact manufacturer physical diameter evidence. Not independently measured; no PE or mono-equivalent diameter inferred. Partial family admission only. Hold 10 lb (.007 in/.203 mm) and 80 lb (.016 in/.432 mm) for conflicting printed units; retain originals without silent correction. Camo, four-strand braid. Listed packages are verified source examples, not stock or retailer-match claims. Automatic recommendations and generic calibration are excluded.",
+      "source_scope_label": "U.S.; verified mainline product",
+      "search_text": "Seaguar TactX Braid 65 lb",
+      "product_source_url": "https://seaguar.com/products/tactx",
+      "diameter_source_url": "https://seaguar.com/products/tactx.js",
+      "product_image_url": "https://cdn.shopify.com/s/files/1/0646/6548/5531/products/Seaguar_pkg_TactX-detail.png?v=1740031508",
+      "evidence_review": {
+        "file": "research/next-batch-2026-12-10/lines-catalog-evidence.json",
+        "row_id": "seaguar-tactx-braid-65"
+      },
+      "recommendation_eligible": false,
+      "calibration_eligible": false,
+      "retail_packages": [
+        {
+          "yards": 300,
+          "source_length_unit": "yd",
+          "published_length": "300 YDS",
+          "color": null,
+          "sku": "65TCX300",
+          "variant_id": "42982589038811",
+          "source_url": "https://seaguar.com/products/tactx?variant=42982589038811",
+          "evidence_file": "research/next-batch-2026-12-10/sources/lines-catalog-328274166cf4c37c.json",
+          "evidence_sha256": "8260c1dfabc5561e8fc409352909971ff51add9cbf4549fba09eddf121a751cc",
+          "evidence_kind": "manufacturer-exact-variant",
+          "original_variant_title": "65LB .015 in. /.381 mm dia. / 300 YDS"
+        },
+        {
+          "yards": 150,
+          "source_length_unit": "yd",
+          "published_length": "150 YDS",
+          "color": null,
+          "sku": "65TCX150",
+          "variant_id": "42982588776667",
+          "source_url": "https://seaguar.com/products/tactx?variant=42982588776667",
+          "evidence_file": "research/next-batch-2026-12-10/sources/lines-catalog-328274166cf4c37c.json",
+          "evidence_sha256": "8260c1dfabc5561e8fc409352909971ff51add9cbf4549fba09eddf121a751cc",
+          "evidence_kind": "manufacturer-exact-variant",
+          "original_variant_title": "65LB .015 in. /.381 mm dia. / 150 YDS"
+        }
+      ],
+      "spool_sizes_yd": [
+        150,
+        300
+      ],
+      "retail_spools_verified": true
+    }
+  ],
+  "affiliateSearches": [
+    {
+      "lineId": "seaguar-tactx-braid-15",
+      "lb": 15,
+      "package": {
+        "yards": 300,
+        "source_length_unit": "yd",
+        "published_length": "300 YDS",
+        "color": null,
+        "sku": "15TCX300",
+        "variant_id": "42982588874971",
+        "source_url": "https://seaguar.com/products/tactx?variant=42982588874971",
+        "evidence_file": "research/next-batch-2026-12-10/sources/lines-catalog-328274166cf4c37c.json",
+        "evidence_sha256": "8260c1dfabc5561e8fc409352909971ff51add9cbf4549fba09eddf121a751cc",
+        "evidence_kind": "manufacturer-exact-variant",
+        "original_variant_title": "15LB .009 in. /.229 mm dia. / 300 YDS"
+      },
+      "label": "Search Amazon for Seaguar TactX 15 lb (U.S.; verified mainline product) - 300 yd",
+      "url": "https://www.amazon.com/s?k=Seaguar+TactX+15+lb+braided+fishing+line+300+yard+spool&tag=reelcalc-20",
+      "query": "Seaguar TactX 15 lb braided fishing line 300 yard spool",
+      "retailerName": "Amazon",
+      "matchType": "generic_search",
+      "disclosure": "ReelCalc may earn a commission from purchases made through these links, at no extra cost to you. As an Amazon Associate, ReelCalc earns from qualifying purchases.",
+      "reminder": "Confirm the model, strength, and spool size on the retailer's page before buying. Search results may include other options.",
+      "automaticQuantityRecommendation": false,
+      "intent": "Search this explicitly verified package configuration, not a calculated purchase quantity."
+    },
+    {
+      "lineId": "seaguar-tactx-braid-15",
+      "lb": 15,
+      "package": {
+        "yards": 150,
+        "source_length_unit": "yd",
+        "published_length": "150 YDS",
+        "color": null,
+        "sku": "15TCX150",
+        "variant_id": "42982588612827",
+        "source_url": "https://seaguar.com/products/tactx?variant=42982588612827",
+        "evidence_file": "research/next-batch-2026-12-10/sources/lines-catalog-328274166cf4c37c.json",
+        "evidence_sha256": "8260c1dfabc5561e8fc409352909971ff51add9cbf4549fba09eddf121a751cc",
+        "evidence_kind": "manufacturer-exact-variant",
+        "original_variant_title": "15LB .009 in. /.229 mm dia. / 150 YDS"
+      },
+      "label": "Search Amazon for Seaguar TactX 15 lb (U.S.; verified mainline product) - 150 yd",
+      "url": "https://www.amazon.com/s?k=Seaguar+TactX+15+lb+braided+fishing+line+150+yard+spool&tag=reelcalc-20",
+      "query": "Seaguar TactX 15 lb braided fishing line 150 yard spool",
+      "retailerName": "Amazon",
+      "matchType": "generic_search",
+      "disclosure": "ReelCalc may earn a commission from purchases made through these links, at no extra cost to you. As an Amazon Associate, ReelCalc earns from qualifying purchases.",
+      "reminder": "Confirm the model, strength, and spool size on the retailer's page before buying. Search results may include other options.",
+      "automaticQuantityRecommendation": false,
+      "intent": "Search this explicitly verified package configuration, not a calculated purchase quantity."
+    },
+    {
+      "lineId": "seaguar-tactx-braid-20",
+      "lb": 20,
+      "package": {
+        "yards": 300,
+        "source_length_unit": "yd",
+        "published_length": "300 YDS",
+        "color": null,
+        "sku": "20TCX300",
+        "variant_id": "42982588907739",
+        "source_url": "https://seaguar.com/products/tactx?variant=42982588907739",
+        "evidence_file": "research/next-batch-2026-12-10/sources/lines-catalog-328274166cf4c37c.json",
+        "evidence_sha256": "8260c1dfabc5561e8fc409352909971ff51add9cbf4549fba09eddf121a751cc",
+        "evidence_kind": "manufacturer-exact-variant",
+        "original_variant_title": "20LB .010 in. /.254 mm dia. / 300 YDS"
+      },
+      "label": "Search Amazon for Seaguar TactX 20 lb (U.S.; verified mainline product) - 300 yd",
+      "url": "https://www.amazon.com/s?k=Seaguar+TactX+20+lb+braided+fishing+line+300+yard+spool&tag=reelcalc-20",
+      "query": "Seaguar TactX 20 lb braided fishing line 300 yard spool",
+      "retailerName": "Amazon",
+      "matchType": "generic_search",
+      "disclosure": "ReelCalc may earn a commission from purchases made through these links, at no extra cost to you. As an Amazon Associate, ReelCalc earns from qualifying purchases.",
+      "reminder": "Confirm the model, strength, and spool size on the retailer's page before buying. Search results may include other options.",
+      "automaticQuantityRecommendation": false,
+      "intent": "Search this explicitly verified package configuration, not a calculated purchase quantity."
+    },
+    {
+      "lineId": "seaguar-tactx-braid-20",
+      "lb": 20,
+      "package": {
+        "yards": 150,
+        "source_length_unit": "yd",
+        "published_length": "150 YDS",
+        "color": null,
+        "sku": "20TCX150",
+        "variant_id": "42982588645595",
+        "source_url": "https://seaguar.com/products/tactx?variant=42982588645595",
+        "evidence_file": "research/next-batch-2026-12-10/sources/lines-catalog-328274166cf4c37c.json",
+        "evidence_sha256": "8260c1dfabc5561e8fc409352909971ff51add9cbf4549fba09eddf121a751cc",
+        "evidence_kind": "manufacturer-exact-variant",
+        "original_variant_title": "20LB .010 in. /.254 mm dia. / 150 YDS"
+      },
+      "label": "Search Amazon for Seaguar TactX 20 lb (U.S.; verified mainline product) - 150 yd",
+      "url": "https://www.amazon.com/s?k=Seaguar+TactX+20+lb+braided+fishing+line+150+yard+spool&tag=reelcalc-20",
+      "query": "Seaguar TactX 20 lb braided fishing line 150 yard spool",
+      "retailerName": "Amazon",
+      "matchType": "generic_search",
+      "disclosure": "ReelCalc may earn a commission from purchases made through these links, at no extra cost to you. As an Amazon Associate, ReelCalc earns from qualifying purchases.",
+      "reminder": "Confirm the model, strength, and spool size on the retailer's page before buying. Search results may include other options.",
+      "automaticQuantityRecommendation": false,
+      "intent": "Search this explicitly verified package configuration, not a calculated purchase quantity."
+    },
+    {
+      "lineId": "seaguar-tactx-braid-30",
+      "lb": 30,
+      "package": {
+        "yards": 300,
+        "source_length_unit": "yd",
+        "published_length": "300 YDS",
+        "color": null,
+        "sku": "30TCX300",
+        "variant_id": "42982588940507",
+        "source_url": "https://seaguar.com/products/tactx?variant=42982588940507",
+        "evidence_file": "research/next-batch-2026-12-10/sources/lines-catalog-328274166cf4c37c.json",
+        "evidence_sha256": "8260c1dfabc5561e8fc409352909971ff51add9cbf4549fba09eddf121a751cc",
+        "evidence_kind": "manufacturer-exact-variant",
+        "original_variant_title": "30LB .011 in. /.279 mm dia. / 300 YDS"
+      },
+      "label": "Search Amazon for Seaguar TactX 30 lb (U.S.; verified mainline product) - 300 yd",
+      "url": "https://www.amazon.com/s?k=Seaguar+TactX+30+lb+braided+fishing+line+300+yard+spool&tag=reelcalc-20",
+      "query": "Seaguar TactX 30 lb braided fishing line 300 yard spool",
+      "retailerName": "Amazon",
+      "matchType": "generic_search",
+      "disclosure": "ReelCalc may earn a commission from purchases made through these links, at no extra cost to you. As an Amazon Associate, ReelCalc earns from qualifying purchases.",
+      "reminder": "Confirm the model, strength, and spool size on the retailer's page before buying. Search results may include other options.",
+      "automaticQuantityRecommendation": false,
+      "intent": "Search this explicitly verified package configuration, not a calculated purchase quantity."
+    },
+    {
+      "lineId": "seaguar-tactx-braid-30",
+      "lb": 30,
+      "package": {
+        "yards": 150,
+        "source_length_unit": "yd",
+        "published_length": "150 YDS",
+        "color": null,
+        "sku": "30TCX150",
+        "variant_id": "42982588678363",
+        "source_url": "https://seaguar.com/products/tactx?variant=42982588678363",
+        "evidence_file": "research/next-batch-2026-12-10/sources/lines-catalog-328274166cf4c37c.json",
+        "evidence_sha256": "8260c1dfabc5561e8fc409352909971ff51add9cbf4549fba09eddf121a751cc",
+        "evidence_kind": "manufacturer-exact-variant",
+        "original_variant_title": "30LB .011 in. /.279 mm dia. / 150 YDS"
+      },
+      "label": "Search Amazon for Seaguar TactX 30 lb (U.S.; verified mainline product) - 150 yd",
+      "url": "https://www.amazon.com/s?k=Seaguar+TactX+30+lb+braided+fishing+line+150+yard+spool&tag=reelcalc-20",
+      "query": "Seaguar TactX 30 lb braided fishing line 150 yard spool",
+      "retailerName": "Amazon",
+      "matchType": "generic_search",
+      "disclosure": "ReelCalc may earn a commission from purchases made through these links, at no extra cost to you. As an Amazon Associate, ReelCalc earns from qualifying purchases.",
+      "reminder": "Confirm the model, strength, and spool size on the retailer's page before buying. Search results may include other options.",
+      "automaticQuantityRecommendation": false,
+      "intent": "Search this explicitly verified package configuration, not a calculated purchase quantity."
+    },
+    {
+      "lineId": "seaguar-tactx-braid-40",
+      "lb": 40,
+      "package": {
+        "yards": 300,
+        "source_length_unit": "yd",
+        "published_length": "300 YDS",
+        "color": null,
+        "sku": "40TCX300",
+        "variant_id": "42982588973275",
+        "source_url": "https://seaguar.com/products/tactx?variant=42982588973275",
+        "evidence_file": "research/next-batch-2026-12-10/sources/lines-catalog-328274166cf4c37c.json",
+        "evidence_sha256": "8260c1dfabc5561e8fc409352909971ff51add9cbf4549fba09eddf121a751cc",
+        "evidence_kind": "manufacturer-exact-variant",
+        "original_variant_title": "40LB .012 in. /.305 mm dia. / 300 YDS"
+      },
+      "label": "Search Amazon for Seaguar TactX 40 lb (U.S.; verified mainline product) - 300 yd",
+      "url": "https://www.amazon.com/s?k=Seaguar+TactX+40+lb+braided+fishing+line+300+yard+spool&tag=reelcalc-20",
+      "query": "Seaguar TactX 40 lb braided fishing line 300 yard spool",
+      "retailerName": "Amazon",
+      "matchType": "generic_search",
+      "disclosure": "ReelCalc may earn a commission from purchases made through these links, at no extra cost to you. As an Amazon Associate, ReelCalc earns from qualifying purchases.",
+      "reminder": "Confirm the model, strength, and spool size on the retailer's page before buying. Search results may include other options.",
+      "automaticQuantityRecommendation": false,
+      "intent": "Search this explicitly verified package configuration, not a calculated purchase quantity."
+    },
+    {
+      "lineId": "seaguar-tactx-braid-40",
+      "lb": 40,
+      "package": {
+        "yards": 150,
+        "source_length_unit": "yd",
+        "published_length": "150 YDS",
+        "color": null,
+        "sku": "40TCX150",
+        "variant_id": "42982588711131",
+        "source_url": "https://seaguar.com/products/tactx?variant=42982588711131",
+        "evidence_file": "research/next-batch-2026-12-10/sources/lines-catalog-328274166cf4c37c.json",
+        "evidence_sha256": "8260c1dfabc5561e8fc409352909971ff51add9cbf4549fba09eddf121a751cc",
+        "evidence_kind": "manufacturer-exact-variant",
+        "original_variant_title": "40LB .012 in. /.305 mm dia. / 150 YDS"
+      },
+      "label": "Search Amazon for Seaguar TactX 40 lb (U.S.; verified mainline product) - 150 yd",
+      "url": "https://www.amazon.com/s?k=Seaguar+TactX+40+lb+braided+fishing+line+150+yard+spool&tag=reelcalc-20",
+      "query": "Seaguar TactX 40 lb braided fishing line 150 yard spool",
+      "retailerName": "Amazon",
+      "matchType": "generic_search",
+      "disclosure": "ReelCalc may earn a commission from purchases made through these links, at no extra cost to you. As an Amazon Associate, ReelCalc earns from qualifying purchases.",
+      "reminder": "Confirm the model, strength, and spool size on the retailer's page before buying. Search results may include other options.",
+      "automaticQuantityRecommendation": false,
+      "intent": "Search this explicitly verified package configuration, not a calculated purchase quantity."
+    },
+    {
+      "lineId": "seaguar-tactx-braid-50",
+      "lb": 50,
+      "package": {
+        "yards": 300,
+        "source_length_unit": "yd",
+        "published_length": "300 YDS",
+        "color": null,
+        "sku": "50TCX300",
+        "variant_id": "42982589006043",
+        "source_url": "https://seaguar.com/products/tactx?variant=42982589006043",
+        "evidence_file": "research/next-batch-2026-12-10/sources/lines-catalog-328274166cf4c37c.json",
+        "evidence_sha256": "8260c1dfabc5561e8fc409352909971ff51add9cbf4549fba09eddf121a751cc",
+        "evidence_kind": "manufacturer-exact-variant",
+        "original_variant_title": "50LB .014 in. /.356 mm dia. / 300 YDS"
+      },
+      "label": "Search Amazon for Seaguar TactX 50 lb (U.S.; verified mainline product) - 300 yd",
+      "url": "https://www.amazon.com/s?k=Seaguar+TactX+50+lb+braided+fishing+line+300+yard+spool&tag=reelcalc-20",
+      "query": "Seaguar TactX 50 lb braided fishing line 300 yard spool",
+      "retailerName": "Amazon",
+      "matchType": "generic_search",
+      "disclosure": "ReelCalc may earn a commission from purchases made through these links, at no extra cost to you. As an Amazon Associate, ReelCalc earns from qualifying purchases.",
+      "reminder": "Confirm the model, strength, and spool size on the retailer's page before buying. Search results may include other options.",
+      "automaticQuantityRecommendation": false,
+      "intent": "Search this explicitly verified package configuration, not a calculated purchase quantity."
+    },
+    {
+      "lineId": "seaguar-tactx-braid-50",
+      "lb": 50,
+      "package": {
+        "yards": 150,
+        "source_length_unit": "yd",
+        "published_length": "150 YDS",
+        "color": null,
+        "sku": "50TCX150",
+        "variant_id": "42982588743899",
+        "source_url": "https://seaguar.com/products/tactx?variant=42982588743899",
+        "evidence_file": "research/next-batch-2026-12-10/sources/lines-catalog-328274166cf4c37c.json",
+        "evidence_sha256": "8260c1dfabc5561e8fc409352909971ff51add9cbf4549fba09eddf121a751cc",
+        "evidence_kind": "manufacturer-exact-variant",
+        "original_variant_title": "50LB .014 in. /.356 mm dia. / 150 YDS"
+      },
+      "label": "Search Amazon for Seaguar TactX 50 lb (U.S.; verified mainline product) - 150 yd",
+      "url": "https://www.amazon.com/s?k=Seaguar+TactX+50+lb+braided+fishing+line+150+yard+spool&tag=reelcalc-20",
+      "query": "Seaguar TactX 50 lb braided fishing line 150 yard spool",
+      "retailerName": "Amazon",
+      "matchType": "generic_search",
+      "disclosure": "ReelCalc may earn a commission from purchases made through these links, at no extra cost to you. As an Amazon Associate, ReelCalc earns from qualifying purchases.",
+      "reminder": "Confirm the model, strength, and spool size on the retailer's page before buying. Search results may include other options.",
+      "automaticQuantityRecommendation": false,
+      "intent": "Search this explicitly verified package configuration, not a calculated purchase quantity."
+    },
+    {
+      "lineId": "seaguar-tactx-braid-65",
+      "lb": 65,
+      "package": {
+        "yards": 300,
+        "source_length_unit": "yd",
+        "published_length": "300 YDS",
+        "color": null,
+        "sku": "65TCX300",
+        "variant_id": "42982589038811",
+        "source_url": "https://seaguar.com/products/tactx?variant=42982589038811",
+        "evidence_file": "research/next-batch-2026-12-10/sources/lines-catalog-328274166cf4c37c.json",
+        "evidence_sha256": "8260c1dfabc5561e8fc409352909971ff51add9cbf4549fba09eddf121a751cc",
+        "evidence_kind": "manufacturer-exact-variant",
+        "original_variant_title": "65LB .015 in. /.381 mm dia. / 300 YDS"
+      },
+      "label": "Search Amazon for Seaguar TactX 65 lb (U.S.; verified mainline product) - 300 yd",
+      "url": "https://www.amazon.com/s?k=Seaguar+TactX+65+lb+braided+fishing+line+300+yard+spool&tag=reelcalc-20",
+      "query": "Seaguar TactX 65 lb braided fishing line 300 yard spool",
+      "retailerName": "Amazon",
+      "matchType": "generic_search",
+      "disclosure": "ReelCalc may earn a commission from purchases made through these links, at no extra cost to you. As an Amazon Associate, ReelCalc earns from qualifying purchases.",
+      "reminder": "Confirm the model, strength, and spool size on the retailer's page before buying. Search results may include other options.",
+      "automaticQuantityRecommendation": false,
+      "intent": "Search this explicitly verified package configuration, not a calculated purchase quantity."
+    },
+    {
+      "lineId": "seaguar-tactx-braid-65",
+      "lb": 65,
+      "package": {
+        "yards": 150,
+        "source_length_unit": "yd",
+        "published_length": "150 YDS",
+        "color": null,
+        "sku": "65TCX150",
+        "variant_id": "42982588776667",
+        "source_url": "https://seaguar.com/products/tactx?variant=42982588776667",
+        "evidence_file": "research/next-batch-2026-12-10/sources/lines-catalog-328274166cf4c37c.json",
+        "evidence_sha256": "8260c1dfabc5561e8fc409352909971ff51add9cbf4549fba09eddf121a751cc",
+        "evidence_kind": "manufacturer-exact-variant",
+        "original_variant_title": "65LB .015 in. /.381 mm dia. / 150 YDS"
+      },
+      "label": "Search Amazon for Seaguar TactX 65 lb (U.S.; verified mainline product) - 150 yd",
+      "url": "https://www.amazon.com/s?k=Seaguar+TactX+65+lb+braided+fishing+line+150+yard+spool&tag=reelcalc-20",
+      "query": "Seaguar TactX 65 lb braided fishing line 150 yard spool",
+      "retailerName": "Amazon",
+      "matchType": "generic_search",
+      "disclosure": "ReelCalc may earn a commission from purchases made through these links, at no extra cost to you. As an Amazon Associate, ReelCalc earns from qualifying purchases.",
+      "reminder": "Confirm the model, strength, and spool size on the retailer's page before buying. Search results may include other options.",
+      "automaticQuantityRecommendation": false,
+      "intent": "Search this explicitly verified package configuration, not a calculated purchase quantity."
+    }
+  ],
+  "sourceEvidence": [
+    {
+      "file": "research/next-batch-2026-12-10/lines-catalog-evidence.json",
+      "sha256": "2064401b6ad02c65dc9b1b7b6eb2e9873b9995ab40870c0833eb7da61c1b76dc"
+    }
+  ],
+  "capturedSourceFiles": [
+    {
+      "file": "research/next-batch-2026-12-10/line-pages-sources/seaguar-tactx.html",
+      "sha256": "aa30047bdc91111ba42e47e44ad4c8c677a1dcb60d9419b66053409be3e6b2a8",
+      "url": "https://seaguar.com/products/tactx",
+      "status": 200
+    },
+    {
+      "file": "research/next-batch-2026-12-10/line-pages-sources/seaguar-tactx.product.json",
+      "sha256": "8260c1dfabc5561e8fc409352909971ff51add9cbf4549fba09eddf121a751cc",
+      "url": "https://seaguar.com/products/tactx.js",
+      "status": 200
+    },
+    {
+      "file": "research/next-batch-2026-12-10/sources/lines-catalog-6c536cf031f7ac67.html",
+      "sha256": "e9c5bd70df26c9064e9a293381fc7c29ffde17be6834d7164922093c225b3bfa",
+      "url": "https://seaguar.com/products/tactx",
+      "status": 200
+    },
+    {
+      "file": "research/next-batch-2026-12-10/sources/lines-catalog-328274166cf4c37c.json",
+      "sha256": "8260c1dfabc5561e8fc409352909971ff51add9cbf4549fba09eddf121a751cc",
+      "url": "https://seaguar.com/products/tactx.js",
+      "status": 200
+    }
+  ],
+  "independentResearch": {
+    "file": "research/next-batch-2026-12-10/lines-catalog-evidence.json",
+    "sha256": "2064401b6ad02c65dc9b1b7b6eb2e9873b9995ab40870c0833eb7da61c1b76dc"
+  },
+  "independentContextReview": {
+    "file": "research/next-batch-2026-12-10/lines-catalog-page-review.json",
+    "context": "Four-strand Camo braid. 15/20/30/40/50/65 lb at 150/300 yd. 10/80 lb unit conflicts held.",
+    "note": "Independent catalog reviewer supplied context rules. Final config review remains a separate parent gate; no human sign-off claimed."
+  },
+  "reviewAttribution": "Page authoring and source/asset checking by the line-page worker; catalog verification by the separate catalog researcher. Parent owns browser QA and review-status approval.",
+  "originalImage": {
+    "url": "https://cdn.shopify.com/s/files/1/0646/6548/5531/products/Seaguar_pkg_TactX-detail.png?v=1740031508",
+    "finalUrl": "https://cdn.shopify.com/s/files/1/0646/6548/5531/products/Seaguar_pkg_TactX-detail.png?v=1740031508",
+    "status": 200,
+    "contentType": "image/png",
+    "file": "assets/line-products/seaguar-tactx/manufacturer.png",
+    "bytes": 3219977,
+    "sha256": "325dfe9ca8d218c49df83c0490f2c6f3f596fd99caa36f712ba6777c8612d227",
+    "retrievedAt": "2026-12-10T23:37:59.293Z",
+    "originalUnmodifiedBytes": true,
+    "sourceUrl": "https://seaguar.com/products/tactx",
+    "visualReview": "Assistant visually inspected the product photo on December 10, 2026. FireLine and Tasline default gallery mismatches were replaced and rechecked. Representative family image only.",
+    "localPath": "assets/line-products/seaguar-tactx/manufacturer.png"
+  },
+  "displayedImage": {
+    "file": "assets/line-products/seaguar-tactx/manufacturer.png",
+    "sha256": "325dfe9ca8d218c49df83c0490f2c6f3f596fd99caa36f712ba6777c8612d227",
+    "existingRegistryIdentityPreserved": false
+  },
+  "sourceConstraints": {
+    "admissionNotes": "Partial family admission only. Hold 10 lb (.007 in/.203 mm) and 80 lb (.016 in/.432 mm) for conflicting printed units; retain originals without silent correction. Camo, four-strand braid.",
+    "packageScope": "Each admitted strength: 150 and 300 yd; SKUs <lb>TCX150 and <lb>TCX300. 12 admitted packages.",
+    "units": "U.S.. Both original printed diameter columns are retained, including their stated precision. Slight differences may reflect rounding. Only reviewed strength-and-package combinations are included; unlisted combinations are not inferred.",
+    "noMeasuredLabMatchAdded": true,
+    "noRealWorldTestClaim": true
+  },
+  "heldRows": [
+    "10 lb",
+    "80 lb"
+  ],
+  "publication": {
+    "performed": false,
+    "importVisibility": "Hidden",
+    "csvOwner": "parent"
+  }
+}

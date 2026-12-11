@@ -1,0 +1,1825 @@
+{
+  "date": "2026-12-10",
+  "owner": "line-page worker",
+  "completeWithinScope": true,
+  "totals": {
+    "newGuides": 23,
+    "existingGuideUpgrades": 2,
+    "catalogRows": 166,
+    "verifiedPackageConfigurations": 935
+  },
+  "status": "Page/content/source work complete. Parent reported all 25 initial desktop checks passing; parent owns final mobile/import browser QA, review-status, release, CSV export and publication.",
+  "newGuideIds": [
+    "berkley-fireline-current",
+    "berkley-fluoroshield",
+    "berkley-prospec-chrome-braid",
+    "berkley-prospec-chrome-monofilament",
+    "berkley-prospec-chrome-premium-hollow-braid",
+    "berkley-trilene-big-game-braid",
+    "berkley-trilene-sensation",
+    "fins-icetamer",
+    "jerry-brown-line-one-hollow",
+    "jerry-brown-standard-braid",
+    "momoi-hi-catch-diamond-monofilament",
+    "sunline-big-bait-fc",
+    "sunline-fc-ice-premium",
+    "sunline-model-fc",
+    "tasline-x12-hollow-elite-braid",
+    "tuf-line-xp",
+    "varivas-super-trout-advance",
+    "varivas-super-trout-advance-twitch-master-marking",
+    "berkley-trilene-fluorocarbon-ice",
+    "berkley-trilene-micro-ice",
+    "seaguar-tactx",
+    "sufix-832-advanced-ice-braid",
+    "toray-trout-real-fighter-fluoro"
+  ],
+  "existingGuideUpdates": [
+    "sufix-revolve",
+    "sufix-performance-ice-braid"
+  ],
+  "families": [
+    {
+      "id": "berkley-fireline-current",
+      "group": 1,
+      "wave": 1,
+      "slug": "berkley-fireline-current-diameter-capacity-guide",
+      "family": "Berkley FireLine",
+      "lineIds": [
+        "berkley-fireline-current-braid-2",
+        "berkley-fireline-current-braid-3",
+        "berkley-fireline-current-braid-4",
+        "berkley-fireline-current-braid-6",
+        "berkley-fireline-current-braid-8",
+        "berkley-fireline-current-braid-10",
+        "berkley-fireline-current-braid-14",
+        "berkley-fireline-current-braid-17",
+        "berkley-fireline-current-braid-20",
+        "berkley-fireline-current-braid-30"
+      ],
+      "strengths": [
+        2,
+        3,
+        4,
+        6,
+        8,
+        10,
+        14,
+        17,
+        20,
+        30
+      ],
+      "packages": 89,
+      "example": "examples/line-pages/berkley-fireline-current.html",
+      "component": "components/line-pages/berkley-fireline-current.html",
+      "preview": "previews/line-pages/berkley-fireline-current-hosted.html",
+      "sourcePack": "research/line-pages/berkley-fireline-current.json",
+      "newImport": true,
+      "status": "Static/source checks passed; parent browser integration in progress",
+      "configHash": "469c377cd26067d2207a1dedaab725cdfba40f49b16c53c147b59e23d926802c",
+      "productConfig": "data/line-page-products.json#products.berkley-fireline-current",
+      "sourcePackSha256": "f51ce24c354a26df4aaf9b4060e5c6992f8c3d48ca69026d502f4ba563bcd631",
+      "url": "https://www.reelcalc.com/lines/p/berkley-fireline-current-diameter-capacity-guide"
+    },
+    {
+      "id": "berkley-fluoroshield",
+      "group": 1,
+      "wave": 1,
+      "slug": "berkley-fluoroshield-diameter-capacity-guide",
+      "family": "Berkley FluoroShield",
+      "lineIds": [
+        "berkley-fluoroshield-copolymer-4",
+        "berkley-fluoroshield-copolymer-6",
+        "berkley-fluoroshield-copolymer-8",
+        "berkley-fluoroshield-copolymer-10",
+        "berkley-fluoroshield-copolymer-12",
+        "berkley-fluoroshield-copolymer-17",
+        "berkley-fluoroshield-copolymer-20",
+        "berkley-fluoroshield-copolymer-25"
+      ],
+      "strengths": [
+        4,
+        6,
+        8,
+        10,
+        12,
+        17,
+        20,
+        25
+      ],
+      "packages": 12,
+      "example": "examples/line-pages/berkley-fluoroshield.html",
+      "component": "components/line-pages/berkley-fluoroshield.html",
+      "preview": "previews/line-pages/berkley-fluoroshield-hosted.html",
+      "sourcePack": "research/line-pages/berkley-fluoroshield.json",
+      "newImport": true,
+      "status": "Static/source checks passed; parent browser integration in progress",
+      "configHash": "72900a03e8153637fed7b9b40e81c4ddeae504c2630a2bc030cf0d40af78cffb",
+      "productConfig": "data/line-page-products.json#products.berkley-fluoroshield",
+      "sourcePackSha256": "cb34f9fc4ca268c7b38ed5fd289a9f9caa51e01e273e2b2f507222461f80f691",
+      "url": "https://www.reelcalc.com/lines/p/berkley-fluoroshield-diameter-capacity-guide"
+    },
+    {
+      "id": "berkley-prospec-chrome-braid",
+      "group": 1,
+      "wave": 1,
+      "slug": "berkley-prospec-chrome-braid-diameter-capacity-guide",
+      "family": "Berkley ProSpec Chrome Braid",
+      "lineIds": [
+        "berkley-prospec-chrome-braid-20",
+        "berkley-prospec-chrome-braid-30",
+        "berkley-prospec-chrome-braid-50",
+        "berkley-prospec-chrome-braid-65",
+        "berkley-prospec-chrome-braid-80",
+        "berkley-prospec-chrome-braid-100",
+        "berkley-prospec-chrome-braid-130"
+      ],
+      "strengths": [
+        20,
+        30,
+        50,
+        65,
+        80,
+        100,
+        130
+      ],
+      "packages": 35,
+      "example": "examples/line-pages/berkley-prospec-chrome-braid.html",
+      "component": "components/line-pages/berkley-prospec-chrome-braid.html",
+      "preview": "previews/line-pages/berkley-prospec-chrome-braid-hosted.html",
+      "sourcePack": "research/line-pages/berkley-prospec-chrome-braid.json",
+      "newImport": true,
+      "status": "Static/source checks passed; parent browser integration in progress",
+      "configHash": "d1210aab91e6ec49b9b1adb5928b898094b0d63ffa0268abd28af7ce54f9abd3",
+      "productConfig": "data/line-page-products.json#products.berkley-prospec-chrome-braid",
+      "sourcePackSha256": "3449d7186bdd859f6f7fd45ba4bfd8b584b32fb3762af06e5b646eb31c6e3202",
+      "url": "https://www.reelcalc.com/lines/p/berkley-prospec-chrome-braid-diameter-capacity-guide"
+    },
+    {
+      "id": "berkley-prospec-chrome-monofilament",
+      "group": 1,
+      "wave": 1,
+      "slug": "berkley-prospec-chrome-monofilament-diameter-capacity-guide",
+      "family": "Berkley ProSpec Chrome Monofilament",
+      "lineIds": [
+        "berkley-prospec-chrome-monofilament-copolymer-10",
+        "berkley-prospec-chrome-monofilament-copolymer-12",
+        "berkley-prospec-chrome-monofilament-copolymer-16",
+        "berkley-prospec-chrome-monofilament-copolymer-20",
+        "berkley-prospec-chrome-monofilament-copolymer-25",
+        "berkley-prospec-chrome-monofilament-copolymer-30",
+        "berkley-prospec-chrome-monofilament-copolymer-40",
+        "berkley-prospec-chrome-monofilament-copolymer-50",
+        "berkley-prospec-chrome-monofilament-copolymer-60",
+        "berkley-prospec-chrome-monofilament-copolymer-80",
+        "berkley-prospec-chrome-monofilament-copolymer-100",
+        "berkley-prospec-chrome-monofilament-copolymer-130"
+      ],
+      "strengths": [
+        10,
+        12,
+        16,
+        20,
+        25,
+        30,
+        40,
+        50,
+        60,
+        80,
+        100,
+        130
+      ],
+      "packages": 94,
+      "example": "examples/line-pages/berkley-prospec-chrome-monofilament.html",
+      "component": "components/line-pages/berkley-prospec-chrome-monofilament.html",
+      "preview": "previews/line-pages/berkley-prospec-chrome-monofilament-hosted.html",
+      "sourcePack": "research/line-pages/berkley-prospec-chrome-monofilament.json",
+      "newImport": true,
+      "status": "Static/source checks passed; parent browser integration in progress",
+      "configHash": "d043582ae1f933dd8804b1e2397a192abf09aad14f7f0352c50cea4543cf6585",
+      "productConfig": "data/line-page-products.json#products.berkley-prospec-chrome-monofilament",
+      "sourcePackSha256": "acf46718ea06fb1181ffc9b796c238b196527f31959600693e4221931d30105d",
+      "url": "https://www.reelcalc.com/lines/p/berkley-prospec-chrome-monofilament-diameter-capacity-guide"
+    },
+    {
+      "id": "berkley-prospec-chrome-premium-hollow-braid",
+      "group": 2,
+      "wave": 1,
+      "slug": "berkley-prospec-chrome-premium-hollow-braid-diameter-capacity-guide",
+      "family": "Berkley ProSpec Chrome Premium Hollow Braid",
+      "lineIds": [
+        "berkley-prospec-chrome-premium-hollow-braid-80",
+        "berkley-prospec-chrome-premium-hollow-braid-100",
+        "berkley-prospec-chrome-premium-hollow-braid-130",
+        "berkley-prospec-chrome-premium-hollow-braid-180",
+        "berkley-prospec-chrome-premium-hollow-braid-200"
+      ],
+      "strengths": [
+        80,
+        100,
+        130,
+        180,
+        200
+      ],
+      "packages": 14,
+      "example": "examples/line-pages/berkley-prospec-chrome-premium-hollow-braid.html",
+      "component": "components/line-pages/berkley-prospec-chrome-premium-hollow-braid.html",
+      "preview": "previews/line-pages/berkley-prospec-chrome-premium-hollow-braid-hosted.html",
+      "sourcePack": "research/line-pages/berkley-prospec-chrome-premium-hollow-braid.json",
+      "newImport": true,
+      "status": "Static/source checks passed; parent browser integration in progress",
+      "configHash": "f8cfc7e86f170fa9d266303d963c3e03368a0ff88971df68db50801b34c1376a",
+      "productConfig": "data/line-page-products.json#products.berkley-prospec-chrome-premium-hollow-braid",
+      "sourcePackSha256": "1f9c330c83d460809d44579320980775e005050e6efca2443d5a48d251a641c0",
+      "url": "https://www.reelcalc.com/lines/p/berkley-prospec-chrome-premium-hollow-braid-diameter-capacity-guide"
+    },
+    {
+      "id": "berkley-trilene-big-game-braid",
+      "group": 1,
+      "wave": 1,
+      "slug": "berkley-trilene-big-game-braid-diameter-capacity-guide",
+      "family": "Berkley Trilene Big Game Braid",
+      "lineIds": [
+        "berkley-trilene-big-game-braid-20",
+        "berkley-trilene-big-game-braid-30",
+        "berkley-trilene-big-game-braid-50",
+        "berkley-trilene-big-game-braid-65",
+        "berkley-trilene-big-game-braid-80",
+        "berkley-trilene-big-game-braid-100"
+      ],
+      "strengths": [
+        20,
+        30,
+        50,
+        65,
+        80,
+        100
+      ],
+      "packages": 22,
+      "example": "examples/line-pages/berkley-trilene-big-game-braid.html",
+      "component": "components/line-pages/berkley-trilene-big-game-braid.html",
+      "preview": "previews/line-pages/berkley-trilene-big-game-braid-hosted.html",
+      "sourcePack": "research/line-pages/berkley-trilene-big-game-braid.json",
+      "newImport": true,
+      "status": "Static/source checks passed; parent browser integration in progress",
+      "configHash": "3fe80fd599daf6581e9ddc23cc7a41a6373d176253d64b7d0cbabea0c87d990d",
+      "productConfig": "data/line-page-products.json#products.berkley-trilene-big-game-braid",
+      "sourcePackSha256": "6da0c88254c37013186f0932127230c0ad982d97aa5e6501a0afc3fb90931271",
+      "url": "https://www.reelcalc.com/lines/p/berkley-trilene-big-game-braid-diameter-capacity-guide"
+    },
+    {
+      "id": "berkley-trilene-sensation",
+      "group": 1,
+      "wave": 1,
+      "slug": "berkley-trilene-sensation-diameter-capacity-guide",
+      "family": "Berkley Trilene Sensation",
+      "lineIds": [
+        "berkley-trilene-sensation-monofilament-2",
+        "berkley-trilene-sensation-monofilament-4",
+        "berkley-trilene-sensation-monofilament-6",
+        "berkley-trilene-sensation-monofilament-8",
+        "berkley-trilene-sensation-monofilament-10",
+        "berkley-trilene-sensation-monofilament-12",
+        "berkley-trilene-sensation-monofilament-14",
+        "berkley-trilene-sensation-monofilament-17"
+      ],
+      "strengths": [
+        2,
+        4,
+        6,
+        8,
+        10,
+        12,
+        14,
+        17
+      ],
+      "packages": 23,
+      "example": "examples/line-pages/berkley-trilene-sensation.html",
+      "component": "components/line-pages/berkley-trilene-sensation.html",
+      "preview": "previews/line-pages/berkley-trilene-sensation-hosted.html",
+      "sourcePack": "research/line-pages/berkley-trilene-sensation.json",
+      "newImport": true,
+      "status": "Static/source checks passed; parent browser integration in progress",
+      "configHash": "3bd333b54e2ffb7dd43cb18331d82b8b4cd4ba7abc27db7a22f2a8c3fcd787fb",
+      "productConfig": "data/line-page-products.json#products.berkley-trilene-sensation",
+      "sourcePackSha256": "e284db115ea07ab433989798eaabf21b26195a19bda895790f671021a1088e36",
+      "url": "https://www.reelcalc.com/lines/p/berkley-trilene-sensation-diameter-capacity-guide"
+    },
+    {
+      "id": "fins-icetamer",
+      "group": 1,
+      "wave": 1,
+      "slug": "fins-icetamer-diameter-capacity-guide",
+      "family": "FINS Icetamer",
+      "lineIds": [
+        "fins-icetamer-braid-2",
+        "fins-icetamer-braid-4",
+        "fins-icetamer-braid-6",
+        "fins-icetamer-braid-8",
+        "fins-icetamer-braid-20",
+        "fins-icetamer-braid-30"
+      ],
+      "strengths": [
+        2,
+        4,
+        6,
+        8,
+        20,
+        30
+      ],
+      "packages": 48,
+      "example": "examples/line-pages/fins-icetamer.html",
+      "component": "components/line-pages/fins-icetamer.html",
+      "preview": "previews/line-pages/fins-icetamer-hosted.html",
+      "sourcePack": "research/line-pages/fins-icetamer.json",
+      "newImport": true,
+      "status": "Static/source checks passed; parent browser integration in progress",
+      "configHash": "bb8ce840ebbffac94bfe0f3a7e01ce84b260d33dfcb5aa1ec9e0f1a02f0abf4c",
+      "productConfig": "data/line-page-products.json#products.fins-icetamer",
+      "sourcePackSha256": "495b6194698588c6fe045c33b0e7c36d89d40142d7a82e54fb4edc47c86714fd",
+      "url": "https://www.reelcalc.com/lines/p/fins-icetamer-diameter-capacity-guide"
+    },
+    {
+      "id": "jerry-brown-line-one-hollow",
+      "group": 2,
+      "wave": 1,
+      "slug": "jerry-brown-line-one-hollow-diameter-capacity-guide",
+      "family": "Jerry Brown Line One Hollow",
+      "lineIds": [
+        "jerry-brown-line-one-hollow-braid-40",
+        "jerry-brown-line-one-hollow-braid-60",
+        "jerry-brown-line-one-hollow-braid-80",
+        "jerry-brown-line-one-hollow-braid-100",
+        "jerry-brown-line-one-hollow-braid-130",
+        "jerry-brown-line-one-hollow-braid-200",
+        "jerry-brown-line-one-hollow-braid-300",
+        "jerry-brown-line-one-hollow-braid-500"
+      ],
+      "strengths": [
+        40,
+        60,
+        80,
+        100,
+        130,
+        200,
+        300,
+        500
+      ],
+      "packages": 232,
+      "example": "examples/line-pages/jerry-brown-line-one-hollow.html",
+      "component": "components/line-pages/jerry-brown-line-one-hollow.html",
+      "preview": "previews/line-pages/jerry-brown-line-one-hollow-hosted.html",
+      "sourcePack": "research/line-pages/jerry-brown-line-one-hollow.json",
+      "newImport": true,
+      "status": "Static/source checks passed; parent browser integration in progress",
+      "configHash": "9af4e238a260f6155c2afd96bc3ec1d08d84e7c0915333dc9bdf674ff882c3e3",
+      "productConfig": "data/line-page-products.json#products.jerry-brown-line-one-hollow",
+      "sourcePackSha256": "259d18a1f70e9bf5730086e5521fcfa848a8596c3f750d8a6d462fab5b3ba9c7",
+      "url": "https://www.reelcalc.com/lines/p/jerry-brown-line-one-hollow-diameter-capacity-guide"
+    },
+    {
+      "id": "jerry-brown-standard-braid",
+      "group": 1,
+      "wave": 1,
+      "slug": "jerry-brown-standard-braid-diameter-capacity-guide",
+      "family": "Jerry Brown Standard Braided Fishing Line",
+      "lineIds": [
+        "jerry-brown-standard-braid-10",
+        "jerry-brown-standard-braid-20",
+        "jerry-brown-standard-braid-30",
+        "jerry-brown-standard-braid-50",
+        "jerry-brown-standard-braid-65",
+        "jerry-brown-standard-braid-80"
+      ],
+      "strengths": [
+        10,
+        20,
+        30,
+        50,
+        65,
+        80
+      ],
+      "packages": 198,
+      "example": "examples/line-pages/jerry-brown-standard-braid.html",
+      "component": "components/line-pages/jerry-brown-standard-braid.html",
+      "preview": "previews/line-pages/jerry-brown-standard-braid-hosted.html",
+      "sourcePack": "research/line-pages/jerry-brown-standard-braid.json",
+      "newImport": true,
+      "status": "Static/source checks passed; parent browser integration in progress",
+      "configHash": "1715df30dc475937126526f85514a7e05affdbe4641b3862ba42fa5ff3425925",
+      "productConfig": "data/line-page-products.json#products.jerry-brown-standard-braid",
+      "sourcePackSha256": "6e2f4b8b96ad10b32446d09711d6ac23e61da1e72f51c9a254443d4ce7546a5e",
+      "url": "https://www.reelcalc.com/lines/p/jerry-brown-standard-braid-diameter-capacity-guide"
+    },
+    {
+      "id": "momoi-hi-catch-diamond-monofilament",
+      "group": 1,
+      "wave": 1,
+      "slug": "momoi-hi-catch-diamond-monofilament-diameter-capacity-guide",
+      "family": "Momoi Hi-Catch Diamond Monofilament",
+      "lineIds": [
+        "momoi-hi-catch-diamond-monofilament-12",
+        "momoi-hi-catch-diamond-monofilament-16",
+        "momoi-hi-catch-diamond-monofilament-20",
+        "momoi-hi-catch-diamond-monofilament-25",
+        "momoi-hi-catch-diamond-monofilament-30",
+        "momoi-hi-catch-diamond-monofilament-40",
+        "momoi-hi-catch-diamond-monofilament-50",
+        "momoi-hi-catch-diamond-monofilament-60",
+        "momoi-hi-catch-diamond-monofilament-80",
+        "momoi-hi-catch-diamond-monofilament-100",
+        "momoi-hi-catch-diamond-monofilament-130",
+        "momoi-hi-catch-diamond-monofilament-200"
+      ],
+      "strengths": [
+        12,
+        16,
+        20,
+        25,
+        30,
+        40,
+        50,
+        60,
+        80,
+        100,
+        130,
+        200
+      ],
+      "packages": 30,
+      "example": "examples/line-pages/momoi-hi-catch-diamond-monofilament.html",
+      "component": "components/line-pages/momoi-hi-catch-diamond-monofilament.html",
+      "preview": "previews/line-pages/momoi-hi-catch-diamond-monofilament-hosted.html",
+      "sourcePack": "research/line-pages/momoi-hi-catch-diamond-monofilament.json",
+      "newImport": true,
+      "status": "Static/source checks passed; parent browser integration in progress",
+      "configHash": "1466853ff052f413ea64635aecf045aab3cb485a6a47b7fead04c5584e6db939",
+      "productConfig": "data/line-page-products.json#products.momoi-hi-catch-diamond-monofilament",
+      "sourcePackSha256": "b7350c3a3a7b8623d2a33d2aff8e22b1cf659c9de33bb6162df7dd7c3633a24f",
+      "url": "https://www.reelcalc.com/lines/p/momoi-hi-catch-diamond-monofilament-diameter-capacity-guide"
+    },
+    {
+      "id": "sunline-big-bait-fc",
+      "group": 1,
+      "wave": 1,
+      "slug": "sunline-big-bait-fc-diameter-capacity-guide",
+      "family": "Sunline Big Bait FC",
+      "lineIds": [
+        "sunline-big-bait-fc-fluorocarbon-18",
+        "sunline-big-bait-fc-fluorocarbon-20",
+        "sunline-big-bait-fc-fluorocarbon-22",
+        "sunline-big-bait-fc-fluorocarbon-25"
+      ],
+      "strengths": [
+        18,
+        20,
+        22,
+        25
+      ],
+      "packages": 8,
+      "example": "examples/line-pages/sunline-big-bait-fc.html",
+      "component": "components/line-pages/sunline-big-bait-fc.html",
+      "preview": "previews/line-pages/sunline-big-bait-fc-hosted.html",
+      "sourcePack": "research/line-pages/sunline-big-bait-fc.json",
+      "newImport": true,
+      "status": "Static/source checks passed; parent browser integration in progress",
+      "configHash": "8155d3f9c21c517cadc73f38d82a3dbe9e8d98eafde664f15d00ed0515a18ca0",
+      "productConfig": "data/line-page-products.json#products.sunline-big-bait-fc",
+      "sourcePackSha256": "e064b6caf8f7ed0d309a29570161a582b41641ae8f0589cbd06632aabcabc8d8",
+      "url": "https://www.reelcalc.com/lines/p/sunline-big-bait-fc-diameter-capacity-guide"
+    },
+    {
+      "id": "sunline-fc-ice-premium",
+      "group": 1,
+      "wave": 1,
+      "slug": "sunline-fc-ice-premium-diameter-capacity-guide",
+      "family": "Sunline FC Ice Premium",
+      "lineIds": [
+        "sunline-fc-ice-premium-fluorocarbon-1",
+        "sunline-fc-ice-premium-fluorocarbon-2",
+        "sunline-fc-ice-premium-fluorocarbon-3",
+        "sunline-fc-ice-premium-fluorocarbon-4",
+        "sunline-fc-ice-premium-fluorocarbon-5",
+        "sunline-fc-ice-premium-fluorocarbon-6"
+      ],
+      "strengths": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "packages": 9,
+      "example": "examples/line-pages/sunline-fc-ice-premium.html",
+      "component": "components/line-pages/sunline-fc-ice-premium.html",
+      "preview": "previews/line-pages/sunline-fc-ice-premium-hosted.html",
+      "sourcePack": "research/line-pages/sunline-fc-ice-premium.json",
+      "newImport": true,
+      "status": "Static/source checks passed; parent browser integration in progress",
+      "configHash": "1fae2a986bc0e1c28f9fa982aec67c2feba8b574ec1d079bc2d020f3e2ffbaca",
+      "productConfig": "data/line-page-products.json#products.sunline-fc-ice-premium",
+      "sourcePackSha256": "fa504cb5bf6a164f82116e108331eaf7af31c3507cc273e979e5d012cedd6f81",
+      "url": "https://www.reelcalc.com/lines/p/sunline-fc-ice-premium-diameter-capacity-guide"
+    },
+    {
+      "id": "sunline-model-fc",
+      "group": 1,
+      "wave": 1,
+      "slug": "sunline-model-fc-diameter-capacity-guide",
+      "family": "Sunline Model FC",
+      "lineIds": [
+        "sunline-model-fc-fluorocarbon-10",
+        "sunline-model-fc-fluorocarbon-12",
+        "sunline-model-fc-fluorocarbon-15",
+        "sunline-model-fc-fluorocarbon-20"
+      ],
+      "strengths": [
+        10,
+        12,
+        15,
+        20
+      ],
+      "packages": 4,
+      "example": "examples/line-pages/sunline-model-fc.html",
+      "component": "components/line-pages/sunline-model-fc.html",
+      "preview": "previews/line-pages/sunline-model-fc-hosted.html",
+      "sourcePack": "research/line-pages/sunline-model-fc.json",
+      "newImport": true,
+      "status": "Static/source checks passed; parent browser integration in progress",
+      "configHash": "fa7ee512bff2be6c69d4f3c2b5535c30e26ce7ec2a4f702518e789251c0bab93",
+      "productConfig": "data/line-page-products.json#products.sunline-model-fc",
+      "sourcePackSha256": "9e2f03119e8b9e7e6bab6671c3615ca572accd0ed79d3977555a75b4221f4bf8",
+      "url": "https://www.reelcalc.com/lines/p/sunline-model-fc-diameter-capacity-guide"
+    },
+    {
+      "id": "tasline-x12-hollow-elite-braid",
+      "group": 2,
+      "wave": 1,
+      "slug": "tasline-x12-hollow-elite-braid-diameter-capacity-guide",
+      "family": "Tasline X12 Hollow Elite Braid",
+      "lineIds": [
+        "tasline-x12-hollow-elite-braid-60",
+        "tasline-x12-hollow-elite-braid-80",
+        "tasline-x12-hollow-elite-braid-100",
+        "tasline-x12-hollow-elite-braid-130"
+      ],
+      "strengths": [
+        60,
+        80,
+        100,
+        130
+      ],
+      "packages": 16,
+      "example": "examples/line-pages/tasline-x12-hollow-elite-braid.html",
+      "component": "components/line-pages/tasline-x12-hollow-elite-braid.html",
+      "preview": "previews/line-pages/tasline-x12-hollow-elite-braid-hosted.html",
+      "sourcePack": "research/line-pages/tasline-x12-hollow-elite-braid.json",
+      "newImport": true,
+      "status": "Static/source checks passed; parent browser integration in progress",
+      "configHash": "32bebfa351cffbdef160086267bc7f53805dcb473e232cd3b5334145f9fc4a97",
+      "productConfig": "data/line-page-products.json#products.tasline-x12-hollow-elite-braid",
+      "sourcePackSha256": "1ef03941d95c07a5fdc88db8a161e81e2c4a331ebdc7ec815a90aa049b1cdda7",
+      "url": "https://www.reelcalc.com/lines/p/tasline-x12-hollow-elite-braid-diameter-capacity-guide"
+    },
+    {
+      "id": "tuf-line-xp",
+      "group": 1,
+      "wave": 1,
+      "slug": "tuf-line-xp-diameter-capacity-guide",
+      "family": "TUF-Line XP Braided Line",
+      "lineIds": [
+        "tuf-line-xp-braid-6",
+        "tuf-line-xp-braid-15",
+        "tuf-line-xp-braid-20",
+        "tuf-line-xp-braid-30",
+        "tuf-line-xp-braid-40",
+        "tuf-line-xp-braid-65",
+        "tuf-line-xp-braid-100"
+      ],
+      "strengths": [
+        6,
+        15,
+        20,
+        30,
+        40,
+        65,
+        100
+      ],
+      "packages": 8,
+      "example": "examples/line-pages/tuf-line-xp.html",
+      "component": "components/line-pages/tuf-line-xp.html",
+      "preview": "previews/line-pages/tuf-line-xp-hosted.html",
+      "sourcePack": "research/line-pages/tuf-line-xp.json",
+      "newImport": true,
+      "status": "Static/source checks passed; parent browser integration in progress",
+      "configHash": "daeb12b309755f6fe1d0c0699e3c9736878b79e3021f855b6423ed6a087d9097",
+      "productConfig": "data/line-page-products.json#products.tuf-line-xp",
+      "sourcePackSha256": "2a6ac8e48aa18d3ec8b878cc04288ce69a7ff03620ece7034da6dab40a5be844",
+      "url": "https://www.reelcalc.com/lines/p/tuf-line-xp-diameter-capacity-guide"
+    },
+    {
+      "id": "varivas-super-trout-advance",
+      "group": 1,
+      "wave": 1,
+      "slug": "varivas-super-trout-advance-diameter-capacity-guide",
+      "family": "VARIVAS Super Trout Advance",
+      "lineIds": [
+        "varivas-super-trout-advance-monofilament-2",
+        "varivas-super-trout-advance-monofilament-2-5",
+        "varivas-super-trout-advance-monofilament-3",
+        "varivas-super-trout-advance-monofilament-4",
+        "varivas-super-trout-advance-monofilament-5",
+        "varivas-super-trout-advance-monofilament-6",
+        "varivas-super-trout-advance-monofilament-8",
+        "varivas-super-trout-advance-monofilament-10",
+        "varivas-super-trout-advance-monofilament-12"
+      ],
+      "strengths": [
+        2,
+        2.5,
+        3,
+        4,
+        5,
+        6,
+        8,
+        10,
+        12
+      ],
+      "packages": 9,
+      "example": "examples/line-pages/varivas-super-trout-advance.html",
+      "component": "components/line-pages/varivas-super-trout-advance.html",
+      "preview": "previews/line-pages/varivas-super-trout-advance-hosted.html",
+      "sourcePack": "research/line-pages/varivas-super-trout-advance.json",
+      "newImport": true,
+      "status": "Static/source checks passed; parent browser integration in progress",
+      "configHash": "d18037a997b861613e619ad600918903a996d2af42c22791e726f00ed3039f05",
+      "productConfig": "data/line-page-products.json#products.varivas-super-trout-advance",
+      "sourcePackSha256": "ebf0d78305d3b17528169682a9e35eecded6adc0de5d2e95313db423fd7c2bc9",
+      "url": "https://www.reelcalc.com/lines/p/varivas-super-trout-advance-diameter-capacity-guide"
+    },
+    {
+      "id": "varivas-super-trout-advance-twitch-master-marking",
+      "group": 1,
+      "wave": 1,
+      "slug": "varivas-super-trout-advance-twitch-master-marking-diameter-capacity-guide",
+      "family": "VARIVAS Super Trout Advance Twitch Master Marking",
+      "lineIds": [
+        "varivas-super-trout-advance-twitch-master-marking-monofilament-3",
+        "varivas-super-trout-advance-twitch-master-marking-monofilament-4",
+        "varivas-super-trout-advance-twitch-master-marking-monofilament-5",
+        "varivas-super-trout-advance-twitch-master-marking-monofilament-6",
+        "varivas-super-trout-advance-twitch-master-marking-monofilament-8"
+      ],
+      "strengths": [
+        3,
+        4,
+        5,
+        6,
+        8
+      ],
+      "packages": 5,
+      "example": "examples/line-pages/varivas-super-trout-advance-twitch-master-marking.html",
+      "component": "components/line-pages/varivas-super-trout-advance-twitch-master-marking.html",
+      "preview": "previews/line-pages/varivas-super-trout-advance-twitch-master-marking-hosted.html",
+      "sourcePack": "research/line-pages/varivas-super-trout-advance-twitch-master-marking.json",
+      "newImport": true,
+      "status": "Static/source checks passed; parent browser integration in progress",
+      "configHash": "0e1c6e6c12e84722bc9dcc29484c5fe74f610765520ca6ac0d538d168fbac6f1",
+      "productConfig": "data/line-page-products.json#products.varivas-super-trout-advance-twitch-master-marking",
+      "sourcePackSha256": "73874e4a0a3cdf15f07b0d492b11cc997eaec53d7041913bc9500e446abff884",
+      "url": "https://www.reelcalc.com/lines/p/varivas-super-trout-advance-twitch-master-marking-diameter-capacity-guide"
+    },
+    {
+      "id": "berkley-trilene-fluorocarbon-ice",
+      "group": 1,
+      "wave": 2,
+      "slug": "berkley-trilene-fluorocarbon-ice-diameter-capacity-guide",
+      "family": "Berkley Trilene 100% Fluorocarbon Ice",
+      "lineIds": [
+        "berkley-trilene-fluorocarbon-ice-fluorocarbon-2",
+        "berkley-trilene-fluorocarbon-ice-fluorocarbon-3",
+        "berkley-trilene-fluorocarbon-ice-fluorocarbon-4",
+        "berkley-trilene-fluorocarbon-ice-fluorocarbon-5",
+        "berkley-trilene-fluorocarbon-ice-fluorocarbon-6"
+      ],
+      "strengths": [
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "packages": 5,
+      "example": "examples/line-pages/berkley-trilene-fluorocarbon-ice.html",
+      "component": "components/line-pages/berkley-trilene-fluorocarbon-ice.html",
+      "preview": "previews/line-pages/berkley-trilene-fluorocarbon-ice-hosted.html",
+      "sourcePack": "research/line-pages/berkley-trilene-fluorocarbon-ice.json",
+      "newImport": true,
+      "status": "Static/source checks passed; parent browser integration in progress",
+      "configHash": "c4ac33b0a51d15aa147ccaa32f1785e332f6f53978b52ff0cb508a0f834106f8",
+      "productConfig": "data/line-page-products.json#products.berkley-trilene-fluorocarbon-ice",
+      "sourcePackSha256": "406156bf986c45c50d1961e5172ef69bbe946e065bfe0beb7939a807b0bd71e5",
+      "url": "https://www.reelcalc.com/lines/p/berkley-trilene-fluorocarbon-ice-diameter-capacity-guide"
+    },
+    {
+      "id": "berkley-trilene-micro-ice",
+      "group": 1,
+      "wave": 2,
+      "slug": "berkley-trilene-micro-ice-diameter-capacity-guide",
+      "family": "Berkley Trilene Micro Ice",
+      "lineIds": [
+        "berkley-trilene-micro-ice-monofilament-2",
+        "berkley-trilene-micro-ice-monofilament-3",
+        "berkley-trilene-micro-ice-monofilament-4",
+        "berkley-trilene-micro-ice-monofilament-6",
+        "berkley-trilene-micro-ice-monofilament-8"
+      ],
+      "strengths": [
+        2,
+        3,
+        4,
+        6,
+        8
+      ],
+      "packages": 9,
+      "example": "examples/line-pages/berkley-trilene-micro-ice.html",
+      "component": "components/line-pages/berkley-trilene-micro-ice.html",
+      "preview": "previews/line-pages/berkley-trilene-micro-ice-hosted.html",
+      "sourcePack": "research/line-pages/berkley-trilene-micro-ice.json",
+      "newImport": true,
+      "status": "Static/source checks passed; parent browser integration in progress",
+      "configHash": "1744e44ecc722a2bcc7c04e56aed79602823cd55e0c8e55dcd5e0ad58bda1b62",
+      "productConfig": "data/line-page-products.json#products.berkley-trilene-micro-ice",
+      "sourcePackSha256": "3652fb942c25de920d5eb2fada999bd6beb04bac0b916a3a145b08aab8f524b3",
+      "url": "https://www.reelcalc.com/lines/p/berkley-trilene-micro-ice-diameter-capacity-guide"
+    },
+    {
+      "id": "seaguar-tactx",
+      "group": 1,
+      "wave": 2,
+      "slug": "seaguar-tactx-diameter-capacity-guide",
+      "family": "Seaguar TactX",
+      "lineIds": [
+        "seaguar-tactx-braid-15",
+        "seaguar-tactx-braid-20",
+        "seaguar-tactx-braid-30",
+        "seaguar-tactx-braid-40",
+        "seaguar-tactx-braid-50",
+        "seaguar-tactx-braid-65"
+      ],
+      "strengths": [
+        15,
+        20,
+        30,
+        40,
+        50,
+        65
+      ],
+      "packages": 12,
+      "example": "examples/line-pages/seaguar-tactx.html",
+      "component": "components/line-pages/seaguar-tactx.html",
+      "preview": "previews/line-pages/seaguar-tactx-hosted.html",
+      "sourcePack": "research/line-pages/seaguar-tactx.json",
+      "newImport": true,
+      "status": "Static/source checks passed; parent browser integration in progress",
+      "configHash": "8e4b42fd9c702a7332fc3a9bb48f7b6b3adad38e9e8f4a6858a32330a5e42483",
+      "productConfig": "data/line-page-products.json#products.seaguar-tactx",
+      "sourcePackSha256": "9868fc52806c2b53660ba26c68d61cdf92c9c89db8946046713bcc73794cfd07",
+      "url": "https://www.reelcalc.com/lines/p/seaguar-tactx-diameter-capacity-guide"
+    },
+    {
+      "id": "sufix-832-advanced-ice-braid",
+      "group": 1,
+      "wave": 2,
+      "slug": "sufix-832-advanced-ice-braid-diameter-capacity-guide",
+      "family": "Sufix 832 Advanced Ice Braid",
+      "lineIds": [
+        "sufix-832-advanced-ice-braid-4",
+        "sufix-832-advanced-ice-braid-6",
+        "sufix-832-advanced-ice-braid-8",
+        "sufix-832-advanced-ice-braid-10",
+        "sufix-832-advanced-ice-braid-20",
+        "sufix-832-advanced-ice-braid-30"
+      ],
+      "strengths": [
+        4,
+        6,
+        8,
+        10,
+        20,
+        30
+      ],
+      "packages": 24,
+      "example": "examples/line-pages/sufix-832-advanced-ice-braid.html",
+      "component": "components/line-pages/sufix-832-advanced-ice-braid.html",
+      "preview": "previews/line-pages/sufix-832-advanced-ice-braid-hosted.html",
+      "sourcePack": "research/line-pages/sufix-832-advanced-ice-braid.json",
+      "newImport": true,
+      "status": "Static/source checks passed; parent browser integration in progress",
+      "configHash": "a4bd8014331ab4b8d315ab64e05a2cd0f2dc0153cff66255085c6a8c54fa4d67",
+      "productConfig": "data/line-page-products.json#products.sufix-832-advanced-ice-braid",
+      "sourcePackSha256": "c7dbf6e1bce2d15cdd81ec16ff8b66b179e060f00c9789d9ac793faffba233e5",
+      "url": "https://www.reelcalc.com/lines/p/sufix-832-advanced-ice-braid-diameter-capacity-guide"
+    },
+    {
+      "id": "toray-trout-real-fighter-fluoro",
+      "group": 1,
+      "wave": 2,
+      "slug": "toray-trout-real-fighter-fluoro-diameter-capacity-guide",
+      "family": "Toray Trout Real Fighter Fluoro",
+      "lineIds": [
+        "toray-trout-real-fighter-fluoro-fluorocarbon-1-25",
+        "toray-trout-real-fighter-fluoro-fluorocarbon-1-5",
+        "toray-trout-real-fighter-fluoro-fluorocarbon-2",
+        "toray-trout-real-fighter-fluoro-fluorocarbon-2-5",
+        "toray-trout-real-fighter-fluoro-fluorocarbon-3"
+      ],
+      "strengths": [
+        1.25,
+        1.5,
+        2,
+        2.5,
+        3
+      ],
+      "packages": 5,
+      "example": "examples/line-pages/toray-trout-real-fighter-fluoro.html",
+      "component": "components/line-pages/toray-trout-real-fighter-fluoro.html",
+      "preview": "previews/line-pages/toray-trout-real-fighter-fluoro-hosted.html",
+      "sourcePack": "research/line-pages/toray-trout-real-fighter-fluoro.json",
+      "newImport": true,
+      "status": "Static/source checks passed; parent browser integration in progress",
+      "configHash": "c187d23a23a7055aaa574e928f7392dabc10982abc33e0a5edacf99ad619d079",
+      "productConfig": "data/line-page-products.json#products.toray-trout-real-fighter-fluoro",
+      "sourcePackSha256": "bad5db67c560ab1554f5cca1278088be510c1847145f08fa91ee9e1e98cb1d7d",
+      "url": "https://www.reelcalc.com/lines/p/toray-trout-real-fighter-fluoro-diameter-capacity-guide"
+    },
+    {
+      "id": "sufix-revolve",
+      "group": 3,
+      "wave": 1,
+      "slug": "sufix-revolve-diameter-capacity-guide",
+      "family": "Sufix Revolve",
+      "lineIds": [
+        "sufix-revolve-braid-4",
+        "sufix-revolve-braid-6",
+        "sufix-revolve-braid-8",
+        "sufix-revolve-braid-10",
+        "sufix-revolve-braid-12",
+        "sufix-revolve-braid-14"
+      ],
+      "strengths": [
+        4,
+        6,
+        8,
+        10,
+        12,
+        14
+      ],
+      "packages": 18,
+      "example": "examples/line-pages/sufix-revolve.html",
+      "component": "components/line-pages/sufix-revolve.html",
+      "preview": "previews/line-pages/sufix-revolve-hosted.html",
+      "sourcePack": "research/line-pages/sufix-revolve.json",
+      "newImport": false,
+      "status": "Static/source checks passed; parent browser integration in progress",
+      "configHash": "61164ebe61730494234d6e64e420cb6d1d5c753339526fdbb93f8cfc7aa63739",
+      "productConfig": "data/line-page-products.json#products.sufix-revolve",
+      "sourcePackSha256": "8fe926e3e0e212b316c5fee834753ebe869287131c23c183530ad3b3ea0f750b",
+      "url": "https://www.reelcalc.com/lines/p/sufix-revolve-diameter-capacity-guide"
+    },
+    {
+      "id": "sufix-performance-ice-braid",
+      "group": 3,
+      "wave": 1,
+      "slug": "sufix-performance-ice-braid-diameter-capacity-guide",
+      "family": "Sufix Performance Ice Braid",
+      "lineIds": [
+        "sufix-performance-ice-braid-4",
+        "sufix-performance-ice-braid-6",
+        "sufix-performance-ice-braid-8",
+        "sufix-performance-ice-braid-10",
+        "sufix-performance-ice-braid-20",
+        "sufix-performance-ice-braid-30"
+      ],
+      "strengths": [
+        4,
+        6,
+        8,
+        10,
+        20,
+        30
+      ],
+      "packages": 6,
+      "example": "examples/line-pages/sufix-performance-ice-braid.html",
+      "component": "components/line-pages/sufix-performance-ice-braid.html",
+      "preview": "previews/line-pages/sufix-performance-ice-braid-hosted.html",
+      "sourcePack": "research/line-pages/sufix-performance-ice-braid.json",
+      "newImport": false,
+      "status": "Static/source checks passed; parent browser integration in progress",
+      "configHash": "59594df6dfa1e9b56c4eca508a65ccce65ee8fffc91901708f5be640b743567e",
+      "productConfig": "data/line-page-products.json#products.sufix-performance-ice-braid",
+      "sourcePackSha256": "4489d9a9e9274ae8cc9dc7b737c6c9ab6da96d671d915d6c0517e3af1ad29257",
+      "url": "https://www.reelcalc.com/lines/p/sufix-performance-ice-braid-diameter-capacity-guide"
+    }
+  ],
+  "tests": {
+    "script": "scripts/next-batch-2026-12-10/line-pages-check.mjs",
+    "pass": true,
+    "totals": {
+      "pages": 25,
+      "rows": 166,
+      "packages": 935,
+      "assertionsGrouped": 131
+    },
+    "report": "research/next-batch-2026-12-10/line-pages-check-results.json",
+    "browserResultsClaimedByWorker": false
+  },
+  "preserved": [
+    "Calculator formulas and shared runtime untouched by this worker",
+    "data/lines.json untouched by this worker",
+    "All 140 unrelated existing product configs unchanged against HEAD",
+    "Sufix slug, h1, seoTitle, metaDescription and localImagePath unchanged",
+    "Release, publishedProducts, guide links, import ledgers and review-status untouched by this worker",
+    "Affiliate tag and existing disclosures reused; all added retailer links labeled searches",
+    "Related guide links limited to existing verifiedLive reel pages; no links to the new reel/line drafts"
+  ],
+  "sourceConstraints": [
+    "Sunline MODEL FC 10 lb: current chart .0102 in/.260 mm retained; representative package photo .0104 in/.260 mm explicitly disclosed in both chart and source copy. Photo is not used as false corroboration.",
+    "Seaguar TactX 10/80 lb, Jerry Brown Standard 40/100 lb, Jerry Brown Hollow 800 lb and other plan holds are excluded.",
+    "TUF-Line XP is the approved Green exact-SKU subset, not the complete manufacturer lineup.",
+    "VARIVAS Super Trout Advance admits only 100 m Misty Brown; conflicting 150/300 m packages remain outside the chart.",
+    "Converted inches/mm and approximate package yards are labeled conversions, not independent manufacturer measurements.",
+    "Berkley Premium Hollow is 12- or 16-carrier at family level; no exact count per strength is invented.",
+    "Tasline X12 manufacturer warning against spinning use, flatter profile and six-point measurement caveat remain visible.",
+    "No independent lab match or real-world filled-spool test is claimed. Manufacturer images are representative, not proof every strength/color/length is offered."
+  ],
+  "parentIntegrationNotes": [
+    "Use scripts/next-batch-2026-12-10/line-pages-build.mjs --ids=<IDs> for changed nativeGuide examples. The generic gold renderer alone does not preserve all printed precision, metric package labels or source-specific sidebars.",
+    "The existing publishing/build.mjs --ids=<IDs> can consume these generated examples to update parent-owned launch settings; no all-page rebuild is needed.",
+    "research/next-batch-2026-12-10/line-pages-launch-settings.json contains the 25 candidate launch entries, without editing production launch-settings.",
+    "Parent is handling shared fractional-strength label/query formatting for Toray 1.25 lb and the conventional-feed test fixture. Numeric specs and offshore defaults must stay unchanged.",
+    "All three hollow guides keep defaultSpoolYards null, no automatic bulk quantity recommendation, and the exact required hollow-core warning.",
+    "New pages stay out of publishedProducts; only the 23 new guides belong in a Hidden import CSV. The two existing Sufix URLs must not be re-imported."
+  ],
+  "modifiedFiles": [
+    {
+      "status": " M",
+      "file": "components/line-pages/sufix-performance-ice-braid.html"
+    },
+    {
+      "status": " M",
+      "file": "components/line-pages/sufix-revolve.html"
+    },
+    {
+      "status": " M",
+      "file": "data/line-page-products.json"
+    },
+    {
+      "status": " M",
+      "file": "examples/line-pages/sufix-performance-ice-braid.html"
+    },
+    {
+      "status": " M",
+      "file": "examples/line-pages/sufix-revolve.html"
+    },
+    {
+      "status": " M",
+      "file": "generated/line-pages/sufix-performance-ice-braid-squarespace-snippet.html"
+    },
+    {
+      "status": " M",
+      "file": "generated/line-pages/sufix-revolve-squarespace-snippet.html"
+    },
+    {
+      "status": " M",
+      "file": "previews/line-pages/sufix-performance-ice-braid-hosted.html"
+    },
+    {
+      "status": " M",
+      "file": "previews/line-pages/sufix-revolve-hosted.html"
+    },
+    {
+      "status": "??",
+      "file": "assets/line-products/berkley-fireline-current/manufacturer.jpg"
+    },
+    {
+      "status": "??",
+      "file": "assets/line-products/berkley-fluoroshield/manufacturer.jpg"
+    },
+    {
+      "status": "??",
+      "file": "assets/line-products/berkley-prospec-chrome-braid/manufacturer.jpg"
+    },
+    {
+      "status": "??",
+      "file": "assets/line-products/berkley-prospec-chrome-monofilament/manufacturer.jpg"
+    },
+    {
+      "status": "??",
+      "file": "assets/line-products/berkley-prospec-chrome-premium-hollow-braid/manufacturer.jpg"
+    },
+    {
+      "status": "??",
+      "file": "assets/line-products/berkley-trilene-big-game-braid/manufacturer.jpg"
+    },
+    {
+      "status": "??",
+      "file": "assets/line-products/berkley-trilene-fluorocarbon-ice/manufacturer.jpg"
+    },
+    {
+      "status": "??",
+      "file": "assets/line-products/berkley-trilene-micro-ice/manufacturer.jpg"
+    },
+    {
+      "status": "??",
+      "file": "assets/line-products/berkley-trilene-sensation/manufacturer.jpg"
+    },
+    {
+      "status": "??",
+      "file": "assets/line-products/fins-icetamer/manufacturer.png"
+    },
+    {
+      "status": "??",
+      "file": "assets/line-products/jerry-brown-line-one-hollow/manufacturer.png"
+    },
+    {
+      "status": "??",
+      "file": "assets/line-products/jerry-brown-standard-braid/manufacturer.png"
+    },
+    {
+      "status": "??",
+      "file": "assets/line-products/momoi-hi-catch-diamond-monofilament/manufacturer.jpg"
+    },
+    {
+      "status": "??",
+      "file": "assets/line-products/seaguar-tactx/manufacturer.png"
+    },
+    {
+      "status": "??",
+      "file": "assets/line-products/sufix-832-advanced-ice-braid/manufacturer.png"
+    },
+    {
+      "status": "??",
+      "file": "assets/line-products/sufix-performance-ice-braid/manufacturer.png"
+    },
+    {
+      "status": "??",
+      "file": "assets/line-products/sufix-revolve/manufacturer.png"
+    },
+    {
+      "status": "??",
+      "file": "assets/line-products/sunline-big-bait-fc/manufacturer.jpg"
+    },
+    {
+      "status": "??",
+      "file": "assets/line-products/sunline-fc-ice-premium/manufacturer.jpg"
+    },
+    {
+      "status": "??",
+      "file": "assets/line-products/sunline-model-fc/manufacturer.jpg"
+    },
+    {
+      "status": "??",
+      "file": "assets/line-products/tasline-x12-hollow-elite-braid/manufacturer.webp"
+    },
+    {
+      "status": "??",
+      "file": "assets/line-products/toray-trout-real-fighter-fluoro/manufacturer.png"
+    },
+    {
+      "status": "??",
+      "file": "assets/line-products/tuf-line-xp/manufacturer.png"
+    },
+    {
+      "status": "??",
+      "file": "assets/line-products/varivas-super-trout-advance-twitch-master-marking/manufacturer.jpg"
+    },
+    {
+      "status": "??",
+      "file": "assets/line-products/varivas-super-trout-advance/manufacturer.jpg"
+    },
+    {
+      "status": "??",
+      "file": "components/line-pages/berkley-fireline-current.html"
+    },
+    {
+      "status": "??",
+      "file": "components/line-pages/berkley-fluoroshield.html"
+    },
+    {
+      "status": "??",
+      "file": "components/line-pages/berkley-prospec-chrome-braid.html"
+    },
+    {
+      "status": "??",
+      "file": "components/line-pages/berkley-prospec-chrome-monofilament.html"
+    },
+    {
+      "status": "??",
+      "file": "components/line-pages/berkley-prospec-chrome-premium-hollow-braid.html"
+    },
+    {
+      "status": "??",
+      "file": "components/line-pages/berkley-trilene-big-game-braid.html"
+    },
+    {
+      "status": "??",
+      "file": "components/line-pages/berkley-trilene-fluorocarbon-ice.html"
+    },
+    {
+      "status": "??",
+      "file": "components/line-pages/berkley-trilene-micro-ice.html"
+    },
+    {
+      "status": "??",
+      "file": "components/line-pages/berkley-trilene-sensation.html"
+    },
+    {
+      "status": "??",
+      "file": "components/line-pages/fins-icetamer.html"
+    },
+    {
+      "status": "??",
+      "file": "components/line-pages/jerry-brown-line-one-hollow.html"
+    },
+    {
+      "status": "??",
+      "file": "components/line-pages/jerry-brown-standard-braid.html"
+    },
+    {
+      "status": "??",
+      "file": "components/line-pages/momoi-hi-catch-diamond-monofilament.html"
+    },
+    {
+      "status": "??",
+      "file": "components/line-pages/seaguar-tactx.html"
+    },
+    {
+      "status": "??",
+      "file": "components/line-pages/sufix-832-advanced-ice-braid.html"
+    },
+    {
+      "status": "??",
+      "file": "components/line-pages/sunline-big-bait-fc.html"
+    },
+    {
+      "status": "??",
+      "file": "components/line-pages/sunline-fc-ice-premium.html"
+    },
+    {
+      "status": "??",
+      "file": "components/line-pages/sunline-model-fc.html"
+    },
+    {
+      "status": "??",
+      "file": "components/line-pages/tasline-x12-hollow-elite-braid.html"
+    },
+    {
+      "status": "??",
+      "file": "components/line-pages/toray-trout-real-fighter-fluoro.html"
+    },
+    {
+      "status": "??",
+      "file": "components/line-pages/tuf-line-xp.html"
+    },
+    {
+      "status": "??",
+      "file": "components/line-pages/varivas-super-trout-advance-twitch-master-marking.html"
+    },
+    {
+      "status": "??",
+      "file": "components/line-pages/varivas-super-trout-advance.html"
+    },
+    {
+      "status": "??",
+      "file": "examples/line-pages/berkley-fireline-current.html"
+    },
+    {
+      "status": "??",
+      "file": "examples/line-pages/berkley-fluoroshield.html"
+    },
+    {
+      "status": "??",
+      "file": "examples/line-pages/berkley-prospec-chrome-braid.html"
+    },
+    {
+      "status": "??",
+      "file": "examples/line-pages/berkley-prospec-chrome-monofilament.html"
+    },
+    {
+      "status": "??",
+      "file": "examples/line-pages/berkley-prospec-chrome-premium-hollow-braid.html"
+    },
+    {
+      "status": "??",
+      "file": "examples/line-pages/berkley-trilene-big-game-braid.html"
+    },
+    {
+      "status": "??",
+      "file": "examples/line-pages/berkley-trilene-fluorocarbon-ice.html"
+    },
+    {
+      "status": "??",
+      "file": "examples/line-pages/berkley-trilene-micro-ice.html"
+    },
+    {
+      "status": "??",
+      "file": "examples/line-pages/berkley-trilene-sensation.html"
+    },
+    {
+      "status": "??",
+      "file": "examples/line-pages/fins-icetamer.html"
+    },
+    {
+      "status": "??",
+      "file": "examples/line-pages/jerry-brown-line-one-hollow.html"
+    },
+    {
+      "status": "??",
+      "file": "examples/line-pages/jerry-brown-standard-braid.html"
+    },
+    {
+      "status": "??",
+      "file": "examples/line-pages/momoi-hi-catch-diamond-monofilament.html"
+    },
+    {
+      "status": "??",
+      "file": "examples/line-pages/seaguar-tactx.html"
+    },
+    {
+      "status": "??",
+      "file": "examples/line-pages/sufix-832-advanced-ice-braid.html"
+    },
+    {
+      "status": "??",
+      "file": "examples/line-pages/sunline-big-bait-fc.html"
+    },
+    {
+      "status": "??",
+      "file": "examples/line-pages/sunline-fc-ice-premium.html"
+    },
+    {
+      "status": "??",
+      "file": "examples/line-pages/sunline-model-fc.html"
+    },
+    {
+      "status": "??",
+      "file": "examples/line-pages/tasline-x12-hollow-elite-braid.html"
+    },
+    {
+      "status": "??",
+      "file": "examples/line-pages/toray-trout-real-fighter-fluoro.html"
+    },
+    {
+      "status": "??",
+      "file": "examples/line-pages/tuf-line-xp.html"
+    },
+    {
+      "status": "??",
+      "file": "examples/line-pages/varivas-super-trout-advance-twitch-master-marking.html"
+    },
+    {
+      "status": "??",
+      "file": "examples/line-pages/varivas-super-trout-advance.html"
+    },
+    {
+      "status": "??",
+      "file": "generated/line-pages/berkley-fireline-current-squarespace-snippet.html"
+    },
+    {
+      "status": "??",
+      "file": "generated/line-pages/berkley-fluoroshield-squarespace-snippet.html"
+    },
+    {
+      "status": "??",
+      "file": "generated/line-pages/berkley-prospec-chrome-braid-squarespace-snippet.html"
+    },
+    {
+      "status": "??",
+      "file": "generated/line-pages/berkley-prospec-chrome-monofilament-squarespace-snippet.html"
+    },
+    {
+      "status": "??",
+      "file": "generated/line-pages/berkley-prospec-chrome-premium-hollow-braid-squarespace-snippet.html"
+    },
+    {
+      "status": "??",
+      "file": "generated/line-pages/berkley-trilene-big-game-braid-squarespace-snippet.html"
+    },
+    {
+      "status": "??",
+      "file": "generated/line-pages/berkley-trilene-fluorocarbon-ice-squarespace-snippet.html"
+    },
+    {
+      "status": "??",
+      "file": "generated/line-pages/berkley-trilene-micro-ice-squarespace-snippet.html"
+    },
+    {
+      "status": "??",
+      "file": "generated/line-pages/berkley-trilene-sensation-squarespace-snippet.html"
+    },
+    {
+      "status": "??",
+      "file": "generated/line-pages/fins-icetamer-squarespace-snippet.html"
+    },
+    {
+      "status": "??",
+      "file": "generated/line-pages/jerry-brown-line-one-hollow-squarespace-snippet.html"
+    },
+    {
+      "status": "??",
+      "file": "generated/line-pages/jerry-brown-standard-braid-squarespace-snippet.html"
+    },
+    {
+      "status": "??",
+      "file": "generated/line-pages/momoi-hi-catch-diamond-monofilament-squarespace-snippet.html"
+    },
+    {
+      "status": "??",
+      "file": "generated/line-pages/seaguar-tactx-squarespace-snippet.html"
+    },
+    {
+      "status": "??",
+      "file": "generated/line-pages/sufix-832-advanced-ice-braid-squarespace-snippet.html"
+    },
+    {
+      "status": "??",
+      "file": "generated/line-pages/sunline-big-bait-fc-squarespace-snippet.html"
+    },
+    {
+      "status": "??",
+      "file": "generated/line-pages/sunline-fc-ice-premium-squarespace-snippet.html"
+    },
+    {
+      "status": "??",
+      "file": "generated/line-pages/sunline-model-fc-squarespace-snippet.html"
+    },
+    {
+      "status": "??",
+      "file": "generated/line-pages/tasline-x12-hollow-elite-braid-squarespace-snippet.html"
+    },
+    {
+      "status": "??",
+      "file": "generated/line-pages/toray-trout-real-fighter-fluoro-squarespace-snippet.html"
+    },
+    {
+      "status": "??",
+      "file": "generated/line-pages/tuf-line-xp-squarespace-snippet.html"
+    },
+    {
+      "status": "??",
+      "file": "generated/line-pages/varivas-super-trout-advance-squarespace-snippet.html"
+    },
+    {
+      "status": "??",
+      "file": "generated/line-pages/varivas-super-trout-advance-twitch-master-marking-squarespace-snippet.html"
+    },
+    {
+      "status": "??",
+      "file": "previews/line-pages/berkley-fireline-current-hosted.html"
+    },
+    {
+      "status": "??",
+      "file": "previews/line-pages/berkley-fluoroshield-hosted.html"
+    },
+    {
+      "status": "??",
+      "file": "previews/line-pages/berkley-prospec-chrome-braid-hosted.html"
+    },
+    {
+      "status": "??",
+      "file": "previews/line-pages/berkley-prospec-chrome-monofilament-hosted.html"
+    },
+    {
+      "status": "??",
+      "file": "previews/line-pages/berkley-prospec-chrome-premium-hollow-braid-hosted.html"
+    },
+    {
+      "status": "??",
+      "file": "previews/line-pages/berkley-trilene-big-game-braid-hosted.html"
+    },
+    {
+      "status": "??",
+      "file": "previews/line-pages/berkley-trilene-fluorocarbon-ice-hosted.html"
+    },
+    {
+      "status": "??",
+      "file": "previews/line-pages/berkley-trilene-micro-ice-hosted.html"
+    },
+    {
+      "status": "??",
+      "file": "previews/line-pages/berkley-trilene-sensation-hosted.html"
+    },
+    {
+      "status": "??",
+      "file": "previews/line-pages/fins-icetamer-hosted.html"
+    },
+    {
+      "status": "??",
+      "file": "previews/line-pages/jerry-brown-line-one-hollow-hosted.html"
+    },
+    {
+      "status": "??",
+      "file": "previews/line-pages/jerry-brown-standard-braid-hosted.html"
+    },
+    {
+      "status": "??",
+      "file": "previews/line-pages/momoi-hi-catch-diamond-monofilament-hosted.html"
+    },
+    {
+      "status": "??",
+      "file": "previews/line-pages/seaguar-tactx-hosted.html"
+    },
+    {
+      "status": "??",
+      "file": "previews/line-pages/sufix-832-advanced-ice-braid-hosted.html"
+    },
+    {
+      "status": "??",
+      "file": "previews/line-pages/sunline-big-bait-fc-hosted.html"
+    },
+    {
+      "status": "??",
+      "file": "previews/line-pages/sunline-fc-ice-premium-hosted.html"
+    },
+    {
+      "status": "??",
+      "file": "previews/line-pages/sunline-model-fc-hosted.html"
+    },
+    {
+      "status": "??",
+      "file": "previews/line-pages/tasline-x12-hollow-elite-braid-hosted.html"
+    },
+    {
+      "status": "??",
+      "file": "previews/line-pages/toray-trout-real-fighter-fluoro-hosted.html"
+    },
+    {
+      "status": "??",
+      "file": "previews/line-pages/tuf-line-xp-hosted.html"
+    },
+    {
+      "status": "??",
+      "file": "previews/line-pages/varivas-super-trout-advance-hosted.html"
+    },
+    {
+      "status": "??",
+      "file": "previews/line-pages/varivas-super-trout-advance-twitch-master-marking-hosted.html"
+    },
+    {
+      "status": "??",
+      "file": "research/line-pages/berkley-fireline-current.json"
+    },
+    {
+      "status": "??",
+      "file": "research/line-pages/berkley-fluoroshield.json"
+    },
+    {
+      "status": "??",
+      "file": "research/line-pages/berkley-prospec-chrome-braid.json"
+    },
+    {
+      "status": "??",
+      "file": "research/line-pages/berkley-prospec-chrome-monofilament.json"
+    },
+    {
+      "status": "??",
+      "file": "research/line-pages/berkley-prospec-chrome-premium-hollow-braid.json"
+    },
+    {
+      "status": "??",
+      "file": "research/line-pages/berkley-trilene-big-game-braid.json"
+    },
+    {
+      "status": "??",
+      "file": "research/line-pages/berkley-trilene-fluorocarbon-ice.json"
+    },
+    {
+      "status": "??",
+      "file": "research/line-pages/berkley-trilene-micro-ice.json"
+    },
+    {
+      "status": "??",
+      "file": "research/line-pages/berkley-trilene-sensation.json"
+    },
+    {
+      "status": "??",
+      "file": "research/line-pages/fins-icetamer.json"
+    },
+    {
+      "status": "??",
+      "file": "research/line-pages/jerry-brown-line-one-hollow.json"
+    },
+    {
+      "status": "??",
+      "file": "research/line-pages/jerry-brown-standard-braid.json"
+    },
+    {
+      "status": "??",
+      "file": "research/line-pages/momoi-hi-catch-diamond-monofilament.json"
+    },
+    {
+      "status": "??",
+      "file": "research/line-pages/seaguar-tactx.json"
+    },
+    {
+      "status": "??",
+      "file": "research/line-pages/sufix-832-advanced-ice-braid.json"
+    },
+    {
+      "status": "??",
+      "file": "research/line-pages/sufix-performance-ice-braid.json"
+    },
+    {
+      "status": "??",
+      "file": "research/line-pages/sufix-revolve.json"
+    },
+    {
+      "status": "??",
+      "file": "research/line-pages/sunline-big-bait-fc.json"
+    },
+    {
+      "status": "??",
+      "file": "research/line-pages/sunline-fc-ice-premium.json"
+    },
+    {
+      "status": "??",
+      "file": "research/line-pages/sunline-model-fc.json"
+    },
+    {
+      "status": "??",
+      "file": "research/line-pages/tasline-x12-hollow-elite-braid.json"
+    },
+    {
+      "status": "??",
+      "file": "research/line-pages/toray-trout-real-fighter-fluoro.json"
+    },
+    {
+      "status": "??",
+      "file": "research/line-pages/tuf-line-xp.json"
+    },
+    {
+      "status": "??",
+      "file": "research/line-pages/varivas-super-trout-advance-twitch-master-marking.json"
+    },
+    {
+      "status": "??",
+      "file": "research/line-pages/varivas-super-trout-advance.json"
+    },
+    {
+      "status": "??",
+      "file": "research/next-batch-2026-12-10/line-pages-build-results.json"
+    },
+    {
+      "status": "??",
+      "file": "research/next-batch-2026-12-10/line-pages-check-results.json"
+    },
+    {
+      "status": "??",
+      "file": "research/next-batch-2026-12-10/line-pages-existing-sufix-originals.json"
+    },
+    {
+      "status": "??",
+      "file": "research/next-batch-2026-12-10/line-pages-images/decoded-images.json"
+    },
+    {
+      "status": "??",
+      "file": "research/next-batch-2026-12-10/line-pages-images/sheet-1.html"
+    },
+    {
+      "status": "??",
+      "file": "research/next-batch-2026-12-10/line-pages-images/sheet-1.png"
+    },
+    {
+      "status": "??",
+      "file": "research/next-batch-2026-12-10/line-pages-images/sheet-2.html"
+    },
+    {
+      "status": "??",
+      "file": "research/next-batch-2026-12-10/line-pages-images/sheet-2.png"
+    },
+    {
+      "status": "??",
+      "file": "research/next-batch-2026-12-10/line-pages-images/sheet-3.html"
+    },
+    {
+      "status": "??",
+      "file": "research/next-batch-2026-12-10/line-pages-images/sheet-3.png"
+    },
+    {
+      "status": "??",
+      "file": "research/next-batch-2026-12-10/line-pages-launch-settings.json"
+    },
+    {
+      "status": "??",
+      "file": "research/next-batch-2026-12-10/line-pages-manifest.json"
+    },
+    {
+      "status": "??",
+      "file": "research/next-batch-2026-12-10/line-pages-sources/berkley-fireline-current.html"
+    },
+    {
+      "status": "??",
+      "file": "research/next-batch-2026-12-10/line-pages-sources/berkley-fireline-current.product.json"
+    },
+    {
+      "status": "??",
+      "file": "research/next-batch-2026-12-10/line-pages-sources/berkley-fluoroshield.html"
+    },
+    {
+      "status": "??",
+      "file": "research/next-batch-2026-12-10/line-pages-sources/berkley-fluoroshield.product.json"
+    },
+    {
+      "status": "??",
+      "file": "research/next-batch-2026-12-10/line-pages-sources/berkley-prospec-chrome-braid.html"
+    },
+    {
+      "status": "??",
+      "file": "research/next-batch-2026-12-10/line-pages-sources/berkley-prospec-chrome-braid.product.json"
+    },
+    {
+      "status": "??",
+      "file": "research/next-batch-2026-12-10/line-pages-sources/berkley-prospec-chrome-monofilament.html"
+    },
+    {
+      "status": "??",
+      "file": "research/next-batch-2026-12-10/line-pages-sources/berkley-prospec-chrome-monofilament.product.json"
+    },
+    {
+      "status": "??",
+      "file": "research/next-batch-2026-12-10/line-pages-sources/berkley-prospec-chrome-premium-hollow-braid.html"
+    },
+    {
+      "status": "??",
+      "file": "research/next-batch-2026-12-10/line-pages-sources/berkley-prospec-chrome-premium-hollow-braid.product.json"
+    },
+    {
+      "status": "??",
+      "file": "research/next-batch-2026-12-10/line-pages-sources/berkley-trilene-big-game-braid.html"
+    },
+    {
+      "status": "??",
+      "file": "research/next-batch-2026-12-10/line-pages-sources/berkley-trilene-big-game-braid.product.json"
+    },
+    {
+      "status": "??",
+      "file": "research/next-batch-2026-12-10/line-pages-sources/berkley-trilene-fluorocarbon-ice.html"
+    },
+    {
+      "status": "??",
+      "file": "research/next-batch-2026-12-10/line-pages-sources/berkley-trilene-fluorocarbon-ice.product.json"
+    },
+    {
+      "status": "??",
+      "file": "research/next-batch-2026-12-10/line-pages-sources/berkley-trilene-micro-ice.html"
+    },
+    {
+      "status": "??",
+      "file": "research/next-batch-2026-12-10/line-pages-sources/berkley-trilene-micro-ice.product.json"
+    },
+    {
+      "status": "??",
+      "file": "research/next-batch-2026-12-10/line-pages-sources/berkley-trilene-sensation.html"
+    },
+    {
+      "status": "??",
+      "file": "research/next-batch-2026-12-10/line-pages-sources/berkley-trilene-sensation.product.json"
+    },
+    {
+      "status": "??",
+      "file": "research/next-batch-2026-12-10/line-pages-sources/fins-icetamer.html"
+    },
+    {
+      "status": "??",
+      "file": "research/next-batch-2026-12-10/line-pages-sources/fins-icetamer.product.json"
+    },
+    {
+      "status": "??",
+      "file": "research/next-batch-2026-12-10/line-pages-sources/jerry-brown-line-one-hollow.html"
+    },
+    {
+      "status": "??",
+      "file": "research/next-batch-2026-12-10/line-pages-sources/jerry-brown-line-one-hollow.product.json"
+    },
+    {
+      "status": "??",
+      "file": "research/next-batch-2026-12-10/line-pages-sources/jerry-brown-standard-braid.html"
+    },
+    {
+      "status": "??",
+      "file": "research/next-batch-2026-12-10/line-pages-sources/jerry-brown-standard-braid.product.json"
+    },
+    {
+      "status": "??",
+      "file": "research/next-batch-2026-12-10/line-pages-sources/manifest.json"
+    },
+    {
+      "status": "??",
+      "file": "research/next-batch-2026-12-10/line-pages-sources/momoi-hi-catch-diamond-monofilament.html"
+    },
+    {
+      "status": "??",
+      "file": "research/next-batch-2026-12-10/line-pages-sources/seaguar-tactx.html"
+    },
+    {
+      "status": "??",
+      "file": "research/next-batch-2026-12-10/line-pages-sources/seaguar-tactx.product.json"
+    },
+    {
+      "status": "??",
+      "file": "research/next-batch-2026-12-10/line-pages-sources/sufix-832-advanced-ice-braid.html"
+    },
+    {
+      "status": "??",
+      "file": "research/next-batch-2026-12-10/line-pages-sources/sufix-performance-ice-braid.html"
+    },
+    {
+      "status": "??",
+      "file": "research/next-batch-2026-12-10/line-pages-sources/sufix-revolve.html"
+    },
+    {
+      "status": "??",
+      "file": "research/next-batch-2026-12-10/line-pages-sources/sunline-big-bait-fc.html"
+    },
+    {
+      "status": "??",
+      "file": "research/next-batch-2026-12-10/line-pages-sources/sunline-big-bait-fc.product.json"
+    },
+    {
+      "status": "??",
+      "file": "research/next-batch-2026-12-10/line-pages-sources/sunline-fc-ice-premium.html"
+    },
+    {
+      "status": "??",
+      "file": "research/next-batch-2026-12-10/line-pages-sources/sunline-fc-ice-premium.product.json"
+    },
+    {
+      "status": "??",
+      "file": "research/next-batch-2026-12-10/line-pages-sources/sunline-model-fc.html"
+    },
+    {
+      "status": "??",
+      "file": "research/next-batch-2026-12-10/line-pages-sources/sunline-model-fc.product.json"
+    },
+    {
+      "status": "??",
+      "file": "research/next-batch-2026-12-10/line-pages-sources/tasline-x12-hollow-elite-braid.html"
+    },
+    {
+      "status": "??",
+      "file": "research/next-batch-2026-12-10/line-pages-sources/tasline-x12-hollow-elite-braid.product.json"
+    },
+    {
+      "status": "??",
+      "file": "research/next-batch-2026-12-10/line-pages-sources/toray-trout-real-fighter-fluoro.html"
+    },
+    {
+      "status": "??",
+      "file": "research/next-batch-2026-12-10/line-pages-sources/tuf-line-xp.html"
+    },
+    {
+      "status": "??",
+      "file": "research/next-batch-2026-12-10/line-pages-sources/varivas-super-trout-advance-twitch-master-marking.html"
+    },
+    {
+      "status": "??",
+      "file": "research/next-batch-2026-12-10/line-pages-sources/varivas-super-trout-advance.html"
+    },
+    {
+      "status": "??",
+      "file": "scripts/next-batch-2026-12-10/line-pages-build.mjs"
+    },
+    {
+      "status": "??",
+      "file": "scripts/next-batch-2026-12-10/line-pages-check.mjs"
+    },
+    {
+      "status": "??",
+      "file": "scripts/next-batch-2026-12-10/line-pages-editorial.mjs"
+    },
+    {
+      "status": "??",
+      "file": "scripts/next-batch-2026-12-10/line-pages-handoff.mjs"
+    },
+    {
+      "status": "??",
+      "file": "scripts/next-batch-2026-12-10/line-pages-image-review.mjs"
+    },
+    {
+      "status": "??",
+      "file": "scripts/next-batch-2026-12-10/line-pages-sources.mjs"
+    },
+    {
+      "status": "??",
+      "file": "research/next-batch-2026-12-10/line-pages-handoff.json"
+    }
+  ],
+  "publication": {
+    "committed": false,
+    "pushed": false,
+    "deployed": false,
+    "squarespaceChanged": false,
+    "csvExported": false
+  }
+}

@@ -458,7 +458,7 @@
 
     function populateStrengths() {
       fillSelect(el.strength, state.productLines.map(function(line) {
-        return { value: line.id, label: cleanNumber(line.lb, 0) + " lb" };
+        return { value: line.id, label: Number(line.lb) + " lb" };
       }), "Choose strength", state.selectedLine && state.selectedLine.id);
       el.strength.options[0].disabled = true;
     }
@@ -605,7 +605,7 @@
         return Number(a.lb) - Number(b.lb);
       });
       fillSelect(el.backingLb, modelLines.map(function(line) {
-        return { value: line.id, label: cleanNumber(line.lb, 1) + " lb - " + formatDiameter(line) };
+        return { value: line.id, label: Number(line.lb) + " lb - " + formatDiameter(line) };
       }), "Select strength", state.selectedBackingLine && state.selectedBackingLine.id);
       el.backingLb.disabled = state.capacityOnly || !state.backingModel;
     }
@@ -1079,12 +1079,12 @@
       });
       var firstGroup = groups.find(function(group) { return group.lines.length; });
       var summary = '<h3>At your selected strength</h3><p><strong>' + escapeHtml(lineLabel(selected)) + ":</strong> " + formatDiameter(selected) +
-        '</p><p>' + comparable.length + ' other ' + cleanNumber(selected.lb, 0) + ' lb ' + escapeHtml(normalizedType(selected.type)) + ' lines in the database.</p>' +
+        '</p><p>' + comparable.length + ' other ' + Number(selected.lb) + ' lb ' + escapeHtml(normalizedType(selected.type)) + ' lines in the database.</p>' +
         groups.map(function(group) {
           var label = group.lines.length + " " + group.label + " " + (group.lines.length === 1 ? "line" : "lines");
           if (!group.lines.length) return '<p class="rc-diameter-empty">' + label + '</p>';
           return '<details class="rc-diameter-group" data-diameter-group="' + group.key + '"' + (group === firstGroup && group.lines.length <= 6 ? ' open' : '') +
-            '><summary>' + label + '</summary><table class="rc-table rc-diameter-matches"><caption>Other ' + cleanNumber(selected.lb, 0) + ' lb lines ' + group.comparison + ' ' + escapeHtml(lineLabel(selected)) +
+            '><summary>' + label + '</summary><table class="rc-table rc-diameter-matches"><caption>Other ' + Number(selected.lb) + ' lb lines ' + group.comparison + ' ' + escapeHtml(lineLabel(selected)) +
             '</caption><thead><tr><th scope="col">Line</th><th scope="col">Listed diameter</th></tr></thead><tbody>' + group.lines.map(function(line) {
               return '<tr data-comparable-line="' + escapeHtml(line.id) + '"><td>' + escapeHtml(line.brand + " " + line.model + (line.source_scope_label ? " (" + line.source_scope_label + ")" : "")) + '</td><td>' + cleanNumber(line.dia_in, 6) + ' in</td></tr>';
             }).join("") + '</tbody></table></details>';
@@ -1094,7 +1094,7 @@
       var alternatives = nearestAlternatives(selected, 6);
       el.alternatives.innerHTML = alternatives.length ? alternatives.map(function(line) {
         var difference = Math.abs(Number(line.dia_in) - Number(selected.dia_in));
-        return "<tr><td><strong>" + escapeHtml(line.brand + " " + line.model + (line.source_scope_label ? " (" + line.source_scope_label + ")" : "")) + '</strong></td><td class="rc-number">' + cleanNumber(line.lb, 0) + ' lb</td><td class="rc-number">' + cleanNumber(line.dia_in, 6) + ' in</td><td class="rc-number">' + (difference < 1e-10 ? "Same" : difference < 0.00005 ? "Nearly the same" : cleanNumber(difference, 6) + " in") + "</td></tr>";
+        return "<tr><td><strong>" + escapeHtml(line.brand + " " + line.model + (line.source_scope_label ? " (" + line.source_scope_label + ")" : "")) + '</strong></td><td class="rc-number">' + Number(line.lb) + ' lb</td><td class="rc-number">' + cleanNumber(line.dia_in, 6) + ' in</td><td class="rc-number">' + (difference < 1e-10 ? "Same" : difference < 0.00005 ? "Nearly the same" : cleanNumber(difference, 6) + " in") + "</td></tr>";
       }).join("") : '<tr><td colspan="4">No useful same-category diameter matches are available.</td></tr>';
     }
 
@@ -1449,7 +1449,7 @@
       if (reel && reel.id && !reel.manualRating) url.searchParams.set("reel", reel.id);
       if (line && line.id) {
         url.searchParams.set("line", line.id);
-        url.searchParams.set("lb", cleanNumber(line.lb, 1));
+        url.searchParams.set("lb", String(Number(line.lb)));
       }
       if (!(reel && reel.manualRating)) {
         if (positiveNumber(mainYards)) url.searchParams.set("mainYards", cleanNumber(mainYards, 1));
@@ -1462,7 +1462,7 @@
       if (!history || typeof history.replaceState !== "function") return;
       var url = new URL(location.href);
       url.searchParams.set("line", result.line.id);
-      url.searchParams.set("lb", cleanNumber(result.line.lb, 1));
+      url.searchParams.set("lb", String(Number(result.line.lb)));
       if (result.reel.manualRating) {
         url.searchParams.delete("reel");
         url.searchParams.set("reelSource", "manual");
@@ -1566,7 +1566,7 @@
     }
 
     function lineIdentityLabel(line) {
-      return [line && line.brand, line && line.model, line && positiveNumber(line.lb) ? cleanNumber(line.lb, 1) + " lb" : ""].filter(Boolean).join(" ");
+      return [line && line.brand, line && line.model, line && positiveNumber(line.lb) ? Number(line.lb) + " lb" : ""].filter(Boolean).join(" ");
     }
 
     function lineLabel(line) {

@@ -1,0 +1,372 @@
+{
+  "status": "passed",
+  "validationOnly": true,
+  "expectedTotalRows": 53,
+  "validatedRows": 53,
+  "csvFilesModified": false,
+  "sourceSchema": "scripts/line-page-publishing/build-import.mjs",
+  "reportDate": "2026-12-10",
+  "excludedExistingLineUpdates": [
+    "sufix-revolve",
+    "sufix-performance-ice-braid"
+  ],
+  "missing": [],
+  "results": [
+    {
+      "file": "outputs/next-batch-2026-12-10/reels-UPLOAD-30-NEW-REEL-GUIDES-HIDDEN.csv",
+      "rows": 30,
+      "columns": 28,
+      "utf8": true,
+      "bom": false,
+      "bytes": 261082,
+      "sha256": "5d7c07bf8d0214a98ad931437c526840af54880e65911fac34e6de1e3e53e95a",
+      "unchangedAfterValidation": true,
+      "typedRoundTripPassed": true,
+      "exactByteRoundTripPassed": true,
+      "headerAndRowOrderPassed": true,
+      "hidden": true,
+      "blankProductAndVariantIds": true,
+      "uniqueUrlsAndSkus": true,
+      "noExistingGuidesReimported": true,
+      "rowsInOrder": [
+        {
+          "slug": "lew-s-kvd-elite-shallow-spool-300",
+          "sku": "RCE376BF74E5AE9B0E8A",
+          "title": "Lew's KVD Elite Spinning Reel 300 Shallow Line Capacity & Reel Setup Guide",
+          "descriptionSha256": "dc6a4d947961402a9a502b29dd56d39f4447e103363e7ce775a792b57910a86f"
+        },
+        {
+          "slug": "penn-fathom-200-rh-6-6-1",
+          "sku": "RCAD4C987359066D714D",
+          "title": "PENN Fathom Low Profile 200 RH 6.6:1 Line Capacity & Reel Setup Guide",
+          "descriptionSha256": "73eca7d018ee210c07a9d57cc06743813220b0c5cc467d2030b17907f4afcfe1"
+        },
+        {
+          "slug": "penn-fathom-300-lh-7-3-1",
+          "sku": "RC1B66DB66B15A359CF9",
+          "title": "PENN Fathom Low Profile 300 LH 7.3:1 Line Capacity & Reel Setup Guide",
+          "descriptionSha256": "d364bd336d8d29b1b407640e733746a71731d21ced1be9186638721016e88856"
+        },
+        {
+          "slug": "penn-fathom-400-hs-rh-7-6-1",
+          "sku": "RCFE6CDCEECEA8B87A75",
+          "title": "PENN Fathom Low Profile 400 HS RH 7.6:1 Line Capacity & Reel Setup Guide",
+          "descriptionSha256": "672850eb759834f6e9dbfdbb3c1ce64217d2264bd1387db1103b44f60c9879ab"
+        },
+        {
+          "slug": "penn-fathom-400-rh-6-2-1",
+          "sku": "RCA5D7A18B72FDFC19D7",
+          "title": "PENN Fathom Low Profile 400 RH 6.2:1 Line Capacity & Reel Setup Guide",
+          "descriptionSha256": "aa3b1b29382ce221b314050bdfcc0f3165e7b03a789c73df28b6fd1fc9cbb17b"
+        },
+        {
+          "slug": "penn-squall-300-hs-rh-9-2-1",
+          "sku": "RC6F78ADA00B1BCF37F5",
+          "title": "PENN Squall Low Profile 300 HS RH 9.2:1 Line Capacity & Reel Setup Guide",
+          "descriptionSha256": "e67b9e6dc48bb689b308aa045710e2804b581341d695a1eb496f71c99a8a7c8f"
+        },
+        {
+          "slug": "daiwa-21-presso-lt1000s-p",
+          "sku": "RCED03AFBB20C085A3BE",
+          "title": "Daiwa 21 Presso LT1000S-P Line Capacity & Reel Setup Guide",
+          "descriptionSha256": "ca00dfec80119c99c4b8ff031067cf6a404014a348e6e08e93edaa70debd4a7f"
+        },
+        {
+          "slug": "daiwa-21-presso-lt2000ss-p",
+          "sku": "RC9E98C57CD56C2C4555",
+          "title": "Daiwa 21 Presso LT2000SS-P Line Capacity & Reel Setup Guide",
+          "descriptionSha256": "fec13222610d4a5de8fed5ab0503d0f5f594371318d201cf2faf2d63f4aa46ca"
+        },
+        {
+          "slug": "shimano-23-cardiff-xr-c2000s",
+          "sku": "RC8BEDBE2981ECAFF445",
+          "title": "Shimano 23 Cardiff XR C2000S Line Capacity & Reel Setup Guide",
+          "descriptionSha256": "8b6d1296286d175973323615eff9f123ddf9b3feb14f80ee19aaae48debe71c6"
+        },
+        {
+          "slug": "shimano-23-cardiff-xr-c2000shg",
+          "sku": "RC03F9A1052F777F36A5",
+          "title": "Shimano 23 Cardiff XR C2000SHG Line Capacity & Reel Setup Guide",
+          "descriptionSha256": "30aa8fc76ceb1973ad3664498a67099d7381dfe1b8f7f8418f2bc17bbc0de480"
+        },
+        {
+          "slug": "shimano-26-soare-bb-500spg",
+          "sku": "RC41002757A6AC76966F",
+          "title": "Shimano 26 Soare BB 500SPG Line Capacity & Reel Setup Guide",
+          "descriptionSha256": "0682030b442deba9e0377182c7cd2d7fea3201db17e1a85036dd8d0bf5f2e975"
+        },
+        {
+          "slug": "shimano-26-soare-bb-c2000sshg",
+          "sku": "RC2ADE33C781300EAB30",
+          "title": "Shimano 26 Soare BB C2000SSHG Line Capacity & Reel Setup Guide",
+          "descriptionSha256": "9683b400d0b5b8325d5ba51c75ab411d4538f44a1cddf37fe707685b14b2365d"
+        },
+        {
+          "slug": "shimano-26-soare-bb-c2000sspg",
+          "sku": "RC7960B04B483691EAEC",
+          "title": "Shimano 26 Soare BB C2000SSPG Line Capacity & Reel Setup Guide",
+          "descriptionSha256": "8ee3e03f4f695b8b1730612bf933fa0e649b3e3eed0d97cf003f098451c17ab7"
+        },
+        {
+          "slug": "shimano-speedmaster-surf-xt-14000-xtd",
+          "sku": "RC382BCCE7F983C9B290",
+          "title": "Shimano Speedmaster Surf XT 14000XTD Line Capacity & Reel Setup Guide",
+          "descriptionSha256": "0555199354d9f8b166b1b6a3e263ade1da28f848658804cc74a615c30d4a4644"
+        },
+        {
+          "slug": "shimano-ultegra-xr-14000-xsd",
+          "sku": "RC0D4B88F189BA4A99AD",
+          "title": "Shimano Ultegra XR 14000 XSD Line Capacity & Reel Setup Guide",
+          "descriptionSha256": "d5467388a00b98c36bbae7b45dc7e4a47c24c53bf3c2decdef4b2fb361135ac3"
+        },
+        {
+          "slug": "shimano-ultegra-xse-14000",
+          "sku": "RC1141A31999BF1003F3",
+          "title": "Shimano Ultegra XSE 14000 Line Capacity & Reel Setup Guide",
+          "descriptionSha256": "ba54b78e11bc012062330ca39d7817cc859af6a0b9a0b30ac3d990183130d80c"
+        },
+        {
+          "slug": "shimano-ultegra-xtd-5500",
+          "sku": "RC4A4E88E157B7160733",
+          "title": "Shimano Ultegra XTD 5500 Line Capacity & Reel Setup Guide",
+          "descriptionSha256": "da17b042cb0bb847d5ccf2c6345316f1f706ebc228f777935c94eef6a87e35ee"
+        },
+        {
+          "slug": "quantum-accurist-100-rh-7-0-1",
+          "sku": "RC707BC54E5CA3CDDA55",
+          "title": "Quantum Accurist 100 RH 7.0:1 Line Capacity & Reel Setup Guide",
+          "descriptionSha256": "dd6a7c1b6466050d36f13d2ab95b14680358e728ca9dcc2da5ca0953fa647e35"
+        },
+        {
+          "slug": "quantum-accurist-101-lh-7-0-1",
+          "sku": "RC4048D9D5C5E34D5E5F",
+          "title": "Quantum Accurist 101 LH 7.0:1 Line Capacity & Reel Setup Guide",
+          "descriptionSha256": "2ab3701325b16f2d2b190f2bddefcde0240bec80208e8d4fc8c3b000789ed951"
+        },
+        {
+          "slug": "shimano-saragosa-sw-bfc-a-14000xg",
+          "sku": "RC242B2897DA5CDBAB75",
+          "title": "Shimano Saragosa SW BFC A 14000XG Line Capacity & Reel Setup Guide",
+          "descriptionSha256": "f6e0050a76150f6c349a49fe2ba66cec2213aad60f2649095792c75404803060"
+        },
+        {
+          "slug": "daiwa-23-gekkabijin-lt1000s",
+          "sku": "RC2D4E6AE4D583E23B5C",
+          "title": "Daiwa 23 Gekkabijin LT1000S Line Capacity & Reel Setup Guide",
+          "descriptionSha256": "b26b3fcac92866ac489748933d9be45168704482be8ce50c9fd253c7eeeb45ee"
+        },
+        {
+          "slug": "daiwa-23-gekkabijin-lt2000s",
+          "sku": "RC389CC01FE7DDE362D3",
+          "title": "Daiwa 23 Gekkabijin LT2000S Line Capacity & Reel Setup Guide",
+          "descriptionSha256": "45795715a673bf2b3ff1eb221e9892934c12b4fcb145a2dac8d703e8bf1a76dc"
+        },
+        {
+          "slug": "daiwa-23-gekkabijin-lt2000s-h",
+          "sku": "RCF2A0D2BCB1A05CBDC1",
+          "title": "Daiwa 23 Gekkabijin LT2000S-H Line Capacity & Reel Setup Guide",
+          "descriptionSha256": "44277c59ab459793fe146911bd688835c3101baf12e46db0044871e112488710"
+        },
+        {
+          "slug": "daiwa-24-gekkabijin-x-lt1000s-p",
+          "sku": "RC2BAECDB67E1B10ED7F",
+          "title": "Daiwa 24 Gekkabijin X LT1000S-P Line Capacity & Reel Setup Guide",
+          "descriptionSha256": "5042ef834af6a6723deb684fadac47fc69265fc1bea67d7143929311aea27c34"
+        },
+        {
+          "slug": "daiwa-24-gekkabijin-x-lt2000s",
+          "sku": "RCE77FA7415D24905991",
+          "title": "Daiwa 24 Gekkabijin X LT2000S Line Capacity & Reel Setup Guide",
+          "descriptionSha256": "5c22fa64b273f2a801fd3e8eb3e04b84e44a9d461082400d40cde59420fd7fb8"
+        },
+        {
+          "slug": "daiwa-24-gekkabijin-x-lt2000s-p",
+          "sku": "RC3321DDA42321F688C2",
+          "title": "Daiwa 24 Gekkabijin X LT2000S-P Line Capacity & Reel Setup Guide",
+          "descriptionSha256": "40b21f2ff942141ec2666a361a241992f5e549294cf6b41fd852ddda1557d7de"
+        },
+        {
+          "slug": "shimano-25-soare-xr-500spg",
+          "sku": "RC9BC4534193FC573681",
+          "title": "Shimano 25 Soare XR 500SPG Line Capacity & Reel Setup Guide",
+          "descriptionSha256": "96f4530e663c34d5cafdb2fdb88f6ed4f0d883a76cf998cbd6a939bf02e41672"
+        },
+        {
+          "slug": "shimano-25-soare-xr-c2000sshg",
+          "sku": "RCC130538C3EA92C13BD",
+          "title": "Shimano 25 Soare XR C2000SSHG Line Capacity & Reel Setup Guide",
+          "descriptionSha256": "0d5f4244a57b496d1e1aa23783ffea4641bb0bd52385c9fb416f96ecab7ed6d7"
+        },
+        {
+          "slug": "shimano-25-soare-xr-c2000sspg",
+          "sku": "RCDDB37A4CADE00684AF",
+          "title": "Shimano 25 Soare XR C2000SSPG Line Capacity & Reel Setup Guide",
+          "descriptionSha256": "652509066bd7d3ddc8faf2d465694989a9f4653b9098db12661a3a4ce7bf4095"
+        },
+        {
+          "slug": "shimano-25-soare-xr-c2500shg",
+          "sku": "RCC485F2446681AF1DB7",
+          "title": "Shimano 25 Soare XR C2500SHG Line Capacity & Reel Setup Guide",
+          "descriptionSha256": "807999d643e6a46c41b3729e4bc26e2ac777a9dbd22d5b4a79e5d46f788e97f4"
+        }
+      ]
+    },
+    {
+      "file": "generated/line-pages/UPLOAD-THIS-23-new-line-guides.csv",
+      "rows": 23,
+      "columns": 28,
+      "utf8": true,
+      "bom": false,
+      "bytes": 797002,
+      "sha256": "658fbe5382a7bef1bde968c4e284d2a136af19db6036517ee8b0cbcb308e4be3",
+      "unchangedAfterValidation": true,
+      "typedRoundTripPassed": true,
+      "exactByteRoundTripPassed": true,
+      "headerAndRowOrderPassed": true,
+      "hidden": true,
+      "blankProductAndVariantIds": true,
+      "uniqueUrlsAndSkus": true,
+      "noExistingGuidesReimported": true,
+      "rowsInOrder": [
+        {
+          "slug": "berkley-fireline-current-diameter-capacity-guide",
+          "sku": "RCLD237421DFFF2CA887",
+          "title": "Berkley FireLine",
+          "descriptionSha256": "abac49a433b809fc281ae3051f724e49c0358001c8dd29ec34826964d6c3bbf9"
+        },
+        {
+          "slug": "berkley-fluoroshield-diameter-capacity-guide",
+          "sku": "RCL7AE1298B1C4CCDCFE",
+          "title": "Berkley FluoroShield",
+          "descriptionSha256": "1377e0ff12e0cc52f2f9ec821e1d3a270d347f0a5f998cf234b567e323e384f6"
+        },
+        {
+          "slug": "berkley-prospec-chrome-braid-diameter-capacity-guide",
+          "sku": "RCL49179613DE52EFC8D",
+          "title": "Berkley ProSpec Chrome Braid",
+          "descriptionSha256": "a3184a2ad4144e789351996330ed01bec844d75960c6a78db663edb5b069a461"
+        },
+        {
+          "slug": "berkley-prospec-chrome-monofilament-diameter-capacity-guide",
+          "sku": "RCLFDE70B239E82E3315",
+          "title": "Berkley ProSpec Chrome Monofilament",
+          "descriptionSha256": "dc8e0ff904398139f866f2f12bc2e31f6b6b8e2c1a9462e8f8f2c69031f831c5"
+        },
+        {
+          "slug": "berkley-prospec-chrome-premium-hollow-braid-diameter-capacity-guide",
+          "sku": "RCL2CB0F9C7EB8CAA898",
+          "title": "Berkley ProSpec Chrome Premium Hollow Braid",
+          "descriptionSha256": "c754c8137b673f9a2350676e75c311afe3e4afe77a6fa540166df401ff12b841"
+        },
+        {
+          "slug": "berkley-trilene-big-game-braid-diameter-capacity-guide",
+          "sku": "RCL401E34293E128E017",
+          "title": "Berkley Trilene Big Game Braid",
+          "descriptionSha256": "7b9822fe4385085f8c978075bddcd390236c5a43bcbf87c3908bb9931cb3f656"
+        },
+        {
+          "slug": "berkley-trilene-sensation-diameter-capacity-guide",
+          "sku": "RCL03C7F1311BC333C76",
+          "title": "Berkley Trilene Sensation",
+          "descriptionSha256": "5336376271358227b18c50bcde9d2d949759e76dccc2ea5559e0109297139af9"
+        },
+        {
+          "slug": "fins-icetamer-diameter-capacity-guide",
+          "sku": "RCL6FB7F8522001CC5C0",
+          "title": "FINS Icetamer",
+          "descriptionSha256": "b47000d62478081171698f1edb82dcc0943e7785f4d68748c6971b9121239dee"
+        },
+        {
+          "slug": "jerry-brown-line-one-hollow-diameter-capacity-guide",
+          "sku": "RCLB8E863062529FCBE2",
+          "title": "Jerry Brown Line One Hollow",
+          "descriptionSha256": "340d8ce2f32685d08583268f5672fe112dfeb09c1e659d0b1f02f04abe71f3d9"
+        },
+        {
+          "slug": "jerry-brown-standard-braid-diameter-capacity-guide",
+          "sku": "RCL465A3B0C397B15EAF",
+          "title": "Jerry Brown Standard Braided Fishing Line",
+          "descriptionSha256": "29f24a697a7ef09def7f7c0f10a0891974a8ba257bb97827f5edae51debb76a1"
+        },
+        {
+          "slug": "momoi-hi-catch-diamond-monofilament-diameter-capacity-guide",
+          "sku": "RCLAE529E9C4ACFBEC0B",
+          "title": "Momoi Hi-Catch Diamond Monofilament",
+          "descriptionSha256": "397fdf0e0561665a36eae70468593b76b362d22606c88978429bce5d6f5a0a95"
+        },
+        {
+          "slug": "sunline-big-bait-fc-diameter-capacity-guide",
+          "sku": "RCLB5B993B3E93664887",
+          "title": "Sunline Big Bait FC",
+          "descriptionSha256": "ef122fbf94fe88bfacb9f099c31420022e01199c136aae381bb74beb6981c6a9"
+        },
+        {
+          "slug": "sunline-fc-ice-premium-diameter-capacity-guide",
+          "sku": "RCLDF24372CA485FCB6E",
+          "title": "Sunline FC Ice Premium",
+          "descriptionSha256": "1feaf86a1188f01d57e0cba6354d8c2df9fe086381937238c9e0ecd5022a4775"
+        },
+        {
+          "slug": "sunline-model-fc-diameter-capacity-guide",
+          "sku": "RCL65A384000959C3744",
+          "title": "Sunline Model FC",
+          "descriptionSha256": "fdd8a37c04517f87b61ad22fca37a94dcd6865eff80ce5f8d3f849cedbe3b0e1"
+        },
+        {
+          "slug": "tasline-x12-hollow-elite-braid-diameter-capacity-guide",
+          "sku": "RCL6A380E5F69F4DDEBD",
+          "title": "Tasline X12 Hollow Elite Braid",
+          "descriptionSha256": "88b20b666043f64f82e545c14a7515af9753586223197aa9d30efe69553639cf"
+        },
+        {
+          "slug": "tuf-line-xp-diameter-capacity-guide",
+          "sku": "RCLA5BD66F54D8A74D6C",
+          "title": "TUF-Line XP Braided Line",
+          "descriptionSha256": "caa4e675225fd44f765e028b6dd4b095fb7328861645056385d07c25c5527755"
+        },
+        {
+          "slug": "varivas-super-trout-advance-diameter-capacity-guide",
+          "sku": "RCLD833DA597FA6AB57F",
+          "title": "VARIVAS Super Trout Advance",
+          "descriptionSha256": "7f59df68c89d0825147156ac0be4897abecb2bb1bd433425c9a74b3864f60697"
+        },
+        {
+          "slug": "varivas-super-trout-advance-twitch-master-marking-diameter-capacity-guide",
+          "sku": "RCL4F7D9E9A3996F2A34",
+          "title": "VARIVAS Super Trout Advance Twitch Master Marking",
+          "descriptionSha256": "3dc4fe981d3287f272793cba46f7c7dd3fa72fdf8212d7a1d9e122a76dd615db"
+        },
+        {
+          "slug": "berkley-trilene-fluorocarbon-ice-diameter-capacity-guide",
+          "sku": "RCL16AF7F94BC877D7ED",
+          "title": "Berkley Trilene 100% Fluorocarbon Ice",
+          "descriptionSha256": "b3373e2cdad877d52bb627e13673eb6fe9ce59ec98fd1aab424c339639ed337d"
+        },
+        {
+          "slug": "berkley-trilene-micro-ice-diameter-capacity-guide",
+          "sku": "RCL8BB5EEBF976409A5B",
+          "title": "Berkley Trilene Micro Ice",
+          "descriptionSha256": "e39f62e1e43710b81df35b33554c2a7bc2aa85e525953ede478b7944936cb67b"
+        },
+        {
+          "slug": "seaguar-tactx-diameter-capacity-guide",
+          "sku": "RCL0BAD7C55268C88407",
+          "title": "Seaguar TactX",
+          "descriptionSha256": "cdfc39986825bb903f50308a783eba055ba1beb4154e503a0b21ebdef5e25e2f"
+        },
+        {
+          "slug": "sufix-832-advanced-ice-braid-diameter-capacity-guide",
+          "sku": "RCL356C83C803BF8017E",
+          "title": "Sufix 832 Advanced Ice Braid",
+          "descriptionSha256": "8293054e7f411c9cb55ea9effe07eace01a149835418d40128a2b2ab7d18267a"
+        },
+        {
+          "slug": "toray-trout-real-fighter-fluoro-diameter-capacity-guide",
+          "sku": "RCL6A9B79F2B5F66F224",
+          "title": "Toray Trout Real Fighter Fluoro",
+          "descriptionSha256": "bf92247ce67b15fab9a60c60dd7ddf1e5540f2a2b9895f60a1333bcce38c98cf"
+        }
+      ]
+    }
+  ]
+}

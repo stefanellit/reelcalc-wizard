@@ -1,0 +1,900 @@
+{
+  "id": "berkley-prospec-chrome-premium-hollow-braid",
+  "status": "source-reviewed; parent browser QA and publication approval pending",
+  "sourceCheckedAt": "2026-12-10",
+  "product": {
+    "presentation": "gold",
+    "role": "mainline",
+    "brand": "Berkley",
+    "model": "ProSpec Chrome Premium Hollow Braid",
+    "lineType": "Braid",
+    "slug": "berkley-prospec-chrome-premium-hollow-braid-diameter-capacity-guide",
+    "h1": "Berkley ProSpec Chrome Premium Hollow Braid",
+    "shortName": "ProSpec Premium Hollow",
+    "seoTitle": "Berkley ProSpec Premium Hollow Diameter & Capacity | ReelCalc",
+    "metaDescription": "Compare Berkley ProSpec Premium Hollow diameters and verified packages by strength. Plan conventional reel fills, braid backing and topshots.",
+    "construction": "12- or 16-carrier hollow-core braid; count by strength not verified",
+    "quickSummary": "ProSpec Chrome Premium Hollow Braid is built for offshore systems with spliced topshots and wind-on connections. This chart covers the verified Cabo White 80 through 200 lb sizes. Plan the topshot and braid reserve together; the 200 lb size has 500- and 1,500-yard packages, not the 3,000-yard option shown for lighter strengths.",
+    "suitabilityTitle": "Match the hollow line and the connection",
+    "suitabilitySummary": "Use this family for a conventional offshore setup that specifically calls for hollow braid. A splice depends on the actual braid, topshot and rigging method, not just their rated strengths. Manufacturer diameter gives a starting estimate, but compression and spooling tension still affect the final fill.",
+    "strengthGuide": [
+      "Choose among 80, 100, 130, 180 and 200 lb only after considering the rod, drag and intended connection. There is a verified 180 lb row; it should not be relabeled 150 or 200 lb.",
+      "This hollow line is substantially different in listed diameter from solid ProSpec Chrome Braid. Keep the exact family selected when planning capacity.",
+      "The chart is for Cabo White. Package options and manufacturer claims for another ProSpec family do not establish a match."
+    ],
+    "spoolingGuide": [
+      {
+        "title": "Carrier count varies within the family",
+        "text": "Berkley lists 12- or 16-carrier construction. The reviewed source does not assign one count to each strength, so this guide does not guess which applies to a particular row."
+      },
+      {
+        "title": "Check the 200 lb package",
+        "text": "The verified 3,000-yard option stops at 180 lb; use the separate 200 lb package list."
+      },
+      {
+        "title": "Plan both parts of the line system",
+        "text": "Allow space for the working topshot and connection, not just the braid underneath. Use compatible tackle and verify the completed fill before cutting line.",
+        "url": "https://www.reelcalc.com/blog/best-line-setup-for-conventional-reels",
+        "linkText": "Read the conventional line and topshot guide"
+      },
+      {
+        "title": "Check fill before buying bulk",
+        "text": "Hollow-core braid capacity is estimated using the manufacturer's published diameter. Actual capacity may vary with braid construction, spooling tension and compression. Confirm final spool fill before cutting line or purchasing bulk quantities."
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Can I use the solid ProSpec diameter?",
+        "answer": "No. Premium Hollow Braid is a separate construction with its own printed diameters. Selecting the solid family would produce a different estimate."
+      },
+      {
+        "question": "Does a splice guarantee full rated strength?",
+        "answer": "No claim is made here about the strength of your finished connection. Follow compatible manufacturer rigging instructions and have unfamiliar offshore connections checked before fishing."
+      }
+    ],
+    "chartNote": "U.S.. The manufacturer publishes inches; the millimeter values are labeled unit conversions. Only reviewed strength-and-package combinations are included; unlisted combinations are not inferred.",
+    "chartCaption": "Manufacturer diameter specifications and verified package lengths; availability may change.",
+    "convertedMm": true,
+    "convertedInches": false,
+    "sourceNote": "Specifications checked December 10, 2026. 80/100/130/180 lb: 500, 1,500, 3,000 yd; 200 lb: 500, 1,500 yd only. Cabo White; 14 actual variants. Already in Dec. 10 catalog; guide only. Preserve hollow-core warnings, shopping holds, calibration_eligible:false and recommendation_eligible:false.",
+    "reviewNote": "This is a specification-based offshore setup guide, not a ReelCalc hands-on performance or filled-spool test.",
+    "defaultLineId": "berkley-prospec-chrome-premium-hollow-braid-80",
+    "defaultMode": "capacity",
+    "defaultSpoolYards": null,
+    "defaultReelType": "conventional",
+    "defaultBackingLineId": null,
+    "excludedLineIds": [],
+    "localImagePath": "assets/line-products/berkley-prospec-chrome-premium-hollow-braid/manufacturer.jpg",
+    "imageUrl": "https://cdn.shopify.com/s/files/1/0331/1799/5147/files/Berkley_ProSpecChromeHollowBraid_Economy_White_alt1.jpg?v=1713987854",
+    "imageAlt": "Berkley ProSpec Chrome Premium Hollow Braid manufacturer product photograph; representative package",
+    "imageCaption": "Manufacturer product image. The pictured strength, color or length does not represent every option in the chart.",
+    "sources": [
+      {
+        "label": "Berkley ProSpec Chrome Premium Hollow Braid: manufacturer specifications",
+        "url": "https://www.berkley-fishing.com/products/prospec-chrome-premium-hollow-braid-1310261",
+        "note": "Exact family, published physical diameters and strength-specific package evidence."
+      }
+    ],
+    "exampleSetups": [],
+    "verifiedLineIds": [
+      "berkley-prospec-chrome-premium-hollow-braid-80",
+      "berkley-prospec-chrome-premium-hollow-braid-100",
+      "berkley-prospec-chrome-premium-hollow-braid-130",
+      "berkley-prospec-chrome-premium-hollow-braid-180",
+      "berkley-prospec-chrome-premium-hollow-braid-200"
+    ],
+    "relatedReels": [
+      {
+        "reelId": "penn-international-visx-50-int50visx",
+        "label": "PENN International VISX 50",
+        "url": "https://www.reelcalc.com/reel-pages/p/penn-international-visx-50",
+        "verification": "data/reel-pages.json verifiedLive=true; exact-model reference, not a tested line pairing."
+      },
+      {
+        "reelId": "shimano-tiagra-50wa-ti50wa",
+        "label": "Shimano Tiagra 50WA",
+        "url": "https://www.reelcalc.com/reel-pages/p/shimano-tiagra-50wa",
+        "verification": "data/reel-pages.json verifiedLive=true; exact-model reference, not a tested line pairing."
+      },
+      {
+        "reelId": "okuma-makaira-lever-drag-20ii-mk-20ii",
+        "label": "Okuma Makaira Lever Drag 20II",
+        "url": "https://www.reelcalc.com/reel-pages/p/okuma-makaira-lever-drag-20ii",
+        "verification": "data/reel-pages.json verifiedLive=true; exact-model reference, not a tested line pairing."
+      }
+    ],
+    "nativeGuide": {
+      "schemaVersion": 1,
+      "authoringSource": "scripts/next-batch-2026-12-10/line-pages-editorial.mjs",
+      "renderer": "scripts/next-batch-2026-12-10/line-pages-build.mjs",
+      "useCase": "hollow",
+      "printedDiameterPrecision": true,
+      "verifiedPackages": true,
+      "automaticQuantityRecommendation": false,
+      "manufacturerMeasurementOnly": true,
+      "noLabMatchClaim": true
+    },
+    "offshore": {
+      "familyId": "berkley-prospec-chrome-premium-hollow-braid",
+      "scope": "U.S.; exact hollow-core family",
+      "verifiedLineIds": [
+        "berkley-prospec-chrome-premium-hollow-braid-80",
+        "berkley-prospec-chrome-premium-hollow-braid-100",
+        "berkley-prospec-chrome-premium-hollow-braid-130",
+        "berkley-prospec-chrome-premium-hollow-braid-180",
+        "berkley-prospec-chrome-premium-hollow-braid-200"
+      ],
+      "relatedReels": [
+        {
+          "reelId": "penn-international-visx-50-int50visx",
+          "label": "PENN International VISX 50",
+          "url": "https://www.reelcalc.com/reel-pages/p/penn-international-visx-50",
+          "verification": "data/reel-pages.json verifiedLive=true; exact-model reference, not a tested line pairing."
+        },
+        {
+          "reelId": "shimano-tiagra-50wa-ti50wa",
+          "label": "Shimano Tiagra 50WA",
+          "url": "https://www.reelcalc.com/reel-pages/p/shimano-tiagra-50wa",
+          "verification": "data/reel-pages.json verifiedLive=true; exact-model reference, not a tested line pairing."
+        },
+        {
+          "reelId": "okuma-makaira-lever-drag-20ii-mk-20ii",
+          "label": "Okuma Makaira Lever Drag 20II",
+          "url": "https://www.reelcalc.com/reel-pages/p/okuma-makaira-lever-drag-20ii",
+          "verification": "data/reel-pages.json verifiedLive=true; exact-model reference, not a tested line pairing."
+        }
+      ],
+      "article": {
+        "label": "Best Line Setup for Conventional Reels: Braid, Mono and Topshots",
+        "url": "https://www.reelcalc.com/blog/best-line-setup-for-conventional-reels",
+        "publishedDate": "2026-12-07",
+        "verification": "Previously verified published article; existing offshore guide destination retained."
+      },
+      "packageSelection": "explicit-user-selection-only",
+      "automaticBulkQuantity": false,
+      "rowEvidence": [
+        {
+          "file": "research/offshore-hollow-core-2026-12-10/assigned/diamond-additional.json",
+          "sha256": "4ab7feee88bf037ea5425cb0114e781201647b46129074083482d4953777a916"
+        }
+      ],
+      "calculatorContract": {
+        "engine": "js/line-page-engine.js",
+        "core": "js/calculator-core.js",
+        "warning": "ReelCalcCore.hollowCoreWarning(line)",
+        "defaultLineIsRecommendation": false
+      }
+    }
+  },
+  "verifiedRows": [
+    {
+      "id": "berkley-prospec-chrome-premium-hollow-braid-80",
+      "brand": "Berkley",
+      "model": "ProSpec Chrome Premium Hollow Braid",
+      "lb": 80,
+      "dia_in": 0.022,
+      "dia_mm": 0.5588,
+      "published_diameter": {
+        "inches": "0.022",
+        "millimeters": null
+      },
+      "diameter_unit_conversion": {
+        "source_unit": "in",
+        "derived_unit": "mm",
+        "factor": 25.4,
+        "note": "Exact unit conversion for runtime; not an additional published specification."
+      },
+      "source_scope_label": "Cabo White; hollow-core",
+      "source_note": "12/16-carrier hollow product as described by manufacturer; not ProSpec Chrome Braid, Premium Saltwater Braid, or Chrome Monofilament. Published inch diameter is directly keyed to each variant. No millimeter value was printed in these captured variant specifications. Selectable page can show -- before variant selection; that placeholder is not used instead of exact manufacturer variant metadata. Manufacturer numeric diameter, not independently measured. Printed units and exact package evidence retained; no PE conversion. Listed packages do not guarantee stock.",
+      "construction_note": "Manufacturer describes 12- or 16-carrier construction without a verified strength-by-strength mapping; no exact carrier count assigned.",
+      "search_text": "Berkley ProSpec Chrome Premium Hollow Braid hollow core 80 lb Cabo White",
+      "product_source_url": "https://www.berkley-fishing.com/products/prospec-chrome-premium-hollow-braid-1310261",
+      "diameter_source_url": "https://www.berkley-fishing.com/products/prospec-chrome-premium-hollow-braid-1310261",
+      "product_image_url": "https://cdn.shopify.com/s/files/1/0331/1799/5147/files/Berkley_ProSpecChromeHollowBraid_Economy_White_alt1.jpg?v=1713987854",
+      "evidence_review": {
+        "file": "research/offshore-hollow-core-2026-12-10/assigned/diamond-additional.json",
+        "row_id": "berkley-prospec-chrome-premium-hollow-braid-80"
+      },
+      "retail_packages": [
+        {
+          "yards": 500,
+          "color": "Cabo White",
+          "sku": "1546865",
+          "variant_id": "42291206357131",
+          "source_url": "https://www.berkley-fishing.com/products/prospec-chrome-premium-hollow-braid-1310261?variant=42291206357131",
+          "published_length": "500 yd",
+          "source_length_unit": "yd"
+        },
+        {
+          "yards": 1500,
+          "color": "Cabo White",
+          "sku": "1546870",
+          "variant_id": "42291206586507",
+          "source_url": "https://www.berkley-fishing.com/products/prospec-chrome-premium-hollow-braid-1310261?variant=42291206586507",
+          "published_length": "1500 yd",
+          "source_length_unit": "yd"
+        },
+        {
+          "yards": 3000,
+          "color": "Cabo White",
+          "sku": "1546875",
+          "variant_id": "42291206783115",
+          "source_url": "https://www.berkley-fishing.com/products/prospec-chrome-premium-hollow-braid-1310261?variant=42291206783115",
+          "published_length": "3000 yd",
+          "source_length_unit": "yd"
+        }
+      ],
+      "spool_sizes_yd": [
+        500,
+        1500,
+        3000
+      ],
+      "type": "Braid",
+      "role": "mainline",
+      "construction": "hollow-core",
+      "diameter_basis": "published-inches",
+      "diameter_source": "manufacturer",
+      "recommendation_eligible": false,
+      "calibration_eligible": false,
+      "retail_spools_verified": true
+    },
+    {
+      "id": "berkley-prospec-chrome-premium-hollow-braid-100",
+      "brand": "Berkley",
+      "model": "ProSpec Chrome Premium Hollow Braid",
+      "lb": 100,
+      "dia_in": 0.027,
+      "dia_mm": 0.6858,
+      "published_diameter": {
+        "inches": "0.027",
+        "millimeters": null
+      },
+      "diameter_unit_conversion": {
+        "source_unit": "in",
+        "derived_unit": "mm",
+        "factor": 25.4,
+        "note": "Exact unit conversion for runtime; not an additional published specification."
+      },
+      "source_scope_label": "Cabo White; hollow-core",
+      "source_note": "12/16-carrier hollow product as described by manufacturer; not ProSpec Chrome Braid, Premium Saltwater Braid, or Chrome Monofilament. Published inch diameter is directly keyed to each variant. No millimeter value was printed in these captured variant specifications. Selectable page can show -- before variant selection; that placeholder is not used instead of exact manufacturer variant metadata. Manufacturer numeric diameter, not independently measured. Printed units and exact package evidence retained; no PE conversion. Listed packages do not guarantee stock.",
+      "construction_note": "Manufacturer describes 12- or 16-carrier construction without a verified strength-by-strength mapping; no exact carrier count assigned.",
+      "search_text": "Berkley ProSpec Chrome Premium Hollow Braid hollow core 100 lb Cabo White",
+      "product_source_url": "https://www.berkley-fishing.com/products/prospec-chrome-premium-hollow-braid-1310261",
+      "diameter_source_url": "https://www.berkley-fishing.com/products/prospec-chrome-premium-hollow-braid-1310261",
+      "product_image_url": "https://cdn.shopify.com/s/files/1/0331/1799/5147/files/Berkley_ProSpecChromeHollowBraid_Economy_White_alt1.jpg?v=1713987854",
+      "evidence_review": {
+        "file": "research/offshore-hollow-core-2026-12-10/assigned/diamond-additional.json",
+        "row_id": "berkley-prospec-chrome-premium-hollow-braid-100"
+      },
+      "retail_packages": [
+        {
+          "yards": 500,
+          "color": "Cabo White",
+          "sku": "1546866",
+          "variant_id": "42291206389899",
+          "source_url": "https://www.berkley-fishing.com/products/prospec-chrome-premium-hollow-braid-1310261?variant=42291206389899",
+          "published_length": "500 yd",
+          "source_length_unit": "yd"
+        },
+        {
+          "yards": 1500,
+          "color": "Cabo White",
+          "sku": "1546871",
+          "variant_id": "42291206619275",
+          "source_url": "https://www.berkley-fishing.com/products/prospec-chrome-premium-hollow-braid-1310261?variant=42291206619275",
+          "published_length": "1500 yd",
+          "source_length_unit": "yd"
+        },
+        {
+          "yards": 3000,
+          "color": "Cabo White",
+          "sku": "1546876",
+          "variant_id": "42291206815883",
+          "source_url": "https://www.berkley-fishing.com/products/prospec-chrome-premium-hollow-braid-1310261?variant=42291206815883",
+          "published_length": "3000 yd",
+          "source_length_unit": "yd"
+        }
+      ],
+      "spool_sizes_yd": [
+        500,
+        1500,
+        3000
+      ],
+      "type": "Braid",
+      "role": "mainline",
+      "construction": "hollow-core",
+      "diameter_basis": "published-inches",
+      "diameter_source": "manufacturer",
+      "recommendation_eligible": false,
+      "calibration_eligible": false,
+      "retail_spools_verified": true
+    },
+    {
+      "id": "berkley-prospec-chrome-premium-hollow-braid-130",
+      "brand": "Berkley",
+      "model": "ProSpec Chrome Premium Hollow Braid",
+      "lb": 130,
+      "dia_in": 0.032,
+      "dia_mm": 0.8128,
+      "published_diameter": {
+        "inches": "0.032",
+        "millimeters": null
+      },
+      "diameter_unit_conversion": {
+        "source_unit": "in",
+        "derived_unit": "mm",
+        "factor": 25.4,
+        "note": "Exact unit conversion for runtime; not an additional published specification."
+      },
+      "source_scope_label": "Cabo White; hollow-core",
+      "source_note": "12/16-carrier hollow product as described by manufacturer; not ProSpec Chrome Braid, Premium Saltwater Braid, or Chrome Monofilament. Published inch diameter is directly keyed to each variant. No millimeter value was printed in these captured variant specifications. Selectable page can show -- before variant selection; that placeholder is not used instead of exact manufacturer variant metadata. Manufacturer numeric diameter, not independently measured. Printed units and exact package evidence retained; no PE conversion. Listed packages do not guarantee stock.",
+      "construction_note": "Manufacturer describes 12- or 16-carrier construction without a verified strength-by-strength mapping; no exact carrier count assigned.",
+      "search_text": "Berkley ProSpec Chrome Premium Hollow Braid hollow core 130 lb Cabo White",
+      "product_source_url": "https://www.berkley-fishing.com/products/prospec-chrome-premium-hollow-braid-1310261",
+      "diameter_source_url": "https://www.berkley-fishing.com/products/prospec-chrome-premium-hollow-braid-1310261",
+      "product_image_url": "https://cdn.shopify.com/s/files/1/0331/1799/5147/files/Berkley_ProSpecChromeHollowBraid_BulkSmall_White_alt1.jpg?v=1713987860",
+      "evidence_review": {
+        "file": "research/offshore-hollow-core-2026-12-10/assigned/diamond-additional.json",
+        "row_id": "berkley-prospec-chrome-premium-hollow-braid-130"
+      },
+      "retail_packages": [
+        {
+          "yards": 500,
+          "color": "Cabo White",
+          "sku": "1546867",
+          "variant_id": "42291206455435",
+          "source_url": "https://www.berkley-fishing.com/products/prospec-chrome-premium-hollow-braid-1310261?variant=42291206455435",
+          "published_length": "500 yd",
+          "source_length_unit": "yd"
+        },
+        {
+          "yards": 1500,
+          "color": "Cabo White",
+          "sku": "1546872",
+          "variant_id": "42291206652043",
+          "source_url": "https://www.berkley-fishing.com/products/prospec-chrome-premium-hollow-braid-1310261?variant=42291206652043",
+          "published_length": "1500 yd",
+          "source_length_unit": "yd"
+        },
+        {
+          "yards": 3000,
+          "color": "Cabo White",
+          "sku": "1546877",
+          "variant_id": "42291206848651",
+          "source_url": "https://www.berkley-fishing.com/products/prospec-chrome-premium-hollow-braid-1310261?variant=42291206848651",
+          "published_length": "3000 yd",
+          "source_length_unit": "yd"
+        }
+      ],
+      "spool_sizes_yd": [
+        500,
+        1500,
+        3000
+      ],
+      "type": "Braid",
+      "role": "mainline",
+      "construction": "hollow-core",
+      "diameter_basis": "published-inches",
+      "diameter_source": "manufacturer",
+      "recommendation_eligible": false,
+      "calibration_eligible": false,
+      "retail_spools_verified": true
+    },
+    {
+      "id": "berkley-prospec-chrome-premium-hollow-braid-180",
+      "brand": "Berkley",
+      "model": "ProSpec Chrome Premium Hollow Braid",
+      "lb": 180,
+      "dia_in": 0.036,
+      "dia_mm": 0.9143999999999999,
+      "published_diameter": {
+        "inches": "0.036",
+        "millimeters": null
+      },
+      "diameter_unit_conversion": {
+        "source_unit": "in",
+        "derived_unit": "mm",
+        "factor": 25.4,
+        "note": "Exact unit conversion for runtime; not an additional published specification."
+      },
+      "source_scope_label": "Cabo White; hollow-core",
+      "source_note": "12/16-carrier hollow product as described by manufacturer; not ProSpec Chrome Braid, Premium Saltwater Braid, or Chrome Monofilament. Published inch diameter is directly keyed to each variant. No millimeter value was printed in these captured variant specifications. Selectable page can show -- before variant selection; that placeholder is not used instead of exact manufacturer variant metadata. Manufacturer numeric diameter, not independently measured. Printed units and exact package evidence retained; no PE conversion. Listed packages do not guarantee stock.",
+      "construction_note": "Manufacturer describes 12- or 16-carrier construction without a verified strength-by-strength mapping; no exact carrier count assigned.",
+      "search_text": "Berkley ProSpec Chrome Premium Hollow Braid hollow core 180 lb Cabo White",
+      "product_source_url": "https://www.berkley-fishing.com/products/prospec-chrome-premium-hollow-braid-1310261",
+      "diameter_source_url": "https://www.berkley-fishing.com/products/prospec-chrome-premium-hollow-braid-1310261",
+      "product_image_url": "https://cdn.shopify.com/s/files/1/0331/1799/5147/files/Berkley_ProSpecChromeHollowBraid_BulkSmall_White_alt1.jpg?v=1713987860",
+      "evidence_review": {
+        "file": "research/offshore-hollow-core-2026-12-10/assigned/diamond-additional.json",
+        "row_id": "berkley-prospec-chrome-premium-hollow-braid-180"
+      },
+      "retail_packages": [
+        {
+          "yards": 500,
+          "color": "Cabo White",
+          "sku": "1546868",
+          "variant_id": "42291206488203",
+          "source_url": "https://www.berkley-fishing.com/products/prospec-chrome-premium-hollow-braid-1310261?variant=42291206488203",
+          "published_length": "500 yd",
+          "source_length_unit": "yd"
+        },
+        {
+          "yards": 1500,
+          "color": "Cabo White",
+          "sku": "1546873",
+          "variant_id": "42291206684811",
+          "source_url": "https://www.berkley-fishing.com/products/prospec-chrome-premium-hollow-braid-1310261?variant=42291206684811",
+          "published_length": "1500 yd",
+          "source_length_unit": "yd"
+        },
+        {
+          "yards": 3000,
+          "color": "Cabo White",
+          "sku": "1546878",
+          "variant_id": "42291206881419",
+          "source_url": "https://www.berkley-fishing.com/products/prospec-chrome-premium-hollow-braid-1310261?variant=42291206881419",
+          "published_length": "3000 yd",
+          "source_length_unit": "yd"
+        }
+      ],
+      "spool_sizes_yd": [
+        500,
+        1500,
+        3000
+      ],
+      "type": "Braid",
+      "role": "mainline",
+      "construction": "hollow-core",
+      "diameter_basis": "published-inches",
+      "diameter_source": "manufacturer",
+      "recommendation_eligible": false,
+      "calibration_eligible": false,
+      "retail_spools_verified": true
+    },
+    {
+      "id": "berkley-prospec-chrome-premium-hollow-braid-200",
+      "brand": "Berkley",
+      "model": "ProSpec Chrome Premium Hollow Braid",
+      "lb": 200,
+      "dia_in": 0.045,
+      "dia_mm": 1.1429999999999998,
+      "published_diameter": {
+        "inches": "0.045",
+        "millimeters": null
+      },
+      "diameter_unit_conversion": {
+        "source_unit": "in",
+        "derived_unit": "mm",
+        "factor": 25.4,
+        "note": "Exact unit conversion for runtime; not an additional published specification."
+      },
+      "source_scope_label": "Cabo White; hollow-core",
+      "source_note": "12/16-carrier hollow product as described by manufacturer; not ProSpec Chrome Braid, Premium Saltwater Braid, or Chrome Monofilament. Published inch diameter is directly keyed to each variant. No millimeter value was printed in these captured variant specifications. Selectable page can show -- before variant selection; that placeholder is not used instead of exact manufacturer variant metadata. Manufacturer numeric diameter, not independently measured. Printed units and exact package evidence retained; no PE conversion. Listed packages do not guarantee stock.",
+      "construction_note": "Manufacturer describes 12- or 16-carrier construction without a verified strength-by-strength mapping; no exact carrier count assigned.",
+      "search_text": "Berkley ProSpec Chrome Premium Hollow Braid hollow core 200 lb Cabo White",
+      "product_source_url": "https://www.berkley-fishing.com/products/prospec-chrome-premium-hollow-braid-1310261",
+      "diameter_source_url": "https://www.berkley-fishing.com/products/prospec-chrome-premium-hollow-braid-1310261",
+      "product_image_url": "https://cdn.shopify.com/s/files/1/0331/1799/5147/files/Berkley_ProSpecChromeHollowBraid_BulkSmall_White_alt1.jpg?v=1713987860",
+      "evidence_review": {
+        "file": "research/offshore-hollow-core-2026-12-10/assigned/diamond-additional.json",
+        "row_id": "berkley-prospec-chrome-premium-hollow-braid-200"
+      },
+      "retail_packages": [
+        {
+          "yards": 500,
+          "color": "Cabo White",
+          "sku": "1546869",
+          "variant_id": "42291206520971",
+          "source_url": "https://www.berkley-fishing.com/products/prospec-chrome-premium-hollow-braid-1310261?variant=42291206520971",
+          "published_length": "500 yd",
+          "source_length_unit": "yd"
+        },
+        {
+          "yards": 1500,
+          "color": "Cabo White",
+          "sku": "1546874",
+          "variant_id": "42291206750347",
+          "source_url": "https://www.berkley-fishing.com/products/prospec-chrome-premium-hollow-braid-1310261?variant=42291206750347",
+          "published_length": "1500 yd",
+          "source_length_unit": "yd"
+        }
+      ],
+      "spool_sizes_yd": [
+        500,
+        1500
+      ],
+      "type": "Braid",
+      "role": "mainline",
+      "construction": "hollow-core",
+      "diameter_basis": "published-inches",
+      "diameter_source": "manufacturer",
+      "recommendation_eligible": false,
+      "calibration_eligible": false,
+      "retail_spools_verified": true
+    }
+  ],
+  "affiliateSearches": [
+    {
+      "lineId": "berkley-prospec-chrome-premium-hollow-braid-80",
+      "lb": 80,
+      "package": {
+        "yards": 500,
+        "color": "Cabo White",
+        "sku": "1546865",
+        "variant_id": "42291206357131",
+        "source_url": "https://www.berkley-fishing.com/products/prospec-chrome-premium-hollow-braid-1310261?variant=42291206357131",
+        "published_length": "500 yd",
+        "source_length_unit": "yd"
+      },
+      "label": "Search Amazon for Berkley ProSpec Chrome Premium Hollow Braid 80 lb (Cabo White; hollow-core) - 500 yd",
+      "url": "https://www.amazon.com/s?k=Berkley+ProSpec+Chrome+Premium+Hollow+Braid+80+lb+braided+fishing+line+500+yard+spool&tag=reelcalc-20",
+      "query": "Berkley ProSpec Chrome Premium Hollow Braid 80 lb braided fishing line 500 yard spool",
+      "retailerName": "Amazon",
+      "matchType": "generic_search",
+      "disclosure": "ReelCalc may earn a commission from purchases made through these links, at no extra cost to you. As an Amazon Associate, ReelCalc earns from qualifying purchases.",
+      "reminder": "Confirm the model, strength, and spool size on the retailer's page before buying. Search results may include other options.",
+      "automaticQuantityRecommendation": false,
+      "intent": "Search this explicitly verified package configuration, not a calculated purchase quantity."
+    },
+    {
+      "lineId": "berkley-prospec-chrome-premium-hollow-braid-80",
+      "lb": 80,
+      "package": {
+        "yards": 1500,
+        "color": "Cabo White",
+        "sku": "1546870",
+        "variant_id": "42291206586507",
+        "source_url": "https://www.berkley-fishing.com/products/prospec-chrome-premium-hollow-braid-1310261?variant=42291206586507",
+        "published_length": "1500 yd",
+        "source_length_unit": "yd"
+      },
+      "label": "Search Amazon for Berkley ProSpec Chrome Premium Hollow Braid 80 lb (Cabo White; hollow-core) - 1500 yd",
+      "url": "https://www.amazon.com/s?k=Berkley+ProSpec+Chrome+Premium+Hollow+Braid+80+lb+braided+fishing+line+1500+yard+spool&tag=reelcalc-20",
+      "query": "Berkley ProSpec Chrome Premium Hollow Braid 80 lb braided fishing line 1500 yard spool",
+      "retailerName": "Amazon",
+      "matchType": "generic_search",
+      "disclosure": "ReelCalc may earn a commission from purchases made through these links, at no extra cost to you. As an Amazon Associate, ReelCalc earns from qualifying purchases.",
+      "reminder": "Confirm the model, strength, and spool size on the retailer's page before buying. Search results may include other options.",
+      "automaticQuantityRecommendation": false,
+      "intent": "Search this explicitly verified package configuration, not a calculated purchase quantity."
+    },
+    {
+      "lineId": "berkley-prospec-chrome-premium-hollow-braid-80",
+      "lb": 80,
+      "package": {
+        "yards": 3000,
+        "color": "Cabo White",
+        "sku": "1546875",
+        "variant_id": "42291206783115",
+        "source_url": "https://www.berkley-fishing.com/products/prospec-chrome-premium-hollow-braid-1310261?variant=42291206783115",
+        "published_length": "3000 yd",
+        "source_length_unit": "yd"
+      },
+      "label": "Search Amazon for Berkley ProSpec Chrome Premium Hollow Braid 80 lb (Cabo White; hollow-core) - 3000 yd",
+      "url": "https://www.amazon.com/s?k=Berkley+ProSpec+Chrome+Premium+Hollow+Braid+80+lb+braided+fishing+line+3000+yard+spool&tag=reelcalc-20",
+      "query": "Berkley ProSpec Chrome Premium Hollow Braid 80 lb braided fishing line 3000 yard spool",
+      "retailerName": "Amazon",
+      "matchType": "generic_search",
+      "disclosure": "ReelCalc may earn a commission from purchases made through these links, at no extra cost to you. As an Amazon Associate, ReelCalc earns from qualifying purchases.",
+      "reminder": "Confirm the model, strength, and spool size on the retailer's page before buying. Search results may include other options.",
+      "automaticQuantityRecommendation": false,
+      "intent": "Search this explicitly verified package configuration, not a calculated purchase quantity."
+    },
+    {
+      "lineId": "berkley-prospec-chrome-premium-hollow-braid-100",
+      "lb": 100,
+      "package": {
+        "yards": 500,
+        "color": "Cabo White",
+        "sku": "1546866",
+        "variant_id": "42291206389899",
+        "source_url": "https://www.berkley-fishing.com/products/prospec-chrome-premium-hollow-braid-1310261?variant=42291206389899",
+        "published_length": "500 yd",
+        "source_length_unit": "yd"
+      },
+      "label": "Search Amazon for Berkley ProSpec Chrome Premium Hollow Braid 100 lb (Cabo White; hollow-core) - 500 yd",
+      "url": "https://www.amazon.com/s?k=Berkley+ProSpec+Chrome+Premium+Hollow+Braid+100+lb+braided+fishing+line+500+yard+spool&tag=reelcalc-20",
+      "query": "Berkley ProSpec Chrome Premium Hollow Braid 100 lb braided fishing line 500 yard spool",
+      "retailerName": "Amazon",
+      "matchType": "generic_search",
+      "disclosure": "ReelCalc may earn a commission from purchases made through these links, at no extra cost to you. As an Amazon Associate, ReelCalc earns from qualifying purchases.",
+      "reminder": "Confirm the model, strength, and spool size on the retailer's page before buying. Search results may include other options.",
+      "automaticQuantityRecommendation": false,
+      "intent": "Search this explicitly verified package configuration, not a calculated purchase quantity."
+    },
+    {
+      "lineId": "berkley-prospec-chrome-premium-hollow-braid-100",
+      "lb": 100,
+      "package": {
+        "yards": 1500,
+        "color": "Cabo White",
+        "sku": "1546871",
+        "variant_id": "42291206619275",
+        "source_url": "https://www.berkley-fishing.com/products/prospec-chrome-premium-hollow-braid-1310261?variant=42291206619275",
+        "published_length": "1500 yd",
+        "source_length_unit": "yd"
+      },
+      "label": "Search Amazon for Berkley ProSpec Chrome Premium Hollow Braid 100 lb (Cabo White; hollow-core) - 1500 yd",
+      "url": "https://www.amazon.com/s?k=Berkley+ProSpec+Chrome+Premium+Hollow+Braid+100+lb+braided+fishing+line+1500+yard+spool&tag=reelcalc-20",
+      "query": "Berkley ProSpec Chrome Premium Hollow Braid 100 lb braided fishing line 1500 yard spool",
+      "retailerName": "Amazon",
+      "matchType": "generic_search",
+      "disclosure": "ReelCalc may earn a commission from purchases made through these links, at no extra cost to you. As an Amazon Associate, ReelCalc earns from qualifying purchases.",
+      "reminder": "Confirm the model, strength, and spool size on the retailer's page before buying. Search results may include other options.",
+      "automaticQuantityRecommendation": false,
+      "intent": "Search this explicitly verified package configuration, not a calculated purchase quantity."
+    },
+    {
+      "lineId": "berkley-prospec-chrome-premium-hollow-braid-100",
+      "lb": 100,
+      "package": {
+        "yards": 3000,
+        "color": "Cabo White",
+        "sku": "1546876",
+        "variant_id": "42291206815883",
+        "source_url": "https://www.berkley-fishing.com/products/prospec-chrome-premium-hollow-braid-1310261?variant=42291206815883",
+        "published_length": "3000 yd",
+        "source_length_unit": "yd"
+      },
+      "label": "Search Amazon for Berkley ProSpec Chrome Premium Hollow Braid 100 lb (Cabo White; hollow-core) - 3000 yd",
+      "url": "https://www.amazon.com/s?k=Berkley+ProSpec+Chrome+Premium+Hollow+Braid+100+lb+braided+fishing+line+3000+yard+spool&tag=reelcalc-20",
+      "query": "Berkley ProSpec Chrome Premium Hollow Braid 100 lb braided fishing line 3000 yard spool",
+      "retailerName": "Amazon",
+      "matchType": "generic_search",
+      "disclosure": "ReelCalc may earn a commission from purchases made through these links, at no extra cost to you. As an Amazon Associate, ReelCalc earns from qualifying purchases.",
+      "reminder": "Confirm the model, strength, and spool size on the retailer's page before buying. Search results may include other options.",
+      "automaticQuantityRecommendation": false,
+      "intent": "Search this explicitly verified package configuration, not a calculated purchase quantity."
+    },
+    {
+      "lineId": "berkley-prospec-chrome-premium-hollow-braid-130",
+      "lb": 130,
+      "package": {
+        "yards": 500,
+        "color": "Cabo White",
+        "sku": "1546867",
+        "variant_id": "42291206455435",
+        "source_url": "https://www.berkley-fishing.com/products/prospec-chrome-premium-hollow-braid-1310261?variant=42291206455435",
+        "published_length": "500 yd",
+        "source_length_unit": "yd"
+      },
+      "label": "Search Amazon for Berkley ProSpec Chrome Premium Hollow Braid 130 lb (Cabo White; hollow-core) - 500 yd",
+      "url": "https://www.amazon.com/s?k=Berkley+ProSpec+Chrome+Premium+Hollow+Braid+130+lb+braided+fishing+line+500+yard+spool&tag=reelcalc-20",
+      "query": "Berkley ProSpec Chrome Premium Hollow Braid 130 lb braided fishing line 500 yard spool",
+      "retailerName": "Amazon",
+      "matchType": "generic_search",
+      "disclosure": "ReelCalc may earn a commission from purchases made through these links, at no extra cost to you. As an Amazon Associate, ReelCalc earns from qualifying purchases.",
+      "reminder": "Confirm the model, strength, and spool size on the retailer's page before buying. Search results may include other options.",
+      "automaticQuantityRecommendation": false,
+      "intent": "Search this explicitly verified package configuration, not a calculated purchase quantity."
+    },
+    {
+      "lineId": "berkley-prospec-chrome-premium-hollow-braid-130",
+      "lb": 130,
+      "package": {
+        "yards": 1500,
+        "color": "Cabo White",
+        "sku": "1546872",
+        "variant_id": "42291206652043",
+        "source_url": "https://www.berkley-fishing.com/products/prospec-chrome-premium-hollow-braid-1310261?variant=42291206652043",
+        "published_length": "1500 yd",
+        "source_length_unit": "yd"
+      },
+      "label": "Search Amazon for Berkley ProSpec Chrome Premium Hollow Braid 130 lb (Cabo White; hollow-core) - 1500 yd",
+      "url": "https://www.amazon.com/s?k=Berkley+ProSpec+Chrome+Premium+Hollow+Braid+130+lb+braided+fishing+line+1500+yard+spool&tag=reelcalc-20",
+      "query": "Berkley ProSpec Chrome Premium Hollow Braid 130 lb braided fishing line 1500 yard spool",
+      "retailerName": "Amazon",
+      "matchType": "generic_search",
+      "disclosure": "ReelCalc may earn a commission from purchases made through these links, at no extra cost to you. As an Amazon Associate, ReelCalc earns from qualifying purchases.",
+      "reminder": "Confirm the model, strength, and spool size on the retailer's page before buying. Search results may include other options.",
+      "automaticQuantityRecommendation": false,
+      "intent": "Search this explicitly verified package configuration, not a calculated purchase quantity."
+    },
+    {
+      "lineId": "berkley-prospec-chrome-premium-hollow-braid-130",
+      "lb": 130,
+      "package": {
+        "yards": 3000,
+        "color": "Cabo White",
+        "sku": "1546877",
+        "variant_id": "42291206848651",
+        "source_url": "https://www.berkley-fishing.com/products/prospec-chrome-premium-hollow-braid-1310261?variant=42291206848651",
+        "published_length": "3000 yd",
+        "source_length_unit": "yd"
+      },
+      "label": "Search Amazon for Berkley ProSpec Chrome Premium Hollow Braid 130 lb (Cabo White; hollow-core) - 3000 yd",
+      "url": "https://www.amazon.com/s?k=Berkley+ProSpec+Chrome+Premium+Hollow+Braid+130+lb+braided+fishing+line+3000+yard+spool&tag=reelcalc-20",
+      "query": "Berkley ProSpec Chrome Premium Hollow Braid 130 lb braided fishing line 3000 yard spool",
+      "retailerName": "Amazon",
+      "matchType": "generic_search",
+      "disclosure": "ReelCalc may earn a commission from purchases made through these links, at no extra cost to you. As an Amazon Associate, ReelCalc earns from qualifying purchases.",
+      "reminder": "Confirm the model, strength, and spool size on the retailer's page before buying. Search results may include other options.",
+      "automaticQuantityRecommendation": false,
+      "intent": "Search this explicitly verified package configuration, not a calculated purchase quantity."
+    },
+    {
+      "lineId": "berkley-prospec-chrome-premium-hollow-braid-180",
+      "lb": 180,
+      "package": {
+        "yards": 500,
+        "color": "Cabo White",
+        "sku": "1546868",
+        "variant_id": "42291206488203",
+        "source_url": "https://www.berkley-fishing.com/products/prospec-chrome-premium-hollow-braid-1310261?variant=42291206488203",
+        "published_length": "500 yd",
+        "source_length_unit": "yd"
+      },
+      "label": "Search Amazon for Berkley ProSpec Chrome Premium Hollow Braid 180 lb (Cabo White; hollow-core) - 500 yd",
+      "url": "https://www.amazon.com/s?k=Berkley+ProSpec+Chrome+Premium+Hollow+Braid+180+lb+braided+fishing+line+500+yard+spool&tag=reelcalc-20",
+      "query": "Berkley ProSpec Chrome Premium Hollow Braid 180 lb braided fishing line 500 yard spool",
+      "retailerName": "Amazon",
+      "matchType": "generic_search",
+      "disclosure": "ReelCalc may earn a commission from purchases made through these links, at no extra cost to you. As an Amazon Associate, ReelCalc earns from qualifying purchases.",
+      "reminder": "Confirm the model, strength, and spool size on the retailer's page before buying. Search results may include other options.",
+      "automaticQuantityRecommendation": false,
+      "intent": "Search this explicitly verified package configuration, not a calculated purchase quantity."
+    },
+    {
+      "lineId": "berkley-prospec-chrome-premium-hollow-braid-180",
+      "lb": 180,
+      "package": {
+        "yards": 1500,
+        "color": "Cabo White",
+        "sku": "1546873",
+        "variant_id": "42291206684811",
+        "source_url": "https://www.berkley-fishing.com/products/prospec-chrome-premium-hollow-braid-1310261?variant=42291206684811",
+        "published_length": "1500 yd",
+        "source_length_unit": "yd"
+      },
+      "label": "Search Amazon for Berkley ProSpec Chrome Premium Hollow Braid 180 lb (Cabo White; hollow-core) - 1500 yd",
+      "url": "https://www.amazon.com/s?k=Berkley+ProSpec+Chrome+Premium+Hollow+Braid+180+lb+braided+fishing+line+1500+yard+spool&tag=reelcalc-20",
+      "query": "Berkley ProSpec Chrome Premium Hollow Braid 180 lb braided fishing line 1500 yard spool",
+      "retailerName": "Amazon",
+      "matchType": "generic_search",
+      "disclosure": "ReelCalc may earn a commission from purchases made through these links, at no extra cost to you. As an Amazon Associate, ReelCalc earns from qualifying purchases.",
+      "reminder": "Confirm the model, strength, and spool size on the retailer's page before buying. Search results may include other options.",
+      "automaticQuantityRecommendation": false,
+      "intent": "Search this explicitly verified package configuration, not a calculated purchase quantity."
+    },
+    {
+      "lineId": "berkley-prospec-chrome-premium-hollow-braid-180",
+      "lb": 180,
+      "package": {
+        "yards": 3000,
+        "color": "Cabo White",
+        "sku": "1546878",
+        "variant_id": "42291206881419",
+        "source_url": "https://www.berkley-fishing.com/products/prospec-chrome-premium-hollow-braid-1310261?variant=42291206881419",
+        "published_length": "3000 yd",
+        "source_length_unit": "yd"
+      },
+      "label": "Search Amazon for Berkley ProSpec Chrome Premium Hollow Braid 180 lb (Cabo White; hollow-core) - 3000 yd",
+      "url": "https://www.amazon.com/s?k=Berkley+ProSpec+Chrome+Premium+Hollow+Braid+180+lb+braided+fishing+line+3000+yard+spool&tag=reelcalc-20",
+      "query": "Berkley ProSpec Chrome Premium Hollow Braid 180 lb braided fishing line 3000 yard spool",
+      "retailerName": "Amazon",
+      "matchType": "generic_search",
+      "disclosure": "ReelCalc may earn a commission from purchases made through these links, at no extra cost to you. As an Amazon Associate, ReelCalc earns from qualifying purchases.",
+      "reminder": "Confirm the model, strength, and spool size on the retailer's page before buying. Search results may include other options.",
+      "automaticQuantityRecommendation": false,
+      "intent": "Search this explicitly verified package configuration, not a calculated purchase quantity."
+    },
+    {
+      "lineId": "berkley-prospec-chrome-premium-hollow-braid-200",
+      "lb": 200,
+      "package": {
+        "yards": 500,
+        "color": "Cabo White",
+        "sku": "1546869",
+        "variant_id": "42291206520971",
+        "source_url": "https://www.berkley-fishing.com/products/prospec-chrome-premium-hollow-braid-1310261?variant=42291206520971",
+        "published_length": "500 yd",
+        "source_length_unit": "yd"
+      },
+      "label": "Search Amazon for Berkley ProSpec Chrome Premium Hollow Braid 200 lb (Cabo White; hollow-core) - 500 yd",
+      "url": "https://www.amazon.com/s?k=Berkley+ProSpec+Chrome+Premium+Hollow+Braid+200+lb+braided+fishing+line+500+yard+spool&tag=reelcalc-20",
+      "query": "Berkley ProSpec Chrome Premium Hollow Braid 200 lb braided fishing line 500 yard spool",
+      "retailerName": "Amazon",
+      "matchType": "generic_search",
+      "disclosure": "ReelCalc may earn a commission from purchases made through these links, at no extra cost to you. As an Amazon Associate, ReelCalc earns from qualifying purchases.",
+      "reminder": "Confirm the model, strength, and spool size on the retailer's page before buying. Search results may include other options.",
+      "automaticQuantityRecommendation": false,
+      "intent": "Search this explicitly verified package configuration, not a calculated purchase quantity."
+    },
+    {
+      "lineId": "berkley-prospec-chrome-premium-hollow-braid-200",
+      "lb": 200,
+      "package": {
+        "yards": 1500,
+        "color": "Cabo White",
+        "sku": "1546874",
+        "variant_id": "42291206750347",
+        "source_url": "https://www.berkley-fishing.com/products/prospec-chrome-premium-hollow-braid-1310261?variant=42291206750347",
+        "published_length": "1500 yd",
+        "source_length_unit": "yd"
+      },
+      "label": "Search Amazon for Berkley ProSpec Chrome Premium Hollow Braid 200 lb (Cabo White; hollow-core) - 1500 yd",
+      "url": "https://www.amazon.com/s?k=Berkley+ProSpec+Chrome+Premium+Hollow+Braid+200+lb+braided+fishing+line+1500+yard+spool&tag=reelcalc-20",
+      "query": "Berkley ProSpec Chrome Premium Hollow Braid 200 lb braided fishing line 1500 yard spool",
+      "retailerName": "Amazon",
+      "matchType": "generic_search",
+      "disclosure": "ReelCalc may earn a commission from purchases made through these links, at no extra cost to you. As an Amazon Associate, ReelCalc earns from qualifying purchases.",
+      "reminder": "Confirm the model, strength, and spool size on the retailer's page before buying. Search results may include other options.",
+      "automaticQuantityRecommendation": false,
+      "intent": "Search this explicitly verified package configuration, not a calculated purchase quantity."
+    }
+  ],
+  "sourceEvidence": [
+    {
+      "file": "research/offshore-hollow-core-2026-12-10/assigned/diamond-additional.json",
+      "sha256": "4ab7feee88bf037ea5425cb0114e781201647b46129074083482d4953777a916"
+    }
+  ],
+  "capturedSourceFiles": [
+    {
+      "file": "research/next-batch-2026-12-10/line-pages-sources/berkley-prospec-chrome-premium-hollow-braid.html",
+      "sha256": "12abb7f90dd14a11ce459ff9151c2a840381bb3f764f859f6ce83ade690aaaa9",
+      "url": "https://www.berkley-fishing.com/products/prospec-chrome-premium-hollow-braid-1310261",
+      "status": 200
+    },
+    {
+      "file": "research/next-batch-2026-12-10/line-pages-sources/berkley-prospec-chrome-premium-hollow-braid.product.json",
+      "sha256": "518c785cf54a1757c837e5ba302fd446f756ea4aef854228c2dc35bf0e4d0f7a",
+      "url": "https://www.berkley-fishing.com/products/prospec-chrome-premium-hollow-braid-1310261.js",
+      "status": 200
+    },
+    {
+      "file": "research/next-batch-2026-12-10/sources/lines-catalog-d5de0c0aa1eb5de3.html",
+      "sha256": "b46767980affa770a44cb6e5ae61f0b2948b054c626054223288cd5f589f3bfd",
+      "url": "https://www.berkley-fishing.com/products/prospec-chrome-premium-hollow-braid-1310261",
+      "status": 200
+    },
+    {
+      "file": "research/next-batch-2026-12-10/sources/lines-catalog-a0536346a456e53b.json",
+      "sha256": "518c785cf54a1757c837e5ba302fd446f756ea4aef854228c2dc35bf0e4d0f7a",
+      "url": "https://www.berkley-fishing.com/products/prospec-chrome-premium-hollow-braid-1310261.js",
+      "status": 200
+    }
+  ],
+  "independentResearch": {
+    "file": "research/offshore-hollow-core-2026-12-10/assigned/diamond-additional.json",
+    "sha256": "4ab7feee88bf037ea5425cb0114e781201647b46129074083482d4953777a916"
+  },
+  "independentContextReview": {
+    "file": "research/next-batch-2026-12-10/lines-catalog-page-review.json",
+    "context": "Existing Cabo White hollow records retained. 80/100/130/180/200 lb; 200 lb excludes 3000 yd. No invented exact carrier count.",
+    "note": "Independent catalog reviewer supplied context rules. Final config review remains a separate parent gate; no human sign-off claimed."
+  },
+  "reviewAttribution": "Page authoring and source/asset checking by the line-page worker; catalog verification by the separate catalog researcher. Parent owns browser QA and review-status approval.",
+  "originalImage": {
+    "url": "https://cdn.shopify.com/s/files/1/0331/1799/5147/files/Berkley_ProSpecChromeHollowBraid_Economy_White_alt1.jpg?v=1713987854",
+    "finalUrl": "https://cdn.shopify.com/s/files/1/0331/1799/5147/files/Berkley_ProSpecChromeHollowBraid_Economy_White_alt1.jpg?v=1713987854",
+    "status": 200,
+    "contentType": "image/jpeg",
+    "file": "assets/line-products/berkley-prospec-chrome-premium-hollow-braid/manufacturer.jpg",
+    "bytes": 220890,
+    "sha256": "d3110ab06085563aa0ad17140620738a22df63926f0fc126227e45ff1cc6b679",
+    "retrievedAt": "2026-12-10T23:37:43.691Z",
+    "originalUnmodifiedBytes": true,
+    "sourceUrl": "https://www.berkley-fishing.com/products/prospec-chrome-premium-hollow-braid-1310261",
+    "visualReview": "Assistant visually inspected the product photo on December 10, 2026. FireLine and Tasline default gallery mismatches were replaced and rechecked. Representative family image only.",
+    "localPath": "assets/line-products/berkley-prospec-chrome-premium-hollow-braid/manufacturer.jpg"
+  },
+  "displayedImage": {
+    "file": "assets/line-products/berkley-prospec-chrome-premium-hollow-braid/manufacturer.jpg",
+    "sha256": "d3110ab06085563aa0ad17140620738a22df63926f0fc126227e45ff1cc6b679",
+    "existingRegistryIdentityPreserved": false
+  },
+  "sourceConstraints": {
+    "admissionNotes": "Already in Dec. 10 catalog; guide only. Preserve hollow-core warnings, shopping holds, calibration_eligible:false and recommendation_eligible:false.",
+    "packageScope": "80/100/130/180 lb: 500, 1,500, 3,000 yd; 200 lb: 500, 1,500 yd only. Cabo White; 14 actual variants.",
+    "units": "U.S.. The manufacturer publishes inches; the millimeter values are labeled unit conversions. Only reviewed strength-and-package combinations are included; unlisted combinations are not inferred.",
+    "noMeasuredLabMatchAdded": true,
+    "noRealWorldTestClaim": true
+  },
+  "heldRows": [],
+  "publication": {
+    "performed": false,
+    "importVisibility": "Hidden",
+    "csvOwner": "parent"
+  }
+}

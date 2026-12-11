@@ -1,9 +1,9 @@
 const DATA_PATHS = {
-  reels: "data/reels.json?v=11",
+  reels: "data/reels.json?v=next-batch-20261210",
   conventional: "data/conventional-guide-reels.json?v=conventional-batch2-20261205",
-  lines: "data/lines.json?v=hollow-core-20261210",
+  lines: "data/lines.json?v=next-batch-20261210",
   quality: "data/data-quality-report.json?v=2",
-  reelAffiliates: "data/reel-affiliates.json?v=conventional-batch2-20261205"
+  reelAffiliates: "data/reel-affiliates.json?v=next-batch-20261210"
 };
 
 const {
@@ -2345,7 +2345,7 @@ function formatStrength(lb) {
   var value = Number(lb);
   if (!Number.isFinite(value)) return "-- " + strengthUnit();
   if (isMetric()) return formatNumber(value / LB_PER_KG, 1) + " kg";
-  return formatNumber(value, 0) + " lb";
+  return String(value) + " lb";
 }
 
 function formatDiameterWithUnit(inches) {

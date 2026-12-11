@@ -1,0 +1,296 @@
+{
+  "date": "2026-12-10",
+  "baseline": true,
+  "results": [
+    {
+      "name": "test-affiliate-links",
+      "passed": true,
+      "exitCode": 0,
+      "durationMs": 53,
+      "classification": "baseline",
+      "stdout": "Recommended-line affiliate tests passed.\n",
+      "stderr": "",
+      "error": null
+    },
+    {
+      "name": "test-braid-capacity-calibration",
+      "passed": true,
+      "exitCode": 0,
+      "durationMs": 1396,
+      "classification": "baseline",
+      "stdout": "Published braid calibration test passed: 1498 reels and 3232 exact ratings checked.\nDaiwa Revros LT 3000D-C: 15 lb braid = 264 yd (diameter-calibrated near its published rating).\nChecked 3933 bass braid recommendations; largest suggested retail spool was 600 yd for Bass Pro Shops Formula Spinning Reel 10.\n",
+      "stderr": "",
+      "error": null
+    },
+    {
+      "name": "test-single-braid-anchor-capacity",
+      "passed": true,
+      "exitCode": 0,
+      "durationMs": 101,
+      "classification": "baseline",
+      "stdout": "Single braid-anchor regression passed.\nLew's KVD 300 estimates: 10 lb 444 yd, 15 lb 250 yd, 30 lb 132 yd.\n",
+      "stderr": "",
+      "error": null
+    },
+    {
+      "name": "test-manufacturer-diameter-first",
+      "passed": false,
+      "exitCode": 1,
+      "durationMs": 48341,
+      "classification": "baseline",
+      "stdout": "",
+      "stderr": "node:internal/modules/run_main:107\r\n    triggerUncaughtException(\r\n    ^\r\n\r\n[RangeError: Array buffer allocation failed]\r\n\r\nNode.js v24.22.3\r\n",
+      "error": null
+    },
+    {
+      "name": "test-capacity-rating-conflicts",
+      "passed": true,
+      "exitCode": 0,
+      "durationMs": 515,
+      "classification": "baseline",
+      "stdout": "PASS: 1726 reels checked; 1488 assessable; 281 large conflicts. Edge cases, legacy BG fallback, verified BG references, raw/prepared parity, non-mutation and all four UI integrations passed.\n",
+      "stderr": "",
+      "error": null
+    },
+    {
+      "name": "test-selected-line-capacity-warnings",
+      "passed": true,
+      "exitCode": 0,
+      "durationMs": 1155,
+      "classification": "baseline",
+      "stdout": "PASS: 8630 reel/line checks; 1363 cautions; selected-line/material and backing-role coverage, neutral material-specific copy, verified-source controls, raw/prepared parity and non-mutation.\n",
+      "stderr": "",
+      "error": null
+    },
+    {
+      "name": "test-wizard-navigation",
+      "passed": true,
+      "exitCode": 0,
+      "durationMs": 229,
+      "classification": "baseline",
+      "stdout": "PASS: footer position, all four _top targets, no global base.\n",
+      "stderr": "",
+      "error": null
+    },
+    {
+      "name": "test-wizard-manual-units",
+      "passed": true,
+      "exitCode": 0,
+      "durationMs": 357,
+      "classification": "baseline",
+      "stdout": "{\"passed\":true,\"cases\":39,\"switches\":780,\"editsAndClearing\":\"passed\",\"unchangedCapacityAndBacking\":true}\n",
+      "stderr": "",
+      "error": null
+    },
+    {
+      "name": "test-wizard-backing-parity",
+      "passed": true,
+      "exitCode": 0,
+      "durationMs": 3384,
+      "classification": "baseline",
+      "stdout": "Wizard backing parity passed: 4398 actual-renderer scenarios; 401 unaffected-result checks.\nMono and fluorocarbon main line over braid backing checked on all 1710 calculation-ready local reels.\nKnown regression: 65.6 yd previously, 181.9 yd using the reel-page/comparison method.\nExact, recommended, manual, default backing, metric, capacity-only, full-fill, and over-capacity paths passed.\n",
+      "stderr": "",
+      "error": null
+    },
+    {
+      "name": "test-homepage-calculator-v2",
+      "passed": true,
+      "exitCode": 0,
+      "durationMs": 69,
+      "classification": "baseline",
+      "stdout": "Homepage calculator v2 calculation tests passed.\n",
+      "stderr": "",
+      "error": null
+    },
+    {
+      "name": "test-homepage-calculator-loader",
+      "passed": true,
+      "exitCode": 0,
+      "durationMs": 71,
+      "classification": "baseline",
+      "stdout": "Homepage calculator GitHub loader package passed.\n- Snippet contains only the mount point and shared loader\n- External template, styles, calculator, feedback, and copy controls are present\n",
+      "stderr": "",
+      "error": null
+    },
+    {
+      "name": "test-homepage-rating-switch",
+      "passed": true,
+      "exitCode": 0,
+      "durationMs": 99,
+      "classification": "baseline",
+      "stdout": "Homepage rating-switch tests passed: 8 calculation round trips, both Detailed-to-Simple transitions, and partial/printed-diameter entry preservation.\n",
+      "stderr": "",
+      "error": null
+    },
+    {
+      "name": "test-reel-page-capacity-integrity",
+      "passed": false,
+      "exitCode": 1,
+      "durationMs": 89137,
+      "classification": "baseline",
+      "stdout": "",
+      "stderr": "node:internal/modules/run_main:107\r\n    triggerUncaughtException(\r\n    ^\r\n\r\nAssertionError [ERR_ASSERTION]: penn-fierce-v-1000-frcv1000: live capacity table is stale or differs from the generator.\r\n+ actual - expected\r\n... Skipped lines\r\n\r\n  [\r\n    {\r\n      capacityLabel: '135 yards',\r\n      lb: 4,\r\n      ratingLabel: '4 lb',\r\n...\r\n    },\r\n+   {\r\n+     capacityLabel: '125 m (about 137 yd)',\r\n+     ratingLabel: '0.2 mm',\r\n+     type: 'Monofilament'\r\n+   },\r\n+   {\r\n+     capacityLabel: '115 m (about 126 yd)',\r\n+     ratingLabel: '0.18 mm',\r\n+     type: 'Braid'\r\n+   }\r\n  ]\r\n\r\n    at file:///C:/Users/Tyler/.codex/worktrees/next-batch-2026-12-10/reelcalc-wizard/outputs/next-batch-2026-12-10/baseline-checkout/scripts/test-reel-page-capacity-integrity.mjs:51:10\r\n    at ModuleJob.run (node:internal/modules/esm/module_job:561:25)\r\n    at async node:internal/modules/esm/loader:647:26\r\n    at async asyncRunEntryPointWithESMLoader (node:internal/modules/run_main:101:5) {\r\n  generatedMessage: false,\r\n  code: 'ERR_ASSERTION',\r\n  actual: [\r\n    {\r\n      type: 'Monofilament',\r\n      lb: 4,\r\n      yards: 135,\r\n      ratingLabel: '4 lb',\r\n      capacityLabel: '135 yards'\r\n    },\r\n    {\r\n      type: 'Braid',\r\n      lb: 8,\r\n      yards: 130,\r\n      ratingLabel: '8 lb',\r\n      capacityLabel: '130 yards'\r\n    },\r\n    {\r\n      type: 'Monofilament',\r\n      ratingLabel: '0.2 mm',\r\n      capacityLabel: '125 m (about 137 yd)'\r\n    },\r\n    {\r\n      type: 'Braid',\r\n      ratingLabel: '0.18 mm',\r\n      capacityLabel: '115 m (about 126 yd)'\r\n    }\r\n  ],\r\n  expected: [\r\n    {\r\n      type: 'Monofilament',\r\n      lb: 4,\r\n      yards: 135,\r\n      ratingLabel: '4 lb',\r\n      capacityLabel: '135 yards'\r\n    },\r\n    {\r\n      type: 'Braid',\r\n      lb: 8,\r\n      yards: 130,\r\n      ratingLabel: '8 lb',\r\n      capacityLabel: '130 yards'\r\n    }\r\n  ],\r\n  operator: 'deepStrictEqual',\r\n  diff: 'simple'\r\n}\r\n\r\nNode.js v24.22.3\r\n",
+      "error": null
+    },
+    {
+      "name": "test-reel-page-braid-diameter-calibration",
+      "passed": false,
+      "exitCode": 1,
+      "durationMs": 353,
+      "classification": "baseline",
+      "stdout": "",
+      "stderr": "node:internal/modules/run_main:107\r\n    triggerUncaughtException(\r\n    ^\r\n\r\nAssertionError [ERR_ASSERTION]: missing reel for page /reel-pages/p/daiwa-saltiga-ld-80-2spd\r\n    at file:///C:/Users/Tyler/.codex/worktrees/next-batch-2026-12-10/reelcalc-wizard/outputs/next-batch-2026-12-10/baseline-checkout/scripts/test-reel-page-braid-diameter-calibration.mjs:33:10\r\n    at ModuleJob.run (node:internal/modules/esm/module_job:561:25)\r\n    at async node:internal/modules/esm/loader:647:26\r\n    at async asyncRunEntryPointWithESMLoader (node:internal/modules/run_main:101:5) {\r\n  generatedMessage: false,\r\n  code: 'ERR_ASSERTION',\r\n  actual: undefined,\r\n  expected: true,\r\n  operator: '==',\r\n  diff: 'simple'\r\n}\r\n\r\nNode.js v24.22.3\r\n",
+      "error": null
+    },
+    {
+      "name": "test-reel-page-faq-context",
+      "passed": true,
+      "exitCode": 0,
+      "durationMs": 530,
+      "classification": "baseline",
+      "stdout": "Context-specific braid FAQ regression checks passed.\n",
+      "stderr": "",
+      "error": null
+    },
+    {
+      "name": "test-line-page-engine",
+      "passed": true,
+      "exitCode": 0,
+      "durationMs": 527,
+      "classification": "baseline",
+      "stdout": "{\n  \"passed\": true,\n  \"lineRecords\": 1330,\n  \"calculationCases\": [\n    {\n      \"name\": \"PowerPro small spinning\",\n      \"capacityYards\": 257.8,\n      \"backingYards\": 60.6\n    },\n    {\n      \"name\": \"PowerPro 3000 spinning\",\n      \"capacityYards\": 177.2,\n      \"backingYards\": 21.1\n    },\n    {\n      \"name\": \"PowerPro baitcaster\",\n      \"capacityYards\": 135,\n      \"backingYards\": 36.5\n    },\n    {\n      \"name\": \"InvizX small spinning\",\n      \"capacityYards\": 209.3,\n      \"backingYards\": 50.2\n    },\n    {\n      \"name\": \"InvizX larger spinning\",\n      \"capacityYards\": 302.4,\n      \"backingYards\": 105.8\n    },\n    {\n      \"name\": \"InvizX baitcaster\",\n      \"capacityYards\": 167.4,\n      \"backingYards\": 56.6\n    },\n    {\n      \"name\": \"Trilene XL spinning\",\n      \"capacityYards\": 169.5,\n      \"backingYards\": 48.3\n    },\n    {\n      \"name\": \"Trilene XL baitcaster\",\n      \"capacityYards\": 119.8,\n      \"backingYards\": 52.6\n    },\n    {\n      \"name\": \"Trilene XL verified 17 lb\",\n      \"capacityYards\": 90,\n      \"backingYards\": 62.5\n    }\n  ]\n}\n",
+      "stderr": "",
+      "error": null
+    },
+    {
+      "name": "test-line-page-seaguar-specs",
+      "passed": true,
+      "exitCode": 0,
+      "durationMs": 72,
+      "classification": "baseline",
+      "stdout": "Passed 14 Seaguar source parsing and conflict-gate checks.\n",
+      "stderr": "",
+      "error": null
+    },
+    {
+      "name": "test-line-page-multifill-remainder",
+      "passed": true,
+      "exitCode": 0,
+      "durationMs": 74,
+      "classification": "baseline",
+      "stdout": "{\n  \"checkedAt\": \"2026-12-10T23:41:28.202Z\",\n  \"engine\": \"js/line-page-engine.js\",\n  \"engineSha256\": \"11de37255c35c02ce97e31097e3a56d07aadf8c6731ad05c605246c518f0d668\",\n  \"coreSha256\": \"e34087e90db3e1990bc5f6314ccbd3164e8b10c410bbadeb54617a2d3fe25378\",\n  \"lineId\": \"sunline-kantan-cast-braid-x8-braid-30\",\n  \"spoolYards\": 600,\n  \"method\": \"Fresh read-only Node VM per fixture; real calculation and formatting. Second fixture explicitly injects tiny upstream roundoff, not a new product specification.\",\n  \"passed\": true,\n  \"cases\": [\n    {\n      \"capacity\": 150,\n      \"remaining\": \"0 yd\",\n      \"name\": \"Exact 150/600 identity\",\n      \"fullCapacity\": 150,\n      \"efficiencyText\": \"This retail spool supports approximately 4 separate 150 yd working fills, with about 0 yd remaining.\",\n      \"pass\": true\n    },\n    {\n      \"capacity\": 150.00000000000006,\n      \"remaining\": \"0 yd\",\n      \"name\": \"Upstream arithmetic roundoff near 150\",\n      \"fullCapacity\": 150.00000000000006,\n      \"efficiencyText\": \"This retail spool supports approximately 4 separate 150 yd working fills, with about 0 yd remaining.\",\n      \"pass\": true\n    },\n    {\n      \"capacity\": 149.75,\n      \"remaining\": \"1 yd\",\n      \"name\": \"Real one-yard remainder\",\n      \"fullCapacity\": 149.75,\n      \"efficiencyText\": \"This retail spool supports approximately 4 separate 150 yd working fills, with about 1 yd remaining.\",\n      \"pass\": true\n    }\n  ]\n}\n",
+      "stderr": "",
+      "error": null
+    },
+    {
+      "name": "test-line-page-clarity",
+      "passed": true,
+      "exitCode": 0,
+      "durationMs": 410,
+      "classification": "baseline",
+      "stdout": "{\"passed\":true,\"fullSpoolStates\":5,\"offerCases\":2029,\"hollowCoreUnselectedCases\":37,\"affiliateTag\":\"reelcalc-20\",\"shoppingClickWithoutReel\":true}\n",
+      "stderr": "",
+      "error": null
+    },
+    {
+      "name": "test-line-page-affiliate-scope",
+      "passed": true,
+      "exitCode": 0,
+      "durationMs": 182,
+      "classification": "baseline",
+      "stdout": "{\"passed\":true,\"scopedRows\":134,\"unscopedCases\":1,\"hostileScopeCases\":1,\"genericBackingCases\":82,\"namedRegressions\":2,\"knownSpoolCases\":3,\"mappedOfferCases\":1,\"ineligibleOfferCases\":4,\"sourceAndMappingMutation\":false}\n",
+      "stderr": "",
+      "error": null
+    },
+    {
+      "name": "test-line-database-tools",
+      "passed": true,
+      "exitCode": 0,
+      "durationMs": 939,
+      "classification": "baseline",
+      "stdout": "Passed: 1330 exact wizard links and calculator diameter handoffs, PE references, unsupported PE sizes, and invalid URL inputs.\n",
+      "stderr": "",
+      "error": null
+    },
+    {
+      "name": "test-conventional-capacity-safeguards",
+      "passed": false,
+      "exitCode": 1,
+      "durationMs": 113,
+      "classification": "baseline",
+      "stdout": "",
+      "stderr": "node:internal/modules/run_main:107\r\n    triggerUncaughtException(\r\n    ^\r\n\r\nAssertionError [ERR_ASSERTION]: yardsToMeters: formula/function changed\r\n+ actual - expected\r\n\r\n+ 'function yardsToMeters(yards) {\\r\\n' +\r\n+   '    return Number(yards) / YARDS_PER_METER;\\r\\n' +\r\n- 'function yardsToMeters(yards) {\\n' +\r\n-   '    return Number(yards) / YARDS_PER_METER;\\n' +\r\n    '  }'\r\n\r\n    at file:///C:/Users/Tyler/.codex/worktrees/next-batch-2026-12-10/reelcalc-wizard/outputs/next-batch-2026-12-10/baseline-checkout/scripts/test-conventional-capacity-safeguards.mjs:30:12\r\n    at ModuleJob.run (node:internal/modules/esm/module_job:561:25)\r\n    at async node:internal/modules/esm/loader:647:26\r\n    at async asyncRunEntryPointWithESMLoader (node:internal/modules/run_main:101:5) {\r\n  generatedMessage: false,\r\n  code: 'ERR_ASSERTION',\r\n  actual: 'function yardsToMeters(yards) {\\r\\n' +\r\n    '    return Number(yards) / YARDS_PER_METER;\\r\\n' +\r\n    '  }',\r\n  expected: 'function yardsToMeters(yards) {\\n' +\r\n    '    return Number(yards) / YARDS_PER_METER;\\n' +\r\n    '  }',\r\n  operator: 'strictEqual',\r\n  diff: 'simple'\r\n}\r\n\r\nNode.js v24.22.3\r\n",
+      "error": null
+    },
+    {
+      "name": "test-conventional-comparison",
+      "passed": false,
+      "exitCode": 1,
+      "durationMs": 368,
+      "classification": "baseline",
+      "stdout": "",
+      "stderr": "file:///C:/Users/Tyler/.codex/worktrees/next-batch-2026-12-10/reelcalc-wizard/outputs/next-batch-2026-12-10/baseline-checkout/scripts/test-conventional-comparison.mjs:80\r\n  assert.deepEqual(plain(await app.loadConventionalCatalog()), []);\r\n                                   ^\r\n\r\nTypeError: app.loadConventionalCatalog is not a function\r\n    at file:///C:/Users/Tyler/.codex/worktrees/next-batch-2026-12-10/reelcalc-wizard/outputs/next-batch-2026-12-10/baseline-checkout/scripts/test-conventional-comparison.mjs:80:36\r\n    at ModuleJob.run (node:internal/modules/esm/module_job:561:25)\r\n    at async node:internal/modules/esm/loader:647:26\r\n    at async asyncRunEntryPointWithESMLoader (node:internal/modules/run_main:101:5)\r\n\r\nNode.js v24.22.3\r\n",
+      "error": null
+    },
+    {
+      "name": "test-conventional-batch2",
+      "passed": false,
+      "exitCode": 1,
+      "durationMs": 186,
+      "classification": "baseline",
+      "stdout": "",
+      "stderr": "AssertionError [ERR_ASSERTION]: daiwa-accudepth-lc-acdp15lcbw: new pages are not verified live\n\ntrue !== false\n\n    at file:///C:/Users/Tyler/.codex/worktrees/next-batch-2026-12-10/reelcalc-wizard/outputs/next-batch-2026-12-10/baseline-checkout/scripts/test-conventional-batch2.mjs:103:12\n    at Array.map (<anonymous>)\n    at loadBatch (file:///C:/Users/Tyler/.codex/worktrees/next-batch-2026-12-10/reelcalc-wizard/outputs/next-batch-2026-12-10/baseline-checkout/scripts/test-conventional-batch2.mjs:92:35)\n    at file:///C:/Users/Tyler/.codex/worktrees/next-batch-2026-12-10/reelcalc-wizard/outputs/next-batch-2026-12-10/baseline-checkout/scripts/test-conventional-batch2.mjs:416:47\n",
+      "error": null
+    },
+    {
+      "name": "test-conventional-reel-pages",
+      "passed": true,
+      "exitCode": 0,
+      "durationMs": 22159,
+      "classification": "baseline",
+      "stdout": "PASS: conventional page generation, editorial contract, exact IDs/URLs, categories, intentional defaults, reference disclosures, verified gears, and unchanged-core two-layer calculations.\nPASS: 12 spinning/baitcasting page models, defaults, and editorial recommendations match HEAD; existing calculator functions unchanged.\nPASS: all 41 conventional guides retain angler-facing wording, source citations and the Saltiga disclosure.\n",
+      "stderr": "",
+      "error": null
+    },
+    {
+      "name": "test-shopping-tracking",
+      "passed": false,
+      "exitCode": 1,
+      "durationMs": 149,
+      "classification": "baseline",
+      "stdout": "",
+      "stderr": "node:internal/modules/run_main:107\r\n    triggerUncaughtException(\r\n    ^\r\n\r\nAssertionError [ERR_ASSERTION]: js/calculator-core.js must be unchanged\r\n+ actual - expected\r\n... Skipped lines\r\n\r\n  '(function(global) {\\n' +\r\n    '  \"use strict\";\\n' +\r\n    '\\n' +\r\n    '  var YARDS_PER_METER = 1.0936132983;\\n' +\r\n    '  var MM_PER_INCH = 25.4;\\n' +\r\n...\r\n    '\\n' +\r\n+   '    var diameterMm = m'... 43270 more characters\r\n-   '    var diameterMm = m'... 38147 more characters\r\n\r\n    at file:///C:/Users/Tyler/.codex/worktrees/next-batch-2026-12-10/reelcalc-wizard/outputs/next-batch-2026-12-10/baseline-checkout/scripts/test-shopping-tracking.mjs:137:12\r\n    at ModuleJob.run (node:internal/modules/esm/module_job:561:25)\r\n    at async node:internal/modules/esm/loader:647:26\r\n    at async asyncRunEntryPointWithESMLoader (node:internal/modules/run_main:101:5) {\r\n  generatedMessage: false,\r\n  code: 'ERR_ASSERTION',\r\n  actual: '(function(global) {\\n' +\r\n    '  \"use strict\";\\n' +\r\n    '\\n' +\r\n    '  var YARDS_PER_METER = 1.0936132983;\\n' +\r\n    '  var MM_PER_INCH = 25.4;\\n' +\r\n    '  var LB_PER_KG = 2.2046226218;\\n' +\r\n    '  var ENGINE_VERSION = \"2026.10-manufacturer-diameter-first-v1\";\\n' +\r\n    '  var LARGE_EXTRAPOLATION_MIN_RATIO = 0.75;\\n' +\r\n    '  var LARGE_EXTRAPOLATION_MAX_RATIO = 1 / LARGE_EXTRAPOLATION_MIN_RATIO;\\n' +\r\n    '  var MONO_RATING_DIAMETERS_IN = {\\n' +\r\n    '    2: 0.006, 4: 0.008, 6: 0.0095, 8: 0.011, 10: 0.012,\\n' +\r\n    '    12: 0.014, 15: 0.015, 20: 0.018, 25: 0.019, 30: 0.022,\\n' +\r\n    '    40: 0.025, 50: 0.028, 60: 0.031, 80: 0.035, 100: 0.04,\\n' +\r\n    '    120: 0.044\\n' +\r\n    '  };\\n' +\r\n    '  var BRAID_RATING_DIAMETERS_IN = {\\n' +\r\n    '    2: 0.003, 3: 0.0035, 4: 0.004, 6: 0.005, 8: 0.005,\\n' +\r\n    '    10: 0.006, 12: 0.007, 15: 0.008, 20: 0.009, 25: 0.01,\\n' +\r\n    '    30: 0.011, 40: 0.013, 50: 0.014, 60: 0.0155, 65: 0.016,\\n' +\r\n    '    80: 0.017, 100: 0.02, 120: 0.022\\n' +\r\n    '  };\\n' +\r\n    '\\n' +\r\n    '  function yardsToMeters(yards) {\\n' +\r\n    '    return Number(yards) / YARDS_PER_METER;\\n' +\r\n    '  }\\n' +\r\n    '\\n' +\r\n    '  function metersToYards(meters) {\\n' +\r\n    '    return Number(meters) * YARDS_PER_METER;\\n' +\r\n    '  }\\n' +\r\n    '\\n' +\r\n    '  function lbToKg(lb) {\\n' +\r\n    '    return Number(lb) / LB_PER_KG;\\n' +\r\n    '  }\\n' +\r\n    '\\n' +\r\n    '  function kgToLb(kg) {\\n' +\r\n    '    return Number(kg) * LB_PER_KG;\\n' +\r\n    '  }\\n' +\r\n    '\\n' +\r\n    '  function inchesToMm(inches) {\\n' +\r\n    '    return Number(inches) * MM_PER_INCH;\\n' +\r\n    '  }\\n' +\r\n    '\\n' +\r\n    '  function mmToInches(mm) {\\n' +\r\n    '    return Number(mm) / MM_PER_INCH;\\n' +\r\n    '  }\\n' +\r\n    '\\n' +\r\n    '  function normalizedRatingType(type) {\\n' +\r\n    '    return String(type || \"\").toLowerCase().indexOf(\"braid\") !== -1 ? \"braid\" : \"mono\";\\n' +\r\n    '  }\\n' +\r\n    '\\n' +\r\n    '  function assumedRatingDiameter(type, strengthLb) {\\n' +\r\n    '    var table = normalizedRatingType(type) === \"braid\"\\n' +\r\n    '      ? BRAID_RATING_DIAMETERS_IN\\n' +\r\n    '      : MONO_RATING_DIAMETERS_IN;\\n' +\r\n    '    var strengths = Object.keys(table).map(Number).sort(function(a, b) { return a - b; });\\n' +\r\n    '    var lb = Number(strengthLb);\\n' +\r\n    '    if (!(lb > 0)) return null;\\n' +\r\n    '    if (table[lb]) return table[lb];\\n' +\r\n    '\\n' +\r\n    '    if (lb < strengths[0]) {\\n' +\r\n    '      return table[strengths[0]] * Math.sqrt(lb / strengths[0]);\\n' +\r\n    '    }\\n' +\r\n    '    var maximum = strengths[strengths.length - 1];\\n' +\r\n    '    if (lb > maximum) {\\n' +\r\n    '      return table[maximum] * Math.sqrt(lb / maximum);\\n' +\r\n    '    }\\n' +\r\n    '\\n' +\r\n    '    for (var index = 1; index < strengths.length; index += 1) {\\n' +\r\n    '      var high = strengths[index];\\n' +\r\n    '      if (lb > high) continue;\\n' +\r\n    '      var low = strengths[index - 1];\\n' +\r\n    '      var fraction = (lb - low) / (high - low);\\n' +\r\n    '      return table[low] + (table[high] - table[low]) * fraction;\\n' +\r\n    '    }\\n' +\r\n    '    return null;\\n' +\r\n    '  }\\n' +\r\n    '\\n' +\r\n    '  function monoDiameter(lb) {\\n' +\r\n    '    return assumedRatingDiameter(\"mono\", lb);\\n' +\r\n    '  }\\n' +\r\n    '\\n' +\r\n    '  function estimateMonoLbFromDiameter(diameterIn) {\\n' +\r\n    '    var monoTable = [2, 4, 6, 8, 10, 12, 15, 20, 25, 30, 40];\\n' +\r\n    '    return monoTable.reduce(function(best, current) {\\n' +\r\n    '      return Math.abs(monoDiameter(current) - diameterIn) < Math.abs(monoDiameter(best) - diameterIn) ? current : best;\\n' +\r\n    '    }, monoTable[0]);\\n' +\r\n    '  }\\n' +\r\n    '\\n' +\r\n    '  function calculateLineCapacityFromDiameter(capacityYards, ratedLineDiameterIn, selectedLineDiameterIn) {\\n' +\r\n    '    if (!(capacityYards > 0) || !(ratedLineDiameterIn > 0) || !(selectedLineDiameterIn > 0)) return null;\\n' +\r\n    '    var totalSpoolSpace = capacityYards * ratedLineDiameterIn * ratedLineDiameterIn;\\n' +\r\n    '    return totalSpoolSpace / (selectedLineDiameterIn * selectedLineDiameterIn);\\n' +\r\n    '  }\\n' +\r\n    '\\n' +\r\n    '  function eligibleManufacturerRatings(reel, material) {\\n' +\r\n    '    if (!reel || !material || !Array.isArray(reel.manufacturer_capacity_ratings)) return [];\\n' +\r\n    '    return reel.manufacturer_capacity_ratings.filter(function(row) {\\n' +\r\n    '      return row && row.reel_id === reel.id && row.material === material && row.calculation_eligible === true &&\\n' +\r\n    '        [\"verified_source\", \"reviewed_physical_source\"].indexOf(row.verification_status) !== -1 &&\\n' +\r\n    '        row.normalized && Number.isFinite(row.normalized.diameter_mm) && row.normalized.diameter_mm > 0 &&\\n' +\r\n    '        Number.isFinite(row.normalized.capacity_meters) && row.normalized.capacity_meters > 0;\\n' +\r\n    '    });\\n' +\r\n    '  }\\n' +\r\n    '\\n' +\r\n    '  function manufacturerDiameterBasis(reel, line) {\\n' +\r\n    '    if (!reel || !isLineReady(line) || reel.id === \"manual-reel\" || reel.manualRating || reel.manual_reel_entry_mode) return null;\\n' +\r\n    '    var type = String(line.type || \"\").toLowerCase();\\n' +\r\n    '    var material = /braid/.test(type) ? \"braid\" : /mono|nylon|fluoro|copoly/.test(type) ? \"mono\" : null;\\n' +\r\n    '    var selectedMm = Number(line.dia_in) * MM_PER_INCH;\\n' +\r\n    '    if (!Number.isFinite(selectedMm) || !(selectedMm > 0)) return null;\\n' +\r\n    '    var ratings = eligibleManufacturerRatings(reel, material);\\n' +\r\n    '    if (!ratings.length) return null;\\n' +\r\n    '    // Nearest proportional diameter, with a stable tie-break. Never an exact-match/range gate.\\n' +\r\n    '    ratings.sort(function(a, b) {\\n' +\r\n    '      var distance = Math.abs(Math.log(a.normalized.diameter_mm / selectedMm)) - Math.abs(Math.log(b.normalized.diameter_mm / selectedMm));\\n' +\r\n    '      return distance || a.id.localeCompare(b.id);\\n' +\r\n    '    });\\n' +\r\n    '    var anchor = ratings[0];\\n' +\r\n    '    var capacity = calculateLineCapacityFromDiameter(anchor.normalized.capacity_meters / 0.9144,\\n' +\r\n    '      anchor.normalized.diameter_mm / MM_PER_INCH, Number(line.dia_in));\\n' +\r\n    '    if (!(capacity > 0) || !Number.isFinite(capacity)) return null;\\n' +\r\n    '    return {\\n' +\r\n    '      type: \"manufacturer-diameter\", material: material,\\n' +\r\n    `      label: \"Using this reel's verified \" + (material === \"mono\" ? \"mono/nylon\" : \"braid\") + \" diameter and capacity rating\",\\n` +\r\n    '      capacityYards: capacity, anchor: anchor, fallback: false,\\n' +\r\n    '      publishedEstimate: null, selectionMethod: \"nearest-same-material-diameter\"\\n' +\r\n    '    };\\n' +\r\n    '  }\\n' +\r\n    '\\n' +\r\n    '  function manufacturerBraidEstimate(reel, line) {\\n' +\r\n    '    if (!isBraidLine(line)) return null;\\n' +\r\n    '    var basis = manufacturerDiameterBasis(reel, line);\\n' +\r\n    '    if (!basis) return null;\\n' +\r\n    '    // Retain the existing heuristic allowance; a sourced diameter is not a measured error bound.\\n' +\r\n    '    var uncertainty = braidCapacityUncertainty(line, publishedBraidCapacityEstimate(reel, line));\\n' +\r\n    '    var diameter = basis.anchor.normalized.diameter_mm / MM_PER_INCH;\\n' +\r\n    '    var yards = basis.anchor.normalized.capacity_meters / 0.9144;\\n' +\r\n    '    return {\\n' +\r\n    '      yards: basis.capacityYards, centerYards: basis.capacityYards,\\n' +\r\n    '      minimumYards: Math.min(basis.capacityYards, roundCapacityRange(basis.capacityYards * (1 - uncertainty), \"down\")),\\n' +\r\n    '      maximumYards: Math.max(basis.capacityYards, roundCapacityRange(basis.capacityYards * (1 + uncertainty), \"up\")),\\n' +\r\n    '      uncertaintyRate: uncertainty, method: \"manufacturer-diameter\", referenceQuality: \"manufacturer-diameter\",\\n' +\r\n    '      targetLb: Number(line.lb), sourceNote: basis.label,\\n' +\r\n    '      anchors: [{ yards: yards, referenceDiameterIn: diameter, selectedLineCapacityYards: basis.capacityYards,\\n' +\r\n    '        spoolSpace: yards * diameter * diameter, evidenceId: basis.anchor.id }]\\n' +\r\n    '    };\\n' +\r\n    '  }\\n' +\r\n    '\\n' +\r\n    '  function resolveCapacityRating(requestedType, ratings) {\\n' +\r\n    '    var requested = normalizedRatingType(requestedType);\\n' +\r\n    '    var available = ratings || {};\\n' +\r\n    '    if (available[requested]) {\\n' +\r\n    '      return {\\n' +\r\n    '        rating: available[requested],\\n' +\r\n    '        requestedType: requested,\\n' +\r\n    '        anchorType: requested,\\n' +\r\n    '        fallback: false\\n' +\r\n    '      };\\n' +\r\n    '    }\\n' +\r\n    '    var alternate = requested === \"braid\" ? \"mono\" : \"braid\";\\n' +\r\n    '    if (available[alternate]) {\\n' +\r\n    '      return {\\n' +\r\n    '        rating: available[alternate],\\n' +\r\n    '        requestedType: requested,\\n' +\r\n    '        anchorType: alternate,\\n' +\r\n    '        fallback: true\\n' +\r\n    '      };\\n' +\r\n    '    }\\n' +\r\n    '    return null;\\n' +\r\n    '  }\\n' +\r\n    '\\n' +\r\n    '  function capacityFromRating(rating, lineDiameterIn) {\\n' +\r\n    '    if (!rating) return null;\\n' +\r\n    '    return calculateLineCapacityFromDiameter(\\n' +\r\n    '      Number(rating.capacityYards),\\n' +\r\n    '      Number(rating.referenceDiameterIn),\\n' +\r\n    '      Number(lineDiameterIn)\\n' +\r\n    '    );\\n' +\r\n    '  }\\n' +\r\n    '\\n' +\r\n    '  function estimateSetup(options) {\\n' +\r\n    '    var settings = options || {};\\n' +\r\n    '    var fullWorkingCapacityYards = capacityFromRating(\\n' +\r\n    '      settings.workingRating,\\n' +\r\n    '      settings.workingDiameterIn\\n' +\r\n    '    );\\n' +\r\n    '    if (!(fullWorkingCapacityYards > 0)) return { error: \"invalid_working_rating\" };\\n' +\r\n    '\\n' +\r\n    '    if (settings.capacityOnly) {\\n' +\r\n    '      return {\\n' +\r\n    '        engineVersion: ENGINE_VERSION,\\n' +\r\n    '        calculationMethod: \"capacity-from-matching-rating\",\\n' +\r\n    '        fullWorkingCapacityYards: fullWorkingCapacityYards,\\n' +\r\n    '        backingYards: null,\\n' +\r\n    '        workingFraction: null,\\n' +\r\n    '        backingFraction: null\\n' +\r\n    '      };\\n' +\r\n    '    }\\n' +\r\n    '\\n' +\r\n    '    var desired = Number(settings.workingYards);\\n' +\r\n    '    if (!(desired >= 0)) return { error: \"invalid_working_amount\" };\\n' +\r\n    '    var workingFraction = desired / fullWorkingCapacityYards;\\n' +\r\n    '    if (workingFraction > 1 + 1e-10) {\\n' +\r\n    '      return {\\n' +\r\n    '        error: \"working_exceeds_capacity\",\\n' +\r\n    '        engineVersion: ENGINE_VERSION,\\n' +\r\n    '        calculationMethod: \"dual-anchor-fraction\",\\n' +\r\n    '        fullWorkingCapacityYards: fullWorkingCapacityYards,\\n' +\r\n    '        workingFraction: workingFraction\\n' +\r\n    '      };\\n' +\r\n    '    }\\n' +\r\n    '\\n' +\r\n    '    var fullBackingCapacityYards = capacityFromRating(\\n' +\r\n    '      settings.backingRating,\\n' +\r\n    '      settings.backingDiameterIn\\n' +\r\n    '    );\\n' +\r\n    '    if (!(fullBackingCapacityYards > 0)) return { error: \"invalid_backing_rating\" };\\n' +\r\n    '    var backingFraction = Math.max(0, 1 - workingFraction);\\n' +\r\n    '    return {\\n' +\r\n    '      engineVersion: ENGINE_VERSION,\\n' +\r\n    '      calculationMethod: \"dual-anchor-fraction\",\\n' +\r\n    '      fullWorkingCapacityYards: fullWorkingCapacityYards,\\n' +\r\n    '      fullBackingCapacityYards: fullBackingCapacityYards,\\n' +\r\n    '      workingFraction: workingFraction,\\n' +\r\n    '      backingFraction: backingFraction,\\n' +\r\n    '      backingYards: fullBackingCapacityYards * backingFraction\\n' +\r\n    '    };\\n' +\r\n    '  }\\n' +\r\n    '\\n' +\r\n    '  function likelyDiameterSuggestion(value, metric) {\\n' +\r\n    '    var amount = Number(value);\\n' +\r\n    '    if (!(amount > 0)) return null;\\n' +\r\n    '    if (metric) {\\n' +\r\n    '      if (amount >= 10 && amount < 100) return amount / 100;\\n' +\r\n    '      if (amount >= 100 && amount < 1000) return amount / 1000;\\n' +\r\n    '      return null;\\n' +\r\n    '    }\\n' +\r\n    '    if (amount >= 1 && amount < 1000) return amount / 1000;\\n' +\r\n    '    if (amount >= 0.25 && amount < 1) return amount / 10;\\n' +\r\n    '    return null;\\n' +\r\n    '  }\\n' +\r\n    '\\n' +\r\n    '  function formatSuggestedDiameter(value, metric) {\\n' +\r\n    '    var decimals = metric\\n' +\r\n    '      ? (value < 0.1 ? 3 : 2)\\n' +\r\n    '      : (value < 0.01 ? 4 : 3);\\n' +\r\n    '    return Number(value).toFixed(decimals);\\n' +\r\n    '  }\\n' +\r\n    '\\n' +\r\n    '  function assessDiameter(value, metric, warningAccepted) {\\n' +\r\n    '    var amount = Number(value);\\n' +\r\n    '    if (!Number.isFinite(amount)) {\\n' +\r\n    '      return { valid: false, kind: \"missing\", message: \"Enter a numeric diameter.\" };\\n' +\r\n    '    }\\n' +\r\n    '    if (!(amount > 0)) {\\n' +\r\n    '      return { valid: false, kind: \"error\", message: \"Diameter must be greater than zero.\" };\\n' +\r\n    '    }\\n' +\r\n    '\\n' +\r\n    '    var diameterMm = m'... 43270 more characters,\r\n  expected: '(function(global) {\\n' +\r\n    '  \"use strict\";\\n' +\r\n    '\\n' +\r\n    '  var YARDS_PER_METER = 1.0936132983;\\n' +\r\n    '  var MM_PER_INCH = 25.4;\\n' +\r\n    '  var LB_PER_KG = 2.2046226218;\\n' +\r\n    '  var ENGINE_VERSION = \"2026.10-manufacturer-diameter-first-v1\";\\n' +\r\n    '  var LARGE_EXTRAPOLATION_MIN_RATIO = 0.75;\\n' +\r\n    '  var LARGE_EXTRAPOLATION_MAX_RATIO = 1 / LARGE_EXTRAPOLATION_MIN_RATIO;\\n' +\r\n    '  var MONO_RATING_DIAMETERS_IN = {\\n' +\r\n    '    2: 0.006, 4: 0.008, 6: 0.0095, 8: 0.011, 10: 0.012,\\n' +\r\n    '    12: 0.014, 15: 0.015, 20: 0.018, 25: 0.019, 30: 0.022,\\n' +\r\n    '    40: 0.025, 50: 0.028, 60: 0.031, 80: 0.035, 100: 0.04,\\n' +\r\n    '    120: 0.044\\n' +\r\n    '  };\\n' +\r\n    '  var BRAID_RATING_DIAMETERS_IN = {\\n' +\r\n    '    2: 0.003, 3: 0.0035, 4: 0.004, 6: 0.005, 8: 0.005,\\n' +\r\n    '    10: 0.006, 12: 0.007, 15: 0.008, 20: 0.009, 25: 0.01,\\n' +\r\n    '    30: 0.011, 40: 0.013, 50: 0.014, 60: 0.0155, 65: 0.016,\\n' +\r\n    '    80: 0.017, 100: 0.02, 120: 0.022\\n' +\r\n    '  };\\n' +\r\n    '\\n' +\r\n    '  function yardsToMeters(yards) {\\n' +\r\n    '    return Number(yards) / YARDS_PER_METER;\\n' +\r\n    '  }\\n' +\r\n    '\\n' +\r\n    '  function metersToYards(meters) {\\n' +\r\n    '    return Number(meters) * YARDS_PER_METER;\\n' +\r\n    '  }\\n' +\r\n    '\\n' +\r\n    '  function lbToKg(lb) {\\n' +\r\n    '    return Number(lb) / LB_PER_KG;\\n' +\r\n    '  }\\n' +\r\n    '\\n' +\r\n    '  function kgToLb(kg) {\\n' +\r\n    '    return Number(kg) * LB_PER_KG;\\n' +\r\n    '  }\\n' +\r\n    '\\n' +\r\n    '  function inchesToMm(inches) {\\n' +\r\n    '    return Number(inches) * MM_PER_INCH;\\n' +\r\n    '  }\\n' +\r\n    '\\n' +\r\n    '  function mmToInches(mm) {\\n' +\r\n    '    return Number(mm) / MM_PER_INCH;\\n' +\r\n    '  }\\n' +\r\n    '\\n' +\r\n    '  function normalizedRatingType(type) {\\n' +\r\n    '    return String(type || \"\").toLowerCase().indexOf(\"braid\") !== -1 ? \"braid\" : \"mono\";\\n' +\r\n    '  }\\n' +\r\n    '\\n' +\r\n    '  function assumedRatingDiameter(type, strengthLb) {\\n' +\r\n    '    var table = normalizedRatingType(type) === \"braid\"\\n' +\r\n    '      ? BRAID_RATING_DIAMETERS_IN\\n' +\r\n    '      : MONO_RATING_DIAMETERS_IN;\\n' +\r\n    '    var strengths = Object.keys(table).map(Number).sort(function(a, b) { return a - b; });\\n' +\r\n    '    var lb = Number(strengthLb);\\n' +\r\n    '    if (!(lb > 0)) return null;\\n' +\r\n    '    if (table[lb]) return table[lb];\\n' +\r\n    '\\n' +\r\n    '    if (lb < strengths[0]) {\\n' +\r\n    '      return table[strengths[0]] * Math.sqrt(lb / strengths[0]);\\n' +\r\n    '    }\\n' +\r\n    '    var maximum = strengths[strengths.length - 1];\\n' +\r\n    '    if (lb > maximum) {\\n' +\r\n    '      return table[maximum] * Math.sqrt(lb / maximum);\\n' +\r\n    '    }\\n' +\r\n    '\\n' +\r\n    '    for (var index = 1; index < strengths.length; index += 1) {\\n' +\r\n    '      var high = strengths[index];\\n' +\r\n    '      if (lb > high) continue;\\n' +\r\n    '      var low = strengths[index - 1];\\n' +\r\n    '      var fraction = (lb - low) / (high - low);\\n' +\r\n    '      return table[low] + (table[high] - table[low]) * fraction;\\n' +\r\n    '    }\\n' +\r\n    '    return null;\\n' +\r\n    '  }\\n' +\r\n    '\\n' +\r\n    '  function monoDiameter(lb) {\\n' +\r\n    '    return assumedRatingDiameter(\"mono\", lb);\\n' +\r\n    '  }\\n' +\r\n    '\\n' +\r\n    '  function estimateMonoLbFromDiameter(diameterIn) {\\n' +\r\n    '    var monoTable = [2, 4, 6, 8, 10, 12, 15, 20, 25, 30, 40];\\n' +\r\n    '    return monoTable.reduce(function(best, current) {\\n' +\r\n    '      return Math.abs(monoDiameter(current) - diameterIn) < Math.abs(monoDiameter(best) - diameterIn) ? current : best;\\n' +\r\n    '    }, monoTable[0]);\\n' +\r\n    '  }\\n' +\r\n    '\\n' +\r\n    '  function calculateLineCapacityFromDiameter(capacityYards, ratedLineDiameterIn, selectedLineDiameterIn) {\\n' +\r\n    '    if (!(capacityYards > 0) || !(ratedLineDiameterIn > 0) || !(selectedLineDiameterIn > 0)) return null;\\n' +\r\n    '    var totalSpoolSpace = capacityYards * ratedLineDiameterIn * ratedLineDiameterIn;\\n' +\r\n    '    return totalSpoolSpace / (selectedLineDiameterIn * selectedLineDiameterIn);\\n' +\r\n    '  }\\n' +\r\n    '\\n' +\r\n    '  function eligibleManufacturerRatings(reel, material) {\\n' +\r\n    '    if (!reel || !material || !Array.isArray(reel.manufacturer_capacity_ratings)) return [];\\n' +\r\n    '    return reel.manufacturer_capacity_ratings.filter(function(row) {\\n' +\r\n    '      return row && row.reel_id === reel.id && row.material === material && row.calculation_eligible === true &&\\n' +\r\n    '        [\"verified_source\", \"reviewed_physical_source\"].indexOf(row.verification_status) !== -1 &&\\n' +\r\n    '        row.normalized && Number.isFinite(row.normalized.diameter_mm) && row.normalized.diameter_mm > 0 &&\\n' +\r\n    '        Number.isFinite(row.normalized.capacity_meters) && row.normalized.capacity_meters > 0;\\n' +\r\n    '    });\\n' +\r\n    '  }\\n' +\r\n    '\\n' +\r\n    '  function manufacturerDiameterBasis(reel, line) {\\n' +\r\n    '    if (!reel || !isLineReady(line) || reel.id === \"manual-reel\" || reel.manualRating || reel.manual_reel_entry_mode) return null;\\n' +\r\n    '    var type = String(line.type || \"\").toLowerCase();\\n' +\r\n    '    var material = /braid/.test(type) ? \"braid\" : /mono|nylon|fluoro|copoly/.test(type) ? \"mono\" : null;\\n' +\r\n    '    var selectedMm = Number(line.dia_in) * MM_PER_INCH;\\n' +\r\n    '    if (!Number.isFinite(selectedMm) || !(selectedMm > 0)) return null;\\n' +\r\n    '    var ratings = eligibleManufacturerRatings(reel, material);\\n' +\r\n    '    if (!ratings.length) return null;\\n' +\r\n    '    // Nearest proportional diameter, with a stable tie-break. Never an exact-match/range gate.\\n' +\r\n    '    ratings.sort(function(a, b) {\\n' +\r\n    '      var distance = Math.abs(Math.log(a.normalized.diameter_mm / selectedMm)) - Math.abs(Math.log(b.normalized.diameter_mm / selectedMm));\\n' +\r\n    '      return distance || a.id.localeCompare(b.id);\\n' +\r\n    '    });\\n' +\r\n    '    var anchor = ratings[0];\\n' +\r\n    '    var capacity = calculateLineCapacityFromDiameter(anchor.normalized.capacity_meters / 0.9144,\\n' +\r\n    '      anchor.normalized.diameter_mm / MM_PER_INCH, Number(line.dia_in));\\n' +\r\n    '    if (!(capacity > 0) || !Number.isFinite(capacity)) return null;\\n' +\r\n    '    return {\\n' +\r\n    '      type: \"manufacturer-diameter\", material: material,\\n' +\r\n    `      label: \"Using this reel's verified \" + (material === \"mono\" ? \"mono/nylon\" : \"braid\") + \" diameter and capacity rating\",\\n` +\r\n    '      capacityYards: capacity, anchor: anchor, fallback: false,\\n' +\r\n    '      publishedEstimate: null, selectionMethod: \"nearest-same-material-diameter\"\\n' +\r\n    '    };\\n' +\r\n    '  }\\n' +\r\n    '\\n' +\r\n    '  function manufacturerBraidEstimate(reel, line) {\\n' +\r\n    '    if (!isBraidLine(line)) return null;\\n' +\r\n    '    var basis = manufacturerDiameterBasis(reel, line);\\n' +\r\n    '    if (!basis) return null;\\n' +\r\n    '    // Retain the existing heuristic allowance; a sourced diameter is not a measured error bound.\\n' +\r\n    '    var uncertainty = braidCapacityUncertainty(line, publishedBraidCapacityEstimate(reel, line));\\n' +\r\n    '    var diameter = basis.anchor.normalized.diameter_mm / MM_PER_INCH;\\n' +\r\n    '    var yards = basis.anchor.normalized.capacity_meters / 0.9144;\\n' +\r\n    '    return {\\n' +\r\n    '      yards: basis.capacityYards, centerYards: basis.capacityYards,\\n' +\r\n    '      minimumYards: Math.min(basis.capacityYards, roundCapacityRange(basis.capacityYards * (1 - uncertainty), \"down\")),\\n' +\r\n    '      maximumYards: Math.max(basis.capacityYards, roundCapacityRange(basis.capacityYards * (1 + uncertainty), \"up\")),\\n' +\r\n    '      uncertaintyRate: uncertainty, method: \"manufacturer-diameter\", referenceQuality: \"manufacturer-diameter\",\\n' +\r\n    '      targetLb: Number(line.lb), sourceNote: basis.label,\\n' +\r\n    '      anchors: [{ yards: yards, referenceDiameterIn: diameter, selectedLineCapacityYards: basis.capacityYards,\\n' +\r\n    '        spoolSpace: yards * diameter * diameter, evidenceId: basis.anchor.id }]\\n' +\r\n    '    };\\n' +\r\n    '  }\\n' +\r\n    '\\n' +\r\n    '  function resolveCapacityRating(requestedType, ratings) {\\n' +\r\n    '    var requested = normalizedRatingType(requestedType);\\n' +\r\n    '    var available = ratings || {};\\n' +\r\n    '    if (available[requested]) {\\n' +\r\n    '      return {\\n' +\r\n    '        rating: available[requested],\\n' +\r\n    '        requestedType: requested,\\n' +\r\n    '        anchorType: requested,\\n' +\r\n    '        fallback: false\\n' +\r\n    '      };\\n' +\r\n    '    }\\n' +\r\n    '    var alternate = requested === \"braid\" ? \"mono\" : \"braid\";\\n' +\r\n    '    if (available[alternate]) {\\n' +\r\n    '      return {\\n' +\r\n    '        rating: available[alternate],\\n' +\r\n    '        requestedType: requested,\\n' +\r\n    '        anchorType: alternate,\\n' +\r\n    '        fallback: true\\n' +\r\n    '      };\\n' +\r\n    '    }\\n' +\r\n    '    return null;\\n' +\r\n    '  }\\n' +\r\n    '\\n' +\r\n    '  function capacityFromRating(rating, lineDiameterIn) {\\n' +\r\n    '    if (!rating) return null;\\n' +\r\n    '    return calculateLineCapacityFromDiameter(\\n' +\r\n    '      Number(rating.capacityYards),\\n' +\r\n    '      Number(rating.referenceDiameterIn),\\n' +\r\n    '      Number(lineDiameterIn)\\n' +\r\n    '    );\\n' +\r\n    '  }\\n' +\r\n    '\\n' +\r\n    '  function estimateSetup(options) {\\n' +\r\n    '    var settings = options || {};\\n' +\r\n    '    var fullWorkingCapacityYards = capacityFromRating(\\n' +\r\n    '      settings.workingRating,\\n' +\r\n    '      settings.workingDiameterIn\\n' +\r\n    '    );\\n' +\r\n    '    if (!(fullWorkingCapacityYards > 0)) return { error: \"invalid_working_rating\" };\\n' +\r\n    '\\n' +\r\n    '    if (settings.capacityOnly) {\\n' +\r\n    '      return {\\n' +\r\n    '        engineVersion: ENGINE_VERSION,\\n' +\r\n    '        calculationMethod: \"capacity-from-matching-rating\",\\n' +\r\n    '        fullWorkingCapacityYards: fullWorkingCapacityYards,\\n' +\r\n    '        backingYards: null,\\n' +\r\n    '        workingFraction: null,\\n' +\r\n    '        backingFraction: null\\n' +\r\n    '      };\\n' +\r\n    '    }\\n' +\r\n    '\\n' +\r\n    '    var desired = Number(settings.workingYards);\\n' +\r\n    '    if (!(desired >= 0)) return { error: \"invalid_working_amount\" };\\n' +\r\n    '    var workingFraction = desired / fullWorkingCapacityYards;\\n' +\r\n    '    if (workingFraction > 1 + 1e-10) {\\n' +\r\n    '      return {\\n' +\r\n    '        error: \"working_exceeds_capacity\",\\n' +\r\n    '        engineVersion: ENGINE_VERSION,\\n' +\r\n    '        calculationMethod: \"dual-anchor-fraction\",\\n' +\r\n    '        fullWorkingCapacityYards: fullWorkingCapacityYards,\\n' +\r\n    '        workingFraction: workingFraction\\n' +\r\n    '      };\\n' +\r\n    '    }\\n' +\r\n    '\\n' +\r\n    '    var fullBackingCapacityYards = capacityFromRating(\\n' +\r\n    '      settings.backingRating,\\n' +\r\n    '      settings.backingDiameterIn\\n' +\r\n    '    );\\n' +\r\n    '    if (!(fullBackingCapacityYards > 0)) return { error: \"invalid_backing_rating\" };\\n' +\r\n    '    var backingFraction = Math.max(0, 1 - workingFraction);\\n' +\r\n    '    return {\\n' +\r\n    '      engineVersion: ENGINE_VERSION,\\n' +\r\n    '      calculationMethod: \"dual-anchor-fraction\",\\n' +\r\n    '      fullWorkingCapacityYards: fullWorkingCapacityYards,\\n' +\r\n    '      fullBackingCapacityYards: fullBackingCapacityYards,\\n' +\r\n    '      workingFraction: workingFraction,\\n' +\r\n    '      backingFraction: backingFraction,\\n' +\r\n    '      backingYards: fullBackingCapacityYards * backingFraction\\n' +\r\n    '    };\\n' +\r\n    '  }\\n' +\r\n    '\\n' +\r\n    '  function likelyDiameterSuggestion(value, metric) {\\n' +\r\n    '    var amount = Number(value);\\n' +\r\n    '    if (!(amount > 0)) return null;\\n' +\r\n    '    if (metric) {\\n' +\r\n    '      if (amount >= 10 && amount < 100) return amount / 100;\\n' +\r\n    '      if (amount >= 100 && amount < 1000) return amount / 1000;\\n' +\r\n    '      return null;\\n' +\r\n    '    }\\n' +\r\n    '    if (amount >= 1 && amount < 1000) return amount / 1000;\\n' +\r\n    '    if (amount >= 0.25 && amount < 1) return amount / 10;\\n' +\r\n    '    return null;\\n' +\r\n    '  }\\n' +\r\n    '\\n' +\r\n    '  function formatSuggestedDiameter(value, metric) {\\n' +\r\n    '    var decimals = metric\\n' +\r\n    '      ? (value < 0.1 ? 3 : 2)\\n' +\r\n    '      : (value < 0.01 ? 4 : 3);\\n' +\r\n    '    return Number(value).toFixed(decimals);\\n' +\r\n    '  }\\n' +\r\n    '\\n' +\r\n    '  function assessDiameter(value, metric, warningAccepted) {\\n' +\r\n    '    var amount = Number(value);\\n' +\r\n    '    if (!Number.isFinite(amount)) {\\n' +\r\n    '      return { valid: false, kind: \"missing\", message: \"Enter a numeric diameter.\" };\\n' +\r\n    '    }\\n' +\r\n    '    if (!(amount > 0)) {\\n' +\r\n    '      return { valid: false, kind: \"error\", message: \"Diameter must be greater than zero.\" };\\n' +\r\n    '    }\\n' +\r\n    '\\n' +\r\n    '    var diameterMm = m'... 38147 more characters,\r\n  operator: 'strictEqual',\r\n  diff: 'simple'\r\n}\r\n\r\nNode.js v24.22.3\r\n",
+      "error": null
+    },
+    {
+      "name": "test-line-guide-links",
+      "passed": true,
+      "exitCode": 0,
+      "durationMs": 244,
+      "classification": "baseline",
+      "stdout": "{\"passed\":true,\"guides\":142,\"linkedStrengths\":1073,\"safelyUnlinkedCatalogRows\":257,\"exactPeMatches\":37,\"delayedSelectionAndClickTracking\":\"passed\"}\n",
+      "stderr": "",
+      "error": null
+    },
+    {
+      "name": "test-line-resolution-scopes",
+      "passed": false,
+      "exitCode": 1,
+      "durationMs": 89,
+      "classification": "baseline",
+      "stdout": "",
+      "stderr": "node:fs:483\r\n    return binding.readFileUtf8(path, stringToFlags(options.flag));\r\n                   ^\r\n\r\nError: ENOENT: no such file or directory, open 'C:\\Users\\Tyler\\.codex\\worktrees\\next-batch-2026-12-10\\reelcalc-wizard\\outputs\\next-batch-2026-12-10\\baseline-checkout\\reports\\resolution-integration\\baseline.json'\r\n    at Object.readFileSync (node:fs:483:20)\r\n    at read (file:///C:/Users/Tyler/.codex/worktrees/next-batch-2026-12-10/reelcalc-wizard/outputs/next-batch-2026-12-10/baseline-checkout/scripts/test-line-resolution-scopes.mjs:5:25)\r\n    at file:///C:/Users/Tyler/.codex/worktrees/next-batch-2026-12-10/reelcalc-wizard/outputs/next-batch-2026-12-10/baseline-checkout/scripts/test-line-resolution-scopes.mjs:11:29\r\n    at ModuleJob.run (node:internal/modules/esm/module_job:561:25)\r\n    at async node:internal/modules/esm/loader:647:26\r\n    at async asyncRunEntryPointWithESMLoader (node:internal/modules/run_main:101:5) {\r\n  errno: -4058,\r\n  code: 'ENOENT',\r\n  syscall: 'open',\r\n  path: 'C:\\\\Users\\\\Tyler\\\\.codex\\\\worktrees\\\\next-batch-2026-12-10\\\\reelcalc-wizard\\\\outputs\\\\next-batch-2026-12-10\\\\baseline-checkout\\\\reports\\\\resolution-integration\\\\baseline.json'\r\n}\r\n\r\nNode.js v24.22.3\r\n",
+      "error": null
+    },
+    {
+      "name": "test-line-setup-copy",
+      "passed": false,
+      "exitCode": 1,
+      "durationMs": 95,
+      "classification": "baseline",
+      "stdout": "",
+      "stderr": "node:internal/modules/run_main:107\r\n    triggerUncaughtException(\r\n    ^\r\n\r\nAssertionError [ERR_ASSERTION]: Expected values to be strictly deep-equal:\r\n+ actual - expected\r\n... Skipped lines\r\n\r\n  [\r\n    'powerpro-spectra',\r\n    'seaguar-invizx',\r\n    'berkley-trilene-xl',\r\n    'seaguar-tatsu',\r\n...\r\n    'kastking-destron-monofilament',\r\n+   'fins-bfs-ultralight',\r\n+   'daiwa-j-braid-x8',\r\n+   'powerpro-maxcuatro',\r\n+   'powerpro-super8slick-v2',\r\n+   'sufix-siege',\r\n+   'sufix-revolve',\r\n+   'sufix-tritanium-plus',\r\n+   'sufix-promix-monofilament',\r\n+   'sufix-ice-magic',\r\n+   'sufix-performance-ice-braid',\r\n+   'sunline-structure-fc',\r\n+   'varivas-avani-saltwater-finesse-pe-x8',\r\n+   'varivas-avani-jigging-10x10-max-power-pe-x8',\r\n+   'varivas-avani-casting-pe-max-power-x8',\r\n+   'varivas-avani-casting-shore-master-max-power-pe-x8',\r\n+   'varivas-high-grade-pe-marking-type-ii-x8',\r\n+   'cortland-c16',\r\n+   'cortland-c12',\r\n+   'seaguar-threadlock',\r\n+   'diamond-generation-3-hollow-core',\r\n+   'fins-hollow-core',\r\n+   'tuf-line-guides-choice-hollow'\r\n  ]\r\n\r\n    at file:///C:/Users/Tyler/.codex/worktrees/next-batch-2026-12-10/reelcalc-wizard/outputs/next-batch-2026-12-10/baseline-checkout/scripts/test-line-setup-copy.mjs:11:8\r\n    at ModuleJob.run (node:internal/modules/esm/module_job:561:25)\r\n    at async node:internal/modules/esm/loader:647:26\r\n    at async asyncRunEntryPointWithESMLoader (node:internal/modules/run_main:101:5) {\r\n  generatedMessage: true,\r\n  code: 'ERR_ASSERTION',\r\n  actual: [\r\n    'powerpro-spectra',\r\n    'seaguar-invizx',\r\n    'berkley-trilene-xl',\r\n    'seaguar-tatsu',\r\n    'seaguar-abrazx',\r\n    'seaguar-red-label',\r\n    'seaguar-smackdown',\r\n    'seaguar-brawlr',\r\n    'seaguar-jdm-r18-mainline',\r\n    'seaguar-jdm-pex8-micro-braid',\r\n    'sunline-fc-sniper',\r\n    'sunline-shooter',\r\n    'sunline-assassin-fc',\r\n    'sunline-super-natural-mono',\r\n    'sunline-sx1',\r\n    'sunline-xplasma-asegai',\r\n    'sunline-siglon-pe-x8',\r\n    'sunline-shooter-machinegun-cast',\r\n    'sunline-shooter-bms-azayaka-fc',\r\n    'berkley-ginclear',\r\n    'daiwa-j-braid-x4',\r\n    'daiwa-j-braid-grand-x8',\r\n    'seaguar-basix',\r\n    'sunline-crank-fc',\r\n    'xbraid-x9-fulldrag-braid',\r\n    'sunline-shooter-bms-azayaka-ny',\r\n    'sufix-832-advanced-superline',\r\n    'sufix-promix-braid',\r\n    'sufix-performance-braid',\r\n    'sufix-elite',\r\n    'sufix-advance-mono',\r\n    'sufix-advance-fluorocarbon',\r\n    'gamma-edge-fluorocarbon',\r\n    'cast-fishing-co-x12-frog-flip-braid',\r\n    'rhino-hide-camo-braid',\r\n    'rhino-hide-camo-monofilament',\r\n    'berkley-trilene-big-game',\r\n    'berkley-vanish',\r\n    'berkley-x9-braid',\r\n    'berkley-x5-braid',\r\n    'daiwa-j-fluoro-samurai',\r\n    'shimano-mastiff-fc',\r\n    'shimano-kairiki-8',\r\n    'shimano-kairiki-4',\r\n    'shimano-grappler-8',\r\n    'shimano-ocea-ex-fluorocarbon-leader',\r\n    'seaguar-jdm-grand-max-leader',\r\n    'spro-finesse-braid-8x',\r\n    'spro-essential-bronzeye-8x',\r\n    'spro-cast-control-8x',\r\n    'spro-depth-control-8x',\r\n    'spro-gouken-flc',\r\n    'spro-rai-jin-premium-fluorocarbon',\r\n    'yo-zuri-hybrid',\r\n    'yo-zuri-hybrid-ice-line',\r\n    'yo-zuri-t-7-premium-fluorocarbon',\r\n    'yo-zuri-topknot-mainline',\r\n    'yo-zuri-superbraid',\r\n    'yo-zuri-superbraid-9',\r\n    'spiderwire-ultracast-braid',\r\n    'cortland-master-braid',\r\n    'cortland-fluorocarbon-leader',\r\n    'gamma-touch-fluorocarbon',\r\n    'gamma-torque-braid',\r\n    'gamma-polyflex',\r\n    'gamma-fluorocarbon-leader',\r\n    'maxima-ultragreen',\r\n    'maxima-chameleon',\r\n    'maxima-clear',\r\n    'maxima-crystal-ivory',\r\n    'maxima-fluorocarbon',\r\n    'maxima-braid-8',\r\n    'ande-premium-monofilament',\r\n    'ande-tournament-monofilament',\r\n    'ande-fluorocarbon-leader',\r\n    'hi-seas-grand-slam-monofilament',\r\n    'hi-seas-quattro-fluorocarbon',\r\n    'hi-seas-braid',\r\n    'kastking-fluorokote',\r\n    'reaction-tackle-braid',\r\n    'reaction-tackle-fluorocarbon',\r\n    'reaction-tackle-monofilament',\r\n    'reaction-tackle-ice-braid',\r\n    'vicious-fluorocarbon',\r\n    'vicious-pro-elite-fluorocarbon',\r\n    'vicious-braid',\r\n    'vicious-panfish-hi-vis-mono',\r\n    'spro-finesse-fluorocarbon-leader',\r\n    'yo-zuri-topknot-leader',\r\n    'yo-zuri-superfluoro-leader',\r\n    'yo-zuri-h-d-carbon-leader',\r\n    'stren-original',\r\n    'stren-magnathin',\r\n    'ande-braid',\r\n    'spiderwire-ultracast-ultimate-mono',\r\n    'stren-high-impact',\r\n    'stren-crappie-mono',\r\n    'berkley-trilene-xt',\r\n    'berkley-100-fluorocarbon',\r\n    'berkley-forward-finesse-braid',\r\n    ... 42 more items\r\n  ],\r\n  expected: [\r\n    'powerpro-spectra',\r\n    'seaguar-invizx',\r\n    'berkley-trilene-xl',\r\n    'seaguar-tatsu',\r\n    'seaguar-abrazx',\r\n    'seaguar-red-label',\r\n    'seaguar-smackdown',\r\n    'seaguar-brawlr',\r\n    'seaguar-jdm-r18-mainline',\r\n    'seaguar-jdm-pex8-micro-braid',\r\n    'sunline-fc-sniper',\r\n    'sunline-shooter',\r\n    'sunline-assassin-fc',\r\n    'sunline-super-natural-mono',\r\n    'sunline-sx1',\r\n    'sunline-xplasma-asegai',\r\n    'sunline-siglon-pe-x8',\r\n    'sunline-shooter-machinegun-cast',\r\n    'sunline-shooter-bms-azayaka-fc',\r\n    'berkley-ginclear',\r\n    'daiwa-j-braid-x4',\r\n    'daiwa-j-braid-grand-x8',\r\n    'seaguar-basix',\r\n    'sunline-crank-fc',\r\n    'xbraid-x9-fulldrag-braid',\r\n    'sunline-shooter-bms-azayaka-ny',\r\n    'sufix-832-advanced-superline',\r\n    'sufix-promix-braid',\r\n    'sufix-performance-braid',\r\n    'sufix-elite',\r\n    'sufix-advance-mono',\r\n    'sufix-advance-fluorocarbon',\r\n    'gamma-edge-fluorocarbon',\r\n    'cast-fishing-co-x12-frog-flip-braid',\r\n    'rhino-hide-camo-braid',\r\n    'rhino-hide-camo-monofilament',\r\n    'berkley-trilene-big-game',\r\n    'berkley-vanish',\r\n    'berkley-x9-braid',\r\n    'berkley-x5-braid',\r\n    'daiwa-j-fluoro-samurai',\r\n    'shimano-mastiff-fc',\r\n    'shimano-kairiki-8',\r\n    'shimano-kairiki-4',\r\n    'shimano-grappler-8',\r\n    'shimano-ocea-ex-fluorocarbon-leader',\r\n    'seaguar-jdm-grand-max-leader',\r\n    'spro-finesse-braid-8x',\r\n    'spro-essential-bronzeye-8x',\r\n    'spro-cast-control-8x',\r\n    'spro-depth-control-8x',\r\n    'spro-gouken-flc',\r\n    'spro-rai-jin-premium-fluorocarbon',\r\n    'yo-zuri-hybrid',\r\n    'yo-zuri-hybrid-ice-line',\r\n    'yo-zuri-t-7-premium-fluorocarbon',\r\n    'yo-zuri-topknot-mainline',\r\n    'yo-zuri-superbraid',\r\n    'yo-zuri-superbraid-9',\r\n    'spiderwire-ultracast-braid',\r\n    'cortland-master-braid',\r\n    'cortland-fluorocarbon-leader',\r\n    'gamma-touch-fluorocarbon',\r\n    'gamma-torque-braid',\r\n    'gamma-polyflex',\r\n    'gamma-fluorocarbon-leader',\r\n    'maxima-ultragreen',\r\n    'maxima-chameleon',\r\n    'maxima-clear',\r\n    'maxima-crystal-ivory',\r\n    'maxima-fluorocarbon',\r\n    'maxima-braid-8',\r\n    'ande-premium-monofilament',\r\n    'ande-tournament-monofilament',\r\n    'ande-fluorocarbon-leader',\r\n    'hi-seas-grand-slam-monofilament',\r\n    'hi-seas-quattro-fluorocarbon',\r\n    'hi-seas-braid',\r\n    'kastking-fluorokote',\r\n    'reaction-tackle-braid',\r\n    'reaction-tackle-fluorocarbon',\r\n    'reaction-tackle-monofilament',\r\n    'reaction-tackle-ice-braid',\r\n    'vicious-fluorocarbon',\r\n    'vicious-pro-elite-fluorocarbon',\r\n    'vicious-braid',\r\n    'vicious-panfish-hi-vis-mono',\r\n    'spro-finesse-fluorocarbon-leader',\r\n    'yo-zuri-topknot-leader',\r\n    'yo-zuri-superfluoro-leader',\r\n    'yo-zuri-h-d-carbon-leader',\r\n    'stren-original',\r\n    'stren-magnathin',\r\n    'ande-braid',\r\n    'spiderwire-ultracast-ultimate-mono',\r\n    'stren-high-impact',\r\n    'stren-crappie-mono',\r\n    'berkley-trilene-xt',\r\n    'berkley-100-fluorocarbon',\r\n    'berkley-forward-finesse-braid',\r\n    ... 20 more items\r\n  ],\r\n  operator: 'deepStrictEqual',\r\n  diff: 'simple'\r\n}\r\n\r\nNode.js v24.22.3\r\n",
+      "error": null
+    }
+  ]
+}

@@ -1,0 +1,656 @@
+{
+  "id": "sunline-big-bait-fc",
+  "status": "source-reviewed; parent browser QA and publication approval pending",
+  "sourceCheckedAt": "2026-12-10",
+  "product": {
+    "presentation": "gold",
+    "role": "mainline",
+    "brand": "Sunline",
+    "model": "Big Bait FC",
+    "lineType": "Fluorocarbon",
+    "slug": "sunline-big-bait-fc-diameter-capacity-guide",
+    "h1": "Sunline Big Bait FC",
+    "shortName": "Big Bait FC",
+    "seoTitle": "Sunline Big Bait FC Diameter & Capacity | ReelCalc",
+    "metaDescription": "Compare Sunline Big Bait FC diameters and verified packages by strength. Plan a full reel fill or main line over backing.",
+    "construction": "100% fluorocarbon",
+    "quickSummary": "Sunline Big Bait FC is fluorocarbon main line made for glide baits and swimbaits. Its four verified strengths are 18, 20, 22 and 25 lb, each with 165- and 660-yard packages. Match the line and rod to the lure first, then use the chart to see how much working line your casting reel can carry.",
+    "suitabilityTitle": "A big-bait setup needs more than a capacity number",
+    "suitabilitySummary": "Heavy lures put demands on the knot and casting system that a spool-volume estimate cannot evaluate. Choose suitable tackle, inspect the line after damage or hard backlashes, and leave enough working line for long casts and retying. Manufacturer shock-resistance claims do not guarantee a lure cannot break off.",
+    "strengthGuide": [
+      "The 18 lb row is printed at .014 inch/.35 mm; 20 lb is .0146 inch/.37 mm. Preserve those original values rather than rounding both to the same entry.",
+      "The 22 lb option at .0159 inch/.405 mm is a real intermediate size. There is no need to relabel it 20 or 25 lb.",
+      "Moving to 25 lb increases spool space per yard. Judge that tradeoff alongside lure load and cover rather than treating the smaller capacity as a reason to choose unsuitable line."
+    ],
+    "spoolingGuide": [
+      {
+        "title": "Keep the working section long enough",
+        "text": "Backing can conserve expensive main line, but the connection should stay below the length used during casts and fish runs."
+      },
+      {
+        "title": "Check after a hard stop",
+        "text": "A backlash or abrupt lure stop deserves a close line and knot inspection before the next cast. This guide does not specify a safe lure weight for any strength."
+      },
+      {
+        "title": "Full spool or a working section",
+        "text": "You can fill the reel entirely with Big Bait FC, or keep suitable backing under a working section. Leave enough fresh line for your longest presentation, fish runs and future retying."
+      },
+      {
+        "title": "Check the last part of the fill",
+        "text": "Wind under steady tension and stop at the reel manufacturer's fill level. A calculated yardage is an estimate, not a reason to keep winding once the spool is full."
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Is this a leader-only fluorocarbon?",
+        "answer": "No. Big Bait FC is a mainline product designed for casting glide baits and swimbaits. A short leader use is possible, but the full-spool calculation assumes it is the working line."
+      },
+      {
+        "question": "Are 18 and 22 lb actual choices?",
+        "answer": "Yes. The verified manufacturer chart and packages include 18, 20, 22 and 25 lb. Keep the exact strength selected."
+      }
+    ],
+    "chartNote": "U.S.. Both original printed diameter columns are retained, including their stated precision. Slight differences may reflect rounding. Only reviewed strength-and-package combinations are included; unlisted combinations are not inferred.",
+    "chartCaption": "Manufacturer diameter specifications and verified package lengths; availability may change.",
+    "convertedMm": false,
+    "convertedInches": false,
+    "sourceNote": "Specifications checked December 10, 2026. 165 and 660 yd at each admitted strength; eight exact variants. Big-swimbait/glide-bait mainline. Preserve the manufacturer's coarser 18 lb printed precision; no borrowed Sunline diameters.",
+    "reviewNote": "This is a specification-based line setup guide, not a ReelCalc hands-on performance or filled-spool test.",
+    "defaultLineId": "sunline-big-bait-fc-fluorocarbon-20",
+    "defaultMode": "capacity",
+    "defaultSpoolYards": 165,
+    "defaultReelType": "baitcasting",
+    "defaultBackingLineId": null,
+    "excludedLineIds": [],
+    "localImagePath": "assets/line-products/sunline-big-bait-fc/manufacturer.jpg",
+    "imageUrl": "https://cdn.shopify.com/s/files/1/0532/9777/4771/files/Big_Bait.jpg?v=1757466335",
+    "imageAlt": "Sunline Big Bait FC manufacturer product photograph; representative package",
+    "imageCaption": "Manufacturer product image. The pictured strength, color or length does not represent every option in the chart.",
+    "sources": [
+      {
+        "label": "Sunline Big Bait FC: manufacturer specifications",
+        "url": "https://sunlineamerica.com/products/big-bait-fc",
+        "note": "Exact family, published physical diameters and strength-specific package evidence."
+      }
+    ],
+    "exampleSetups": [
+      {
+        "reelId": "shimano-curado-300-k-cu300k",
+        "lineId": "sunline-big-bait-fc-fluorocarbon-20",
+        "workingYards": 75,
+        "spoolYards": 165
+      },
+      {
+        "reelId": "daiwa-tatula-200-tatu200",
+        "lineId": "sunline-big-bait-fc-fluorocarbon-20",
+        "workingYards": 75,
+        "spoolYards": 165
+      }
+    ],
+    "verifiedLineIds": [
+      "sunline-big-bait-fc-fluorocarbon-18",
+      "sunline-big-bait-fc-fluorocarbon-20",
+      "sunline-big-bait-fc-fluorocarbon-22",
+      "sunline-big-bait-fc-fluorocarbon-25"
+    ],
+    "relatedReels": [
+      {
+        "reelId": "shimano-curado-300-k-cu300k",
+        "label": "Shimano Curado 300 K",
+        "url": "https://www.reelcalc.com/reel-pages/p/shimano-curado-300-k-cu300k",
+        "verification": "data/reel-pages.json verifiedLive=true; exact-model reference, not a tested line pairing."
+      },
+      {
+        "reelId": "daiwa-tatula-200-tatu200",
+        "label": "Daiwa Tatula 200",
+        "url": "https://www.reelcalc.com/reel-pages/p/daiwa-tatula-200-tatu200",
+        "verification": "data/reel-pages.json verifiedLive=true; exact-model reference, not a tested line pairing."
+      }
+    ],
+    "nativeGuide": {
+      "schemaVersion": 1,
+      "authoringSource": "scripts/next-batch-2026-12-10/line-pages-editorial.mjs",
+      "renderer": "scripts/next-batch-2026-12-10/line-pages-build.mjs",
+      "useCase": "big-bait",
+      "printedDiameterPrecision": true,
+      "verifiedPackages": true,
+      "automaticQuantityRecommendation": false,
+      "manufacturerMeasurementOnly": true,
+      "noLabMatchClaim": true
+    }
+  },
+  "verifiedRows": [
+    {
+      "id": "sunline-big-bait-fc-fluorocarbon-18",
+      "brand": "Sunline",
+      "model": "Big Bait FC",
+      "type": "Fluorocarbon",
+      "role": "mainline",
+      "lb": 18,
+      "dia_in": 0.014,
+      "dia_mm": 0.35,
+      "published_diameter": {
+        "inches": "0.014",
+        "millimeters": "0.35"
+      },
+      "diameter_basis": "published-pair",
+      "diameter_source": "manufacturer",
+      "market": "U.S.",
+      "source_note": "Verified 2026-12-10 from exact manufacturer physical diameter evidence. Not independently measured; no PE or mono-equivalent diameter inferred. Big-swimbait/glide-bait mainline. Preserve the manufacturer's coarser 18 lb printed precision; no borrowed Sunline diameters. Listed packages are verified source examples, not stock or retailer-match claims. Automatic recommendations and generic calibration are excluded.",
+      "source_scope_label": "U.S.; verified mainline product",
+      "search_text": "Sunline Big Bait FC Fluorocarbon 18 lb",
+      "product_source_url": "https://sunlineamerica.com/products/big-bait-fc",
+      "diameter_source_url": "https://sunlineamerica.com/products/big-bait-fc",
+      "product_image_url": "https://cdn.shopify.com/s/files/1/0532/9777/4771/files/Big_Bait.jpg?v=1757466335",
+      "evidence_review": {
+        "file": "research/next-batch-2026-12-10/lines-catalog-evidence.json",
+        "row_id": "sunline-big-bait-fc-fluorocarbon-18"
+      },
+      "recommendation_eligible": false,
+      "calibration_eligible": false,
+      "retail_packages": [
+        {
+          "yards": 165,
+          "source_length_unit": "yd",
+          "published_length": "165 YD",
+          "color": null,
+          "sku": "63045558",
+          "variant_id": "45784052695219",
+          "source_url": "https://sunlineamerica.com/products/big-bait-fc?variant=45784052695219",
+          "evidence_file": "research/next-batch-2026-12-10/sources/lines-catalog-fb6cf5a9db32481e.json",
+          "evidence_sha256": "0687ddba7c49699103c1201596f3017a48f26b60233e76f3f7e8de962c431ad0",
+          "evidence_kind": "manufacturer-exact-variant",
+          "original_variant_title": "18 LB / 165 YD"
+        },
+        {
+          "yards": 660,
+          "source_length_unit": "yd",
+          "published_length": "660 YD",
+          "color": null,
+          "sku": "63045578",
+          "variant_id": "45784052727987",
+          "source_url": "https://sunlineamerica.com/products/big-bait-fc?variant=45784052727987",
+          "evidence_file": "research/next-batch-2026-12-10/sources/lines-catalog-fb6cf5a9db32481e.json",
+          "evidence_sha256": "0687ddba7c49699103c1201596f3017a48f26b60233e76f3f7e8de962c431ad0",
+          "evidence_kind": "manufacturer-exact-variant",
+          "original_variant_title": "18 LB / 660 YD"
+        }
+      ],
+      "spool_sizes_yd": [
+        165,
+        660
+      ],
+      "retail_spools_verified": true
+    },
+    {
+      "id": "sunline-big-bait-fc-fluorocarbon-20",
+      "brand": "Sunline",
+      "model": "Big Bait FC",
+      "type": "Fluorocarbon",
+      "role": "mainline",
+      "lb": 20,
+      "dia_in": 0.0146,
+      "dia_mm": 0.37,
+      "published_diameter": {
+        "inches": "0.0146",
+        "millimeters": "0.37"
+      },
+      "diameter_basis": "published-pair",
+      "diameter_source": "manufacturer",
+      "market": "U.S.",
+      "source_note": "Verified 2026-12-10 from exact manufacturer physical diameter evidence. Not independently measured; no PE or mono-equivalent diameter inferred. Big-swimbait/glide-bait mainline. Preserve the manufacturer's coarser 18 lb printed precision; no borrowed Sunline diameters. Listed packages are verified source examples, not stock or retailer-match claims. Automatic recommendations and generic calibration are excluded.",
+      "source_scope_label": "U.S.; verified mainline product",
+      "search_text": "Sunline Big Bait FC Fluorocarbon 20 lb",
+      "product_source_url": "https://sunlineamerica.com/products/big-bait-fc",
+      "diameter_source_url": "https://sunlineamerica.com/products/big-bait-fc",
+      "product_image_url": "https://cdn.shopify.com/s/files/1/0532/9777/4771/files/Big_Bait.jpg?v=1757466335",
+      "evidence_review": {
+        "file": "research/next-batch-2026-12-10/lines-catalog-evidence.json",
+        "row_id": "sunline-big-bait-fc-fluorocarbon-20"
+      },
+      "recommendation_eligible": false,
+      "calibration_eligible": false,
+      "retail_packages": [
+        {
+          "yards": 165,
+          "source_length_unit": "yd",
+          "published_length": "165 YD",
+          "color": null,
+          "sku": "63045560",
+          "variant_id": "44965678448819",
+          "source_url": "https://sunlineamerica.com/products/big-bait-fc?variant=44965678448819",
+          "evidence_file": "research/next-batch-2026-12-10/sources/lines-catalog-fb6cf5a9db32481e.json",
+          "evidence_sha256": "0687ddba7c49699103c1201596f3017a48f26b60233e76f3f7e8de962c431ad0",
+          "evidence_kind": "manufacturer-exact-variant",
+          "original_variant_title": "20 LB / 165 YD"
+        },
+        {
+          "yards": 660,
+          "source_length_unit": "yd",
+          "published_length": "660 YD",
+          "color": null,
+          "sku": "63045580",
+          "variant_id": "44965678481587",
+          "source_url": "https://sunlineamerica.com/products/big-bait-fc?variant=44965678481587",
+          "evidence_file": "research/next-batch-2026-12-10/sources/lines-catalog-fb6cf5a9db32481e.json",
+          "evidence_sha256": "0687ddba7c49699103c1201596f3017a48f26b60233e76f3f7e8de962c431ad0",
+          "evidence_kind": "manufacturer-exact-variant",
+          "original_variant_title": "20 LB / 660 YD"
+        }
+      ],
+      "spool_sizes_yd": [
+        165,
+        660
+      ],
+      "retail_spools_verified": true
+    },
+    {
+      "id": "sunline-big-bait-fc-fluorocarbon-22",
+      "brand": "Sunline",
+      "model": "Big Bait FC",
+      "type": "Fluorocarbon",
+      "role": "mainline",
+      "lb": 22,
+      "dia_in": 0.0159,
+      "dia_mm": 0.405,
+      "published_diameter": {
+        "inches": "0.0159",
+        "millimeters": "0.405"
+      },
+      "diameter_basis": "published-pair",
+      "diameter_source": "manufacturer",
+      "market": "U.S.",
+      "source_note": "Verified 2026-12-10 from exact manufacturer physical diameter evidence. Not independently measured; no PE or mono-equivalent diameter inferred. Big-swimbait/glide-bait mainline. Preserve the manufacturer's coarser 18 lb printed precision; no borrowed Sunline diameters. Listed packages are verified source examples, not stock or retailer-match claims. Automatic recommendations and generic calibration are excluded.",
+      "source_scope_label": "U.S.; verified mainline product",
+      "search_text": "Sunline Big Bait FC Fluorocarbon 22 lb",
+      "product_source_url": "https://sunlineamerica.com/products/big-bait-fc",
+      "diameter_source_url": "https://sunlineamerica.com/products/big-bait-fc",
+      "product_image_url": "https://cdn.shopify.com/s/files/1/0532/9777/4771/files/Big_Bait.jpg?v=1757466335",
+      "evidence_review": {
+        "file": "research/next-batch-2026-12-10/lines-catalog-evidence.json",
+        "row_id": "sunline-big-bait-fc-fluorocarbon-22"
+      },
+      "recommendation_eligible": false,
+      "calibration_eligible": false,
+      "retail_packages": [
+        {
+          "yards": 165,
+          "source_length_unit": "yd",
+          "published_length": "165 YD",
+          "color": null,
+          "sku": "63045562",
+          "variant_id": "44965678514355",
+          "source_url": "https://sunlineamerica.com/products/big-bait-fc?variant=44965678514355",
+          "evidence_file": "research/next-batch-2026-12-10/sources/lines-catalog-fb6cf5a9db32481e.json",
+          "evidence_sha256": "0687ddba7c49699103c1201596f3017a48f26b60233e76f3f7e8de962c431ad0",
+          "evidence_kind": "manufacturer-exact-variant",
+          "original_variant_title": "22 LB / 165 YD"
+        },
+        {
+          "yards": 660,
+          "source_length_unit": "yd",
+          "published_length": "660 YD",
+          "color": null,
+          "sku": "63045582",
+          "variant_id": "44965678547123",
+          "source_url": "https://sunlineamerica.com/products/big-bait-fc?variant=44965678547123",
+          "evidence_file": "research/next-batch-2026-12-10/sources/lines-catalog-fb6cf5a9db32481e.json",
+          "evidence_sha256": "0687ddba7c49699103c1201596f3017a48f26b60233e76f3f7e8de962c431ad0",
+          "evidence_kind": "manufacturer-exact-variant",
+          "original_variant_title": "22 LB / 660 YD"
+        }
+      ],
+      "spool_sizes_yd": [
+        165,
+        660
+      ],
+      "retail_spools_verified": true
+    },
+    {
+      "id": "sunline-big-bait-fc-fluorocarbon-25",
+      "brand": "Sunline",
+      "model": "Big Bait FC",
+      "type": "Fluorocarbon",
+      "role": "mainline",
+      "lb": 25,
+      "dia_in": 0.0171,
+      "dia_mm": 0.435,
+      "published_diameter": {
+        "inches": "0.0171",
+        "millimeters": "0.435"
+      },
+      "diameter_basis": "published-pair",
+      "diameter_source": "manufacturer",
+      "market": "U.S.",
+      "source_note": "Verified 2026-12-10 from exact manufacturer physical diameter evidence. Not independently measured; no PE or mono-equivalent diameter inferred. Big-swimbait/glide-bait mainline. Preserve the manufacturer's coarser 18 lb printed precision; no borrowed Sunline diameters. Listed packages are verified source examples, not stock or retailer-match claims. Automatic recommendations and generic calibration are excluded.",
+      "source_scope_label": "U.S.; verified mainline product",
+      "search_text": "Sunline Big Bait FC Fluorocarbon 25 lb",
+      "product_source_url": "https://sunlineamerica.com/products/big-bait-fc",
+      "diameter_source_url": "https://sunlineamerica.com/products/big-bait-fc",
+      "product_image_url": "https://cdn.shopify.com/s/files/1/0532/9777/4771/files/Big_Bait.jpg?v=1757466335",
+      "evidence_review": {
+        "file": "research/next-batch-2026-12-10/lines-catalog-evidence.json",
+        "row_id": "sunline-big-bait-fc-fluorocarbon-25"
+      },
+      "recommendation_eligible": false,
+      "calibration_eligible": false,
+      "retail_packages": [
+        {
+          "yards": 165,
+          "source_length_unit": "yd",
+          "published_length": "165 YD",
+          "color": null,
+          "sku": "63045564",
+          "variant_id": "44965678579891",
+          "source_url": "https://sunlineamerica.com/products/big-bait-fc?variant=44965678579891",
+          "evidence_file": "research/next-batch-2026-12-10/sources/lines-catalog-fb6cf5a9db32481e.json",
+          "evidence_sha256": "0687ddba7c49699103c1201596f3017a48f26b60233e76f3f7e8de962c431ad0",
+          "evidence_kind": "manufacturer-exact-variant",
+          "original_variant_title": "25 LB / 165 YD"
+        },
+        {
+          "yards": 660,
+          "source_length_unit": "yd",
+          "published_length": "660 YD",
+          "color": null,
+          "sku": "63045584",
+          "variant_id": "44965678612659",
+          "source_url": "https://sunlineamerica.com/products/big-bait-fc?variant=44965678612659",
+          "evidence_file": "research/next-batch-2026-12-10/sources/lines-catalog-fb6cf5a9db32481e.json",
+          "evidence_sha256": "0687ddba7c49699103c1201596f3017a48f26b60233e76f3f7e8de962c431ad0",
+          "evidence_kind": "manufacturer-exact-variant",
+          "original_variant_title": "25 LB / 660 YD"
+        }
+      ],
+      "spool_sizes_yd": [
+        165,
+        660
+      ],
+      "retail_spools_verified": true
+    }
+  ],
+  "affiliateSearches": [
+    {
+      "lineId": "sunline-big-bait-fc-fluorocarbon-18",
+      "lb": 18,
+      "package": {
+        "yards": 165,
+        "source_length_unit": "yd",
+        "published_length": "165 YD",
+        "color": null,
+        "sku": "63045558",
+        "variant_id": "45784052695219",
+        "source_url": "https://sunlineamerica.com/products/big-bait-fc?variant=45784052695219",
+        "evidence_file": "research/next-batch-2026-12-10/sources/lines-catalog-fb6cf5a9db32481e.json",
+        "evidence_sha256": "0687ddba7c49699103c1201596f3017a48f26b60233e76f3f7e8de962c431ad0",
+        "evidence_kind": "manufacturer-exact-variant",
+        "original_variant_title": "18 LB / 165 YD"
+      },
+      "label": "Search Amazon for Sunline Big Bait FC 18 lb (U.S.; verified mainline product) - 165 yd",
+      "url": "https://www.amazon.com/s?k=Sunline+Big+Bait+FC+18+lb+fluorocarbon+fishing+line+165+yard+spool&tag=reelcalc-20",
+      "query": "Sunline Big Bait FC 18 lb fluorocarbon fishing line 165 yard spool",
+      "retailerName": "Amazon",
+      "matchType": "generic_search",
+      "disclosure": "ReelCalc may earn a commission from purchases made through these links, at no extra cost to you. As an Amazon Associate, ReelCalc earns from qualifying purchases.",
+      "reminder": "Confirm the model, strength, and spool size on the retailer's page before buying. Search results may include other options.",
+      "automaticQuantityRecommendation": false,
+      "intent": "Search this explicitly verified package configuration, not a calculated purchase quantity."
+    },
+    {
+      "lineId": "sunline-big-bait-fc-fluorocarbon-18",
+      "lb": 18,
+      "package": {
+        "yards": 660,
+        "source_length_unit": "yd",
+        "published_length": "660 YD",
+        "color": null,
+        "sku": "63045578",
+        "variant_id": "45784052727987",
+        "source_url": "https://sunlineamerica.com/products/big-bait-fc?variant=45784052727987",
+        "evidence_file": "research/next-batch-2026-12-10/sources/lines-catalog-fb6cf5a9db32481e.json",
+        "evidence_sha256": "0687ddba7c49699103c1201596f3017a48f26b60233e76f3f7e8de962c431ad0",
+        "evidence_kind": "manufacturer-exact-variant",
+        "original_variant_title": "18 LB / 660 YD"
+      },
+      "label": "Search Amazon for Sunline Big Bait FC 18 lb (U.S.; verified mainline product) - 660 yd",
+      "url": "https://www.amazon.com/s?k=Sunline+Big+Bait+FC+18+lb+fluorocarbon+fishing+line+660+yard+spool&tag=reelcalc-20",
+      "query": "Sunline Big Bait FC 18 lb fluorocarbon fishing line 660 yard spool",
+      "retailerName": "Amazon",
+      "matchType": "generic_search",
+      "disclosure": "ReelCalc may earn a commission from purchases made through these links, at no extra cost to you. As an Amazon Associate, ReelCalc earns from qualifying purchases.",
+      "reminder": "Confirm the model, strength, and spool size on the retailer's page before buying. Search results may include other options.",
+      "automaticQuantityRecommendation": false,
+      "intent": "Search this explicitly verified package configuration, not a calculated purchase quantity."
+    },
+    {
+      "lineId": "sunline-big-bait-fc-fluorocarbon-20",
+      "lb": 20,
+      "package": {
+        "yards": 165,
+        "source_length_unit": "yd",
+        "published_length": "165 YD",
+        "color": null,
+        "sku": "63045560",
+        "variant_id": "44965678448819",
+        "source_url": "https://sunlineamerica.com/products/big-bait-fc?variant=44965678448819",
+        "evidence_file": "research/next-batch-2026-12-10/sources/lines-catalog-fb6cf5a9db32481e.json",
+        "evidence_sha256": "0687ddba7c49699103c1201596f3017a48f26b60233e76f3f7e8de962c431ad0",
+        "evidence_kind": "manufacturer-exact-variant",
+        "original_variant_title": "20 LB / 165 YD"
+      },
+      "label": "Search Amazon for Sunline Big Bait FC 20 lb (U.S.; verified mainline product) - 165 yd",
+      "url": "https://www.amazon.com/s?k=Sunline+Big+Bait+FC+20+lb+fluorocarbon+fishing+line+165+yard+spool&tag=reelcalc-20",
+      "query": "Sunline Big Bait FC 20 lb fluorocarbon fishing line 165 yard spool",
+      "retailerName": "Amazon",
+      "matchType": "generic_search",
+      "disclosure": "ReelCalc may earn a commission from purchases made through these links, at no extra cost to you. As an Amazon Associate, ReelCalc earns from qualifying purchases.",
+      "reminder": "Confirm the model, strength, and spool size on the retailer's page before buying. Search results may include other options.",
+      "automaticQuantityRecommendation": false,
+      "intent": "Search this explicitly verified package configuration, not a calculated purchase quantity."
+    },
+    {
+      "lineId": "sunline-big-bait-fc-fluorocarbon-20",
+      "lb": 20,
+      "package": {
+        "yards": 660,
+        "source_length_unit": "yd",
+        "published_length": "660 YD",
+        "color": null,
+        "sku": "63045580",
+        "variant_id": "44965678481587",
+        "source_url": "https://sunlineamerica.com/products/big-bait-fc?variant=44965678481587",
+        "evidence_file": "research/next-batch-2026-12-10/sources/lines-catalog-fb6cf5a9db32481e.json",
+        "evidence_sha256": "0687ddba7c49699103c1201596f3017a48f26b60233e76f3f7e8de962c431ad0",
+        "evidence_kind": "manufacturer-exact-variant",
+        "original_variant_title": "20 LB / 660 YD"
+      },
+      "label": "Search Amazon for Sunline Big Bait FC 20 lb (U.S.; verified mainline product) - 660 yd",
+      "url": "https://www.amazon.com/s?k=Sunline+Big+Bait+FC+20+lb+fluorocarbon+fishing+line+660+yard+spool&tag=reelcalc-20",
+      "query": "Sunline Big Bait FC 20 lb fluorocarbon fishing line 660 yard spool",
+      "retailerName": "Amazon",
+      "matchType": "generic_search",
+      "disclosure": "ReelCalc may earn a commission from purchases made through these links, at no extra cost to you. As an Amazon Associate, ReelCalc earns from qualifying purchases.",
+      "reminder": "Confirm the model, strength, and spool size on the retailer's page before buying. Search results may include other options.",
+      "automaticQuantityRecommendation": false,
+      "intent": "Search this explicitly verified package configuration, not a calculated purchase quantity."
+    },
+    {
+      "lineId": "sunline-big-bait-fc-fluorocarbon-22",
+      "lb": 22,
+      "package": {
+        "yards": 165,
+        "source_length_unit": "yd",
+        "published_length": "165 YD",
+        "color": null,
+        "sku": "63045562",
+        "variant_id": "44965678514355",
+        "source_url": "https://sunlineamerica.com/products/big-bait-fc?variant=44965678514355",
+        "evidence_file": "research/next-batch-2026-12-10/sources/lines-catalog-fb6cf5a9db32481e.json",
+        "evidence_sha256": "0687ddba7c49699103c1201596f3017a48f26b60233e76f3f7e8de962c431ad0",
+        "evidence_kind": "manufacturer-exact-variant",
+        "original_variant_title": "22 LB / 165 YD"
+      },
+      "label": "Search Amazon for Sunline Big Bait FC 22 lb (U.S.; verified mainline product) - 165 yd",
+      "url": "https://www.amazon.com/s?k=Sunline+Big+Bait+FC+22+lb+fluorocarbon+fishing+line+165+yard+spool&tag=reelcalc-20",
+      "query": "Sunline Big Bait FC 22 lb fluorocarbon fishing line 165 yard spool",
+      "retailerName": "Amazon",
+      "matchType": "generic_search",
+      "disclosure": "ReelCalc may earn a commission from purchases made through these links, at no extra cost to you. As an Amazon Associate, ReelCalc earns from qualifying purchases.",
+      "reminder": "Confirm the model, strength, and spool size on the retailer's page before buying. Search results may include other options.",
+      "automaticQuantityRecommendation": false,
+      "intent": "Search this explicitly verified package configuration, not a calculated purchase quantity."
+    },
+    {
+      "lineId": "sunline-big-bait-fc-fluorocarbon-22",
+      "lb": 22,
+      "package": {
+        "yards": 660,
+        "source_length_unit": "yd",
+        "published_length": "660 YD",
+        "color": null,
+        "sku": "63045582",
+        "variant_id": "44965678547123",
+        "source_url": "https://sunlineamerica.com/products/big-bait-fc?variant=44965678547123",
+        "evidence_file": "research/next-batch-2026-12-10/sources/lines-catalog-fb6cf5a9db32481e.json",
+        "evidence_sha256": "0687ddba7c49699103c1201596f3017a48f26b60233e76f3f7e8de962c431ad0",
+        "evidence_kind": "manufacturer-exact-variant",
+        "original_variant_title": "22 LB / 660 YD"
+      },
+      "label": "Search Amazon for Sunline Big Bait FC 22 lb (U.S.; verified mainline product) - 660 yd",
+      "url": "https://www.amazon.com/s?k=Sunline+Big+Bait+FC+22+lb+fluorocarbon+fishing+line+660+yard+spool&tag=reelcalc-20",
+      "query": "Sunline Big Bait FC 22 lb fluorocarbon fishing line 660 yard spool",
+      "retailerName": "Amazon",
+      "matchType": "generic_search",
+      "disclosure": "ReelCalc may earn a commission from purchases made through these links, at no extra cost to you. As an Amazon Associate, ReelCalc earns from qualifying purchases.",
+      "reminder": "Confirm the model, strength, and spool size on the retailer's page before buying. Search results may include other options.",
+      "automaticQuantityRecommendation": false,
+      "intent": "Search this explicitly verified package configuration, not a calculated purchase quantity."
+    },
+    {
+      "lineId": "sunline-big-bait-fc-fluorocarbon-25",
+      "lb": 25,
+      "package": {
+        "yards": 165,
+        "source_length_unit": "yd",
+        "published_length": "165 YD",
+        "color": null,
+        "sku": "63045564",
+        "variant_id": "44965678579891",
+        "source_url": "https://sunlineamerica.com/products/big-bait-fc?variant=44965678579891",
+        "evidence_file": "research/next-batch-2026-12-10/sources/lines-catalog-fb6cf5a9db32481e.json",
+        "evidence_sha256": "0687ddba7c49699103c1201596f3017a48f26b60233e76f3f7e8de962c431ad0",
+        "evidence_kind": "manufacturer-exact-variant",
+        "original_variant_title": "25 LB / 165 YD"
+      },
+      "label": "Search Amazon for Sunline Big Bait FC 25 lb (U.S.; verified mainline product) - 165 yd",
+      "url": "https://www.amazon.com/s?k=Sunline+Big+Bait+FC+25+lb+fluorocarbon+fishing+line+165+yard+spool&tag=reelcalc-20",
+      "query": "Sunline Big Bait FC 25 lb fluorocarbon fishing line 165 yard spool",
+      "retailerName": "Amazon",
+      "matchType": "generic_search",
+      "disclosure": "ReelCalc may earn a commission from purchases made through these links, at no extra cost to you. As an Amazon Associate, ReelCalc earns from qualifying purchases.",
+      "reminder": "Confirm the model, strength, and spool size on the retailer's page before buying. Search results may include other options.",
+      "automaticQuantityRecommendation": false,
+      "intent": "Search this explicitly verified package configuration, not a calculated purchase quantity."
+    },
+    {
+      "lineId": "sunline-big-bait-fc-fluorocarbon-25",
+      "lb": 25,
+      "package": {
+        "yards": 660,
+        "source_length_unit": "yd",
+        "published_length": "660 YD",
+        "color": null,
+        "sku": "63045584",
+        "variant_id": "44965678612659",
+        "source_url": "https://sunlineamerica.com/products/big-bait-fc?variant=44965678612659",
+        "evidence_file": "research/next-batch-2026-12-10/sources/lines-catalog-fb6cf5a9db32481e.json",
+        "evidence_sha256": "0687ddba7c49699103c1201596f3017a48f26b60233e76f3f7e8de962c431ad0",
+        "evidence_kind": "manufacturer-exact-variant",
+        "original_variant_title": "25 LB / 660 YD"
+      },
+      "label": "Search Amazon for Sunline Big Bait FC 25 lb (U.S.; verified mainline product) - 660 yd",
+      "url": "https://www.amazon.com/s?k=Sunline+Big+Bait+FC+25+lb+fluorocarbon+fishing+line+660+yard+spool&tag=reelcalc-20",
+      "query": "Sunline Big Bait FC 25 lb fluorocarbon fishing line 660 yard spool",
+      "retailerName": "Amazon",
+      "matchType": "generic_search",
+      "disclosure": "ReelCalc may earn a commission from purchases made through these links, at no extra cost to you. As an Amazon Associate, ReelCalc earns from qualifying purchases.",
+      "reminder": "Confirm the model, strength, and spool size on the retailer's page before buying. Search results may include other options.",
+      "automaticQuantityRecommendation": false,
+      "intent": "Search this explicitly verified package configuration, not a calculated purchase quantity."
+    }
+  ],
+  "sourceEvidence": [
+    {
+      "file": "research/next-batch-2026-12-10/lines-catalog-evidence.json",
+      "sha256": "2064401b6ad02c65dc9b1b7b6eb2e9873b9995ab40870c0833eb7da61c1b76dc"
+    }
+  ],
+  "capturedSourceFiles": [
+    {
+      "file": "research/next-batch-2026-12-10/line-pages-sources/sunline-big-bait-fc.html",
+      "sha256": "ea93cd834ead06f66018a1682b5d558a420eeb677d04ed8d744f61f8f6ca94db",
+      "url": "https://sunlineamerica.com/products/big-bait-fc",
+      "status": 200
+    },
+    {
+      "file": "research/next-batch-2026-12-10/line-pages-sources/sunline-big-bait-fc.product.json",
+      "sha256": "0687ddba7c49699103c1201596f3017a48f26b60233e76f3f7e8de962c431ad0",
+      "url": "https://sunlineamerica.com/products/big-bait-fc.js",
+      "status": 200
+    },
+    {
+      "file": "research/next-batch-2026-12-10/sources/lines-catalog-95627d1f1f1f5e33.html",
+      "sha256": "8ed35920628b4f866119ab075e7d3b9ca5e2b2323102637ac09a992bfdbc5aac",
+      "url": "https://sunlineamerica.com/products/big-bait-fc",
+      "status": 200
+    },
+    {
+      "file": "research/next-batch-2026-12-10/sources/lines-catalog-fb6cf5a9db32481e.json",
+      "sha256": "0687ddba7c49699103c1201596f3017a48f26b60233e76f3f7e8de962c431ad0",
+      "url": "https://sunlineamerica.com/products/big-bait-fc.js",
+      "status": 200
+    }
+  ],
+  "independentResearch": {
+    "file": "research/next-batch-2026-12-10/lines-catalog-evidence.json",
+    "sha256": "2064401b6ad02c65dc9b1b7b6eb2e9873b9995ab40870c0833eb7da61c1b76dc"
+  },
+  "independentContextReview": {
+    "file": "research/next-batch-2026-12-10/lines-catalog-page-review.json",
+    "context": "Mainline fluorocarbon for big-bait casting. 18/20/22/25 lb at 165/660 yd; both original printed units retained.",
+    "note": "Independent catalog reviewer supplied context rules. Final config review remains a separate parent gate; no human sign-off claimed."
+  },
+  "reviewAttribution": "Page authoring and source/asset checking by the line-page worker; catalog verification by the separate catalog researcher. Parent owns browser QA and review-status approval.",
+  "originalImage": {
+    "url": "https://cdn.shopify.com/s/files/1/0532/9777/4771/files/Big_Bait.jpg?v=1757466335",
+    "finalUrl": "https://cdn.shopify.com/s/files/1/0532/9777/4771/files/Big_Bait.jpg?v=1757466335",
+    "status": 200,
+    "contentType": "image/jpeg",
+    "file": "assets/line-products/sunline-big-bait-fc/manufacturer.jpg",
+    "bytes": 139187,
+    "sha256": "9f68eac8bf2d118096e2f3864cd3df09018d16bce9cf67adda202bc3f73f39b9",
+    "retrievedAt": "2026-12-10T23:37:51.462Z",
+    "originalUnmodifiedBytes": true,
+    "sourceUrl": "https://sunlineamerica.com/products/big-bait-fc",
+    "visualReview": "Assistant visually inspected the product photo on December 10, 2026. FireLine and Tasline default gallery mismatches were replaced and rechecked. Representative family image only.",
+    "localPath": "assets/line-products/sunline-big-bait-fc/manufacturer.jpg"
+  },
+  "displayedImage": {
+    "file": "assets/line-products/sunline-big-bait-fc/manufacturer.jpg",
+    "sha256": "9f68eac8bf2d118096e2f3864cd3df09018d16bce9cf67adda202bc3f73f39b9",
+    "existingRegistryIdentityPreserved": false
+  },
+  "sourceConstraints": {
+    "admissionNotes": "Big-swimbait/glide-bait mainline. Preserve the manufacturer's coarser 18 lb printed precision; no borrowed Sunline diameters.",
+    "packageScope": "165 and 660 yd at each admitted strength; eight exact variants.",
+    "units": "U.S.. Both original printed diameter columns are retained, including their stated precision. Slight differences may reflect rounding. Only reviewed strength-and-package combinations are included; unlisted combinations are not inferred.",
+    "noMeasuredLabMatchAdded": true,
+    "noRealWorldTestClaim": true
+  },
+  "heldRows": [],
+  "publication": {
+    "performed": false,
+    "importVisibility": "Hidden",
+    "csvOwner": "parent"
+  }
+}

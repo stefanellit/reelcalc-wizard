@@ -1,0 +1,64 @@
+{
+  "date": "2026-12-10",
+  "baselineCommit": "1e0614f822da63cae93dafb53166b90658cb3c01",
+  "authorization": "Publish checked catalog entries and supporting files only; native Squarespace guides import Hidden.",
+  "counts": {
+    "newReelCatalogEntries": 29,
+    "existingReelWithNewGuide": 1,
+    "newReelGuides": 30,
+    "lineFamilies": 25,
+    "newLineStrengthRecords": 149,
+    "existingHollowCoreStrengthRecordsReused": 17,
+    "newLineGuides": 23,
+    "existingLineGuideUpgrades": 2
+  },
+  "existingLineGuideUpgrades": ["sufix-revolve", "sufix-performance-ice-braid"],
+  "imports": [
+    "outputs/next-batch-2026-12-10/reels-UPLOAD-30-NEW-REEL-GUIDES-HIDDEN.csv",
+    "generated/line-pages/UPLOAD-THIS-23-new-line-guides.csv"
+  ],
+  "unchanged": [
+    "Calculator formulas, correction factors and capacity safeguards",
+    "Recommendation scoring and original recommendation results",
+    "Original 1330 line catalog records",
+    "Affiliate tracking IDs, disclosures and analytics",
+    "Wizard top-level footer navigation",
+    "Experimental capacity-engine switch remains off",
+    "Public native reel directory and published line-guide list"
+  ],
+  "smallSharedChanges": [
+    "Refresh catalog and supporting-script cache versions",
+    "Preserve exact fractional strength in labels and shopping search text"
+  ],
+  "verification": {
+    "existingCapacityResultsUnchanged": 2723840,
+    "backingAndRangeCasesUnchanged": 38912,
+    "recommendationCasesUnchanged": 175,
+    "shoppingRiskCasesUnchanged": 30720,
+    "existingAffiliateOfferObjectsUnchanged": 5320,
+    "nativeImportLayoutsChecked": 106,
+    "browserWidths": [1440, 390],
+    "browserEngine": "Chromium desktop and touch-mobile emulation; not physical iPhone Safari",
+    "existingSuitesPassed": 21,
+    "newRegressionsFound": 0,
+    "preExistingSuiteFailures": [
+      {"test": "test-manufacturer-diameter-first", "reason": "Array buffer allocation failure also present in pristine baseline"},
+      {"test": "test-reel-page-capacity-integrity", "reason": "Old PENN Fierce V 1000 expected capacity table omits existing diameter rows"},
+      {"test": "test-reel-page-braid-diameter-calibration", "reason": "Old fixture does not load the conventional Saltiga LD80 catalog"},
+      {"test": "test-conventional-capacity-safeguards", "reason": "CRLF versus LF source-string comparison"},
+      {"test": "test-conventional-batch2", "reason": "Fixture expects the already-public previous batch to remain draft"},
+      {"test": "test-shopping-tracking", "reason": "Obsolete frozen source assertion in the pristine baseline"},
+      {"test": "test-line-resolution-scopes", "reason": "Missing pre-existing reports/resolution-integration/baseline.json fixture"},
+      {"test": "test-line-setup-copy", "reason": "Frozen old release product list"}
+    ]
+  },
+  "evidence": {
+    "sourceIndexes": ["reels-source-index.json", "lines-catalog-sources.json"],
+    "exactRecords": ["reels-manifest.json", "lines-catalog-evidence.json"],
+    "review": "lines-catalog-page-review.json",
+    "archiveNote": "Original manufacturer HTML/PDF snapshots and pristine checkout backup are retained locally in this isolated workspace. Source URLs, hashes, extracted evidence and per-guide source packs are versioned; full third-party publications are not republished."
+  },
+  "holdsExcluded": true,
+  "nativePagesPublished": false,
+  "directoryFollowup": "After the user imports and authorizes native publication, verify exact IDs and add only those public guides to their directories and the setup-guides hub."
+}

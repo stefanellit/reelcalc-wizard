@@ -9,7 +9,7 @@
     ? script.dataset.wizardUrl
     : "https://stefanellit.github.io/reelcalc-wizard/";
   var wizardUrl = new URL(baseUrl, window.location.href);
-  wizardUrl.searchParams.set("v", "hollow-core-20261210");
+  wizardUrl.searchParams.set("v", "next-batch-20261210");
   var pageParams = new URLSearchParams(window.location.search);
   var forwardedParams = [
     "reel",

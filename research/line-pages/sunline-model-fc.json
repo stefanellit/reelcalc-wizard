@@ -1,0 +1,529 @@
+{
+  "id": "sunline-model-fc",
+  "status": "source-reviewed; parent browser QA and publication approval pending",
+  "sourceCheckedAt": "2026-12-10",
+  "product": {
+    "presentation": "gold",
+    "role": "mainline",
+    "brand": "Sunline",
+    "model": "Model FC",
+    "lineType": "Fluorocarbon",
+    "slug": "sunline-model-fc-diameter-capacity-guide",
+    "h1": "Sunline Model FC",
+    "shortName": "Model FC",
+    "seoTitle": "Sunline Model FC Diameter & Capacity | ReelCalc",
+    "metaDescription": "Compare Sunline Model FC diameters and verified packages by strength. Plan a full reel fill or main line over backing.",
+    "construction": "100% fluorocarbon",
+    "quickSummary": "Model FC is Sunline fluorocarbon main line in four strengths: 10, 12, 15 and 20 lb. Every verified package contains 110 yards. That can be a useful working section, but it is not a promise to fill every reel. Compare your reel's capacity before deciding whether to use backing or a full fluorocarbon fill.",
+    "suitabilityTitle": "Make a 110-yard package fit the fishing",
+    "suitabilitySummary": "This is a practical family to compare when moving to fluorocarbon main line on suitable spinning or casting tackle. The right fill depends on the reel and diameter, while lure load, cover and handling still determine whether the selected strength fits your fishing.",
+    "strengthGuide": [
+      "The 10 and 12 lb rows are .0102 and .0112 inch. Use the exact diameter when comparing them with a line you already fish.",
+      "The verified middle option is 15 lb at .0130 inch/.330 mm. Do not substitute a 14 or 16 lb row from another Sunline family.",
+      "At 20 lb, the .0146 inch/.370 mm diameter takes more room per yard. A larger reel may hold more than the 110-yard package, even with a perfectly valid calculation."
+    ],
+    "spoolingGuide": [
+      {
+        "title": "Do not stretch the package",
+        "text": "If the required full fill exceeds 110 yards, plan a suitable backing layer or another verified package supply. Do not overfill a smaller spool just to use every yard."
+      },
+      {
+        "title": "A short leader is different",
+        "text": "When Model FC is only a short leader on braid, use the braid as the mainline capacity input instead."
+      },
+      {
+        "title": "Full spool or a working section",
+        "text": "You can fill the reel entirely with Model FC, or keep suitable backing under a working section. Leave enough fresh line for your longest presentation, fish runs and future retying."
+      },
+      {
+        "title": "Check the last part of the fill",
+        "text": "Wind under steady tension and stop at the reel manufacturer's fill level. A calculated yardage is an estimate, not a reason to keep winding once the spool is full."
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Will 110 yards always fill one reel?",
+        "answer": "No. The manufacturer package length is fixed, but reel capacity varies with diameter and spool size. The calculator shows the difference."
+      },
+      {
+        "question": "Is this the same as FC Sniper?",
+        "answer": "No. Model FC is a separate Sunline family. Even when a diameter agrees, that does not establish identical handling or construction."
+      }
+    ],
+    "chartNote": "U.S.. Both original printed diameter columns are retained, including their stated precision. Slight differences may reflect rounding. Only reviewed strength-and-package combinations are included; unlisted combinations are not inferred. For 10 lb MODEL FC, the manufacturer package photo prints .0104 inch, while the current manufacturer chart prints .0102 inch; both print .260 mm. This guide retains the chart pair (.0102 inch/.260 mm). The photo identifies the product but does not independently confirm the chart's inch value.",
+    "chartCaption": "Manufacturer diameter specifications and verified package lengths; availability may change.",
+    "convertedMm": false,
+    "convertedInches": false,
+    "sourceNote": "Specifications checked December 10, 2026. 110 yd at each admitted strength; four exact variants.  For 10 lb MODEL FC, the manufacturer package photo prints .0104 inch, while the current manufacturer chart prints .0102 inch; both print .260 mm. This guide retains the chart pair (.0102 inch/.260 mm). The photo identifies the product but does not independently confirm the chart's inch value.",
+    "reviewNote": "This is a specification-based line setup guide, not a ReelCalc hands-on performance or filled-spool test.",
+    "defaultLineId": "sunline-model-fc-fluorocarbon-12",
+    "defaultMode": "capacity",
+    "defaultSpoolYards": 110,
+    "defaultReelType": "spinning",
+    "defaultBackingLineId": null,
+    "excludedLineIds": [],
+    "localImagePath": "assets/line-products/sunline-model-fc/manufacturer.jpg",
+    "imageUrl": "https://cdn.shopify.com/s/files/1/0532/9777/4771/files/ModelFCPackage.jpg?v=1685989081",
+    "imageAlt": "Sunline Model FC manufacturer product photograph; representative package",
+    "imageCaption": "Manufacturer product image. The pictured strength, color or length does not represent every option in the chart.",
+    "sources": [
+      {
+        "label": "Sunline Model FC: manufacturer specifications",
+        "url": "https://sunlineamerica.com/products/model-fc",
+        "note": "Exact family, published physical diameters and strength-specific package evidence."
+      },
+      {
+        "label": "Sunline additional manufacturer specifications",
+        "url": "https://cdn.shopify.com/s/files/1/0532/9777/4771/files/Dia_Model_FC.jpg?v=1744596915",
+        "note": "Product or physical-diameter evidence; no generic pound-test or PE conversion used."
+      }
+    ],
+    "exampleSetups": [
+      {
+        "reelId": "shimano-vanford-fa-2500hga-vf2500hga-691",
+        "lineId": "sunline-model-fc-fluorocarbon-12",
+        "workingYards": 75,
+        "spoolYards": 110
+      },
+      {
+        "reelId": "shimano-stradic-fm-c3000xg-stc3000xgfm-686",
+        "lineId": "sunline-model-fc-fluorocarbon-12",
+        "workingYards": 75,
+        "spoolYards": 110
+      }
+    ],
+    "verifiedLineIds": [
+      "sunline-model-fc-fluorocarbon-10",
+      "sunline-model-fc-fluorocarbon-12",
+      "sunline-model-fc-fluorocarbon-15",
+      "sunline-model-fc-fluorocarbon-20"
+    ],
+    "relatedReels": [
+      {
+        "reelId": "shimano-vanford-fa-2500hga-vf2500hga-691",
+        "label": "Shimano Vanford FA 2500",
+        "url": "https://www.reelcalc.com/reel-pages/p/shimano-vanford-2500",
+        "verification": "data/reel-pages.json verifiedLive=true; exact-model reference, not a tested line pairing."
+      },
+      {
+        "reelId": "shimano-stradic-fm-c3000xg-stc3000xgfm-686",
+        "label": "Shimano Stradic FM C3000XG",
+        "url": "https://www.reelcalc.com/reel-pages/p/shimano-stradic-3000",
+        "verification": "data/reel-pages.json verifiedLive=true; exact-model reference, not a tested line pairing."
+      }
+    ],
+    "nativeGuide": {
+      "schemaVersion": 1,
+      "authoringSource": "scripts/next-batch-2026-12-10/line-pages-editorial.mjs",
+      "renderer": "scripts/next-batch-2026-12-10/line-pages-build.mjs",
+      "useCase": "mono",
+      "printedDiameterPrecision": true,
+      "verifiedPackages": true,
+      "automaticQuantityRecommendation": false,
+      "manufacturerMeasurementOnly": true,
+      "noLabMatchClaim": true
+    }
+  },
+  "verifiedRows": [
+    {
+      "id": "sunline-model-fc-fluorocarbon-10",
+      "brand": "Sunline",
+      "model": "Model FC",
+      "type": "Fluorocarbon",
+      "role": "mainline",
+      "lb": 10,
+      "dia_in": 0.0102,
+      "dia_mm": 0.26,
+      "published_diameter": {
+        "inches": "0.0102",
+        "millimeters": "0.260"
+      },
+      "diameter_basis": "published-pair",
+      "diameter_source": "manufacturer",
+      "market": "U.S.",
+      "source_note": "Verified 2026-12-10 from exact manufacturer physical diameter evidence. Not independently measured; no PE or mono-equivalent diameter inferred. Listed packages are verified source examples, not stock or retailer-match claims. Automatic recommendations and generic calibration are excluded. Source discrepancy: the 10 lb manufacturer package image prints 0.0104 in / 0.260 mm, while the current chart prints 0.0102 in / 0.260 mm. The current chart pair is used by documented source precedence; the image inch label is retained as conflicting evidence, not corroboration.",
+      "source_conflicts": [
+        {
+          "topic": "10 lb package image and current diameter chart print different inch values",
+          "status": "resolved-source-precedence",
+          "selected": {
+            "source_kind": "manufacturer-current-diameter-chart",
+            "source_url": "https://cdn.shopify.com/s/files/1/0532/9777/4771/files/Dia_Model_FC.jpg?v=1744596915",
+            "published_diameter": {
+              "inches": "0.0102",
+              "millimeters": "0.260"
+            },
+            "evidence_file": "research/next-batch-2026-12-10/sources/lines-catalog-visual-sunline-model-fc.png",
+            "evidence_sha256": "7ef5e9e73bf76a585f7b9d60792ddac82f05abc3d2804d0a2dd9a27955e41b74"
+          },
+          "conflicting": {
+            "source_kind": "manufacturer-product-package-image",
+            "source_url": "https://cdn.shopify.com/s/files/1/0532/9777/4771/files/ModelFCPackage.jpg?v=1685989081",
+            "published_diameter": {
+              "inches": "0.0104",
+              "millimeters": "0.260"
+            },
+            "evidence_file": "assets/line-products/sunline-model-fc/manufacturer.jpg",
+            "evidence_sha256": "71aa73fe52040d0c45114923a6fc8ff1fc9e6f58310786c3c18692c08c98d7ab"
+          },
+          "resolution": "Parent-approved source precedence on 2026-12-10: retain the current manufacturer chart pair, 0.0102 in / 0.260 mm. Both sources print the same 0.260 mm diameter; the image inch value is not corroborating evidence for the selected inch value. Preserve both original pairs without silently correcting either source.",
+          "numerical_change": false
+        }
+      ],
+      "source_scope_label": "U.S.; verified mainline product",
+      "search_text": "Sunline Model FC Fluorocarbon 10 lb",
+      "product_source_url": "https://sunlineamerica.com/products/model-fc",
+      "diameter_source_url": "https://cdn.shopify.com/s/files/1/0532/9777/4771/files/Dia_Model_FC.jpg?v=1744596915",
+      "product_image_url": "https://cdn.shopify.com/s/files/1/0532/9777/4771/files/ModelFCPackage.jpg?v=1685989081",
+      "evidence_review": {
+        "file": "research/next-batch-2026-12-10/lines-catalog-evidence.json",
+        "row_id": "sunline-model-fc-fluorocarbon-10"
+      },
+      "recommendation_eligible": false,
+      "calibration_eligible": false,
+      "retail_packages": [
+        {
+          "yards": 110,
+          "source_length_unit": "yd",
+          "published_length": "110yd",
+          "color": null,
+          "sku": "63042160",
+          "variant_id": "42550883352755",
+          "source_url": "https://sunlineamerica.com/products/model-fc?variant=42550883352755",
+          "evidence_file": "research/next-batch-2026-12-10/sources/lines-catalog-62dc1e2c4cfcdb16.json",
+          "evidence_sha256": "346d8c0c1306830fceda82b931f5c912819e5f006d791e6419f279fde6943268",
+          "evidence_kind": "manufacturer-exact-variant",
+          "original_variant_title": "10 LB"
+        }
+      ],
+      "spool_sizes_yd": [
+        110
+      ],
+      "retail_spools_verified": true
+    },
+    {
+      "id": "sunline-model-fc-fluorocarbon-12",
+      "brand": "Sunline",
+      "model": "Model FC",
+      "type": "Fluorocarbon",
+      "role": "mainline",
+      "lb": 12,
+      "dia_in": 0.0112,
+      "dia_mm": 0.285,
+      "published_diameter": {
+        "inches": "0.0112",
+        "millimeters": "0.285"
+      },
+      "diameter_basis": "published-pair",
+      "diameter_source": "manufacturer",
+      "market": "U.S.",
+      "source_note": "Verified 2026-12-10 from exact manufacturer physical diameter evidence. Not independently measured; no PE or mono-equivalent diameter inferred. Listed packages are verified source examples, not stock or retailer-match claims. Automatic recommendations and generic calibration are excluded.",
+      "source_scope_label": "U.S.; verified mainline product",
+      "search_text": "Sunline Model FC Fluorocarbon 12 lb",
+      "product_source_url": "https://sunlineamerica.com/products/model-fc",
+      "diameter_source_url": "https://cdn.shopify.com/s/files/1/0532/9777/4771/files/Dia_Model_FC.jpg?v=1744596915",
+      "product_image_url": "https://cdn.shopify.com/s/files/1/0532/9777/4771/files/ModelFCPackage.jpg?v=1685989081",
+      "evidence_review": {
+        "file": "research/next-batch-2026-12-10/lines-catalog-evidence.json",
+        "row_id": "sunline-model-fc-fluorocarbon-12"
+      },
+      "recommendation_eligible": false,
+      "calibration_eligible": false,
+      "retail_packages": [
+        {
+          "yards": 110,
+          "source_length_unit": "yd",
+          "published_length": "110yd",
+          "color": null,
+          "sku": "63042162",
+          "variant_id": "42550883385523",
+          "source_url": "https://sunlineamerica.com/products/model-fc?variant=42550883385523",
+          "evidence_file": "research/next-batch-2026-12-10/sources/lines-catalog-62dc1e2c4cfcdb16.json",
+          "evidence_sha256": "346d8c0c1306830fceda82b931f5c912819e5f006d791e6419f279fde6943268",
+          "evidence_kind": "manufacturer-exact-variant",
+          "original_variant_title": "12 LB"
+        }
+      ],
+      "spool_sizes_yd": [
+        110
+      ],
+      "retail_spools_verified": true
+    },
+    {
+      "id": "sunline-model-fc-fluorocarbon-15",
+      "brand": "Sunline",
+      "model": "Model FC",
+      "type": "Fluorocarbon",
+      "role": "mainline",
+      "lb": 15,
+      "dia_in": 0.013,
+      "dia_mm": 0.33,
+      "published_diameter": {
+        "inches": "0.0130",
+        "millimeters": "0.330"
+      },
+      "diameter_basis": "published-pair",
+      "diameter_source": "manufacturer",
+      "market": "U.S.",
+      "source_note": "Verified 2026-12-10 from exact manufacturer physical diameter evidence. Not independently measured; no PE or mono-equivalent diameter inferred. Listed packages are verified source examples, not stock or retailer-match claims. Automatic recommendations and generic calibration are excluded.",
+      "source_scope_label": "U.S.; verified mainline product",
+      "search_text": "Sunline Model FC Fluorocarbon 15 lb",
+      "product_source_url": "https://sunlineamerica.com/products/model-fc",
+      "diameter_source_url": "https://cdn.shopify.com/s/files/1/0532/9777/4771/files/Dia_Model_FC.jpg?v=1744596915",
+      "product_image_url": "https://cdn.shopify.com/s/files/1/0532/9777/4771/files/ModelFCPackage.jpg?v=1685989081",
+      "evidence_review": {
+        "file": "research/next-batch-2026-12-10/lines-catalog-evidence.json",
+        "row_id": "sunline-model-fc-fluorocarbon-15"
+      },
+      "recommendation_eligible": false,
+      "calibration_eligible": false,
+      "retail_packages": [
+        {
+          "yards": 110,
+          "source_length_unit": "yd",
+          "published_length": "110yd",
+          "color": null,
+          "sku": "63042164",
+          "variant_id": "42550883418291",
+          "source_url": "https://sunlineamerica.com/products/model-fc?variant=42550883418291",
+          "evidence_file": "research/next-batch-2026-12-10/sources/lines-catalog-62dc1e2c4cfcdb16.json",
+          "evidence_sha256": "346d8c0c1306830fceda82b931f5c912819e5f006d791e6419f279fde6943268",
+          "evidence_kind": "manufacturer-exact-variant",
+          "original_variant_title": "15 LB"
+        }
+      ],
+      "spool_sizes_yd": [
+        110
+      ],
+      "retail_spools_verified": true
+    },
+    {
+      "id": "sunline-model-fc-fluorocarbon-20",
+      "brand": "Sunline",
+      "model": "Model FC",
+      "type": "Fluorocarbon",
+      "role": "mainline",
+      "lb": 20,
+      "dia_in": 0.0146,
+      "dia_mm": 0.37,
+      "published_diameter": {
+        "inches": "0.0146",
+        "millimeters": "0.370"
+      },
+      "diameter_basis": "published-pair",
+      "diameter_source": "manufacturer",
+      "market": "U.S.",
+      "source_note": "Verified 2026-12-10 from exact manufacturer physical diameter evidence. Not independently measured; no PE or mono-equivalent diameter inferred. Listed packages are verified source examples, not stock or retailer-match claims. Automatic recommendations and generic calibration are excluded.",
+      "source_scope_label": "U.S.; verified mainline product",
+      "search_text": "Sunline Model FC Fluorocarbon 20 lb",
+      "product_source_url": "https://sunlineamerica.com/products/model-fc",
+      "diameter_source_url": "https://cdn.shopify.com/s/files/1/0532/9777/4771/files/Dia_Model_FC.jpg?v=1744596915",
+      "product_image_url": "https://cdn.shopify.com/s/files/1/0532/9777/4771/files/ModelFCPackage.jpg?v=1685989081",
+      "evidence_review": {
+        "file": "research/next-batch-2026-12-10/lines-catalog-evidence.json",
+        "row_id": "sunline-model-fc-fluorocarbon-20"
+      },
+      "recommendation_eligible": false,
+      "calibration_eligible": false,
+      "retail_packages": [
+        {
+          "yards": 110,
+          "source_length_unit": "yd",
+          "published_length": "110yd",
+          "color": null,
+          "sku": "63042166",
+          "variant_id": "42550883451059",
+          "source_url": "https://sunlineamerica.com/products/model-fc?variant=42550883451059",
+          "evidence_file": "research/next-batch-2026-12-10/sources/lines-catalog-62dc1e2c4cfcdb16.json",
+          "evidence_sha256": "346d8c0c1306830fceda82b931f5c912819e5f006d791e6419f279fde6943268",
+          "evidence_kind": "manufacturer-exact-variant",
+          "original_variant_title": "20 LB"
+        }
+      ],
+      "spool_sizes_yd": [
+        110
+      ],
+      "retail_spools_verified": true
+    }
+  ],
+  "affiliateSearches": [
+    {
+      "lineId": "sunline-model-fc-fluorocarbon-10",
+      "lb": 10,
+      "package": {
+        "yards": 110,
+        "source_length_unit": "yd",
+        "published_length": "110yd",
+        "color": null,
+        "sku": "63042160",
+        "variant_id": "42550883352755",
+        "source_url": "https://sunlineamerica.com/products/model-fc?variant=42550883352755",
+        "evidence_file": "research/next-batch-2026-12-10/sources/lines-catalog-62dc1e2c4cfcdb16.json",
+        "evidence_sha256": "346d8c0c1306830fceda82b931f5c912819e5f006d791e6419f279fde6943268",
+        "evidence_kind": "manufacturer-exact-variant",
+        "original_variant_title": "10 LB"
+      },
+      "label": "Search Amazon for Sunline Model FC 10 lb (U.S.; verified mainline product) - 110 yd",
+      "url": "https://www.amazon.com/s?k=Sunline+Model+FC+10+lb+fluorocarbon+fishing+line+110+yard+spool&tag=reelcalc-20",
+      "query": "Sunline Model FC 10 lb fluorocarbon fishing line 110 yard spool",
+      "retailerName": "Amazon",
+      "matchType": "generic_search",
+      "disclosure": "ReelCalc may earn a commission from purchases made through these links, at no extra cost to you. As an Amazon Associate, ReelCalc earns from qualifying purchases.",
+      "reminder": "Confirm the model, strength, and spool size on the retailer's page before buying. Search results may include other options.",
+      "automaticQuantityRecommendation": false,
+      "intent": "Search this explicitly verified package configuration, not a calculated purchase quantity."
+    },
+    {
+      "lineId": "sunline-model-fc-fluorocarbon-12",
+      "lb": 12,
+      "package": {
+        "yards": 110,
+        "source_length_unit": "yd",
+        "published_length": "110yd",
+        "color": null,
+        "sku": "63042162",
+        "variant_id": "42550883385523",
+        "source_url": "https://sunlineamerica.com/products/model-fc?variant=42550883385523",
+        "evidence_file": "research/next-batch-2026-12-10/sources/lines-catalog-62dc1e2c4cfcdb16.json",
+        "evidence_sha256": "346d8c0c1306830fceda82b931f5c912819e5f006d791e6419f279fde6943268",
+        "evidence_kind": "manufacturer-exact-variant",
+        "original_variant_title": "12 LB"
+      },
+      "label": "Search Amazon for Sunline Model FC 12 lb (U.S.; verified mainline product) - 110 yd",
+      "url": "https://www.amazon.com/s?k=Sunline+Model+FC+12+lb+fluorocarbon+fishing+line+110+yard+spool&tag=reelcalc-20",
+      "query": "Sunline Model FC 12 lb fluorocarbon fishing line 110 yard spool",
+      "retailerName": "Amazon",
+      "matchType": "generic_search",
+      "disclosure": "ReelCalc may earn a commission from purchases made through these links, at no extra cost to you. As an Amazon Associate, ReelCalc earns from qualifying purchases.",
+      "reminder": "Confirm the model, strength, and spool size on the retailer's page before buying. Search results may include other options.",
+      "automaticQuantityRecommendation": false,
+      "intent": "Search this explicitly verified package configuration, not a calculated purchase quantity."
+    },
+    {
+      "lineId": "sunline-model-fc-fluorocarbon-15",
+      "lb": 15,
+      "package": {
+        "yards": 110,
+        "source_length_unit": "yd",
+        "published_length": "110yd",
+        "color": null,
+        "sku": "63042164",
+        "variant_id": "42550883418291",
+        "source_url": "https://sunlineamerica.com/products/model-fc?variant=42550883418291",
+        "evidence_file": "research/next-batch-2026-12-10/sources/lines-catalog-62dc1e2c4cfcdb16.json",
+        "evidence_sha256": "346d8c0c1306830fceda82b931f5c912819e5f006d791e6419f279fde6943268",
+        "evidence_kind": "manufacturer-exact-variant",
+        "original_variant_title": "15 LB"
+      },
+      "label": "Search Amazon for Sunline Model FC 15 lb (U.S.; verified mainline product) - 110 yd",
+      "url": "https://www.amazon.com/s?k=Sunline+Model+FC+15+lb+fluorocarbon+fishing+line+110+yard+spool&tag=reelcalc-20",
+      "query": "Sunline Model FC 15 lb fluorocarbon fishing line 110 yard spool",
+      "retailerName": "Amazon",
+      "matchType": "generic_search",
+      "disclosure": "ReelCalc may earn a commission from purchases made through these links, at no extra cost to you. As an Amazon Associate, ReelCalc earns from qualifying purchases.",
+      "reminder": "Confirm the model, strength, and spool size on the retailer's page before buying. Search results may include other options.",
+      "automaticQuantityRecommendation": false,
+      "intent": "Search this explicitly verified package configuration, not a calculated purchase quantity."
+    },
+    {
+      "lineId": "sunline-model-fc-fluorocarbon-20",
+      "lb": 20,
+      "package": {
+        "yards": 110,
+        "source_length_unit": "yd",
+        "published_length": "110yd",
+        "color": null,
+        "sku": "63042166",
+        "variant_id": "42550883451059",
+        "source_url": "https://sunlineamerica.com/products/model-fc?variant=42550883451059",
+        "evidence_file": "research/next-batch-2026-12-10/sources/lines-catalog-62dc1e2c4cfcdb16.json",
+        "evidence_sha256": "346d8c0c1306830fceda82b931f5c912819e5f006d791e6419f279fde6943268",
+        "evidence_kind": "manufacturer-exact-variant",
+        "original_variant_title": "20 LB"
+      },
+      "label": "Search Amazon for Sunline Model FC 20 lb (U.S.; verified mainline product) - 110 yd",
+      "url": "https://www.amazon.com/s?k=Sunline+Model+FC+20+lb+fluorocarbon+fishing+line+110+yard+spool&tag=reelcalc-20",
+      "query": "Sunline Model FC 20 lb fluorocarbon fishing line 110 yard spool",
+      "retailerName": "Amazon",
+      "matchType": "generic_search",
+      "disclosure": "ReelCalc may earn a commission from purchases made through these links, at no extra cost to you. As an Amazon Associate, ReelCalc earns from qualifying purchases.",
+      "reminder": "Confirm the model, strength, and spool size on the retailer's page before buying. Search results may include other options.",
+      "automaticQuantityRecommendation": false,
+      "intent": "Search this explicitly verified package configuration, not a calculated purchase quantity."
+    }
+  ],
+  "sourceEvidence": [
+    {
+      "file": "research/next-batch-2026-12-10/lines-catalog-evidence.json",
+      "sha256": "2064401b6ad02c65dc9b1b7b6eb2e9873b9995ab40870c0833eb7da61c1b76dc"
+    }
+  ],
+  "capturedSourceFiles": [
+    {
+      "file": "research/next-batch-2026-12-10/line-pages-sources/sunline-model-fc.html",
+      "sha256": "b82562b5aed59543c34f4db33d55e58c4cdcffd727b1e9bf50ad8c45f01b48ff",
+      "url": "https://sunlineamerica.com/products/model-fc",
+      "status": 200
+    },
+    {
+      "file": "research/next-batch-2026-12-10/line-pages-sources/sunline-model-fc.product.json",
+      "sha256": "346d8c0c1306830fceda82b931f5c912819e5f006d791e6419f279fde6943268",
+      "url": "https://sunlineamerica.com/products/model-fc.js",
+      "status": 200
+    },
+    {
+      "file": "research/next-batch-2026-12-10/sources/lines-catalog-194ef19b15a84587.html",
+      "sha256": "1167cbc61136cfdeb77fcffad2515ce76a6dfed24e086c5748b2aea33eed8fd2",
+      "url": "https://sunlineamerica.com/products/model-fc",
+      "status": 200
+    },
+    {
+      "file": "research/next-batch-2026-12-10/sources/lines-catalog-62dc1e2c4cfcdb16.json",
+      "sha256": "346d8c0c1306830fceda82b931f5c912819e5f006d791e6419f279fde6943268",
+      "url": "https://sunlineamerica.com/products/model-fc.js",
+      "status": 200
+    }
+  ],
+  "independentResearch": {
+    "file": "research/next-batch-2026-12-10/lines-catalog-evidence.json",
+    "sha256": "2064401b6ad02c65dc9b1b7b6eb2e9873b9995ab40870c0833eb7da61c1b76dc"
+  },
+  "independentContextReview": {
+    "file": "research/next-batch-2026-12-10/lines-catalog-page-review.json",
+    "context": "Separate fluorocarbon mainline family. 10/12/15/20 lb, all 110 yd; not FC Sniper.",
+    "note": "Independent catalog reviewer supplied context rules. Final config review remains a separate parent gate; no human sign-off claimed."
+  },
+  "reviewAttribution": "Page authoring and source/asset checking by the line-page worker; catalog verification by the separate catalog researcher. Parent owns browser QA and review-status approval.",
+  "originalImage": {
+    "url": "https://cdn.shopify.com/s/files/1/0532/9777/4771/files/ModelFCPackage.jpg?v=1685989081",
+    "finalUrl": "https://cdn.shopify.com/s/files/1/0532/9777/4771/files/ModelFCPackage.jpg?v=1685989081",
+    "status": 200,
+    "contentType": "image/jpeg",
+    "file": "assets/line-products/sunline-model-fc/manufacturer.jpg",
+    "bytes": 238362,
+    "sha256": "71aa73fe52040d0c45114923a6fc8ff1fc9e6f58310786c3c18692c08c98d7ab",
+    "retrievedAt": "2026-12-10T23:37:52.676Z",
+    "originalUnmodifiedBytes": true,
+    "sourceUrl": "https://sunlineamerica.com/products/model-fc",
+    "visualReview": "Assistant visually inspected the product photo on December 10, 2026. FireLine and Tasline default gallery mismatches were replaced and rechecked. Representative family image only.",
+    "localPath": "assets/line-products/sunline-model-fc/manufacturer.jpg"
+  },
+  "displayedImage": {
+    "file": "assets/line-products/sunline-model-fc/manufacturer.jpg",
+    "sha256": "71aa73fe52040d0c45114923a6fc8ff1fc9e6f58310786c3c18692c08c98d7ab",
+    "existingRegistryIdentityPreserved": false
+  },
+  "sourceConstraints": {
+    "admissionNotes": "",
+    "packageScope": "110 yd at each admitted strength; four exact variants.",
+    "units": "U.S.. Both original printed diameter columns are retained, including their stated precision. Slight differences may reflect rounding. Only reviewed strength-and-package combinations are included; unlisted combinations are not inferred. For 10 lb MODEL FC, the manufacturer package photo prints .0104 inch, while the current manufacturer chart prints .0102 inch; both print .260 mm. This guide retains the chart pair (.0102 inch/.260 mm). The photo identifies the product but does not independently confirm the chart's inch value.",
+    "noMeasuredLabMatchAdded": true,
+    "noRealWorldTestClaim": true
+  },
+  "heldRows": [],
+  "publication": {
+    "performed": false,
+    "importVisibility": "Hidden",
+    "csvOwner": "parent"
+  }
+}
