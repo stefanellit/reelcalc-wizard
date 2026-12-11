@@ -15,30 +15,42 @@ const read = file => fs.readFileSync(path.join(root, file), 'utf8');
 const json = file => JSON.parse(read(file));
 const sha = value => createHash('sha256').update(value).digest('hex');
 const hashFile = file => sha(fs.readFileSync(path.join(root, file)));
-const write = (file, value) => { fs.mkdirSync(path.dirname(path.join(root, file)), { recursive: true }); fs.writeFileSync(path.join(root, file), value); };
+const write = (file, value) => {
+  const target = path.join(root, file);
+  const existing = fs.existsSync(target) ? fs.readFileSync(target, 'utf8') : null;
+  if (existing?.replace(/\r\n/g, '\n') === value.replace(/\r\n/g, '\n')) return;
+  const output = existing?.includes('\r\n') ? value.replace(/\r?\n/g, '\r\n') : value;
+  fs.mkdirSync(path.dirname(target), { recursive: true }); fs.writeFileSync(target, output);
+};
 const writeJson = (file, value) => write(file, JSON.stringify(value, null, 2) + '\n');
 const dir = 'research/next-batch-2026-12-10';
+const args = process.argv.slice(2);
+assert(args.every(arg => arg.startsWith('--ids=') || arg === '--contextual-links-only'), 'Use --ids=a,b and optionally --contextual-links-only; this script never publishes.');
+const contextualOnly = args.includes('--contextual-links-only');
+const idArgs = args.filter(arg => arg.startsWith('--ids='));
+assert(idArgs.length <= 1 && (!contextualOnly || idArgs.length === 1), 'Link-only rebuilds require an explicit --ids list.');
 const manifest = json(`${dir}/line-pages-manifest.json`);
 const catalog = json(`${dir}/lines-catalog-manifest.json`);
-const assets = json(`${dir}/line-pages-sources/manifest.json`);
+const assets = contextualOnly ? null : json(`${dir}/line-pages-sources/manifest.json`);
 const lines = json('data/lines.json');
 const config = json('data/line-page-products.json');
 const release = json('data/line-page-release.json');
 const reelPages = json('data/reel-pages.json').pages;
-const reviewed = json(`${dir}/lines-catalog-page-review.json`);
+const reviewed = contextualOnly ? null : json(`${dir}/lines-catalog-page-review.json`);
 const allIds = [...manifest.newGuideIds, ...manifest.existingGuideUpdates];
-const args = process.argv.slice(2);
-assert(args.every(arg => arg.startsWith('--ids=')), 'Only --ids=a,b is supported; this script never publishes.');
-const ids = args.length ? args[0].slice(6).split(',') : allIds;
+const ids = idArgs.length ? idArgs[0].slice(6).split(',') : allIds;
 assert.equal(new Set(ids).size, ids.length);
 ids.forEach(id => assert(allIds.includes(id) && release.products.includes(id), `Out-of-scope page ${id}`));
 assert.equal(manifest.newGuideIds.length, 23);
 assert.equal(manifest.existingGuideUpdates.length, 2);
-manifest.newGuideIds.forEach(id => assert(!release.publishedProducts.includes(id), `New guide unexpectedly public: ${id}`));
+if (contextualOnly) ids.forEach(id => {
+  assert(release.publishedProducts.includes(id) && editorial[id]?.contextualSpoolingLink, `No approved contextual edit for published guide: ${id}`);
+});
+else manifest.newGuideIds.forEach(id => assert(!release.publishedProducts.includes(id), `New guide unexpectedly public: ${id}`));
 
 const backup = `${dir}/line-pages-existing-sufix-originals.json`;
-if (!fs.existsSync(path.join(root, backup))) writeJson(backup, Object.fromEntries(manifest.existingGuideUpdates.map(id => [id, config.products[id]])));
-const originalSufix = json(backup);
+if (!contextualOnly && !fs.existsSync(path.join(root, backup))) writeJson(backup, Object.fromEntries(manifest.existingGuideUpdates.map(id => [id, config.products[id]])));
+const originalSufix = contextualOnly ? {} : json(backup);
 const unchanged = Object.fromEntries(Object.entries(config.products).filter(([id]) => !ids.includes(id)).map(([id, value]) => [id, JSON.stringify(value)]));
 const identityFields = ['slug', 'h1', 'seoTitle', 'metaDescription', 'localImagePath'];
 const base = 'https://stefanellit.github.io/reelcalc-wizard/';
@@ -52,6 +64,25 @@ const hasClass = (node, name) => (attr(node, 'class') || '').split(/\s+/).includ
 function setAttr(node, name, value) { const old = node.attrs.find(a => a.name === name); if (old) old.value = value; else node.attrs.push({ name, value }); }
 function inner(node, value) { assert(node, 'Required template node missing'); node.childNodes = html.parseFragment(value).childNodes; node.childNodes.forEach(child => { child.parentNode = node; }); }
 function append(node, value) { const children = html.parseFragment(value).childNodes; children.forEach(child => { child.parentNode = node; }); node.childNodes.push(...children); }
+function applyContextualSpoolingLink(doc, id) {
+  const link = editorial[id]?.contextualSpoolingLink;
+  if (!link) return;
+  assert.equal(link.url, site + '/blog/how-much-line-on-an-ice-fishing-reel');
+  const text = node => node.nodeName === '#text' ? node.value : (node.childNodes || []).map(text).join('');
+  const grid = nodes(doc, node => hasClass(node, 'rc-spooling-grid'))[0];
+  assert(grid, `Spooling section missing: ${id}`);
+  const headings = nodes(grid, node => node.tagName === 'h3' && text(node) === link.noteTitle);
+  assert.equal(headings.length, 1, `Contextual note must match exactly once: ${id}`);
+  const paragraph = headings[0].parentNode.childNodes.find(node => node.tagName === 'p');
+  const original = config.products[id].spoolingGuide.find(note => note.title === link.noteTitle);
+  assert(original && paragraph, `Original spooling note missing: ${id}`);
+  const updated = link.before + link.label + link.after;
+  assert([original.text, updated].includes(text(paragraph)), `Spooling note changed; review before replacing: ${id}`);
+  const existing = nodes(doc, node => node.tagName === 'a' && attr(node, 'href') === link.url);
+  assert(existing.every(node => node.parentNode === paragraph) && existing.length <= 1, `Duplicate article link: ${id}`);
+  inner(paragraph, `${e(link.before)}<a href="${e(link.url)}" data-internal-destination="spooling_guide">${e(link.label)}</a>${e(link.after)}`);
+  return paragraph;
+}
 const format = (number, max = 1) => Number(number).toLocaleString('en-US', { maximumFractionDigits: max });
 const converted = (value, precision) => Number(value).toFixed(precision).replace(/0+$/, '').replace(/\.$/, '');
 const packageLabel = pack => Number(pack.meters) > 0 ? `${pack.meters} m (about ${format(pack.yards)} yd)` : `${format(pack.yards, 3)} yd`;
@@ -192,6 +223,7 @@ function buildPage(id, product, records, searches) {
   }
   setAttr(main, 'data-native-guide-source', product.nativeGuide.renderer);
   setAttr(main, 'data-mainline-material', mainType);
+  applyContextualSpoolingLink(doc, id);
   return html.serialize(doc);
 }
 
@@ -217,6 +249,17 @@ function buildHosted(id, product, standalone) {
 
 const pageResults = [];
 for (const id of ids) {
+  if (contextualOnly) {
+    // Published editorial refreshes preserve all numerical config and historical evidence.
+    const source = read(`examples/line-pages/${id}.html`);
+    const doc = html.parse(source, { sourceCodeLocationInfo: true });
+    const paragraph = applyContextualSpoolingLink(doc, id);
+    const location = paragraph.sourceCodeLocation;
+    const standalone = source.slice(0, location.startTag.endOffset) + html.serialize(paragraph) + source.slice(location.endTag.startOffset);
+    write(`examples/line-pages/${id}.html`, standalone);
+    buildHosted(id, config.products[id], standalone);
+    continue;
+  }
   const family = catalog.families.find(family => family.page_id === id);
   assert(family, `Missing catalog manifest: ${id}`);
   const records = family.line_ids.map(lineId => { const row = lines.find(line => line.id === lineId); assert(row, `Catalog mapping missing: ${lineId}`); return row; }).sort((a, b) => a.lb - b.lb);
@@ -252,6 +295,9 @@ for (const id of ids) {
   pageResults.push({ id, group: family.group, wave: family.wave, slug: product.slug, family: `${family.brand} ${family.model}`, lineIds: records.map(row => row.id), strengths: records.map(row => row.lb), packages: records.reduce((sum, row) => sum + row.retail_packages.length, 0), example: `examples/line-pages/${id}.html`, component: `components/line-pages/${id}.html`, preview: `previews/line-pages/${id}-hosted.html`, sourcePack: `research/line-pages/${id}.json`, newImport: family.group !== 3, status: 'Built; ready for parent browser QA after static checks', configHash: sha(JSON.stringify(product)) });
 }
 for (const [id, value] of Object.entries(unchanged)) assert.equal(JSON.stringify(config.products[id]), value, `Unrelated config changed: ${id}`);
+if (contextualOnly) {
+  console.log(JSON.stringify({ built: ids, mode: 'contextual-links-only', configChanged: false, historicalEvidenceChanged: false, releaseChanged: false, published: false }));
+} else {
 for (const id of manifest.existingGuideUpdates) if (ids.includes(id)) for (const field of identityFields) assert.equal(config.products[id][field], originalSufix[id][field]);
 writeJson('data/line-page-products.json', config);
 const resultFile = `${dir}/line-pages-build-results.json`;
@@ -259,3 +305,4 @@ const prior = fs.existsSync(path.join(root, resultFile)) ? json(resultFile).page
 writeJson(resultFile, { date: '2026-12-10', status: 'Built; static checks and parent browser QA pending', builtIds: ids, pages: [...prior, ...pageResults], scopedBuild: true, sharedRuntimeChanged: false, releaseChanged: false, csvExported: false, published: false, rebuild: 'node scripts/next-batch-2026-12-10/line-pages-build.mjs --ids=<page IDs>', warning: 'Use this authoritative scoped renderer for the new nativeGuide configs; the older generic gold renderer does not preserve all original printed precision, metric package labels and family-specific sidebars.' });
 writeJson(`${dir}/line-pages-launch-settings.json`, allIds.filter(id => config.products[id]).map(id => { const product = config.products[id]; return { id, title: product.h1, slug: product.slug, url: site + '/lines/p/' + product.slug, seoTitle: product.seoTitle, seoDescription: product.metaDescription, excerpt: product.quickSummary, thumbnail: product.localImagePath, snippet: `generated/line-pages/${id}-squarespace-snippet.html` }; }));
 console.log(JSON.stringify({ built: ids.length, newGuides: ids.filter(id => manifest.newGuideIds.includes(id)).length, existingGuideUpdates: ids.filter(id => manifest.existingGuideUpdates.includes(id)).length, catalogRows: pageResults.reduce((sum, page) => sum + page.lineIds.length, 0), results: resultFile }));
+}

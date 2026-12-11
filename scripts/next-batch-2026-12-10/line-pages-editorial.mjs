@@ -1,4 +1,5 @@
 // Authored family-specific copy. Catalog identities and numerical specifications come from the reviewed manifest.
+const iceArticle = 'https://www.reelcalc.com/blog/how-much-line-on-an-ice-fishing-reel';
 export const editorial = {
   'berkley-fireline-current': {
     shortName: 'FireLine', construction: 'Eight-strand fused superline', useCase: 'light-braid', defaultLb: 8,
@@ -68,6 +69,7 @@ export const editorial = {
     faqs: [['Is Sensation braid or fluorocarbon?', 'Neither. Berkley describes a multi-polymer nylon monofilament. This page uses that family\'s published diameters.'], ['Can one package fill several reels?', 'Possibly, but each reel takes a different length at the selected diameter. Plan the fills individually and keep enough working line above any backing.']]
   },
   'fins-icetamer': {
+    contextualSpoolingLink: { noteTitle: 'Keep reserve below the hole', url: iceArticle, before: 'Choosing between a 50-yard and 150-yard package? Start with ', label: 'how much line you need on an ice reel', after: ", allowing for depth, line angle, runs and trimming rather than aiming for the reel's maximum capacity." },
     shortName: 'Icetamer', construction: 'Four-strand UHMWPE braid', useCase: 'ice', defaultLb: 4,
     quickSummary: 'FINS Icetamer is an ice-fishing braid with 50- and 150-yard packages at each verified strength. The current chart includes 2 lb, plus 4, 6, 8, 20 and 30 lb. Pick the strength for your jigging or heavier ice outfit, then make sure the working section covers depth, fish runs and future retying.',
     suitabilityTitle: 'Depth comes before the size of the retail spool',
@@ -113,6 +115,7 @@ export const editorial = {
     faqs: [['Is this a leader-only fluorocarbon?', 'No. Big Bait FC is a mainline product designed for casting glide baits and swimbaits. A short leader use is possible, but the full-spool calculation assumes it is the working line.'], ['Are 18 and 22 lb actual choices?', 'Yes. The verified manufacturer chart and packages include 18, 20, 22 and 25 lb. Keep the exact strength selected.']]
   },
   'sunline-fc-ice-premium': {
+    contextualSpoolingLink: { noteTitle: 'Depth plus reserve', url: iceArticle, before: 'A shallow spool may need less than 100 yards. Plan ', label: 'how much working line your ice setup needs', after: ' for depth, line angle, runs and trimming rather than treating the whole package as a target fill.' },
     shortName: 'FC Ice Premium', construction: '100% fluorocarbon for ice fishing', useCase: 'ice', defaultLb: 3,
     quickSummary: 'Sunline FC Ice Premium is fluorocarbon main line for ice fishing, with closely spaced 1 through 6 lb strengths. Each verified package contains 100 yards. Pick the actual strength and color before planning the fill: High-Vis Gold is verified only at 1, 2 and 3 lb, while Clear covers the full range.',
     suitabilityTitle: 'Small strength steps for a light ice setup',
@@ -168,6 +171,7 @@ export const editorial = {
     faqs: [['Can I copy the plain Super Trout Advance diameter?', 'No. At the same pound test the two charts differ. Choose the Marking family explicitly.'], ['Is the yard length an additional package?', 'No. The package is 100 meters. Any displayed yard figure is a unit conversion used for planning.']]
   },
   'berkley-trilene-fluorocarbon-ice': {
+    contextualSpoolingLink: { noteTitle: 'Full spool or a working section', url: iceArticle, before: 'A 75-yard package may be enough for your working line, depending on depth and target species. See our ', label: 'ice fishing reel capacity guide', after: ' to allow for reserve and decide whether to use backing or a full fluorocarbon fill.' },
     shortName: 'Trilene Fluorocarbon Ice', construction: '100% fluorocarbon for ice fishing', useCase: 'ice', defaultLb: 3,
     quickSummary: 'Trilene 100% Fluorocarbon Ice is an ice-specific main line, not a short-leader spool borrowed for the calculator. The verified Clear packages contain 75 yards at 2, 3, 4, 5 and 6 lb. Choose the exact strength, then check whether your reel needs that whole package or a working section over backing.',
     suitabilityTitle: 'Plan a light ice fill with enough reserve',
@@ -177,6 +181,7 @@ export const editorial = {
     faqs: [['Is this leader-only material?', 'No. It is an ice-fishing mainline product. A full-spool or backing calculation is appropriate when it is the line you fish from the reel.'], ['Does every strength have 75 yards?', 'Yes, for the verified Clear packages in this five-strength chart. That is a retail length, not a guaranteed reel fill.']]
   },
   'berkley-trilene-micro-ice': {
+    contextualSpoolingLink: { noteTitle: 'A small reel may not take 110 yards', url: iceArticle, before: 'You may not need the whole 110-yard package. Check ', label: 'how much line to put on an ice reel', after: " before spooling, and keep any unused line rather than winding past the reel maker's fill level." },
     shortName: 'Trilene Micro Ice', construction: 'Nylon monofilament for ice fishing', useCase: 'ice', defaultLb: 4,
     quickSummary: 'Trilene Micro Ice is an ice-fishing monofilament offered here in 110-yard packages. This chart includes 2, 3, 4, 6 and 8 lb, with Clear Steel throughout and Solar at 3 lb and above. Select the actual row to estimate a small reel fill without confusing Micro Ice with fluorocarbon ice line.',
     suitabilityTitle: 'A direct-to-jig mono setup',
@@ -195,6 +200,7 @@ export const editorial = {
     faqs: [['Why are 10 and 80 lb missing?', 'Their published inch and millimeter pairs disagree beyond their printed rounding precision. The guide leaves them on hold rather than choosing a convenient value.'], ['Is TactX the same as Smackdown?', 'No. TactX is a separate four-strand Camo family. Keep its own physical diameter selected for capacity planning.']]
   },
   'sufix-832-advanced-ice-braid': {
+    contextualSpoolingLink: { noteTitle: 'Do not cut at the package midpoint by habit', url: iceArticle, before: 'Before using or splitting a 50-yard package, check ', label: 'how much line to put on an ice fishing reel', after: '. Plan your working line and backing around depth and reserve, so you still have line to spare once your jig reaches bottom.' },
     shortName: '832 Advanced Ice Braid', construction: 'Eight-fiber ice braid', useCase: 'ice', defaultLb: 6,
     quickSummary: 'Sufix 832 Advanced Ice Braid is the ice-specific family, with verified 50-yard packages from 4 through 30 lb. A short package can be useful on an ice reel, but it still needs enough working length for the depth and fish you target. Use this chart rather than transferring a diameter from open-water 832 or Performance Ice Braid.',
     suitabilityTitle: 'A 50-yard package needs a depth check',
