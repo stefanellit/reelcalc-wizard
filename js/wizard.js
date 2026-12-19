@@ -1,9 +1,9 @@
 const DATA_PATHS = {
-  reels: "data/reels.json?v=next-batch-20261210",
-  conventional: "data/conventional-guide-reels.json?v=conventional-batch2-20261205",
+  reels: "data/reels.json?v=reels-20261219",
+  conventional: "data/conventional-guide-reels.json?v=reels-20261219",
   lines: "data/lines.json?v=next-batch-20261210",
   quality: "data/data-quality-report.json?v=2",
-  reelAffiliates: "data/reel-affiliates.json?v=next-batch-20261210"
+  reelAffiliates: "data/reel-affiliates.json?v=reels-20261219"
 };
 
 const {
@@ -865,6 +865,7 @@ function formatExactReelOption(reel, exactReels) {
     label += " - " + (reel.sku || reel.id);
     if (reel.gear_ratio) label += " - " + reel.gear_ratio;
   }
+  if (reel.finish_skus) label += " - " + Object.values(reel.finish_skus).join(" / ");
   if (!isReelReady(reel)) label += " - manual capacity needed";
   return label;
 }
@@ -951,9 +952,10 @@ function renderConventionalControls() {
   var reel = getActiveReel();
   var line = getActiveMainLine();
   var topshot = conventional && line && /mono/i.test(line.type || "");
-  if (el.conventionalBackingNote) el.conventionalBackingNote.classList.toggle("hidden", !conventional);
+  var braidOnly = reel?.main_line_restriction === "PE braid only";
+  if (el.conventionalBackingNote) el.conventionalBackingNote.classList.toggle("hidden", !conventional || braidOnly);
   var title = byId("backingTitle");
-  if (title) title.textContent = conventional ? "Backing and Topshot" : "Want to Use Backing?";
+  if (title) title.textContent = conventional && !braidOnly ? "Backing and Topshot" : "Want to Use Backing?";
   if (topshot) el.mainLineYardsLabel.textContent = "Desired monofilament topshot " + lengthUnitLong();
   var twoSpeed = conventional && isTwoSpeedReel(reel);
   var verifiedGears = twoSpeed && reel.retrieve_by_gear_verification_status === "verified" &&
@@ -972,6 +974,10 @@ function applyReelPreloadFromUrl() {
   }) || state.reels.find(function(item) {
     return normalizeSearch(item.id) === normalizedRequested ||
       normalizeSearch(item.sku) === normalizedRequested;
+  }) || state.reels.find(function(item) {
+    return Array.isArray(item.sku_aliases) && item.sku_aliases.some(function(alias) {
+      return normalizeSearch(alias) === normalizedRequested;
+    });
   });
 
   if (reel) {
@@ -1279,7 +1285,11 @@ function getActiveReel() {
 function getActiveMainLine() {
   var line = state.path === "recommend" && !isConventionalSelection() ? (state.selectedSetup ? state.selectedSetup.line : null) :
     state.useManualLine ? state.manualLine : state.selectedLine;
-  return line;
+  return incompatibleMainLine(getActiveReel(), line) ? null : line;
+}
+
+function incompatibleMainLine(reel, line) {
+  return reel?.main_line_restriction === "PE braid only" && line && !/braid/i.test(line.type);
 }
 
 function getBackingLine() {
@@ -1363,6 +1373,8 @@ function renderReelSummary() {
   }
   html += "</div>";
   if (warnings.length) html += "<div class=\"tiny-note\">Data note: " + escapeHtml(warnings.join(" ")) + "</div>";
+  if (reel.main_line_restriction === "PE braid only") html += '<p class="tiny-note">Shimano specifies PE braid only. Choose braid for your main line.</p>';
+  if (reel.finish_skus) html += '<p class="tiny-note">' + escapeHtml(Object.entries(reel.finish_skus).map(function(pair) { return pair.join(" "); }).join(" / ")) + '</p>';
   html += reelAffiliateHtml(reel);
   el.reelSummary.className = ready ? "summary-strip selected-card" : "summary-strip selected-card warning-box";
   el.reelSummary.classList.remove("hidden");
@@ -2099,6 +2111,11 @@ function renderSimilarLines() {
     return;
   }
   var groups = findSimilarDiameterLines(state.lines, line.dia_in, reel, line.id);
+  if (reel.main_line_restriction === "PE braid only") {
+    groups = groups.map(function(group) {
+      return Object.assign({}, group, {lines: group.lines.filter(function(item) { return !incompatibleMainLine(reel, item); })});
+    }).filter(function(group) { return group.lines.length; });
+  }
   if (!groups.length) {
     el.similarLines.className = "empty-state";
     el.similarLines.textContent = "No similar-diameter line options were found within +/-" + formatDiameterWithUnit(SIMILAR_DIAMETER_TOLERANCE_IN) + ".";

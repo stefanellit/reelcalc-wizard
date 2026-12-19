@@ -88554,5 +88554,857 @@
       "who": "Check the full IILRS model code before borrowing a capacity chart. The 50 lb mono rating and published braid options belong to this exact reel, not every Tyrnos marked 50."
     },
     "search_text": "shimano tyrnos ii 50iilrs tyr50iilrs tyr50iilrs saltwater jigging"
+  },
+  {
+    "id": "shimano-ocea-jigger-ct-2000hg-jgct2000hg",
+    "brand": "Shimano",
+    "model": "Ocea Jigger CT",
+    "sku": "JGCT2000HG",
+    "manufacturer_sku": "JGCT2000HG",
+    "sku_aliases": [],
+    "size_label": "2000HG",
+    "size_class": "2000",
+    "reel_type": "saltwater_conventional",
+    "release_year": 2026,
+    "generation": "2026",
+    "retrieve_hand": "Right",
+    "gear_ratio": "6.2:1",
+    "max_drag_lb": 26,
+    "weight_oz": 20.8,
+    "line_retrieve_in": 46,
+    "bearings": "7/1",
+    "capacity_yards": 420,
+    "rated_line_lb": 40,
+    "rated_line_diameter_in": 0.013,
+    "spool_space": 0.07098,
+    "capacity_reference_type": "braid",
+    "reference_diameter_provenance": "estimated",
+    "capacity_options": [],
+    "braid_capacity_options": [
+      {
+        "material": "braid",
+        "lb": 30,
+        "yards": 540,
+        "diameter_in": 0.011,
+        "spool_space": 0.06534,
+        "diameter_source": "ReelCalc estimated braid reference",
+        "raw": "30-540",
+        "source_url": "https://fish.shimano.com/en-US/product/reels/conventional/stardrag/a075f000044tyboqao.html"
+      },
+      {
+        "material": "braid",
+        "lb": 40,
+        "yards": 420,
+        "diameter_in": 0.013,
+        "spool_space": 0.07098,
+        "diameter_source": "ReelCalc estimated braid reference",
+        "raw": "40-420",
+        "source_url": "https://fish.shimano.com/en-US/product/reels/conventional/stardrag/a075f000044tyboqao.html"
+      },
+      {
+        "material": "braid",
+        "lb": 50,
+        "yards": 360,
+        "diameter_in": 0.014,
+        "spool_space": 0.07056,
+        "diameter_source": "ReelCalc estimated braid reference",
+        "raw": "50-360",
+        "source_url": "https://fish.shimano.com/en-US/product/reels/conventional/stardrag/a075f000044tyboqao.html"
+      }
+    ],
+    "capacity_note": "",
+    "braid_capacity_note": "30-540, 40-420, 50-360",
+    "capacity_status": "ready",
+    "capacity_data_source": "Exact-model manufacturer specifications",
+    "source_url": "https://fish.shimano.com/en-US/product/reels/conventional/stardrag/a075f000044tyboqao.html",
+    "source_file": "research/inventory-2026-12-19/audit.json",
+    "data_warnings": [],
+    "published_capacity_ratings": [
+      {
+        "material": "braid",
+        "strengthLb": 30,
+        "length": 540,
+        "unit": "yd",
+        "sourceRaw": "30-540",
+        "sourceMarket": "US",
+        "sourceUrl": "https://fish.shimano.com/en-US/product/reels/conventional/stardrag/a075f000044tyboqao.html",
+        "dateChecked": "2026-12-19"
+      },
+      {
+        "material": "braid",
+        "strengthLb": 40,
+        "length": 420,
+        "unit": "yd",
+        "sourceRaw": "40-420",
+        "sourceMarket": "US",
+        "sourceUrl": "https://fish.shimano.com/en-US/product/reels/conventional/stardrag/a075f000044tyboqao.html",
+        "dateChecked": "2026-12-19"
+      },
+      {
+        "material": "braid",
+        "strengthLb": 50,
+        "length": 360,
+        "unit": "yd",
+        "sourceRaw": "50-360",
+        "sourceMarket": "US",
+        "sourceUrl": "https://fish.shimano.com/en-US/product/reels/conventional/stardrag/a075f000044tyboqao.html",
+        "dateChecked": "2026-12-19"
+      }
+    ],
+    "original_published_specs": {
+      "us": [
+        "JGCT2000HG",
+        "6.2",
+        "26",
+        "20.8",
+        "30-540, 40-420, 50-360",
+        "46",
+        "7/1",
+        "829.99"
+      ],
+      "japan": [
+        "2000HG",
+        "6.2",
+        "12",
+        "590",
+        "60/22",
+        "2.5-600, 3-500, 4-370",
+        "117",
+        "88/100",
+        "7/1",
+        "96,000円",
+        "049063",
+        "4969363049063",
+        "*"
+      ]
+    },
+    "spec_verification_sources": [
+      "https://fish.shimano.com/en-US/product/reels/conventional/stardrag/a075f000044tyboqao.html",
+      "https://fish.shimano.com/ja-JP/product/reel/ryojikuoffshorefuneishidailarge/a075f000044tyboqao.html",
+      "https://mudhole.com/products/shimano-ocea-jigger-ct-conventional-reel"
+    ],
+    "spec_date_checked": "2026-12-19",
+    "spec_verification_status": "manufacturer_verified",
+    "market_region": "US",
+    "source_market_notes": "US",
+    "applications": [
+      "vertical jigging",
+      "deep-water jigging"
+    ],
+    "main_line_restriction": "PE braid only",
+    "drag_system": "Star drag",
+    "speed_count": 1,
+    "retrieve_hand_source_url": "https://mudhole.com/products/shimano-ocea-jigger-ct-conventional-reel",
+    "search_text": "shimano ocea jigger ct 2000hg jgct2000hg right us digital counter, star drag"
+  },
+  {
+    "id": "shimano-ocea-jigger-ct-2001hg-jgct2001hg",
+    "brand": "Shimano",
+    "model": "Ocea Jigger CT",
+    "sku": "JGCT2001HG",
+    "manufacturer_sku": "JGCT2001HG",
+    "sku_aliases": [],
+    "size_label": "2001HG",
+    "size_class": "2001",
+    "reel_type": "saltwater_conventional",
+    "release_year": 2026,
+    "generation": "2026",
+    "retrieve_hand": "Left",
+    "gear_ratio": "6.2:1",
+    "max_drag_lb": 26,
+    "weight_oz": 20.8,
+    "line_retrieve_in": 46,
+    "bearings": "7/1",
+    "capacity_yards": 420,
+    "rated_line_lb": 40,
+    "rated_line_diameter_in": 0.013,
+    "spool_space": 0.07098,
+    "capacity_reference_type": "braid",
+    "reference_diameter_provenance": "estimated",
+    "capacity_options": [],
+    "braid_capacity_options": [
+      {
+        "material": "braid",
+        "lb": 30,
+        "yards": 540,
+        "diameter_in": 0.011,
+        "spool_space": 0.06534,
+        "diameter_source": "ReelCalc estimated braid reference",
+        "raw": "30-540",
+        "source_url": "https://fish.shimano.com/en-US/product/reels/conventional/stardrag/a075f000044tyboqao.html"
+      },
+      {
+        "material": "braid",
+        "lb": 40,
+        "yards": 420,
+        "diameter_in": 0.013,
+        "spool_space": 0.07098,
+        "diameter_source": "ReelCalc estimated braid reference",
+        "raw": "40-420",
+        "source_url": "https://fish.shimano.com/en-US/product/reels/conventional/stardrag/a075f000044tyboqao.html"
+      },
+      {
+        "material": "braid",
+        "lb": 50,
+        "yards": 360,
+        "diameter_in": 0.014,
+        "spool_space": 0.07056,
+        "diameter_source": "ReelCalc estimated braid reference",
+        "raw": "50-360",
+        "source_url": "https://fish.shimano.com/en-US/product/reels/conventional/stardrag/a075f000044tyboqao.html"
+      }
+    ],
+    "capacity_note": "",
+    "braid_capacity_note": "30-540, 40-420, 50-360",
+    "capacity_status": "ready",
+    "capacity_data_source": "Exact-model manufacturer specifications",
+    "source_url": "https://fish.shimano.com/en-US/product/reels/conventional/stardrag/a075f000044tyboqao.html",
+    "source_file": "research/inventory-2026-12-19/audit.json",
+    "data_warnings": [],
+    "published_capacity_ratings": [
+      {
+        "material": "braid",
+        "strengthLb": 30,
+        "length": 540,
+        "unit": "yd",
+        "sourceRaw": "30-540",
+        "sourceMarket": "US",
+        "sourceUrl": "https://fish.shimano.com/en-US/product/reels/conventional/stardrag/a075f000044tyboqao.html",
+        "dateChecked": "2026-12-19"
+      },
+      {
+        "material": "braid",
+        "strengthLb": 40,
+        "length": 420,
+        "unit": "yd",
+        "sourceRaw": "40-420",
+        "sourceMarket": "US",
+        "sourceUrl": "https://fish.shimano.com/en-US/product/reels/conventional/stardrag/a075f000044tyboqao.html",
+        "dateChecked": "2026-12-19"
+      },
+      {
+        "material": "braid",
+        "strengthLb": 50,
+        "length": 360,
+        "unit": "yd",
+        "sourceRaw": "50-360",
+        "sourceMarket": "US",
+        "sourceUrl": "https://fish.shimano.com/en-US/product/reels/conventional/stardrag/a075f000044tyboqao.html",
+        "dateChecked": "2026-12-19"
+      }
+    ],
+    "original_published_specs": {
+      "us": [
+        "JGCT2001HG",
+        "6.2",
+        "26",
+        "20.8",
+        "30-540, 40-420, 50-360",
+        "46",
+        "7/1",
+        "829.99"
+      ],
+      "japan": [
+        "2001HG",
+        "6.2",
+        "12",
+        "590",
+        "60/22",
+        "2.5-600, 3-500, 4-370",
+        "117",
+        "88/100",
+        "7/1",
+        "96,000円",
+        "049070",
+        "4969363049070",
+        "*"
+      ]
+    },
+    "spec_verification_sources": [
+      "https://fish.shimano.com/en-US/product/reels/conventional/stardrag/a075f000044tyboqao.html",
+      "https://fish.shimano.com/ja-JP/product/reel/ryojikuoffshorefuneishidailarge/a075f000044tyboqao.html",
+      "https://mudhole.com/products/shimano-ocea-jigger-ct-conventional-reel"
+    ],
+    "spec_date_checked": "2026-12-19",
+    "spec_verification_status": "manufacturer_verified",
+    "market_region": "US",
+    "source_market_notes": "US",
+    "applications": [
+      "vertical jigging",
+      "deep-water jigging"
+    ],
+    "main_line_restriction": "PE braid only",
+    "drag_system": "Star drag",
+    "speed_count": 1,
+    "retrieve_hand_source_url": "https://mudhole.com/products/shimano-ocea-jigger-ct-conventional-reel",
+    "search_text": "shimano ocea jigger ct 2001hg jgct2001hg left us digital counter, star drag"
+  },
+  {
+    "id": "shimano-ocea-jigger-ct-2500mg-jgct2500mg",
+    "brand": "Shimano",
+    "model": "Ocea Jigger CT",
+    "sku": "JGCT2500MG",
+    "manufacturer_sku": "JGCT2500MG",
+    "sku_aliases": [],
+    "size_label": "2500MG",
+    "size_class": "2500",
+    "reel_type": "saltwater_conventional",
+    "release_year": 2026,
+    "generation": "2026",
+    "retrieve_hand": "Right",
+    "gear_ratio": "5.7:1",
+    "max_drag_lb": 29,
+    "weight_oz": 21.3,
+    "line_retrieve_in": 42,
+    "bearings": "7/1",
+    "capacity_yards": 470,
+    "rated_line_lb": 50,
+    "rated_line_diameter_in": 0.014,
+    "spool_space": 0.09212,
+    "capacity_reference_type": "braid",
+    "reference_diameter_provenance": "estimated",
+    "capacity_options": [],
+    "braid_capacity_options": [
+      {
+        "material": "braid",
+        "lb": 40,
+        "yards": 560,
+        "diameter_in": 0.013,
+        "spool_space": 0.09464,
+        "diameter_source": "ReelCalc estimated braid reference",
+        "raw": "40-560",
+        "source_url": "https://fish.shimano.com/en-US/product/reels/conventional/stardrag/a075f000044tyboqao.html"
+      },
+      {
+        "material": "braid",
+        "lb": 50,
+        "yards": 470,
+        "diameter_in": 0.014,
+        "spool_space": 0.09212,
+        "diameter_source": "ReelCalc estimated braid reference",
+        "raw": "50-470",
+        "source_url": "https://fish.shimano.com/en-US/product/reels/conventional/stardrag/a075f000044tyboqao.html"
+      },
+      {
+        "material": "braid",
+        "lb": 65,
+        "yards": 340,
+        "diameter_in": 0.016,
+        "spool_space": 0.08704,
+        "diameter_source": "ReelCalc estimated braid reference",
+        "raw": "65-340",
+        "source_url": "https://fish.shimano.com/en-US/product/reels/conventional/stardrag/a075f000044tyboqao.html"
+      }
+    ],
+    "capacity_note": "",
+    "braid_capacity_note": "40-560, 50-470, 65-340",
+    "capacity_status": "ready",
+    "capacity_data_source": "Exact-model manufacturer specifications",
+    "source_url": "https://fish.shimano.com/en-US/product/reels/conventional/stardrag/a075f000044tyboqao.html",
+    "source_file": "research/inventory-2026-12-19/audit.json",
+    "data_warnings": [],
+    "published_capacity_ratings": [
+      {
+        "material": "braid",
+        "strengthLb": 40,
+        "length": 560,
+        "unit": "yd",
+        "sourceRaw": "40-560",
+        "sourceMarket": "US",
+        "sourceUrl": "https://fish.shimano.com/en-US/product/reels/conventional/stardrag/a075f000044tyboqao.html",
+        "dateChecked": "2026-12-19"
+      },
+      {
+        "material": "braid",
+        "strengthLb": 50,
+        "length": 470,
+        "unit": "yd",
+        "sourceRaw": "50-470",
+        "sourceMarket": "US",
+        "sourceUrl": "https://fish.shimano.com/en-US/product/reels/conventional/stardrag/a075f000044tyboqao.html",
+        "dateChecked": "2026-12-19"
+      },
+      {
+        "material": "braid",
+        "strengthLb": 65,
+        "length": 340,
+        "unit": "yd",
+        "sourceRaw": "65-340",
+        "sourceMarket": "US",
+        "sourceUrl": "https://fish.shimano.com/en-US/product/reels/conventional/stardrag/a075f000044tyboqao.html",
+        "dateChecked": "2026-12-19"
+      }
+    ],
+    "original_published_specs": {
+      "us": [
+        "JGCT2500MG",
+        "5.7",
+        "29",
+        "21.3",
+        "40-560, 50-470, 65-340",
+        "42",
+        "7/1",
+        "849.99"
+      ],
+      "japan": [
+        "2500MG",
+        "5.7",
+        "13",
+        "605",
+        "60/29",
+        "3-670, 4-500, 5-400",
+        "107",
+        "88/100",
+        "7/1",
+        "98,000円",
+        "049087",
+        "4969363049087",
+        "*"
+      ]
+    },
+    "spec_verification_sources": [
+      "https://fish.shimano.com/en-US/product/reels/conventional/stardrag/a075f000044tyboqao.html",
+      "https://fish.shimano.com/ja-JP/product/reel/ryojikuoffshorefuneishidailarge/a075f000044tyboqao.html",
+      "https://mudhole.com/products/shimano-ocea-jigger-ct-conventional-reel"
+    ],
+    "spec_date_checked": "2026-12-19",
+    "spec_verification_status": "manufacturer_verified",
+    "market_region": "US",
+    "source_market_notes": "US",
+    "applications": [
+      "vertical jigging",
+      "deep-water jigging"
+    ],
+    "main_line_restriction": "PE braid only",
+    "drag_system": "Star drag",
+    "speed_count": 1,
+    "retrieve_hand_source_url": "https://mudhole.com/products/shimano-ocea-jigger-ct-conventional-reel",
+    "search_text": "shimano ocea jigger ct 2500mg jgct2500mg right us digital counter, star drag"
+  },
+  {
+    "id": "shimano-ocea-jigger-ct-2501mg-jgct2501mg",
+    "brand": "Shimano",
+    "model": "Ocea Jigger CT",
+    "sku": "JGCT2501MG",
+    "manufacturer_sku": "JGCT2501MG",
+    "sku_aliases": [],
+    "size_label": "2501MG",
+    "size_class": "2501",
+    "reel_type": "saltwater_conventional",
+    "release_year": 2026,
+    "generation": "2026",
+    "retrieve_hand": "Left",
+    "gear_ratio": "5.7:1",
+    "max_drag_lb": 29,
+    "weight_oz": 21.3,
+    "line_retrieve_in": 42,
+    "bearings": "7/1",
+    "capacity_yards": 470,
+    "rated_line_lb": 50,
+    "rated_line_diameter_in": 0.014,
+    "spool_space": 0.09212,
+    "capacity_reference_type": "braid",
+    "reference_diameter_provenance": "estimated",
+    "capacity_options": [],
+    "braid_capacity_options": [
+      {
+        "material": "braid",
+        "lb": 40,
+        "yards": 560,
+        "diameter_in": 0.013,
+        "spool_space": 0.09464,
+        "diameter_source": "ReelCalc estimated braid reference",
+        "raw": "40-560",
+        "source_url": "https://fish.shimano.com/en-US/product/reels/conventional/stardrag/a075f000044tyboqao.html"
+      },
+      {
+        "material": "braid",
+        "lb": 50,
+        "yards": 470,
+        "diameter_in": 0.014,
+        "spool_space": 0.09212,
+        "diameter_source": "ReelCalc estimated braid reference",
+        "raw": "50-470",
+        "source_url": "https://fish.shimano.com/en-US/product/reels/conventional/stardrag/a075f000044tyboqao.html"
+      },
+      {
+        "material": "braid",
+        "lb": 65,
+        "yards": 340,
+        "diameter_in": 0.016,
+        "spool_space": 0.08704,
+        "diameter_source": "ReelCalc estimated braid reference",
+        "raw": "65-340",
+        "source_url": "https://fish.shimano.com/en-US/product/reels/conventional/stardrag/a075f000044tyboqao.html"
+      }
+    ],
+    "capacity_note": "",
+    "braid_capacity_note": "40-560, 50-470, 65-340",
+    "capacity_status": "ready",
+    "capacity_data_source": "Exact-model manufacturer specifications",
+    "source_url": "https://fish.shimano.com/en-US/product/reels/conventional/stardrag/a075f000044tyboqao.html",
+    "source_file": "research/inventory-2026-12-19/audit.json",
+    "data_warnings": [],
+    "published_capacity_ratings": [
+      {
+        "material": "braid",
+        "strengthLb": 40,
+        "length": 560,
+        "unit": "yd",
+        "sourceRaw": "40-560",
+        "sourceMarket": "US",
+        "sourceUrl": "https://fish.shimano.com/en-US/product/reels/conventional/stardrag/a075f000044tyboqao.html",
+        "dateChecked": "2026-12-19"
+      },
+      {
+        "material": "braid",
+        "strengthLb": 50,
+        "length": 470,
+        "unit": "yd",
+        "sourceRaw": "50-470",
+        "sourceMarket": "US",
+        "sourceUrl": "https://fish.shimano.com/en-US/product/reels/conventional/stardrag/a075f000044tyboqao.html",
+        "dateChecked": "2026-12-19"
+      },
+      {
+        "material": "braid",
+        "strengthLb": 65,
+        "length": 340,
+        "unit": "yd",
+        "sourceRaw": "65-340",
+        "sourceMarket": "US",
+        "sourceUrl": "https://fish.shimano.com/en-US/product/reels/conventional/stardrag/a075f000044tyboqao.html",
+        "dateChecked": "2026-12-19"
+      }
+    ],
+    "original_published_specs": {
+      "us": [
+        "JGCT2501MG",
+        "5.7",
+        "29",
+        "21.3",
+        "40-560, 50-470, 65-340",
+        "42",
+        "7/1",
+        "849.99"
+      ],
+      "japan": [
+        "2501MG",
+        "5.7",
+        "13",
+        "605",
+        "60/29",
+        "3-670, 4-500, 5-400",
+        "107",
+        "88/100",
+        "7/1",
+        "98,000円",
+        "049094",
+        "4969363049094",
+        "*"
+      ]
+    },
+    "spec_verification_sources": [
+      "https://fish.shimano.com/en-US/product/reels/conventional/stardrag/a075f000044tyboqao.html",
+      "https://fish.shimano.com/ja-JP/product/reel/ryojikuoffshorefuneishidailarge/a075f000044tyboqao.html",
+      "https://mudhole.com/products/shimano-ocea-jigger-ct-conventional-reel"
+    ],
+    "spec_date_checked": "2026-12-19",
+    "spec_verification_status": "manufacturer_verified",
+    "market_region": "US",
+    "source_market_notes": "US",
+    "applications": [
+      "vertical jigging",
+      "deep-water jigging"
+    ],
+    "main_line_restriction": "PE braid only",
+    "drag_system": "Star drag",
+    "speed_count": 1,
+    "retrieve_hand_source_url": "https://mudhole.com/products/shimano-ocea-jigger-ct-conventional-reel",
+    "search_text": "shimano ocea jigger ct 2501mg jgct2501mg left us digital counter, star drag"
+  },
+  {
+    "id": "shimano-ocea-jigger-ct-2500hg-jgct2500hg",
+    "brand": "Shimano",
+    "model": "Ocea Jigger CT",
+    "sku": "JGCT2500HG",
+    "manufacturer_sku": "JGCT2500HG",
+    "sku_aliases": [],
+    "size_label": "2500HG",
+    "size_class": "2500",
+    "reel_type": "saltwater_conventional",
+    "release_year": 2026,
+    "generation": "2026",
+    "retrieve_hand": "Right",
+    "gear_ratio": "6.2:1",
+    "max_drag_lb": 26,
+    "weight_oz": 21.3,
+    "line_retrieve_in": 46,
+    "bearings": "7/1",
+    "capacity_yards": 470,
+    "rated_line_lb": 50,
+    "rated_line_diameter_in": 0.014,
+    "spool_space": 0.09212,
+    "capacity_reference_type": "braid",
+    "reference_diameter_provenance": "estimated",
+    "capacity_options": [],
+    "braid_capacity_options": [
+      {
+        "material": "braid",
+        "lb": 40,
+        "yards": 560,
+        "diameter_in": 0.013,
+        "spool_space": 0.09464,
+        "diameter_source": "ReelCalc estimated braid reference",
+        "raw": "40-560",
+        "source_url": "https://fish.shimano.com/en-US/product/reels/conventional/stardrag/a075f000044tyboqao.html"
+      },
+      {
+        "material": "braid",
+        "lb": 50,
+        "yards": 470,
+        "diameter_in": 0.014,
+        "spool_space": 0.09212,
+        "diameter_source": "ReelCalc estimated braid reference",
+        "raw": "50-470",
+        "source_url": "https://fish.shimano.com/en-US/product/reels/conventional/stardrag/a075f000044tyboqao.html"
+      },
+      {
+        "material": "braid",
+        "lb": 65,
+        "yards": 340,
+        "diameter_in": 0.016,
+        "spool_space": 0.08704,
+        "diameter_source": "ReelCalc estimated braid reference",
+        "raw": "65-340",
+        "source_url": "https://fish.shimano.com/en-US/product/reels/conventional/stardrag/a075f000044tyboqao.html"
+      }
+    ],
+    "capacity_note": "",
+    "braid_capacity_note": "40-560, 50-470, 65-340",
+    "capacity_status": "ready",
+    "capacity_data_source": "Exact-model manufacturer specifications",
+    "source_url": "https://fish.shimano.com/en-US/product/reels/conventional/stardrag/a075f000044tyboqao.html",
+    "source_file": "research/inventory-2026-12-19/audit.json",
+    "data_warnings": [],
+    "published_capacity_ratings": [
+      {
+        "material": "braid",
+        "strengthLb": 40,
+        "length": 560,
+        "unit": "yd",
+        "sourceRaw": "40-560",
+        "sourceMarket": "US",
+        "sourceUrl": "https://fish.shimano.com/en-US/product/reels/conventional/stardrag/a075f000044tyboqao.html",
+        "dateChecked": "2026-12-19"
+      },
+      {
+        "material": "braid",
+        "strengthLb": 50,
+        "length": 470,
+        "unit": "yd",
+        "sourceRaw": "50-470",
+        "sourceMarket": "US",
+        "sourceUrl": "https://fish.shimano.com/en-US/product/reels/conventional/stardrag/a075f000044tyboqao.html",
+        "dateChecked": "2026-12-19"
+      },
+      {
+        "material": "braid",
+        "strengthLb": 65,
+        "length": 340,
+        "unit": "yd",
+        "sourceRaw": "65-340",
+        "sourceMarket": "US",
+        "sourceUrl": "https://fish.shimano.com/en-US/product/reels/conventional/stardrag/a075f000044tyboqao.html",
+        "dateChecked": "2026-12-19"
+      }
+    ],
+    "original_published_specs": {
+      "us": [
+        "JGCT2500HG",
+        "6.2",
+        "26",
+        "21.3",
+        "40-560, 50-470, 65-340",
+        "46",
+        "7/1",
+        "849.99"
+      ],
+      "japan": [
+        "2500HG",
+        "6.2",
+        "12",
+        "605",
+        "60/29",
+        "3-670, 4-500, 5-400",
+        "117",
+        "88/100",
+        "7/1",
+        "98,000円",
+        "049100",
+        "4969363049100",
+        "*"
+      ]
+    },
+    "spec_verification_sources": [
+      "https://fish.shimano.com/en-US/product/reels/conventional/stardrag/a075f000044tyboqao.html",
+      "https://fish.shimano.com/ja-JP/product/reel/ryojikuoffshorefuneishidailarge/a075f000044tyboqao.html",
+      "https://mudhole.com/products/shimano-ocea-jigger-ct-conventional-reel"
+    ],
+    "spec_date_checked": "2026-12-19",
+    "spec_verification_status": "manufacturer_verified",
+    "market_region": "US",
+    "source_market_notes": "US",
+    "applications": [
+      "vertical jigging",
+      "deep-water jigging"
+    ],
+    "main_line_restriction": "PE braid only",
+    "drag_system": "Star drag",
+    "speed_count": 1,
+    "retrieve_hand_source_url": "https://mudhole.com/products/shimano-ocea-jigger-ct-conventional-reel",
+    "search_text": "shimano ocea jigger ct 2500hg jgct2500hg right us digital counter, star drag"
+  },
+  {
+    "id": "shimano-ocea-jigger-ct-2501hg-jgct2501hg",
+    "brand": "Shimano",
+    "model": "Ocea Jigger CT",
+    "sku": "JGCT2501HG",
+    "manufacturer_sku": "JGCT2501HG",
+    "sku_aliases": [],
+    "size_label": "2501HG",
+    "size_class": "2501",
+    "reel_type": "saltwater_conventional",
+    "release_year": 2026,
+    "generation": "2026",
+    "retrieve_hand": "Left",
+    "gear_ratio": "6.2:1",
+    "max_drag_lb": 26,
+    "weight_oz": 21.3,
+    "line_retrieve_in": 46,
+    "bearings": "7/1",
+    "capacity_yards": 470,
+    "rated_line_lb": 50,
+    "rated_line_diameter_in": 0.014,
+    "spool_space": 0.09212,
+    "capacity_reference_type": "braid",
+    "reference_diameter_provenance": "estimated",
+    "capacity_options": [],
+    "braid_capacity_options": [
+      {
+        "material": "braid",
+        "lb": 40,
+        "yards": 560,
+        "diameter_in": 0.013,
+        "spool_space": 0.09464,
+        "diameter_source": "ReelCalc estimated braid reference",
+        "raw": "40-560",
+        "source_url": "https://fish.shimano.com/en-US/product/reels/conventional/stardrag/a075f000044tyboqao.html"
+      },
+      {
+        "material": "braid",
+        "lb": 50,
+        "yards": 470,
+        "diameter_in": 0.014,
+        "spool_space": 0.09212,
+        "diameter_source": "ReelCalc estimated braid reference",
+        "raw": "50-470",
+        "source_url": "https://fish.shimano.com/en-US/product/reels/conventional/stardrag/a075f000044tyboqao.html"
+      },
+      {
+        "material": "braid",
+        "lb": 65,
+        "yards": 340,
+        "diameter_in": 0.016,
+        "spool_space": 0.08704,
+        "diameter_source": "ReelCalc estimated braid reference",
+        "raw": "65-340",
+        "source_url": "https://fish.shimano.com/en-US/product/reels/conventional/stardrag/a075f000044tyboqao.html"
+      }
+    ],
+    "capacity_note": "",
+    "braid_capacity_note": "40-560, 50-470, 65-340",
+    "capacity_status": "ready",
+    "capacity_data_source": "Exact-model manufacturer specifications",
+    "source_url": "https://fish.shimano.com/en-US/product/reels/conventional/stardrag/a075f000044tyboqao.html",
+    "source_file": "research/inventory-2026-12-19/audit.json",
+    "data_warnings": [],
+    "published_capacity_ratings": [
+      {
+        "material": "braid",
+        "strengthLb": 40,
+        "length": 560,
+        "unit": "yd",
+        "sourceRaw": "40-560",
+        "sourceMarket": "US",
+        "sourceUrl": "https://fish.shimano.com/en-US/product/reels/conventional/stardrag/a075f000044tyboqao.html",
+        "dateChecked": "2026-12-19"
+      },
+      {
+        "material": "braid",
+        "strengthLb": 50,
+        "length": 470,
+        "unit": "yd",
+        "sourceRaw": "50-470",
+        "sourceMarket": "US",
+        "sourceUrl": "https://fish.shimano.com/en-US/product/reels/conventional/stardrag/a075f000044tyboqao.html",
+        "dateChecked": "2026-12-19"
+      },
+      {
+        "material": "braid",
+        "strengthLb": 65,
+        "length": 340,
+        "unit": "yd",
+        "sourceRaw": "65-340",
+        "sourceMarket": "US",
+        "sourceUrl": "https://fish.shimano.com/en-US/product/reels/conventional/stardrag/a075f000044tyboqao.html",
+        "dateChecked": "2026-12-19"
+      }
+    ],
+    "original_published_specs": {
+      "us": [
+        "JGCT2501HG",
+        "6.2",
+        "26",
+        "21.3",
+        "40-560, 50-470, 65-340",
+        "46",
+        "7/1",
+        "849.99"
+      ],
+      "japan": [
+        "2501HG",
+        "6.2",
+        "12",
+        "605",
+        "60/29",
+        "3-670, 4-500, 5-400",
+        "117",
+        "88/100",
+        "7/1",
+        "98,000円",
+        "049117",
+        "4969363049117",
+        "*"
+      ]
+    },
+    "spec_verification_sources": [
+      "https://fish.shimano.com/en-US/product/reels/conventional/stardrag/a075f000044tyboqao.html",
+      "https://fish.shimano.com/ja-JP/product/reel/ryojikuoffshorefuneishidailarge/a075f000044tyboqao.html",
+      "https://mudhole.com/products/shimano-ocea-jigger-ct-conventional-reel"
+    ],
+    "spec_date_checked": "2026-12-19",
+    "spec_verification_status": "manufacturer_verified",
+    "market_region": "US",
+    "source_market_notes": "US",
+    "applications": [
+      "vertical jigging",
+      "deep-water jigging"
+    ],
+    "main_line_restriction": "PE braid only",
+    "drag_system": "Star drag",
+    "speed_count": 1,
+    "retrieve_hand_source_url": "https://mudhole.com/products/shimano-ocea-jigger-ct-conventional-reel",
+    "search_text": "shimano ocea jigger ct 2501hg jgct2501hg left us digital counter, star drag"
   }
 ]

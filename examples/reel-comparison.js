@@ -1018,13 +1018,21 @@
       return;
     }
 
-    var fitA = lineFitForReel(state.reelA, mainLine, backingLine, desiredYards);
+
     var secondLine = !state.backingEnabled && elements.secondLineStrength?.value
       ? state.lines.find(function(line) { return line.id === elements.secondLineStrength.value; }) || mainLine : mainLine;
     if (!state.backingEnabled && state.secondSource === "line_laboratory") {
       secondLine = state.secondLaboratoryLine;
       if (!secondLine) { elements.lineFitComparison.innerHTML = ""; elements.lineFitSummary.textContent = "Choose a tested line for the second reel."; return; }
     }
+    if ([{reel:state.reelA, line:mainLine}, {reel:state.reelB, line:secondLine}].some(function(entry) {
+      return entry.reel.main_line_restriction === "PE braid only" && !/braid/i.test(entry.line.type);
+    })) {
+      elements.lineFitSummary.textContent = "Shimano specifies PE braid only for the Ocea Jigger CT. Choose braid for its main line.";
+      elements.lineFitComparison.innerHTML = "";
+      return;
+    }
+    var fitA = lineFitForReel(state.reelA, mainLine, backingLine, desiredYards);
     var fitB = lineFitForReel(state.reelB, secondLine, backingLine, desiredYards);
     var shoppingWarnings = [{ reel: state.reelA, line: mainLine }, { reel: state.reelB, line: secondLine }].map(function(entry) {
       var risk = window.ReelCalcCore.assessConventionalShoppingRisk(entry.reel, entry.line) ||
@@ -1795,10 +1803,10 @@
         throw new Error("The ReelCalc calculation engine could not be loaded.");
       }
       var responses = await Promise.all([
-        fetch(assetUrl("data/reels.json?v=next-batch-20261210"), { credentials: "omit" }),
+        fetch(assetUrl("data/reels.json?v=reels-20261219"), { credentials: "omit" }),
         fetch(assetUrl("data/reel-pages.json"), { credentials: "omit" }),
         fetch(assetUrl("data/lines.json?v=next-batch-20261210"), { credentials: "omit" }),
-        fetch(assetUrl("data/reel-affiliates.json?v=next-batch-20261210"), { credentials: "omit" }),
+        fetch(assetUrl("data/reel-affiliates.json?v=reels-20261219"), { credentials: "omit" }),
         loadConventionalCatalog()
       ]);
       if (!responses[0].ok || !responses[1].ok || !responses[2].ok || !responses[3].ok) {
@@ -1819,7 +1827,7 @@
         var type = reelTypeKey(reel);
         var family = reelFamilyName(reel);
         var label = optionLabel(reel);
-        var searchable = [reel.brand, reel.model, reel.size_label, reel.sku, reel.id, reel.generation, reel.gear_ratio, reel.retrieve_hand].filter(Boolean).join(" ");
+        var searchable = [reel.brand, reel.model, reel.size_label, reel.sku, reel.id, reel.generation, reel.gear_ratio, reel.retrieve_hand].concat(reel.sku_aliases || []).filter(Boolean).join(" ");
         return {
           reelId: reel.id,
           reel: reel,
@@ -1868,7 +1876,7 @@
     var controller = new AbortController();
     var timeout = window.setTimeout(function() { controller.abort(); }, 5000);
     try {
-      var response = await fetch(assetUrl("data/conventional-guide-reels.json"), { credentials: "omit", signal: controller.signal });
+      var response = await fetch(assetUrl("data/conventional-guide-reels.json?v=reels-20261219"), { credentials: "omit", signal: controller.signal });
       if (!response.ok) throw new Error("Conventional catalog unavailable");
       var records = await response.json();
       if (!Array.isArray(records)) throw new Error("Invalid conventional catalog");

@@ -50,21 +50,26 @@
       "key": "next-batch-reels-2026-12-10",
       "file": "research/next-batch-2026-12-10/reels-diameters.json",
       "sha256": "898152ca29f252dca03e52ce2c926796cebce178365c43ab87b5abe4aa19cf41"
+    },
+    {
+      "key": "inventory-reels-2026-12-19",
+      "file": "research/inventory-2026-12-19/reels-diameters.json",
+      "sha256": "82aab46e08fad5fbae1053357b48f386893a58e7185485d148651af8bedb6ee3"
     }
   ],
   "summary": {
-    "date": "2026-12-10",
-    "total_reels": 1755,
-    "reels_with_stored_diameter_evidence": 676,
-    "reels_with_eligible_material_ratings": 591,
+    "date": "2026-12-19",
+    "total_reels": 1805,
+    "reels_with_stored_diameter_evidence": 690,
+    "reels_with_eligible_material_ratings": 605,
     "eligible_material_coverage": {
       "both": 70,
-      "mono_only": 517,
+      "mono_only": 531,
       "braid_only": 4,
-      "neither": 1164
+      "neither": 1200
     },
-    "stored_evidence_rows": 2359,
-    "eligible_rows": 1961,
+    "stored_evidence_rows": 2392,
+    "eligible_rows": 1994,
     "held_rows": 398,
     "prior_research_preserved": true,
     "legacy_reel_fields_unchanged": true,
@@ -268383,6 +268388,1260 @@
         "source_sha256": "737ef7d32b7b3abd907b729437866d1509b9d8502f2dd35e4c615e5197a9da0c",
         "date_checked": "2026-12-10",
         "source_model": "048981",
+        "exact_model_verified": true,
+        "status": "verified_source",
+        "confidence": "high"
+      }
+    },
+    "diam-4488023a48913b509c290baa": {
+      "reel_id": "shimano-2027-sahara-500-050281",
+      "origin": {
+        "file": "research/inventory-2026-12-19/reels-diameters.json",
+        "pointer": "/0"
+      },
+      "raw": {
+        "anchor_id": "diam-4488023a48913b509c290baa",
+        "reel_id": "shimano-2027-sahara-500-050281",
+        "material": "mono",
+        "original": {
+          "diameter": {
+            "value": 0.2,
+            "unit": "mm"
+          },
+          "capacity": {
+            "value": 110,
+            "unit": "m"
+          }
+        },
+        "normalized": {
+          "diameter_mm": 0.2,
+          "diameter_in": 0.007874015748031498,
+          "capacity_meters": 110,
+          "capacity_yards": 120.29746281714786
+        },
+        "source_type": "manufacturer_product_specifications",
+        "source_url": "https://fish.shimano.com/ja-JP/product/reel/hanyouspinning/a075f00003slx8wqac.html",
+        "source_market": "Japan",
+        "evidence_file": "research/inventory-2026-12-19/audit.json",
+        "source_sha256": "eb9d411be67126de5120a63ff1630911db2155eed277e1d3d41fd859e4a59074",
+        "date_checked": "2026-12-19",
+        "source_model": "050281",
+        "exact_model_verified": true,
+        "status": "verified_source",
+        "confidence": "high"
+      }
+    },
+    "diam-bfc136c54992bc267ea9b43e": {
+      "reel_id": "shimano-2027-sahara-1000-050298",
+      "origin": {
+        "file": "research/inventory-2026-12-19/reels-diameters.json",
+        "pointer": "/1"
+      },
+      "raw": {
+        "anchor_id": "diam-bfc136c54992bc267ea9b43e",
+        "reel_id": "shimano-2027-sahara-1000-050298",
+        "material": "mono",
+        "original": {
+          "diameter": {
+            "value": 0.18,
+            "unit": "mm"
+          },
+          "capacity": {
+            "value": 170,
+            "unit": "m"
+          }
+        },
+        "normalized": {
+          "diameter_mm": 0.18,
+          "diameter_in": 0.007086614173228346,
+          "capacity_meters": 170,
+          "capacity_yards": 185.91426071741031
+        },
+        "source_type": "manufacturer_product_specifications",
+        "source_url": "https://fish.shimano.com/ja-JP/product/reel/hanyouspinning/a075f00003slx8wqac.html",
+        "source_market": "Japan",
+        "evidence_file": "research/inventory-2026-12-19/audit.json",
+        "source_sha256": "eb9d411be67126de5120a63ff1630911db2155eed277e1d3d41fd859e4a59074",
+        "date_checked": "2026-12-19",
+        "source_model": "050298",
+        "exact_model_verified": true,
+        "status": "verified_source",
+        "confidence": "high"
+      }
+    },
+    "diam-9f3091f0838f6ade8ea5715e": {
+      "reel_id": "shimano-2027-sahara-1000-050298",
+      "origin": {
+        "file": "research/inventory-2026-12-19/reels-diameters.json",
+        "pointer": "/2"
+      },
+      "raw": {
+        "anchor_id": "diam-9f3091f0838f6ade8ea5715e",
+        "reel_id": "shimano-2027-sahara-1000-050298",
+        "material": "mono",
+        "original": {
+          "diameter": {
+            "value": 0.2,
+            "unit": "mm"
+          },
+          "capacity": {
+            "value": 140,
+            "unit": "m"
+          }
+        },
+        "normalized": {
+          "diameter_mm": 0.2,
+          "diameter_in": 0.007874015748031498,
+          "capacity_meters": 140,
+          "capacity_yards": 153.1058617672791
+        },
+        "source_type": "manufacturer_product_specifications",
+        "source_url": "https://fish.shimano.com/ja-JP/product/reel/hanyouspinning/a075f00003slx8wqac.html",
+        "source_market": "Japan",
+        "evidence_file": "research/inventory-2026-12-19/audit.json",
+        "source_sha256": "eb9d411be67126de5120a63ff1630911db2155eed277e1d3d41fd859e4a59074",
+        "date_checked": "2026-12-19",
+        "source_model": "050298",
+        "exact_model_verified": true,
+        "status": "verified_source",
+        "confidence": "high"
+      }
+    },
+    "diam-94d75d4956a0c9ceb782c7f6": {
+      "reel_id": "shimano-2027-sahara-1000-050298",
+      "origin": {
+        "file": "research/inventory-2026-12-19/reels-diameters.json",
+        "pointer": "/3"
+      },
+      "raw": {
+        "anchor_id": "diam-94d75d4956a0c9ceb782c7f6",
+        "reel_id": "shimano-2027-sahara-1000-050298",
+        "material": "mono",
+        "original": {
+          "diameter": {
+            "value": 0.25,
+            "unit": "mm"
+          },
+          "capacity": {
+            "value": 90,
+            "unit": "m"
+          }
+        },
+        "normalized": {
+          "diameter_mm": 0.25,
+          "diameter_in": 0.00984251968503937,
+          "capacity_meters": 90,
+          "capacity_yards": 98.4251968503937
+        },
+        "source_type": "manufacturer_product_specifications",
+        "source_url": "https://fish.shimano.com/ja-JP/product/reel/hanyouspinning/a075f00003slx8wqac.html",
+        "source_market": "Japan",
+        "evidence_file": "research/inventory-2026-12-19/audit.json",
+        "source_sha256": "eb9d411be67126de5120a63ff1630911db2155eed277e1d3d41fd859e4a59074",
+        "date_checked": "2026-12-19",
+        "source_model": "050298",
+        "exact_model_verified": true,
+        "status": "verified_source",
+        "confidence": "high"
+      }
+    },
+    "diam-5e1e8d85916ceb7c6f7700a2": {
+      "reel_id": "shimano-2027-sahara-c2000s-050304",
+      "origin": {
+        "file": "research/inventory-2026-12-19/reels-diameters.json",
+        "pointer": "/4"
+      },
+      "raw": {
+        "anchor_id": "diam-5e1e8d85916ceb7c6f7700a2",
+        "reel_id": "shimano-2027-sahara-c2000s-050304",
+        "material": "mono",
+        "original": {
+          "diameter": {
+            "value": 0.14,
+            "unit": "mm"
+          },
+          "capacity": {
+            "value": 145,
+            "unit": "m"
+          }
+        },
+        "normalized": {
+          "diameter_mm": 0.14,
+          "diameter_in": 0.005511811023622048,
+          "capacity_meters": 145,
+          "capacity_yards": 158.57392825896764
+        },
+        "source_type": "manufacturer_product_specifications",
+        "source_url": "https://fish.shimano.com/ja-JP/product/reel/hanyouspinning/a075f00003slx8wqac.html",
+        "source_market": "Japan",
+        "evidence_file": "research/inventory-2026-12-19/audit.json",
+        "source_sha256": "eb9d411be67126de5120a63ff1630911db2155eed277e1d3d41fd859e4a59074",
+        "date_checked": "2026-12-19",
+        "source_model": "050304",
+        "exact_model_verified": true,
+        "status": "verified_source",
+        "confidence": "high"
+      }
+    },
+    "diam-5405c7d3bfc7f7bbb929ac2c": {
+      "reel_id": "shimano-2027-sahara-c2000s-050304",
+      "origin": {
+        "file": "research/inventory-2026-12-19/reels-diameters.json",
+        "pointer": "/5"
+      },
+      "raw": {
+        "anchor_id": "diam-5405c7d3bfc7f7bbb929ac2c",
+        "reel_id": "shimano-2027-sahara-c2000s-050304",
+        "material": "mono",
+        "original": {
+          "diameter": {
+            "value": 0.16,
+            "unit": "mm"
+          },
+          "capacity": {
+            "value": 105,
+            "unit": "m"
+          }
+        },
+        "normalized": {
+          "diameter_mm": 0.16,
+          "diameter_in": 0.006299212598425198,
+          "capacity_meters": 105,
+          "capacity_yards": 114.82939632545931
+        },
+        "source_type": "manufacturer_product_specifications",
+        "source_url": "https://fish.shimano.com/ja-JP/product/reel/hanyouspinning/a075f00003slx8wqac.html",
+        "source_market": "Japan",
+        "evidence_file": "research/inventory-2026-12-19/audit.json",
+        "source_sha256": "eb9d411be67126de5120a63ff1630911db2155eed277e1d3d41fd859e4a59074",
+        "date_checked": "2026-12-19",
+        "source_model": "050304",
+        "exact_model_verified": true,
+        "status": "verified_source",
+        "confidence": "high"
+      }
+    },
+    "diam-c3bcd157736d632d60f1878f": {
+      "reel_id": "shimano-2027-sahara-c2000s-050304",
+      "origin": {
+        "file": "research/inventory-2026-12-19/reels-diameters.json",
+        "pointer": "/6"
+      },
+      "raw": {
+        "anchor_id": "diam-c3bcd157736d632d60f1878f",
+        "reel_id": "shimano-2027-sahara-c2000s-050304",
+        "material": "mono",
+        "original": {
+          "diameter": {
+            "value": 0.18,
+            "unit": "mm"
+          },
+          "capacity": {
+            "value": 80,
+            "unit": "m"
+          }
+        },
+        "normalized": {
+          "diameter_mm": 0.18,
+          "diameter_in": 0.007086614173228346,
+          "capacity_meters": 80,
+          "capacity_yards": 87.48906386701663
+        },
+        "source_type": "manufacturer_product_specifications",
+        "source_url": "https://fish.shimano.com/ja-JP/product/reel/hanyouspinning/a075f00003slx8wqac.html",
+        "source_market": "Japan",
+        "evidence_file": "research/inventory-2026-12-19/audit.json",
+        "source_sha256": "eb9d411be67126de5120a63ff1630911db2155eed277e1d3d41fd859e4a59074",
+        "date_checked": "2026-12-19",
+        "source_model": "050304",
+        "exact_model_verified": true,
+        "status": "verified_source",
+        "confidence": "high"
+      }
+    },
+    "diam-336ab1b0c3f9e67b7a475dc5": {
+      "reel_id": "shimano-2027-sahara-c2000shg-050311",
+      "origin": {
+        "file": "research/inventory-2026-12-19/reels-diameters.json",
+        "pointer": "/7"
+      },
+      "raw": {
+        "anchor_id": "diam-336ab1b0c3f9e67b7a475dc5",
+        "reel_id": "shimano-2027-sahara-c2000shg-050311",
+        "material": "mono",
+        "original": {
+          "diameter": {
+            "value": 0.14,
+            "unit": "mm"
+          },
+          "capacity": {
+            "value": 145,
+            "unit": "m"
+          }
+        },
+        "normalized": {
+          "diameter_mm": 0.14,
+          "diameter_in": 0.005511811023622048,
+          "capacity_meters": 145,
+          "capacity_yards": 158.57392825896764
+        },
+        "source_type": "manufacturer_product_specifications",
+        "source_url": "https://fish.shimano.com/ja-JP/product/reel/hanyouspinning/a075f00003slx8wqac.html",
+        "source_market": "Japan",
+        "evidence_file": "research/inventory-2026-12-19/audit.json",
+        "source_sha256": "eb9d411be67126de5120a63ff1630911db2155eed277e1d3d41fd859e4a59074",
+        "date_checked": "2026-12-19",
+        "source_model": "050311",
+        "exact_model_verified": true,
+        "status": "verified_source",
+        "confidence": "high"
+      }
+    },
+    "diam-5d5cc967dc6d37834443736e": {
+      "reel_id": "shimano-2027-sahara-c2000shg-050311",
+      "origin": {
+        "file": "research/inventory-2026-12-19/reels-diameters.json",
+        "pointer": "/8"
+      },
+      "raw": {
+        "anchor_id": "diam-5d5cc967dc6d37834443736e",
+        "reel_id": "shimano-2027-sahara-c2000shg-050311",
+        "material": "mono",
+        "original": {
+          "diameter": {
+            "value": 0.16,
+            "unit": "mm"
+          },
+          "capacity": {
+            "value": 105,
+            "unit": "m"
+          }
+        },
+        "normalized": {
+          "diameter_mm": 0.16,
+          "diameter_in": 0.006299212598425198,
+          "capacity_meters": 105,
+          "capacity_yards": 114.82939632545931
+        },
+        "source_type": "manufacturer_product_specifications",
+        "source_url": "https://fish.shimano.com/ja-JP/product/reel/hanyouspinning/a075f00003slx8wqac.html",
+        "source_market": "Japan",
+        "evidence_file": "research/inventory-2026-12-19/audit.json",
+        "source_sha256": "eb9d411be67126de5120a63ff1630911db2155eed277e1d3d41fd859e4a59074",
+        "date_checked": "2026-12-19",
+        "source_model": "050311",
+        "exact_model_verified": true,
+        "status": "verified_source",
+        "confidence": "high"
+      }
+    },
+    "diam-b03a2f3da503b2df41ee0b49": {
+      "reel_id": "shimano-2027-sahara-c2000shg-050311",
+      "origin": {
+        "file": "research/inventory-2026-12-19/reels-diameters.json",
+        "pointer": "/9"
+      },
+      "raw": {
+        "anchor_id": "diam-b03a2f3da503b2df41ee0b49",
+        "reel_id": "shimano-2027-sahara-c2000shg-050311",
+        "material": "mono",
+        "original": {
+          "diameter": {
+            "value": 0.18,
+            "unit": "mm"
+          },
+          "capacity": {
+            "value": 80,
+            "unit": "m"
+          }
+        },
+        "normalized": {
+          "diameter_mm": 0.18,
+          "diameter_in": 0.007086614173228346,
+          "capacity_meters": 80,
+          "capacity_yards": 87.48906386701663
+        },
+        "source_type": "manufacturer_product_specifications",
+        "source_url": "https://fish.shimano.com/ja-JP/product/reel/hanyouspinning/a075f00003slx8wqac.html",
+        "source_market": "Japan",
+        "evidence_file": "research/inventory-2026-12-19/audit.json",
+        "source_sha256": "eb9d411be67126de5120a63ff1630911db2155eed277e1d3d41fd859e4a59074",
+        "date_checked": "2026-12-19",
+        "source_model": "050311",
+        "exact_model_verified": true,
+        "status": "verified_source",
+        "confidence": "high"
+      }
+    },
+    "diam-71eeeefdfd40208a68acdd26": {
+      "reel_id": "shimano-2027-sahara-2500-050328",
+      "origin": {
+        "file": "research/inventory-2026-12-19/reels-diameters.json",
+        "pointer": "/10"
+      },
+      "raw": {
+        "anchor_id": "diam-71eeeefdfd40208a68acdd26",
+        "reel_id": "shimano-2027-sahara-2500-050328",
+        "material": "mono",
+        "original": {
+          "diameter": {
+            "value": 0.25,
+            "unit": "mm"
+          },
+          "capacity": {
+            "value": 160,
+            "unit": "m"
+          }
+        },
+        "normalized": {
+          "diameter_mm": 0.25,
+          "diameter_in": 0.00984251968503937,
+          "capacity_meters": 160,
+          "capacity_yards": 174.97812773403325
+        },
+        "source_type": "manufacturer_product_specifications",
+        "source_url": "https://fish.shimano.com/ja-JP/product/reel/hanyouspinning/a075f00003slx8wqac.html",
+        "source_market": "Japan",
+        "evidence_file": "research/inventory-2026-12-19/audit.json",
+        "source_sha256": "eb9d411be67126de5120a63ff1630911db2155eed277e1d3d41fd859e4a59074",
+        "date_checked": "2026-12-19",
+        "source_model": "050328",
+        "exact_model_verified": true,
+        "status": "verified_source",
+        "confidence": "high"
+      }
+    },
+    "diam-df18c5e65456a2c4f91c2683": {
+      "reel_id": "shimano-2027-sahara-2500hg-050335",
+      "origin": {
+        "file": "research/inventory-2026-12-19/reels-diameters.json",
+        "pointer": "/11"
+      },
+      "raw": {
+        "anchor_id": "diam-df18c5e65456a2c4f91c2683",
+        "reel_id": "shimano-2027-sahara-2500hg-050335",
+        "material": "mono",
+        "original": {
+          "diameter": {
+            "value": 0.25,
+            "unit": "mm"
+          },
+          "capacity": {
+            "value": 160,
+            "unit": "m"
+          }
+        },
+        "normalized": {
+          "diameter_mm": 0.25,
+          "diameter_in": 0.00984251968503937,
+          "capacity_meters": 160,
+          "capacity_yards": 174.97812773403325
+        },
+        "source_type": "manufacturer_product_specifications",
+        "source_url": "https://fish.shimano.com/ja-JP/product/reel/hanyouspinning/a075f00003slx8wqac.html",
+        "source_market": "Japan",
+        "evidence_file": "research/inventory-2026-12-19/audit.json",
+        "source_sha256": "eb9d411be67126de5120a63ff1630911db2155eed277e1d3d41fd859e4a59074",
+        "date_checked": "2026-12-19",
+        "source_model": "050335",
+        "exact_model_verified": true,
+        "status": "verified_source",
+        "confidence": "high"
+      }
+    },
+    "diam-950372877e5be7a0f3881bc8": {
+      "reel_id": "shimano-2027-sahara-2500shg-050342",
+      "origin": {
+        "file": "research/inventory-2026-12-19/reels-diameters.json",
+        "pointer": "/12"
+      },
+      "raw": {
+        "anchor_id": "diam-950372877e5be7a0f3881bc8",
+        "reel_id": "shimano-2027-sahara-2500shg-050342",
+        "material": "mono",
+        "original": {
+          "diameter": {
+            "value": 0.16,
+            "unit": "mm"
+          },
+          "capacity": {
+            "value": 150,
+            "unit": "m"
+          }
+        },
+        "normalized": {
+          "diameter_mm": 0.16,
+          "diameter_in": 0.006299212598425198,
+          "capacity_meters": 150,
+          "capacity_yards": 164.04199475065616
+        },
+        "source_type": "manufacturer_product_specifications",
+        "source_url": "https://fish.shimano.com/ja-JP/product/reel/hanyouspinning/a075f00003slx8wqac.html",
+        "source_market": "Japan",
+        "evidence_file": "research/inventory-2026-12-19/audit.json",
+        "source_sha256": "eb9d411be67126de5120a63ff1630911db2155eed277e1d3d41fd859e4a59074",
+        "date_checked": "2026-12-19",
+        "source_model": "050342",
+        "exact_model_verified": true,
+        "status": "verified_source",
+        "confidence": "high"
+      }
+    },
+    "diam-4daa8e2163eace1ff5f2f369": {
+      "reel_id": "shimano-2027-sahara-2500shg-050342",
+      "origin": {
+        "file": "research/inventory-2026-12-19/reels-diameters.json",
+        "pointer": "/13"
+      },
+      "raw": {
+        "anchor_id": "diam-4daa8e2163eace1ff5f2f369",
+        "reel_id": "shimano-2027-sahara-2500shg-050342",
+        "material": "mono",
+        "original": {
+          "diameter": {
+            "value": 0.18,
+            "unit": "mm"
+          },
+          "capacity": {
+            "value": 120,
+            "unit": "m"
+          }
+        },
+        "normalized": {
+          "diameter_mm": 0.18,
+          "diameter_in": 0.007086614173228346,
+          "capacity_meters": 120,
+          "capacity_yards": 131.23359580052494
+        },
+        "source_type": "manufacturer_product_specifications",
+        "source_url": "https://fish.shimano.com/ja-JP/product/reel/hanyouspinning/a075f00003slx8wqac.html",
+        "source_market": "Japan",
+        "evidence_file": "research/inventory-2026-12-19/audit.json",
+        "source_sha256": "eb9d411be67126de5120a63ff1630911db2155eed277e1d3d41fd859e4a59074",
+        "date_checked": "2026-12-19",
+        "source_model": "050342",
+        "exact_model_verified": true,
+        "status": "verified_source",
+        "confidence": "high"
+      }
+    },
+    "diam-be0bc769a510638a5c4f2917": {
+      "reel_id": "shimano-2027-sahara-2500shg-050342",
+      "origin": {
+        "file": "research/inventory-2026-12-19/reels-diameters.json",
+        "pointer": "/14"
+      },
+      "raw": {
+        "anchor_id": "diam-be0bc769a510638a5c4f2917",
+        "reel_id": "shimano-2027-sahara-2500shg-050342",
+        "material": "mono",
+        "original": {
+          "diameter": {
+            "value": 0.2,
+            "unit": "mm"
+          },
+          "capacity": {
+            "value": 95,
+            "unit": "m"
+          }
+        },
+        "normalized": {
+          "diameter_mm": 0.2,
+          "diameter_in": 0.007874015748031498,
+          "capacity_meters": 95,
+          "capacity_yards": 103.89326334208224
+        },
+        "source_type": "manufacturer_product_specifications",
+        "source_url": "https://fish.shimano.com/ja-JP/product/reel/hanyouspinning/a075f00003slx8wqac.html",
+        "source_market": "Japan",
+        "evidence_file": "research/inventory-2026-12-19/audit.json",
+        "source_sha256": "eb9d411be67126de5120a63ff1630911db2155eed277e1d3d41fd859e4a59074",
+        "date_checked": "2026-12-19",
+        "source_model": "050342",
+        "exact_model_verified": true,
+        "status": "verified_source",
+        "confidence": "high"
+      }
+    },
+    "diam-cc39c8081f7a239a7371c998": {
+      "reel_id": "shimano-2027-sahara-c3000-050359",
+      "origin": {
+        "file": "research/inventory-2026-12-19/reels-diameters.json",
+        "pointer": "/15"
+      },
+      "raw": {
+        "anchor_id": "diam-cc39c8081f7a239a7371c998",
+        "reel_id": "shimano-2027-sahara-c3000-050359",
+        "material": "mono",
+        "original": {
+          "diameter": {
+            "value": 0.25,
+            "unit": "mm"
+          },
+          "capacity": {
+            "value": 210,
+            "unit": "m"
+          }
+        },
+        "normalized": {
+          "diameter_mm": 0.25,
+          "diameter_in": 0.00984251968503937,
+          "capacity_meters": 210,
+          "capacity_yards": 229.65879265091863
+        },
+        "source_type": "manufacturer_product_specifications",
+        "source_url": "https://fish.shimano.com/ja-JP/product/reel/hanyouspinning/a075f00003slx8wqac.html",
+        "source_market": "Japan",
+        "evidence_file": "research/inventory-2026-12-19/audit.json",
+        "source_sha256": "eb9d411be67126de5120a63ff1630911db2155eed277e1d3d41fd859e4a59074",
+        "date_checked": "2026-12-19",
+        "source_model": "050359",
+        "exact_model_verified": true,
+        "status": "verified_source",
+        "confidence": "high"
+      }
+    },
+    "diam-2d064af4774da3394cb1ea90": {
+      "reel_id": "shimano-2027-sahara-c3000-050359",
+      "origin": {
+        "file": "research/inventory-2026-12-19/reels-diameters.json",
+        "pointer": "/16"
+      },
+      "raw": {
+        "anchor_id": "diam-2d064af4774da3394cb1ea90",
+        "reel_id": "shimano-2027-sahara-c3000-050359",
+        "material": "mono",
+        "original": {
+          "diameter": {
+            "value": 0.3,
+            "unit": "mm"
+          },
+          "capacity": {
+            "value": 130,
+            "unit": "m"
+          }
+        },
+        "normalized": {
+          "diameter_mm": 0.3,
+          "diameter_in": 0.011811023622047244,
+          "capacity_meters": 130,
+          "capacity_yards": 142.169728783902
+        },
+        "source_type": "manufacturer_product_specifications",
+        "source_url": "https://fish.shimano.com/ja-JP/product/reel/hanyouspinning/a075f00003slx8wqac.html",
+        "source_market": "Japan",
+        "evidence_file": "research/inventory-2026-12-19/audit.json",
+        "source_sha256": "eb9d411be67126de5120a63ff1630911db2155eed277e1d3d41fd859e4a59074",
+        "date_checked": "2026-12-19",
+        "source_model": "050359",
+        "exact_model_verified": true,
+        "status": "verified_source",
+        "confidence": "high"
+      }
+    },
+    "diam-5731c94201f44b6f08dc62b5": {
+      "reel_id": "shimano-2027-sahara-c3000-050359",
+      "origin": {
+        "file": "research/inventory-2026-12-19/reels-diameters.json",
+        "pointer": "/17"
+      },
+      "raw": {
+        "anchor_id": "diam-5731c94201f44b6f08dc62b5",
+        "reel_id": "shimano-2027-sahara-c3000-050359",
+        "material": "mono",
+        "original": {
+          "diameter": {
+            "value": 0.35,
+            "unit": "mm"
+          },
+          "capacity": {
+            "value": 100,
+            "unit": "m"
+          }
+        },
+        "normalized": {
+          "diameter_mm": 0.35,
+          "diameter_in": 0.013779527559055118,
+          "capacity_meters": 100,
+          "capacity_yards": 109.36132983377078
+        },
+        "source_type": "manufacturer_product_specifications",
+        "source_url": "https://fish.shimano.com/ja-JP/product/reel/hanyouspinning/a075f00003slx8wqac.html",
+        "source_market": "Japan",
+        "evidence_file": "research/inventory-2026-12-19/audit.json",
+        "source_sha256": "eb9d411be67126de5120a63ff1630911db2155eed277e1d3d41fd859e4a59074",
+        "date_checked": "2026-12-19",
+        "source_model": "050359",
+        "exact_model_verified": true,
+        "status": "verified_source",
+        "confidence": "high"
+      }
+    },
+    "diam-00f5619785cb53e5f6ce0698": {
+      "reel_id": "shimano-2027-sahara-c3000hg-050366",
+      "origin": {
+        "file": "research/inventory-2026-12-19/reels-diameters.json",
+        "pointer": "/18"
+      },
+      "raw": {
+        "anchor_id": "diam-00f5619785cb53e5f6ce0698",
+        "reel_id": "shimano-2027-sahara-c3000hg-050366",
+        "material": "mono",
+        "original": {
+          "diameter": {
+            "value": 0.25,
+            "unit": "mm"
+          },
+          "capacity": {
+            "value": 210,
+            "unit": "m"
+          }
+        },
+        "normalized": {
+          "diameter_mm": 0.25,
+          "diameter_in": 0.00984251968503937,
+          "capacity_meters": 210,
+          "capacity_yards": 229.65879265091863
+        },
+        "source_type": "manufacturer_product_specifications",
+        "source_url": "https://fish.shimano.com/ja-JP/product/reel/hanyouspinning/a075f00003slx8wqac.html",
+        "source_market": "Japan",
+        "evidence_file": "research/inventory-2026-12-19/audit.json",
+        "source_sha256": "eb9d411be67126de5120a63ff1630911db2155eed277e1d3d41fd859e4a59074",
+        "date_checked": "2026-12-19",
+        "source_model": "050366",
+        "exact_model_verified": true,
+        "status": "verified_source",
+        "confidence": "high"
+      }
+    },
+    "diam-9ab163ddcea7b94a4d4b76fe": {
+      "reel_id": "shimano-2027-sahara-c3000hg-050366",
+      "origin": {
+        "file": "research/inventory-2026-12-19/reels-diameters.json",
+        "pointer": "/19"
+      },
+      "raw": {
+        "anchor_id": "diam-9ab163ddcea7b94a4d4b76fe",
+        "reel_id": "shimano-2027-sahara-c3000hg-050366",
+        "material": "mono",
+        "original": {
+          "diameter": {
+            "value": 0.3,
+            "unit": "mm"
+          },
+          "capacity": {
+            "value": 130,
+            "unit": "m"
+          }
+        },
+        "normalized": {
+          "diameter_mm": 0.3,
+          "diameter_in": 0.011811023622047244,
+          "capacity_meters": 130,
+          "capacity_yards": 142.169728783902
+        },
+        "source_type": "manufacturer_product_specifications",
+        "source_url": "https://fish.shimano.com/ja-JP/product/reel/hanyouspinning/a075f00003slx8wqac.html",
+        "source_market": "Japan",
+        "evidence_file": "research/inventory-2026-12-19/audit.json",
+        "source_sha256": "eb9d411be67126de5120a63ff1630911db2155eed277e1d3d41fd859e4a59074",
+        "date_checked": "2026-12-19",
+        "source_model": "050366",
+        "exact_model_verified": true,
+        "status": "verified_source",
+        "confidence": "high"
+      }
+    },
+    "diam-6e1ab5cbccaf5654a15861f4": {
+      "reel_id": "shimano-2027-sahara-c3000hg-050366",
+      "origin": {
+        "file": "research/inventory-2026-12-19/reels-diameters.json",
+        "pointer": "/20"
+      },
+      "raw": {
+        "anchor_id": "diam-6e1ab5cbccaf5654a15861f4",
+        "reel_id": "shimano-2027-sahara-c3000hg-050366",
+        "material": "mono",
+        "original": {
+          "diameter": {
+            "value": 0.35,
+            "unit": "mm"
+          },
+          "capacity": {
+            "value": 100,
+            "unit": "m"
+          }
+        },
+        "normalized": {
+          "diameter_mm": 0.35,
+          "diameter_in": 0.013779527559055118,
+          "capacity_meters": 100,
+          "capacity_yards": 109.36132983377078
+        },
+        "source_type": "manufacturer_product_specifications",
+        "source_url": "https://fish.shimano.com/ja-JP/product/reel/hanyouspinning/a075f00003slx8wqac.html",
+        "source_market": "Japan",
+        "evidence_file": "research/inventory-2026-12-19/audit.json",
+        "source_sha256": "eb9d411be67126de5120a63ff1630911db2155eed277e1d3d41fd859e4a59074",
+        "date_checked": "2026-12-19",
+        "source_model": "050366",
+        "exact_model_verified": true,
+        "status": "verified_source",
+        "confidence": "high"
+      }
+    },
+    "diam-76a17c05a20ab1894bf81491": {
+      "reel_id": "shimano-2027-sahara-4000-050373",
+      "origin": {
+        "file": "research/inventory-2026-12-19/reels-diameters.json",
+        "pointer": "/21"
+      },
+      "raw": {
+        "anchor_id": "diam-76a17c05a20ab1894bf81491",
+        "reel_id": "shimano-2027-sahara-4000-050373",
+        "material": "mono",
+        "original": {
+          "diameter": {
+            "value": 0.3,
+            "unit": "mm"
+          },
+          "capacity": {
+            "value": 180,
+            "unit": "m"
+          }
+        },
+        "normalized": {
+          "diameter_mm": 0.3,
+          "diameter_in": 0.011811023622047244,
+          "capacity_meters": 180,
+          "capacity_yards": 196.8503937007874
+        },
+        "source_type": "manufacturer_product_specifications",
+        "source_url": "https://fish.shimano.com/ja-JP/product/reel/hanyouspinning/a075f00003slx8wqac.html",
+        "source_market": "Japan",
+        "evidence_file": "research/inventory-2026-12-19/audit.json",
+        "source_sha256": "eb9d411be67126de5120a63ff1630911db2155eed277e1d3d41fd859e4a59074",
+        "date_checked": "2026-12-19",
+        "source_model": "050373",
+        "exact_model_verified": true,
+        "status": "verified_source",
+        "confidence": "high"
+      }
+    },
+    "diam-934a89419559a0e3f6779215": {
+      "reel_id": "shimano-2027-sahara-4000-050373",
+      "origin": {
+        "file": "research/inventory-2026-12-19/reels-diameters.json",
+        "pointer": "/22"
+      },
+      "raw": {
+        "anchor_id": "diam-934a89419559a0e3f6779215",
+        "reel_id": "shimano-2027-sahara-4000-050373",
+        "material": "mono",
+        "original": {
+          "diameter": {
+            "value": 0.35,
+            "unit": "mm"
+          },
+          "capacity": {
+            "value": 130,
+            "unit": "m"
+          }
+        },
+        "normalized": {
+          "diameter_mm": 0.35,
+          "diameter_in": 0.013779527559055118,
+          "capacity_meters": 130,
+          "capacity_yards": 142.169728783902
+        },
+        "source_type": "manufacturer_product_specifications",
+        "source_url": "https://fish.shimano.com/ja-JP/product/reel/hanyouspinning/a075f00003slx8wqac.html",
+        "source_market": "Japan",
+        "evidence_file": "research/inventory-2026-12-19/audit.json",
+        "source_sha256": "eb9d411be67126de5120a63ff1630911db2155eed277e1d3d41fd859e4a59074",
+        "date_checked": "2026-12-19",
+        "source_model": "050373",
+        "exact_model_verified": true,
+        "status": "verified_source",
+        "confidence": "high"
+      }
+    },
+    "diam-7f3f166ad550eb4c0794ec8e": {
+      "reel_id": "shimano-2027-sahara-4000xg-050380",
+      "origin": {
+        "file": "research/inventory-2026-12-19/reels-diameters.json",
+        "pointer": "/23"
+      },
+      "raw": {
+        "anchor_id": "diam-7f3f166ad550eb4c0794ec8e",
+        "reel_id": "shimano-2027-sahara-4000xg-050380",
+        "material": "mono",
+        "original": {
+          "diameter": {
+            "value": 0.3,
+            "unit": "mm"
+          },
+          "capacity": {
+            "value": 180,
+            "unit": "m"
+          }
+        },
+        "normalized": {
+          "diameter_mm": 0.3,
+          "diameter_in": 0.011811023622047244,
+          "capacity_meters": 180,
+          "capacity_yards": 196.8503937007874
+        },
+        "source_type": "manufacturer_product_specifications",
+        "source_url": "https://fish.shimano.com/ja-JP/product/reel/hanyouspinning/a075f00003slx8wqac.html",
+        "source_market": "Japan",
+        "evidence_file": "research/inventory-2026-12-19/audit.json",
+        "source_sha256": "eb9d411be67126de5120a63ff1630911db2155eed277e1d3d41fd859e4a59074",
+        "date_checked": "2026-12-19",
+        "source_model": "050380",
+        "exact_model_verified": true,
+        "status": "verified_source",
+        "confidence": "high"
+      }
+    },
+    "diam-4aea2da5d4922e28ab52d272": {
+      "reel_id": "shimano-2027-sahara-4000xg-050380",
+      "origin": {
+        "file": "research/inventory-2026-12-19/reels-diameters.json",
+        "pointer": "/24"
+      },
+      "raw": {
+        "anchor_id": "diam-4aea2da5d4922e28ab52d272",
+        "reel_id": "shimano-2027-sahara-4000xg-050380",
+        "material": "mono",
+        "original": {
+          "diameter": {
+            "value": 0.35,
+            "unit": "mm"
+          },
+          "capacity": {
+            "value": 130,
+            "unit": "m"
+          }
+        },
+        "normalized": {
+          "diameter_mm": 0.35,
+          "diameter_in": 0.013779527559055118,
+          "capacity_meters": 130,
+          "capacity_yards": 142.169728783902
+        },
+        "source_type": "manufacturer_product_specifications",
+        "source_url": "https://fish.shimano.com/ja-JP/product/reel/hanyouspinning/a075f00003slx8wqac.html",
+        "source_market": "Japan",
+        "evidence_file": "research/inventory-2026-12-19/audit.json",
+        "source_sha256": "eb9d411be67126de5120a63ff1630911db2155eed277e1d3d41fd859e4a59074",
+        "date_checked": "2026-12-19",
+        "source_model": "050380",
+        "exact_model_verified": true,
+        "status": "verified_source",
+        "confidence": "high"
+      }
+    },
+    "diam-5a2d172b59f391b73de1e1bb": {
+      "reel_id": "shimano-2027-sahara-c5000xg-050397",
+      "origin": {
+        "file": "research/inventory-2026-12-19/reels-diameters.json",
+        "pointer": "/25"
+      },
+      "raw": {
+        "anchor_id": "diam-5a2d172b59f391b73de1e1bb",
+        "reel_id": "shimano-2027-sahara-c5000xg-050397",
+        "material": "mono",
+        "original": {
+          "diameter": {
+            "value": 0.35,
+            "unit": "mm"
+          },
+          "capacity": {
+            "value": 175,
+            "unit": "m"
+          }
+        },
+        "normalized": {
+          "diameter_mm": 0.35,
+          "diameter_in": 0.013779527559055118,
+          "capacity_meters": 175,
+          "capacity_yards": 191.38232720909886
+        },
+        "source_type": "manufacturer_product_specifications",
+        "source_url": "https://fish.shimano.com/ja-JP/product/reel/hanyouspinning/a075f00003slx8wqac.html",
+        "source_market": "Japan",
+        "evidence_file": "research/inventory-2026-12-19/audit.json",
+        "source_sha256": "eb9d411be67126de5120a63ff1630911db2155eed277e1d3d41fd859e4a59074",
+        "date_checked": "2026-12-19",
+        "source_model": "050397",
+        "exact_model_verified": true,
+        "status": "verified_source",
+        "confidence": "high"
+      }
+    },
+    "diam-2902247a0574a816a8e78e73": {
+      "reel_id": "shimano-2027-sahara-c5000xg-050397",
+      "origin": {
+        "file": "research/inventory-2026-12-19/reels-diameters.json",
+        "pointer": "/26"
+      },
+      "raw": {
+        "anchor_id": "diam-2902247a0574a816a8e78e73",
+        "reel_id": "shimano-2027-sahara-c5000xg-050397",
+        "material": "mono",
+        "original": {
+          "diameter": {
+            "value": 0.4,
+            "unit": "mm"
+          },
+          "capacity": {
+            "value": 120,
+            "unit": "m"
+          }
+        },
+        "normalized": {
+          "diameter_mm": 0.4,
+          "diameter_in": 0.015748031496062995,
+          "capacity_meters": 120,
+          "capacity_yards": 131.23359580052494
+        },
+        "source_type": "manufacturer_product_specifications",
+        "source_url": "https://fish.shimano.com/ja-JP/product/reel/hanyouspinning/a075f00003slx8wqac.html",
+        "source_market": "Japan",
+        "evidence_file": "research/inventory-2026-12-19/audit.json",
+        "source_sha256": "eb9d411be67126de5120a63ff1630911db2155eed277e1d3d41fd859e4a59074",
+        "date_checked": "2026-12-19",
+        "source_model": "050397",
+        "exact_model_verified": true,
+        "status": "verified_source",
+        "confidence": "high"
+      }
+    },
+    "diam-7b008141f6a1c0cd1a76a117": {
+      "reel_id": "penn-surfblaster-iv-long-cast-7000",
+      "origin": {
+        "file": "research/inventory-2026-12-19/reels-diameters.json",
+        "pointer": "/27"
+      },
+      "raw": {
+        "anchor_id": "diam-7b008141f6a1c0cd1a76a117",
+        "reel_id": "penn-surfblaster-iv-long-cast-7000",
+        "material": "mono",
+        "original": {
+          "diameter": {
+            "value": 0.3,
+            "unit": "mm"
+          },
+          "capacity": {
+            "value": 530,
+            "unit": "m"
+          }
+        },
+        "normalized": {
+          "diameter_mm": 0.3,
+          "diameter_in": 0.011811023622047244,
+          "capacity_meters": 530,
+          "capacity_yards": 579.6150481189851
+        },
+        "source_type": "manufacturer_product_specifications",
+        "source_url": "https://www.pennfishing.eu/pl/collections/surfcasting-reels/products/surfblaster-iv-long-cast-spinning-reel-1659693",
+        "source_market": "Europe",
+        "evidence_file": "research/inventory-2026-12-19/audit.json",
+        "source_sha256": "eb9d411be67126de5120a63ff1630911db2155eed277e1d3d41fd859e4a59074",
+        "date_checked": "2026-12-19",
+        "source_model": "1653349",
+        "exact_model_verified": true,
+        "status": "verified_source",
+        "confidence": "high"
+      }
+    },
+    "diam-368300f86a58b05cc761092d": {
+      "reel_id": "penn-surfblaster-iv-long-cast-7000",
+      "origin": {
+        "file": "research/inventory-2026-12-19/reels-diameters.json",
+        "pointer": "/28"
+      },
+      "raw": {
+        "anchor_id": "diam-368300f86a58b05cc761092d",
+        "reel_id": "penn-surfblaster-iv-long-cast-7000",
+        "material": "mono",
+        "original": {
+          "diameter": {
+            "value": 0.35,
+            "unit": "mm"
+          },
+          "capacity": {
+            "value": 400,
+            "unit": "m"
+          }
+        },
+        "normalized": {
+          "diameter_mm": 0.35,
+          "diameter_in": 0.013779527559055118,
+          "capacity_meters": 400,
+          "capacity_yards": 437.4453193350831
+        },
+        "source_type": "manufacturer_product_specifications",
+        "source_url": "https://www.pennfishing.eu/pl/collections/surfcasting-reels/products/surfblaster-iv-long-cast-spinning-reel-1659693",
+        "source_market": "Europe",
+        "evidence_file": "research/inventory-2026-12-19/audit.json",
+        "source_sha256": "eb9d411be67126de5120a63ff1630911db2155eed277e1d3d41fd859e4a59074",
+        "date_checked": "2026-12-19",
+        "source_model": "1653349",
+        "exact_model_verified": true,
+        "status": "verified_source",
+        "confidence": "high"
+      }
+    },
+    "diam-f9304b0abcd95e97b95b6613": {
+      "reel_id": "penn-surfblaster-iv-long-cast-7000",
+      "origin": {
+        "file": "research/inventory-2026-12-19/reels-diameters.json",
+        "pointer": "/29"
+      },
+      "raw": {
+        "anchor_id": "diam-f9304b0abcd95e97b95b6613",
+        "reel_id": "penn-surfblaster-iv-long-cast-7000",
+        "material": "mono",
+        "original": {
+          "diameter": {
+            "value": 0.4,
+            "unit": "mm"
+          },
+          "capacity": {
+            "value": 305,
+            "unit": "m"
+          }
+        },
+        "normalized": {
+          "diameter_mm": 0.4,
+          "diameter_in": 0.015748031496062995,
+          "capacity_meters": 305,
+          "capacity_yards": 333.55205599300086
+        },
+        "source_type": "manufacturer_product_specifications",
+        "source_url": "https://www.pennfishing.eu/pl/collections/surfcasting-reels/products/surfblaster-iv-long-cast-spinning-reel-1659693",
+        "source_market": "Europe",
+        "evidence_file": "research/inventory-2026-12-19/audit.json",
+        "source_sha256": "eb9d411be67126de5120a63ff1630911db2155eed277e1d3d41fd859e4a59074",
+        "date_checked": "2026-12-19",
+        "source_model": "1653349",
+        "exact_model_verified": true,
+        "status": "verified_source",
+        "confidence": "high"
+      }
+    },
+    "diam-bac582d3debd261eb4b92a05": {
+      "reel_id": "penn-surfblaster-iv-long-cast-8000",
+      "origin": {
+        "file": "research/inventory-2026-12-19/reels-diameters.json",
+        "pointer": "/30"
+      },
+      "raw": {
+        "anchor_id": "diam-bac582d3debd261eb4b92a05",
+        "reel_id": "penn-surfblaster-iv-long-cast-8000",
+        "material": "mono",
+        "original": {
+          "diameter": {
+            "value": 0.35,
+            "unit": "mm"
+          },
+          "capacity": {
+            "value": 550,
+            "unit": "m"
+          }
+        },
+        "normalized": {
+          "diameter_mm": 0.35,
+          "diameter_in": 0.013779527559055118,
+          "capacity_meters": 550,
+          "capacity_yards": 601.4873140857393
+        },
+        "source_type": "manufacturer_product_specifications",
+        "source_url": "https://www.pennfishing.eu/pl/collections/surfcasting-reels/products/surfblaster-iv-long-cast-spinning-reel-1659693",
+        "source_market": "Europe",
+        "evidence_file": "research/inventory-2026-12-19/audit.json",
+        "source_sha256": "eb9d411be67126de5120a63ff1630911db2155eed277e1d3d41fd859e4a59074",
+        "date_checked": "2026-12-19",
+        "source_model": "1653350",
+        "exact_model_verified": true,
+        "status": "verified_source",
+        "confidence": "high"
+      }
+    },
+    "diam-22d287b66d912644b1cd046a": {
+      "reel_id": "penn-surfblaster-iv-long-cast-8000",
+      "origin": {
+        "file": "research/inventory-2026-12-19/reels-diameters.json",
+        "pointer": "/31"
+      },
+      "raw": {
+        "anchor_id": "diam-22d287b66d912644b1cd046a",
+        "reel_id": "penn-surfblaster-iv-long-cast-8000",
+        "material": "mono",
+        "original": {
+          "diameter": {
+            "value": 0.4,
+            "unit": "mm"
+          },
+          "capacity": {
+            "value": 430,
+            "unit": "m"
+          }
+        },
+        "normalized": {
+          "diameter_mm": 0.4,
+          "diameter_in": 0.015748031496062995,
+          "capacity_meters": 430,
+          "capacity_yards": 470.25371828521435
+        },
+        "source_type": "manufacturer_product_specifications",
+        "source_url": "https://www.pennfishing.eu/pl/collections/surfcasting-reels/products/surfblaster-iv-long-cast-spinning-reel-1659693",
+        "source_market": "Europe",
+        "evidence_file": "research/inventory-2026-12-19/audit.json",
+        "source_sha256": "eb9d411be67126de5120a63ff1630911db2155eed277e1d3d41fd859e4a59074",
+        "date_checked": "2026-12-19",
+        "source_model": "1653350",
+        "exact_model_verified": true,
+        "status": "verified_source",
+        "confidence": "high"
+      }
+    },
+    "diam-ad2426c399e75f6d9f9eac1c": {
+      "reel_id": "penn-surfblaster-iv-long-cast-8000",
+      "origin": {
+        "file": "research/inventory-2026-12-19/reels-diameters.json",
+        "pointer": "/32"
+      },
+      "raw": {
+        "anchor_id": "diam-ad2426c399e75f6d9f9eac1c",
+        "reel_id": "penn-surfblaster-iv-long-cast-8000",
+        "material": "mono",
+        "original": {
+          "diameter": {
+            "value": 0.45,
+            "unit": "mm"
+          },
+          "capacity": {
+            "value": 340,
+            "unit": "m"
+          }
+        },
+        "normalized": {
+          "diameter_mm": 0.45,
+          "diameter_in": 0.017716535433070866,
+          "capacity_meters": 340,
+          "capacity_yards": 371.82852143482063
+        },
+        "source_type": "manufacturer_product_specifications",
+        "source_url": "https://www.pennfishing.eu/pl/collections/surfcasting-reels/products/surfblaster-iv-long-cast-spinning-reel-1659693",
+        "source_market": "Europe",
+        "evidence_file": "research/inventory-2026-12-19/audit.json",
+        "source_sha256": "eb9d411be67126de5120a63ff1630911db2155eed277e1d3d41fd859e4a59074",
+        "date_checked": "2026-12-19",
+        "source_model": "1653350",
         "exact_model_verified": true,
         "status": "verified_source",
         "confidence": "high"

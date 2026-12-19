@@ -536,6 +536,7 @@
 
     function readyReels() {
       return state.reels.filter(function(reel) {
+        if (reel.main_line_restriction === "PE braid only" && !/braid/i.test(state.selectedLine?.type || state.product?.lineType)) return false;
         return selectableReel(reel) && reelType(reel) === state.reelType;
       });
     }
@@ -1128,6 +1129,7 @@
       var sameDiameter = Math.abs(difference) < 0.00005;
       var direction = difference > 0 ? "thicker" : "thinner";
       var reel = activeReel();
+      if (reel?.main_line_restriction === "PE braid only" && !/braid/i.test(replacement.type)) reel = null;
       var reelSubject = reel ? (reel.manualRating ? "your reel" : "the " + reelLabel(reel)) : "a reel";
       var capacitySentence = "";
       var currentResult = capacityOnlyResult(reel, current, true);

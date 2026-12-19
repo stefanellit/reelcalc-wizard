@@ -175,7 +175,7 @@
             <button type="button" class="segment-button" data-action="unit" data-unit="metric">Metric</button>
           </div>
           <div class="segmented" role="group" aria-label="Calculator mode">
-            <button type="button" class="segment-button active" data-action="mode" data-mode="backing">${conventional ? "Backing + Main Line / Topshot" : "Backing + Main Line"}</button>
+            <button type="button" class="segment-button active" data-action="mode" data-mode="backing">${conventional && !reel.main_line_restriction ? "Backing + Main Line / Topshot" : "Backing + Main Line"}</button>
             <button type="button" class="segment-button" data-action="mode" data-mode="capacity">${conventional ? "Full Spool Capacity" : "Capacity Only"}</button>
           </div>
           <p class="mode-note" data-role="mode-note">Choose your main-line amount, then ReelCalc calculates the backing.</p>
@@ -222,6 +222,11 @@
     var shadow = mount.shadowRoot || mount.attachShadow({ mode: "open" });
     window.ReelCalcCapacityPages?.observe?.(shadow);
     shadow.innerHTML = calculatorTemplate(reel, defaults);
+    if (reel.main_line_restriction === "PE braid only") {
+      shadow.querySelectorAll('[data-action="material"][data-line-role="main"]').forEach(function(button) {
+        button.hidden = button.disabled = button.dataset.material !== "Braid";
+      });
+    }
     var preparedLines = selector.prepareLines(lines);
     var state = {
       unit: "standard",
@@ -699,6 +704,10 @@
       var backingLine = state.mode === "backing" ? currentLine("backing") : null;
       var output = q("output");
       var pages = window.ReelCalcCapacityPages;
+      if (reel.main_line_restriction === "PE braid only" && mainLine && !/braid/i.test(mainLine.type)) {
+        output.textContent = "Shimano specifies PE braid only. Choose braid for your main line.";
+        return;
+      }
       var resolved = mainLine && pages && pages.resolve('reel_page', {reel:reel, line:mainLine, mode:state.mode});
       if (resolved) {
         var view = pages.present(resolved, {unit:state.unit});
@@ -1029,10 +1038,10 @@
       return;
     }
     var reelsUrl = new URL(mount.dataset.reelsUrl || assetUrl("data/reels.json"), document.baseURI);
-    reelsUrl.searchParams.set("v", "next-batch-20261210");
+    reelsUrl.searchParams.set("v", "reels-20261219");
     reelsUrl = reelsUrl.href;
     var linesUrl = mount.dataset.linesUrl ? new URL(mount.dataset.linesUrl, document.baseURI).href : assetUrl("data/lines.json?v=next-batch-20261210");
-    var affiliatesUrl = mount.dataset.affiliatesUrl ? new URL(mount.dataset.affiliatesUrl, document.baseURI).href : assetUrl("data/reel-affiliates.json?v=next-batch-20261210");
+    var affiliatesUrl = mount.dataset.affiliatesUrl ? new URL(mount.dataset.affiliatesUrl, document.baseURI).href : assetUrl("data/reel-affiliates.json?v=reels-20261219");
 
     // Auto-start and the page loader can both call initialize before data is ready.
     mount.dataset.reelcalcLoading = "true";
@@ -1050,7 +1059,7 @@
       var lines = values[4];
       var reel = Array.isArray(reels) ? reels.find(function(record) { return record.id === reelId; }) : null;
       if (!reel) {
-        var conventionalUrl = mount.dataset.conventionalReelsUrl ? new URL(mount.dataset.conventionalReelsUrl, document.baseURI).href : assetUrl("data/conventional-guide-reels.json");
+        var conventionalUrl = mount.dataset.conventionalReelsUrl ? new URL(mount.dataset.conventionalReelsUrl, document.baseURI).href : assetUrl("data/conventional-guide-reels.json?v=reels-20261219");
         var conventionalReels = await loadJson(conventionalUrl).catch(function() { return []; });
         reel = Array.isArray(conventionalReels) ? conventionalReels.find(function(record) { return record.id === reelId && isConventional(record); }) : null;
       }
@@ -1068,7 +1077,9 @@
       });
       var introduction = mount.previousElementSibling;
       if (introduction && introduction.tagName === "P") {
-        introduction.textContent = isConventional(reel)
+        introduction.textContent = reel.main_line_restriction === "PE braid only"
+          ? "Shimano specifies PE braid only. Choose your braid for a full fill or enter your working length and select the backing beneath it. Check the actual fill before setting the counter."
+          : isConventional(reel)
           ? "Choose your main line to estimate a full spool, or enter the amount you want and select the backing beneath it. For a mono topshot over braid, choose mono as the main line and braid as the backing."
           : "This calculator is pre-loaded for the exact reel shown on this page. Choose the actual line you plan to spool and ReelCalc automatically uses the appropriate published mono or braid capacity. In backing mode, the suggested main-line amount adjusts when needed to leave practical room for backing. The handle-turn estimate uses the reel's published retrieve when available.";
       }
