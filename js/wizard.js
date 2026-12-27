@@ -3,7 +3,7 @@ const DATA_PATHS = {
   conventional: "data/conventional-guide-reels.json?v=reels-20261219",
   lines: "data/lines.json?v=next-batch-20261210",
   quality: "data/data-quality-report.json?v=2",
-  reelAffiliates: "data/reel-affiliates.json?v=reels-20261219"
+  reelAffiliates: "data/reel-affiliates.json?v=amazon-20261227"
 };
 
 const {

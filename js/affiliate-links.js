@@ -69,13 +69,34 @@
     }).join("|");
   }
 
-  function mappedLineOffer(data, line, retailerId, retailer) {
+  function mappedLineOffer(data, line, retailerId, retailer, spoolYards, selectedYards, requiredYards) {
     var exact = data.lines && line.id ? data.lines[line.id] : null;
     var product = data.lineProducts ? data.lineProducts[lineProductKey(line)] : null;
     var mapping = exact || product;
     var offer = mapping && mapping.offers ? mapping.offers[retailerId] : null;
     var lineOffer = offer && (offer.line || offer);
     if (!lineOffer) return null;
+    // A verified Amazon child listing is for one strength AND one retail package.
+    // Never let rounding a requested length pick a different variant.
+    if (lineOffer.packages) {
+      if (retailerId !== "amazon" || !exact || !retailer.affiliateTag ||
+          line.diameter_source === "line_laboratory" || line.id === "manual-line" ||
+          (selectedYards && selectedYards !== spoolYards) || requiredYards > spoolYards ||
+          !Array.isArray(line.spool_sizes_yd) || line.spool_sizes_yd.map(Number).indexOf(spoolYards) < 0) return null;
+      var pack = lineOffer.packages[String(spoolYards)];
+      if (!pack || pack.verifiedExact !== true || pack.lineId !== line.id ||
+          pack.brand !== line.brand || pack.model !== line.model || pack.lb !== Number(line.lb) ||
+          !pack.variant || pack.type !== line.type || pack.scope !== (line.source_scope_label || "") ||
+          pack.yards !== spoolYards || !/^B[A-Z0-9]{9}$/.test(pack.productId) ||
+          (line.color && line.color !== pack.color)) return null;
+      var metric = (line.retail_packages || []).find(function(item) { return Number(item.yards) === spoolYards; });
+      if ((Number(metric && metric.meters) || 0) !== pack.meters ||
+          (pack.meters && requiredYards * 0.9144 > pack.meters)) return null;
+      var direct = allowedRetailerUrl("https://www.amazon.com/dp/" + pack.productId, retailer);
+      if (!direct) return null;
+      direct.searchParams.set(retailer.affiliateTagParameter || "tag", retailer.affiliateTag);
+      return { url: direct.href, matchType: "exact", variant: pack.variant };
+    }
     var url = allowedRetailerUrl(lineOffer.url, retailer);
     if (!url) return null;
     return {
@@ -97,6 +118,9 @@
     var details = [identity, strength].filter(Boolean).join(" ") +
       (named && line.source_scope_label ? " (" + line.source_scope_label + ")" : "") +
       (length ? " - " + length : "");
+    if (offer.matchType === "exact" && offer.variant) {
+      return "View " + [identity + " " + strength, length, offer.variant].filter(Boolean).join(" - ") + " on " + offer.retailerName;
+    }
     return /search/.test(offer.matchType)
       ? "Search " + offer.retailerName + " for " + details
       : "View " + details + " options on " + offer.retailerName;
@@ -147,7 +171,7 @@
       var retailerId = priority[index];
       var retailer = data.retailers && data.retailers[retailerId];
       if (!retailer) continue;
-      var mapped = isActualProduct ? mappedLineOffer(data, line, retailerId, retailer) : null;
+      var mapped = isActualProduct ? mappedLineOffer(data, line, retailerId, retailer, spoolYards, selectedSpoolYards, requiredYards) : null;
       var url = buildSearchUrl(retailer, query);
       if (!mapped && !url) continue;
       var result = {
@@ -166,6 +190,10 @@
         lineBrand: line.brand || "",
         lineModel: line.model || ""
       };
+      if (mapped && mapped.variant) {
+        result.variant = mapped.variant;
+        result.reminder = "Confirm the model, strength, and spool size on the retailer's page before buying.";
+      }
       result.label = shoppingLabel(result, line, spoolYards);
       return result;
     }

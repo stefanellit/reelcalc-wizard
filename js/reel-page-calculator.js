@@ -564,6 +564,7 @@
           lineType: selector.normalizedMaterial(line.type),
           lineLb: Number(line.lb) || 0,
           retailer: offer.retailerId,
+          matchType: offer.matchType,
           requiredLineYards: Number(requiredYards.toFixed(1)),
           planningLineYards: Number(purchaseYards.toFixed(1)),
           suggestedSpoolYards: offer.suggestedSpoolYards
@@ -575,7 +576,7 @@
         : "Calculated amount: " + lengthLabel(requiredYards, 1) + ". ";
       return '<div class="affiliate-card"><strong>' + roleLabel + ': ' + escapeHtml(lineLabel(line)) + "</strong>" +
         "<p>" + escapeHtml(amountText) + "Suggested retail spool: " + escapeHtml(lengthLabel(offer.suggestedSpoolYards, 0)) + ".</p>" +
-        '<a class="affiliate-link" href="' + escapeHtml(offer.url) + '" target="_blank" rel="sponsored nofollow noopener" data-affiliate-role="' + role + '" data-retailer="' + escapeHtml(offer.retailerId) + '" data-line-id="' + escapeHtml(line.id || "") + '" data-required-yards="' + escapeHtml(requiredYards.toFixed(1)) + '" data-planning-yards="' + escapeHtml(purchaseYards.toFixed(1)) + '" data-spool-yards="' + escapeHtml(offer.suggestedSpoolYards) + '">' + escapeHtml(offer.label) + "</a>" +
+        '<a class="affiliate-link" href="' + escapeHtml(offer.url) + '" target="_blank" rel="sponsored nofollow noopener" data-affiliate-role="' + role + '" data-retailer="' + escapeHtml(offer.retailerId) + '" data-match-type="' + escapeHtml(offer.matchType) + '" data-line-id="' + escapeHtml(line.id || "") + '" data-required-yards="' + escapeHtml(requiredYards.toFixed(1)) + '" data-planning-yards="' + escapeHtml(purchaseYards.toFixed(1)) + '" data-spool-yards="' + escapeHtml(offer.suggestedSpoolYards) + '">' + escapeHtml(offer.label) + "</a>" +
         '<p>' + escapeHtml(offer.reminder) + '</p>' +
         '<span class="disclosure">' + escapeHtml(offer.disclosure) + "</span></div>";
     }
@@ -931,6 +932,7 @@
           lineType: clickedLine ? selector.normalizedMaterial(clickedLine.type) : "",
           lineLb: clickedLine ? Number(clickedLine.lb) || 0 : 0,
           retailer: link.dataset.retailer || "",
+          matchType: link.dataset.matchType || "",
           requiredLineYards: Number(link.dataset.requiredYards) || 0,
           suggestedSpoolYards: Number(link.dataset.spoolYards) || 0
         });
@@ -1041,14 +1043,14 @@
     reelsUrl.searchParams.set("v", "reels-20261219");
     reelsUrl = reelsUrl.href;
     var linesUrl = mount.dataset.linesUrl ? new URL(mount.dataset.linesUrl, document.baseURI).href : assetUrl("data/lines.json?v=next-batch-20261210");
-    var affiliatesUrl = mount.dataset.affiliatesUrl ? new URL(mount.dataset.affiliatesUrl, document.baseURI).href : assetUrl("data/reel-affiliates.json?v=reels-20261219");
+    var affiliatesUrl = mount.dataset.affiliatesUrl ? new URL(mount.dataset.affiliatesUrl, document.baseURI).href : assetUrl("data/reel-affiliates.json?v=amazon-20261227");
 
     // Auto-start and the page loader can both call initialize before data is ready.
     mount.dataset.reelcalcLoading = "true";
     Promise.all([
       loadScript("js/calculator-core.js?v=hollow-core-20261210", "ReelCalcCore"),
       loadScript("js/line-selector.js", "ReelCalcLineSelector"),
-      loadScript("js/affiliate-links.js?v=next-batch-20261210", "ReelCalcAffiliateLinks"),
+      loadScript("js/affiliate-links.js?v=amazon-20261227", "ReelCalcAffiliateLinks"),
       loadJson(reelsUrl),
       loadJson(linesUrl),
       loadJson(affiliatesUrl)

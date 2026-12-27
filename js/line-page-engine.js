@@ -1322,11 +1322,13 @@
 
     function lineOfferLink(offer, line, role, spoolYards, id) {
       if (!offer || !line) return "";
+      if (offer.matchType === "exact") spoolYards = offer.suggestedSpoolYards;
       var className = id === "rcAffiliateCta" || id === "rcSelectedLineCta" ? "rc-button rc-button-affiliate" : "rc-line-offer";
       var label = escapeHtml(global.ReelCalcAffiliateLinks.shoppingLabel(offer, line, spoolYards));
       return '<a class="' + className + '"' + (id ? ' id="' + id + '"' : '') + ' href="' + escapeHtml(offer.url) +
         '" target="_blank" rel="sponsored nofollow noopener" data-affiliate-line="' + escapeHtml(line.id) + '" data-affiliate-role="' + role +
-        '" data-retailer="' + escapeHtml(offer.retailerId) + '" data-spool-yards="' + (spoolYards || "") + '">' + label + '</a>' +
+        '" data-retailer="' + escapeHtml(offer.retailerId) + '" data-match-type="' + escapeHtml(offer.matchType) +
+        '" data-spool-yards="' + (spoolYards || "") + '">' + label + '</a>' +
         '<p class="rc-muted">' + escapeHtml(offer.reminder) + '</p>';
     }
 
@@ -1340,6 +1342,7 @@
             line_id: line.id, line_brand: line.brand, line_model: line.model, line_type: normalizedType(line.type),
             selected_lb_test: Number(line.lb), diameter_mm: rounded(Number(line.dia_in) * 25.4, 3),
             line_role: link.dataset.affiliateRole, retailer: link.dataset.retailer,
+            match_type: link.dataset.matchType,
             selection_source: source, destination: "retailer"
           });
           if (selectedReel) Object.assign(parameters, { reel_id: selectedReel.id, reel_brand: selectedReel.brand,

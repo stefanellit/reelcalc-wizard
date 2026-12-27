@@ -741,8 +741,8 @@
         });
 
         return Promise.all([
-          loadScript("js/reel-page-calculator.js?v=reels-20261219", "ReelCalcReelPageCalculator"),
-          loadScript(conventional ? "js/reel-page-runtime.js?v=conventional-pages-20261205" : "js/reel-page-runtime.js?v=4", "ReelCalcReelPageRuntime")
+          loadScript("js/reel-page-calculator.js?v=amazon-20261227", "ReelCalcReelPageCalculator"),
+          loadScript("js/reel-page-runtime.js?v=amazon-20261227", "ReelCalcReelPageRuntime")
         ]).then(function(services) {
           if (services[0] && services[0].initialize) services[0].initialize();
           if (services[1] && services[1].initialize) services[1].initialize();

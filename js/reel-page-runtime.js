@@ -273,6 +273,7 @@
         selectedLineParameters(detail),
         {
           retailer: detail.retailer || "",
+          match_type: detail.matchType || "",
           required_line_yards: Number(detail.requiredLineYards) || 0,
           suggested_spool_yards: Number(detail.suggestedSpoolYards) || 0
         }
@@ -288,6 +289,7 @@
         selectedLineParameters(detail),
         {
           retailer: detail.retailer || "",
+          match_type: detail.matchType || "",
           required_line_yards: Number(detail.requiredLineYards) || 0,
           suggested_spool_yards: Number(detail.suggestedSpoolYards) || 0
         }
@@ -359,7 +361,7 @@
 
   function loadAffiliateData() {
     if (!affiliateDataPromise) {
-      var url = new URL("data/reel-affiliates.json", assetBase).href;
+      var url = new URL("data/reel-affiliates.json?v=amazon-20261227", assetBase).href;
       affiliateDataPromise = fetch(url, { credentials: "omit" }).then(function(response) {
         if (!response.ok) throw new Error("Affiliate data returned HTTP " + response.status + ".");
         return response.json();
