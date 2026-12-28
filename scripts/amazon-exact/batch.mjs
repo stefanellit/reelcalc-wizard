@@ -4,8 +4,14 @@ import path from "node:path";
 import { normalizeAffiliateRegistry, resolvePreferredReelOffer } from "../reel-pages/affiliates.mjs";
 
 const json = name => JSON.parse(fs.readFileSync(new URL(name, import.meta.url), "utf8"));
-const scope = json("scope.json");
-const approved = json("matches.json");
+const first = json("scope.json"), second = json("batch2/scope.json");
+for (const [kind, size] of [["reels", 150], ["lines", 25]]) {
+  assert.equal(first[kind].length, size);
+  assert.equal(second[kind].length, size);
+  assert.equal(new Set([...first[kind], ...second[kind]]).size, 2 * size, "Repeated " + kind);
+}
+const scope = process.argv.includes("--first") ? first : second;
+const approved = json(scope === first ? "matches.json" : "batch2/matches.json");
 const catalog = json("../../data/lines.json");
 const registryUrl = new URL("../../data/reel-affiliates.json", import.meta.url);
 const data = json(registryUrl);
@@ -49,9 +55,7 @@ for (const sku of scope.reels) {
     entry ? sources(entry) : ""]);
 }
 assert.equal(reelRows.filter(row => row[5] === "Direct").length, Object.keys(approved.reels).length);
-for (const [id, mapping] of Object.entries(data.reels)) {
-  if (!targetReels.has(id)) assert(!seen.has(mapping.offers.amazon?.reel?.productId), id);
-}
+const targetPackages = new Set();
 for (const name of scope.lines) {
   const lines = catalog.filter(l => family(l) === name && l.role !== "leader");
   assert(lines.length, name);
@@ -64,6 +68,22 @@ for (const name of scope.lines) {
     const [line] = variants;
     assert(line.spool_sizes_yd?.includes(e.yards), line.id + " " + e.yards);
     assert(e.color && e.yards > 0 && e.lb > 0);
+    if (name === "P-Line CXX X-Tra Strong") {
+      assert.equal(e.color, "Moss Green");
+      assert.equal(e.mpn, "CXXFG-" + line.lb);
+      assert(line.source_scope_label.includes(e.mpn + " " + e.color));
+    }
+    if (scope === second) {
+      assert(e.mpn, "Missing package part number " + e.asin);
+      if (line.retail_packages?.length) {
+        const valid = line.retail_packages.some(p => p.yards === e.yards &&
+          (!p.color || p.color.toLowerCase() === e.color.toLowerCase()) &&
+          [p.sku, p.manufacturer_model].includes(e.mpn));
+        assert(valid, "Unverified package: " + JSON.stringify(e));
+      }
+      if (line.source_skus?.length) assert(line.source_skus.includes(e.mpn), e.mpn);
+      if (line.package_sku) assert.equal(e.mpn, line.package_sku);
+    }
     if (name === "Daiwa J-Braid X8") {
       assert.equal(e.color, "Dark Green");
       assert(line.retail_packages.some(p => p.meters === 300 && p.yards === e.yards));
@@ -77,6 +97,7 @@ for (const name of scope.lines) {
     const packageKey = line.id + ":" + e.yards;
     assert(!covered.has(packageKey), packageKey);
     covered.add(packageKey);
+    targetPackages.add(packageKey);
     const meters = line.retail_packages?.find(pack => pack.yards === e.yards)?.meters || 0;
     const record = { lineId: line.id, brand: line.brand, model: line.model, lb: line.lb, yards: e.yards,
       type: line.type, scope: line.source_scope_label || "", meters,
@@ -96,6 +117,14 @@ for (const name of scope.lines) {
     approved.holds[name] || "Search for every unverified combination"]);
 }
 assert.equal(packageRows.length, approved.lines.length);
+for (const [id, mapping] of Object.entries(data.reels)) {
+  if (!targetReels.has(id)) assert(!seen.has(mapping.offers.amazon?.reel?.productId), id);
+}
+for (const [id, mapping] of Object.entries(data.lines)) {
+  for (const [yards, pack] of Object.entries(mapping.offers.amazon.packages)) {
+    if (!targetPackages.has(id + ":" + yards)) assert(!seen.has(pack.productId), id);
+  }
+}
 assert.deepEqual(normalizeAffiliateRegistry(data), data);
 const stats = { reelSKUs: targetReels.size, directReels: Object.keys(approved.reels).length,
   retainedReelSearches: reelRows.filter(r => r[5] === "Search").length,

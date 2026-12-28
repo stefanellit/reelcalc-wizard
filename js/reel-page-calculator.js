@@ -1043,14 +1043,14 @@
     reelsUrl.searchParams.set("v", "reels-20261219");
     reelsUrl = reelsUrl.href;
     var linesUrl = mount.dataset.linesUrl ? new URL(mount.dataset.linesUrl, document.baseURI).href : assetUrl("data/lines.json?v=next-batch-20261210");
-    var affiliatesUrl = mount.dataset.affiliatesUrl ? new URL(mount.dataset.affiliatesUrl, document.baseURI).href : assetUrl("data/reel-affiliates.json?v=amazon-20261227");
+    var affiliatesUrl = mount.dataset.affiliatesUrl ? new URL(mount.dataset.affiliatesUrl, document.baseURI).href : assetUrl("data/reel-affiliates.json?v=amazon-20261227-b2");
 
     // Auto-start and the page loader can both call initialize before data is ready.
     mount.dataset.reelcalcLoading = "true";
     Promise.all([
       loadScript("js/calculator-core.js?v=hollow-core-20261210", "ReelCalcCore"),
       loadScript("js/line-selector.js", "ReelCalcLineSelector"),
-      loadScript("js/affiliate-links.js?v=amazon-20261227", "ReelCalcAffiliateLinks"),
+      loadScript("js/affiliate-links.js?v=amazon-20261227-b2", "ReelCalcAffiliateLinks"),
       loadJson(reelsUrl),
       loadJson(linesUrl),
       loadJson(affiliatesUrl)

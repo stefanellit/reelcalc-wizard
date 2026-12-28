@@ -361,7 +361,7 @@
 
   function loadAffiliateData() {
     if (!affiliateDataPromise) {
-      var url = new URL("data/reel-affiliates.json?v=amazon-20261227", assetBase).href;
+      var url = new URL("data/reel-affiliates.json?v=amazon-20261227-b2", assetBase).href;
       affiliateDataPromise = fetch(url, { credentials: "omit" }).then(function(response) {
         if (!response.ok) throw new Error("Affiliate data returned HTTP " + response.status + ".");
         return response.json();

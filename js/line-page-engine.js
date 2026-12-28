@@ -1324,7 +1324,7 @@
       if (!offer || !line) return "";
       if (offer.matchType === "exact") spoolYards = offer.suggestedSpoolYards;
       var className = id === "rcAffiliateCta" || id === "rcSelectedLineCta" ? "rc-button rc-button-affiliate" : "rc-line-offer";
-      var label = escapeHtml(global.ReelCalcAffiliateLinks.shoppingLabel(offer, line, spoolYards));
+      var label = escapeHtml(global.ReelCalcAffiliateLinks.shoppingLabel(offer, line, spoolYards, role === "backing"));
       return '<a class="' + className + '"' + (id ? ' id="' + id + '"' : '') + ' href="' + escapeHtml(offer.url) +
         '" target="_blank" rel="sponsored nofollow noopener" data-affiliate-line="' + escapeHtml(line.id) + '" data-affiliate-role="' + role +
         '" data-retailer="' + escapeHtml(offer.retailerId) + '" data-match-type="' + escapeHtml(offer.matchType) +

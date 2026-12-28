@@ -18,9 +18,29 @@ const data = JSON.parse(read("data/reel-affiliates.json"));
 const old = JSON.parse(before("data/reel-affiliates.json"));
 const find = load(read("js/affiliate-links.js"));
 const previous = load(before("js/affiliate-links.js"));
-const evidence = JSON.parse(read("scripts/amazon-exact/matches.json"));
+const first = JSON.parse(read("scripts/amazon-exact/matches.json"));
+const second = JSON.parse(read("scripts/amazon-exact/batch2/matches.json"));
+const evidence = { reels: {...first.reels, ...second.reels}, lines: [...first.lines, ...second.lines] };
+const published = JSON.parse(execFileSync("git", ["show", "e7b7e75f60153d42df07942d8407818443b7a016:data/reel-affiliates.json"],
+  {cwd:fileURLToPath(root),encoding:"utf8",maxBuffer:32e6}));
 const catalog = JSON.parse(read("data/lines.json"));
 const reels = JSON.parse(read("data/reels.json")).concat(JSON.parse(read("data/conventional-guide-reels.json")));
+const prior = structuredClone(data);
+for (const [sku, match] of Object.entries(second.reels)) {
+  const { id } = reels.find(r => r.sku === sku);
+  assert.equal(published.reels[id].offers.amazon.reel.matchType, "search");
+  assert.equal(prior.reels[id].offers.amazon.reel.productId, match.asin);
+  prior.reels[id].offers.amazon.reel = published.reels[id].offers.amazon.reel;
+}
+for (const e of second.lines) {
+  const { id } = catalog.find(l => l.brand + " " + l.model === e.family && l.lb === e.lb && l.role !== "leader");
+  assert(!published.lines[id]);
+  const packages = prior.lines[id].offers.amazon.packages;
+  assert.equal(packages[e.yards].productId, e.asin);
+  delete packages[e.yards];
+  if (!Object.keys(packages).length) delete prior.lines[id];
+}
+assert.deepEqual(prior, published, "Changed entries outside batch two");
 const changed = new Set(reels.filter(r => Object.hasOwn(evidence.reels, r.sku)).map(r => r.id));
 const restored = structuredClone(data);
 for (const id of changed) {
@@ -56,7 +76,8 @@ function verify(line, args, forceSearch = false) {
   assert.equal(current.disclosure,baseline.disclosure);
   assert(current.label.includes(entry.family + " " + entry.lb + " lb"));
   assert(current.label.includes(entry.color));
-  assert(current.label.includes(entry.family==="Daiwa J-Braid X8" ? "300 m" : entry.yards+" yd"));
+  const pack = line.retail_packages?.find(p=>p.yards===yards && p.meters);
+  assert(current.label.includes(pack ? pack.meters+" m" : entry.yards+" yd"));
   assert(current.reminder.includes("spool size"));
   exact++;
   seen.add(entry.asin);
@@ -73,7 +94,7 @@ for (const line of catalog) {
     }
     verify(line,{spoolYards:p.yards-0.1},true);
     verify(line,{spoolYards:p.yards,requiredYards:p.yards+1},true);
-    if(p.meters) verify(line,{spoolYards:p.yards,requiredYards:329},true);
+    if(p.meters) verify(line,{spoolYards:p.yards,requiredYards:p.meters/0.9144+0.01},true);
     const broken = {...data,lines:{[line.id]:{offers:{amazon:{packages:{[p.yards]:{...p,verifiedExact:false}}}}}}};
     assert.equal(find({affiliateData:broken,line,spoolYards:p.yards}).matchType,"generic_search");
   }

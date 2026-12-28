@@ -1806,7 +1806,7 @@
         fetch(assetUrl("data/reels.json?v=reels-20261219"), { credentials: "omit" }),
         fetch(assetUrl("data/reel-pages.json"), { credentials: "omit" }),
         fetch(assetUrl("data/lines.json?v=next-batch-20261210"), { credentials: "omit" }),
-        fetch(assetUrl("data/reel-affiliates.json?v=amazon-20261227"), { credentials: "omit" }),
+        fetch(assetUrl("data/reel-affiliates.json?v=amazon-20261227-b2"), { credentials: "omit" }),
         loadConventionalCatalog()
       ]);
       if (!responses[0].ok || !responses[1].ok || !responses[2].ok || !responses[3].ok) {

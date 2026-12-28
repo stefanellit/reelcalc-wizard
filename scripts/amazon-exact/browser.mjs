@@ -10,6 +10,8 @@ const read = name => JSON.parse(fs.readFileSync(new URL('../../data/' + name + '
 const batch = {registry:read('reel-pages'),entries:[]};
 const reel = read('reels').find(r=>r.sku==='BG3500');
 const other = read('reels').find(r=>r.sku==='BTLIV2000');
+const ceymar = read('reels').find(r=>r.sku==='C-2500A');
+const held = read('reels').find(r=>r.sku==='CHBF-3000A');
 const line = read('lines').find(l=>l.id==='powerpro-spectra-braid-20');
 const {server,base} = await startServer(batch);
 let browser;
@@ -30,7 +32,7 @@ try {
         assert.equal(url.hostname,'www.amazon.com');
         assert.deepEqual(url.searchParams.getAll('tag'),['reelcalc-20']);
         assert.equal(url.pathname,asin?'/dp/'+asin:'/s',a.text);
-        assert.equal(a.match,asin?'exact':'generic_search');
+        assert.equal(a.match,asin?'exact':selector==='[data-reel-affiliate-link]'?'search':'generic_search');
         assert.match(a.rel,/sponsored/);
         if (part) assert(a.text.includes(part),a.text);
         assert(a.overflow<=2, 'button overflow: '+a.text);
@@ -41,8 +43,18 @@ try {
       await verify('#rcSelectedLineCta','B003CUNZTS','20 lb - 300 yd - Moss Green');
       await page.locator('#rcSpool').selectOption('1500');
       await verify('#rcSelectedLineCta',null,'Search Amazon');
+      await visit('/examples/line-pages/seaguar-red-label.html?lb=12&spool=200');
+      await verify('#rcSelectedLineCta','B002QVQVPY','12 lb - 200 yd - Clear');
+      await visit('/examples/line-pages/seaguar-red-label.html?lb=10&spool=200');
+      await verify('#rcSelectedLineCta',null,'Search Amazon');
+      await visit('/examples/line-pages/berkley-trilene-micro-ice.html?lb=4&spool=110');
+      await verify('#rcSelectedLineCta','B0000AV1SM','4 lb - 110 yd - Clear Steel');
       await visit('/index.html?reel='+reel.id);
       await verify('[data-reel-affiliate-link]','B01JH8FHQM');
+      await visit('/index.html?reel='+ceymar.id);
+      await verify('[data-reel-affiliate-link]','B0C9RC4MN3');
+      await visit('/index.html?reel='+held.id);
+      await verify('[data-reel-affiliate-link]',null,'Search');
       await visit('/index.html?reel=shimano-tiagra-80wa-ti80wa&line='+line.id+'&mainYards=150');
       await page.locator('[data-backing="yes"]').click();
       await page.locator('#mainLineYards').fill('150');

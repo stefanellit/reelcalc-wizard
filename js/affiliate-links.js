@@ -107,7 +107,7 @@
     };
   }
 
-  function shoppingLabel(offer, line, spoolYards) {
+  function shoppingLabel(offer, line, spoolYards, includeScope) {
     var named = line.custom_line !== true && line.generic_recommendation !== true && line.brand && line.model;
     var identity = named ? [line.brand, line.model].join(" ") : normalizedLineType(line.type);
     var strength = Number(line.lb) > 0 ? Number(line.lb) + " lb" : "";
@@ -115,11 +115,12 @@
       return Number(item.meters) > 0 && Math.abs(Number(item.yards) - Number(spoolYards)) < 0.000001;
     });
     var length = Number(spoolYards) > 0 ? (pack ? pack.meters + " m" : spoolYards + " yd") : "";
+    var exact = offer.matchType === "exact" && offer.variant;
     var details = [identity, strength].filter(Boolean).join(" ") +
-      (named && line.source_scope_label ? " (" + line.source_scope_label + ")" : "") +
+      (named && line.source_scope_label && (!exact || includeScope) ? " (" + line.source_scope_label + ")" : "") +
       (length ? " - " + length : "");
-    if (offer.matchType === "exact" && offer.variant) {
-      return "View " + [identity + " " + strength, length, offer.variant].filter(Boolean).join(" - ") + " on " + offer.retailerName;
+    if (exact) {
+      return "View " + details + " - " + offer.variant + " on " + offer.retailerName;
     }
     return /search/.test(offer.matchType)
       ? "Search " + offer.retailerName + " for " + details
