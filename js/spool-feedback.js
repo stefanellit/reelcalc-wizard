@@ -139,7 +139,7 @@
       style.textContent = privatePreview.css;
       $('link').replaceWith(style);
       $('.actions').hidden = true;
-    } else $('link').href = new URL("spool-feedback.css?v=spool-1",asset);
+    } else $('link').href = new URL("spool-feedback.css?v=spool-2",asset);
     $('.plan').textContent = title(s);
     $('.plan').hidden = !savedView && !s.side;
     if(receiver){

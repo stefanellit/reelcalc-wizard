@@ -673,7 +673,7 @@
   function initialize() {
     initializeAnalyticsBridge();
     if (document.getElementById("reelPe") && document.getElementById("workingPe")) {
-      loadScript("js/spool-feedback.js?v=spool-1", "ReelCalcSpool").catch(function() {});
+      loadScript("js/spool-feedback.js?v=spool-2", "ReelCalcSpool").catch(function() {});
     }
     if (document.getElementById("reelcalc-line-database") ||
         document.getElementById("reelcalc-pe-line-database") ||
