@@ -195,6 +195,7 @@
   }
 
   loadStyle(versionedUrl(new URL("reel-comparison.css", exampleBase)));
+  loadScript(new URL("js/spool-feedback.js?v=spool-1", projectBase).href, "ReelCalcSpool", "spool-feedback").catch(function() {});
   loadScript(versionedUrl(new URL("js/calculator-core.js", projectBase)), "ReelCalcCore", "calculator-core")
     .then(function() {
       return loadScript(versionedUrl(new URL("js/line-selector.js", projectBase)), "ReelCalcLineSelector", "line-selector");
@@ -217,7 +218,7 @@
       return loadScript(versionedUrl(new URL("js/line-sources.js", projectBase)), "ReelCalcLineSources", "line-sources").catch(function() {});
     })
     .then(function() {
-      return loadScript(versionedUrl(new URL("reel-comparison.js", exampleBase)), "", "reel-comparison");
+      return loadScript(new URL("reel-comparison.js?v=spool-1", exampleBase).href, "", "reel-comparison");
     })
     .catch(function() {
       var status = mount.querySelector("#comparison-status");

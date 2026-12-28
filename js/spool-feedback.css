@@ -1,0 +1,27 @@
+:host{display:block;color:#173345;font:14px/1.45 system-ui,sans-serif;text-align:left;letter-spacing:0;--teal:#07665d}
+*{box-sizing:border-box}
+[hidden]{display:none!important}
+form{margin:14px 0 6px;border:1px solid #bdd6d2;border-radius:8px;padding:16px;background:#f4faf8;container-type:inline-size;overflow-wrap:anywhere}
+strong{font-size:17px;line-height:1.3}
+p{font-size:14px;color:#465e68;margin:3px 0 0}
+.plan{font-weight:600;color:#173f4b;margin-top:9px}
+button,input,textarea,select{font:inherit;letter-spacing:0;min-width:0;max-width:100%;border:1px solid #96b6b2;background:white;color:inherit;border-radius:6px;padding:9px;min-height:44px}
+.choices,.lengths{display:flex;gap:8px;margin-top:12px}
+.choices button,.lengths label{flex:1;min-width:0}
+button{cursor:pointer;font-weight:600;line-height:1.3}
+button:hover{border-color:var(--teal);background:#e4f3ef}
+button[aria-pressed=true],.submit{color:white;background:var(--teal);border-color:var(--teal)}
+button:focus-visible,a:focus-visible,input:focus-visible,select:focus-visible,textarea:focus-visible{outline:3px solid #b95d12;outline-offset:2px}
+button:disabled{opacity:.65;cursor:wait}
+label{display:block;font-weight:600;margin-top:9px}
+.lengths label{margin:0}
+input,select,textarea{display:block;width:100%;font-weight:400;font-size:16px;margin-top:4px}
+textarea{resize:vertical}
+small{display:block;color:#48626d;margin:9px 0;font-size:13px}
+.details{margin-top:14px;padding-top:10px;border-top:1px solid #cedfdd}
+.submit{width:100%}
+.actions{display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:8px;margin:6px 0 -6px}
+.save,.save:hover,a{padding:7px 0;min-height:36px;color:var(--teal);background:none;border:none;font-size:13px;font-weight:600;text-decoration:underline;text-underline-offset:3px}
+[role=status]:not(:empty){font-weight:600;margin-top:10px;color:#204d57}
+@container (max-width:420px){.choices{flex-direction:column;gap:6px}.choices button{min-height:44px}.actions{gap:3px}}
+@container (max-width:235px){.lengths{flex-direction:column}}

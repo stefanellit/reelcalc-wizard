@@ -1,6 +1,19 @@
 (function() {
     "use strict";
 
+    if (typeof window !== "undefined" && typeof document !== "undefined" && document.currentScript?.src && !window.ReelCalcSpool && document.head?.appendChild) {
+      const script = document.createElement("script");
+      const queued = [];
+      window.ReelCalcSpool = {queued, show(parent, data) {
+        const marker = document.createElement("div");
+        parent.appendChild(marker);
+        if (queued.length < 40) queued.push([marker, data]);
+      }};
+      script.src = new URL("spool-feedback.js?v=spool-1",document.currentScript.src).href;
+      script.onerror = () => { queued.length=0; window.ReelCalcSpool={show(){}}; };
+      document.head.appendChild(script);
+    }
+
     const sharedEngine = window.ReelCalcCore;
     if (!sharedEngine) {
         throw new Error("ReelCalc shared calculation engine must load before the homepage calculator.");
@@ -83,6 +96,7 @@
     }
 
     function resetResultTools() {
+        document.getElementById("spoolHome")?.remove?.();
         const tools = document.getElementById("resultTools");
         const status = document.getElementById("resultActionStatus");
         const copyButton = document.getElementById("copyResultsButton");
@@ -667,6 +681,34 @@
         const outputMultiplier = isMetric ? YARDS_TO_METERS : 1;
         const unitLabel = isMetric ? "meters" : "yards";
 
+        function offerFeedback(mainYd, backYd) {
+            if (!window.ReelCalcSpool) return;
+            const holder = document.createElement("div");
+            holder.id = "spoolHome";
+            output.after(holder);
+            const inputs = { setupMode };
+            for (const type of Object.keys(usableRatings)) {
+                if (!usableRatings[type]) continue;
+                for (const field of ["Strength","Capacity","Diameter"]) {
+                    const id = type + field;
+                    const value = Number(document.getElementById(id)?.value);
+                    if (value > 0) {
+                        inputs[id] = value;
+                        inputs[id + "Unit"] = ratingUnit(type,field);
+                    }
+                }
+            }
+            for (const id of isCapacityOnly ? ["mainDiameter"] : ["mainDiameter","backingDiameter"]) {
+                inputs[id] = Number(document.getElementById(id).value);
+                inputs[id+"Unit"] = diameterUsesMetric(id) ? "mm" : "in";
+            }
+            window.ReelCalcSpool.show(holder,{surface:"home",reel:{},inputs,
+                line:{...document.querySelector("[data-spool-preload]")?.spoolLine,type:workingLineType,dia_in:mainDiameter.diameterIn},
+                backing:isCapacityOnly ? null : {type:backingLineType,dia_in:backingDiameter.diameterIn},
+                rating:mainResolution.rating,backRating:backingResolution?.rating,unit:isMetric?"metric":"standard",
+                mainYd,backYd,fullYd:fullWorkingCapacityYards});
+        }
+
         if (isCapacityOnly) {
             const capacityOut = fullWorkingCapacityYards * outputMultiplier;
             output.innerHTML =
@@ -677,6 +719,7 @@
                 resolutionNote(mainResolution, null, mainDiameter.diameterIn, null) + "</div>";
             appendCapacityTurns(fullWorkingCapacityYards);
             showResultTools(mainResolution, null);
+            offerFeedback(fullWorkingCapacityYards);
             return { estimate: estimate, mainResolution: mainResolution, backingResolution: null };
         }
 
@@ -745,6 +788,7 @@
 
         appendBackingTurns(backingYards, workingYards);
         showResultTools(mainResolution, backingResolution);
+        offerFeedback(workingYards,backingYards);
         return { estimate: estimate, mainResolution: mainResolution, backingResolution: backingResolution };
     }
 

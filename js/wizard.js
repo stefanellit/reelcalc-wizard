@@ -562,8 +562,13 @@ function renderAll() {
   renderRecommendations();
   renderLineSummary();
   renderHollowCoreWarnings();
-  renderCapacityResult();
-  renderBackingResult();
+  if (window.ReelCalcSpool) {
+    window.ReelCalcSpool.refresh(el.capacityResult,renderCapacityResult);
+    window.ReelCalcSpool.refresh(el.backingResult,renderBackingResult);
+  } else {
+    renderCapacityResult();
+    renderBackingResult();
+  }
   renderSimilarLines();
   if (window.ReelCalcLineGuides) {
     window.ReelCalcLineGuides.showAfter(el.lineLb.closest("label"), state.path === "exact" && !state.useManualLine && state.lineSource === "manufacturer" ? state.selectedLine : null,
@@ -1953,6 +1958,9 @@ function renderCapacityResult() {
       (view.numeric_available ? handleTurnEstimateHtml([{kind:"main-line", label:formatActiveLineShort(line), yards:resolved.capacity_yards}]) : "") +
       (view.affiliate_capacity_eligible ? recommendationAffiliateHtml(line, resolved.capacity_yards, null) : "");
     pages.record('wizard', resolved, line);
+    if (view.numeric_available) window.ReelCalcSpool?.show(el.capacityResult, {
+      surface:"wizard", reel, line, resolved, catalog:state.lines, mainYd:resolved.capacity_yards, unit:state.unitSystem
+    });
     return;
   }
   if (state.useManualReel && !state.manualReel) {
@@ -2011,6 +2019,10 @@ function renderCapacityResult() {
   html += "</div>";
   el.capacityResult.className = "";
   el.capacityResult.innerHTML = html;
+  if (state.backingMode !== "yes") window.ReelCalcSpool?.show(el.capacityResult, {
+    surface:"wizard", reel, line, catalog:state.lines, range:capacityRange,
+    mainYd:capacityRange?.centerYards ?? capacity, unit:state.unitSystem
+  });
 }
 
 function renderBackingResult() {
@@ -2095,6 +2107,10 @@ function renderBackingResult() {
   html += "</div>";
   el.backingResult.className = "";
   el.backingResult.innerHTML = html;
+  if (!result.overCapacity && (!state.useManualBacking || state.manualBacking)) window.ReelCalcSpool?.show(el.backingResult, {
+    surface:"wizard", reel, line, backing, unit:state.unitSystem, basis:result.basis,
+    backingBasis:result.backingBasis, mainYd:desired, backYd:result.backingYards, fullYd:fullCapacity, backRange:backingRange
+  });
 }
 
 function renderSimilarLines() {

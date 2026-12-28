@@ -1069,6 +1069,15 @@
       { label: "Backing handle turns", a: backingTurnsHtml(fitA), b: backingTurnsHtml(fitB) },
       { label: "Capacity basis", a: basisHtml(fitA), b: basisHtml(fitB) }
     ]), state.reelA, state.reelB);
+    [[state.reelA, mainLine, fitA, "Reel A"], [state.reelB, secondLine, fitB, "Reel B"]].forEach(([reel,line,fit,side]) => {
+      if (fit.overCapacity || fit.referenceMissing || (fit.backingEnabled && !fit.backing)) return;
+      window.ReelCalcSpool?.show(elements.lineFitComparison, {
+        surface:"comparison", side, reel, line, resolved:fit.capacityResult, catalog:state.lines,
+        basis:fit.basis, backingBasis:fit.backing?.backingBasis, range:fit.capacityRange, backRange:fit.backingRange,
+        fullYd:fit.capacity, mainYd:fit.backingEnabled ? desiredYards : fit.capacityRange?.centerYards ?? fit.capacity,
+        backing:fit.backingEnabled ? backingLine : null, backYd:fit.backing?.backingYards
+      });
+    });
   }
 
   function allowedAffiliateUrl(value, retailer) {
@@ -1186,6 +1195,9 @@
     }
     elements.mainLineYards.placeholder = conventional ? "Enter amount" : "";
     var hasBothReels = Boolean(reelA && reelB);
+    if (window.ReelCalcSpool && (!hasBothReels || reelA.id === reelB.id)) {
+      elements.lineFitComparison.querySelectorAll("[data-spool-feedback]").forEach(node => node.remove());
+    }
     elements.swap.disabled = !hasBothReels;
     elements.copy.disabled = !hasBothReels;
     elements.reset.disabled = !reelA && !reelB;

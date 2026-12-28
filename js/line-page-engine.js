@@ -1,6 +1,19 @@
 (function(global) {
   "use strict";
 
+  if (typeof window !== "undefined" && typeof document !== "undefined" && document.currentScript?.src && !window.ReelCalcSpool && document.head?.appendChild) {
+    const script = document.createElement("script");
+    const queued = [];
+    window.ReelCalcSpool = {queued, show(parent, data) {
+      const marker = document.createElement("div");
+      parent.appendChild(marker);
+      if (queued.length < 40) queued.push([marker, data]);
+    }};
+    script.src = new URL("spool-feedback.js?v=spool-1",document.currentScript.src).href;
+    script.onerror = () => { queued.length=0; window.ReelCalcSpool={show(){}}; };
+    document.head.appendChild(script);
+  }
+
   var mounts = new WeakMap();
   var capacityReady = (async function() {
     if (!global.ReelCalcCapacityPages && document.currentScript?.src) {
@@ -692,6 +705,13 @@
           : state.reelSource === "manual" ? "Enter reel specs" : "Choose a reel";
         el.fullSpoolAmount.classList.toggle("is-empty", !(fullSpoolYards > 0));
         if (resolved) el.fullSpoolAmount.textContent = view.value || view.title;
+        if (global.ReelCalcSpool) {
+          clearPreviewFeedback();
+          if (state.capacityOnly && el.results.hidden && fullSpoolYards>0) {
+            showSpoolReport({ok:true,reel:activeReel(),line:state.selectedLine,capacityResult:resolved,
+              fullCapacity:fullSpoolYards},el.fullSpoolResult);
+          }
+        }
       }
       if (el.fullSpoolHelp) {
         el.fullSpoolHelp.hidden = !state.capacityOnly;
@@ -729,11 +749,30 @@
 
     function hideResults() {
       state.lastResult = null;
+      if (global.ReelCalcSpool) el.results.querySelectorAll("[data-spool-feedback]").forEach(node => node.remove());
       el.results.hidden = true;
       updateCalculateState();
     }
 
+    function clearPreviewFeedback() {
+      el.fullSpoolResult?.querySelectorAll("[data-spool-feedback]").forEach(node=>node.remove());
+    }
+
+    function showSpoolReport(result,target) {
+      if (!global.ReelCalcSpool || !result.ok || result.overCapacity || (result.needsBacking && !result.backingValid)) return;
+      const manual = result.reel.manualRating;
+      global.ReelCalcSpool.show(target || el.results, {
+        surface:"line", reel:result.reel, line:result.line, resolved:result.capacityResult, catalog:calibrationCatalog(),
+        rating:manual && {...manual,strengthLb:Number(el.manualStrength.value) || null},
+        inputs:manual ? {ratingUnit:el.manualCapacityUnit.value, ratingLength:Number(el.manualCapacity.value)} : null,
+        mainYd:result.needsBacking ? result.workingYards : result.capacityRange?.centerYards ?? result.fullCapacity,
+        backing:result.needsBacking ? result.backingLine : null, fullYd:result.fullCapacity,
+        backYd:result.backingYards, range:result.capacityRange, backRange:result.backingRange
+      });
+    }
+
     function renderCalculation(userInitiated) {
+      if (global.ReelCalcSpool) clearPreviewFeedback();
       var result = calculateSetup({
         reel: activeReel(),
         line: state.selectedLine,
@@ -764,6 +803,7 @@
         }
         updateLocation(result);
         pages.record('line_page', result.capacityResult, state.selectedLine);
+        showSpoolReport(result);
         return;
       }
       if (!result.ok) {
@@ -827,6 +867,7 @@
       bindResultActions(result);
       updateLocation(result);
 
+      showSpoolReport(result);
       if (userInitiated) {
         track("line_page_setup_calculated", Object.assign(baseEventParameters(), selectedLineParameters(), reelParameters(), {
           spool_length_yd: result.spoolYards,
@@ -938,6 +979,7 @@
         capacityRange: capacityRange,
         needsBacking: needsBacking,
         backingYards: backing && !backing.overCapacity ? Math.max(0, Number(backing.backingYards) || 0) : 0,
+        backingValid: !!backing && !backing.overCapacity && Number.isFinite(backing.backingYards),
         backingRange: backingRange,
         spoolEnoughForPlan: spoolEnoughForPlan,
         leftoverYards: leftoverYards,
@@ -1155,6 +1197,13 @@
       el.switchResult.innerHTML += conventionalShoppingWarningHtml(conventionalShoppingRisk(reel, current)) +
         conventionalShoppingWarningHtml(conventionalShoppingRisk(reel, replacement)) +
         hollowCoreWarningHtml(current, "main") + hollowCoreWarningHtml(replacement, "comparison");
+      if (reel && (capacitySentence || currentResult || replacementResult)) {
+        [[current,currentResult,oldCapacity,"Current"],[replacement,replacementResult,newCapacity,"Replacement"]].forEach(([line,resolved,mainYd,side]) => {
+          global.ReelCalcSpool?.show(el.switchResult,{surface:"line-switch",side,reel,line,resolved,mainYd,
+            rating:reel.manualRating && {...reel.manualRating,strengthLb:Number(el.manualStrength.value) || null},
+            catalog:calibrationCatalog()});
+        });
+      }
       el.replacementWizard.href = wizardUrl(reel, replacement, state.capacityOnly ? 0 : positiveNumber(el.workingYards.value), 0);
       el.replacementWizard.hidden = false;
       el.replacementWizard.onclick = function() {

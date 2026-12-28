@@ -2,6 +2,19 @@
   "use strict";
   if (global.ReelCalcLineTools) return;
 
+  if (typeof window !== "undefined" && typeof document !== "undefined" && document.currentScript?.src && !window.ReelCalcSpool && document.head?.appendChild && document.getElementById("workingPe")) {
+    const script = document.createElement("script");
+    const queued = [];
+    window.ReelCalcSpool = {queued, show(parent, data) {
+      const marker = document.createElement("div");
+      parent.appendChild(marker);
+      if (queued.length < 40) queued.push([marker, data]);
+    }};
+    script.src = new URL("spool-feedback.js?v=spool-1",document.currentScript.src).href;
+    script.onerror = () => { queued.length=0; window.ReelCalcSpool={show(){}}; };
+    document.head.appendChild(script);
+  }
+
   var VERSION = "2";
   var PE_SIZES = [0.4, 0.5, 0.6, 0.8, 1, 1.2, 1.5, 1.7, 2, 2.5, 3, 3.5, 4, 5, 6, 8, 10, 12];
   var script = typeof document !== "undefined" ? document.currentScript : null;
@@ -291,6 +304,10 @@
             : format(line.dia_in, 4) === format(selection.diameter, 4));
       });
       catalogLine = matches.length === 1 ? matches[0] : null;
+      if (catalogLine && !usesPE && global.ReelCalcSpool) {
+        summary.spoolLine = catalogLine;
+        summary.dataset.spoolPreload = "true";
+      }
       var warning = !usesPE && global.ReelCalcCore && global.ReelCalcCore.hollowCoreWarning
         ? global.ReelCalcCore.hollowCoreWarning(catalogLine) : "";
       if (warning) {
@@ -357,7 +374,19 @@
     var output = root.querySelector("#output");
     if (output) output.textContent = "";
     var summary = loadedSummary(working.closest(".calc-group"), selection, true);
-    working.addEventListener("change", function() { summary.remove(); });
+    if (global.ReelCalcSpool) {
+      fetch(new URL("data/pe-lines.json",assetBase),{credentials:"omit"})
+        .then(response=>response.json()).then(lines=>{
+          if (!summary.isConnected) return;
+          const exact=lines.filter(line=>nameOf(line)===selection.name && Number(line.pe)===selection.pe &&
+            positive(line.lb)===selection.lb && selection.unit==="mm" && Number(line.dia_mm)===selection.diameter);
+          if (exact.length===1) {
+            summary.spoolLine=exact[0];
+            summary.dataset.spoolPreload="true";
+          }
+        }).catch(()=>{ /* Unmatched handoffs remain PE-only. */ });
+    }
+    working.addEventListener("change", function() { summary.remove(); },true);
     root.dataset.reelcalcLinePreloaded = "true";
     if (global.location.hash === "#reelcalc-pe-calculator") root.scrollIntoView({ block: "start" });
     return true;

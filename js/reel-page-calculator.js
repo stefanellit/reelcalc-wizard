@@ -1,6 +1,19 @@
 (function() {
   "use strict";
 
+  if (typeof window !== "undefined" && typeof document !== "undefined" && document.currentScript?.src && !window.ReelCalcSpool && document.head?.appendChild) {
+    const script = document.createElement("script");
+    const queued = [];
+    window.ReelCalcSpool = {queued, show(parent, data) {
+      const marker = document.createElement("div");
+      parent.appendChild(marker);
+      if (queued.length < 40) queued.push([marker, data]);
+    }};
+    script.src = new URL("spool-feedback.js?v=spool-1",document.currentScript.src).href;
+    script.onerror = () => { queued.length=0; window.ReelCalcSpool={show(){}}; };
+    document.head.appendChild(script);
+  }
+
   var loaderScript = document.currentScript;
   var scriptUrl = new URL(loaderScript.src, document.baseURI);
   var assetBase = loaderScript.dataset.assetBase
@@ -704,6 +717,10 @@
       var mainLine = currentLine("main");
       var backingLine = state.mode === "backing" ? currentLine("backing") : null;
       var output = q("output");
+      const feedback = (details) => window.ReelCalcSpool?.show(output, {
+        surface:mount.closest(".reelcalc-real-world-test") ? "test" : "reel", reel, line:mainLine,
+        unit:state.unit, catalog:preparedLines, ...details
+      });
       var pages = window.ReelCalcCapacityPages;
       if (reel.main_line_restriction === "PE braid only" && mainLine && !/braid/i.test(mainLine.type)) {
         output.textContent = "Shimano specifies PE braid only. Choose braid for your main line.";
@@ -719,6 +736,7 @@
           dispatchCompleted(interactionSource, true, mainLine, null, {type:resolved.material, fallback:resolved.state === 'compatibility_estimate'},
             {mainLineYards:resolved.capacity_yards, backingYards:0});
         }});
+        if (view.numeric_available) feedback({resolved,mainYd:resolved.capacity_yards});
         return;
       }
       if (!mainLine || (state.mode === "backing" && !backingLine)) {
@@ -778,6 +796,7 @@
           '<p class="result-note">' + escapeHtml(capacityNote) + '</p>' +
           '<div class="affiliate-grid">' + affiliateCard(mainLine, braidRange ? braidRange.centerYards : basis.capacityYards, "main", braidRange ? braidRange.maximumYards : basis.capacityYards) + '</div>' +
           handleTurnsHtml(basis.capacityYards, null) + "</section>";
+        feedback({basis,mainYd:braidRange?.centerYards ?? basis.capacityYards,range:braidRange});
         dispatchCompleted(interactionSource, userInitiated, mainLine, null, basis, {
           mainLineYards: basis.capacityYards,
           backingYards: 0
@@ -812,6 +831,8 @@
         savingsHtml(mainLine, desiredYards, result.backingYards, basis.capacityYards) +
         '<div class="affiliate-grid">' + affiliateCard(mainLine, desiredYards, "main", desiredYards) + affiliateCard(backingLine, result.backingYards, "backing", backingRange ? backingRange.maximumYards : result.backingYards) + '</div>' +
         handleTurnsHtml(desiredYards, result.backingYards) + "</section>";
+      feedback({basis:result.basis,backingBasis:result.backingBasis,backing:backingLine,mainYd:desiredYards,
+        backYd:result.backingYards,fullYd:basis.capacityYards,backRange:backingRange});
       dispatchCompleted(interactionSource, userInitiated, mainLine, backingLine, basis, {
         mainLineYards: desiredYards,
         backingYards: result.backingYards
@@ -939,6 +960,11 @@
       }
     });
 
+    shadow.addEventListener("input", function(event) {
+      if (window.ReelCalcSpool && event.target.matches('input[data-role]')) {
+        q("output").querySelectorAll("[data-spool-feedback]").forEach(node => node.remove());
+      }
+    });
     shadow.addEventListener("change", function(event) {
       var role;
       if (event.target.matches('[data-role$="-product"]')) {
