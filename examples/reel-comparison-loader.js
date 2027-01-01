@@ -218,7 +218,7 @@
       return loadScript(versionedUrl(new URL("js/line-sources.js", projectBase)), "ReelCalcLineSources", "line-sources").catch(function() {});
     })
     .then(function() {
-      return loadScript(new URL("reel-comparison.js?v=spool-1", exampleBase).href, "", "reel-comparison");
+      return loadScript(new URL("reel-comparison.js?v=reels-ae50146", exampleBase).href, "", "reel-comparison");
     })
     .catch(function() {
       var status = mount.querySelector("#comparison-status");

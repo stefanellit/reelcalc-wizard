@@ -168,6 +168,10 @@
       </div>`;
   }
 
+  function hasPrintedBraidReference(reel) {
+    return reel.capacity_reference_type === "braid" && reel.reference_from_printed_diameter === true;
+  }
+
   function calculatorTemplate(reel, defaults) {
     var conventional = isConventional(reel);
     var gears = conventional && isTwoSpeed(reel) ? verifiedRetrieves(reel) : [];
@@ -215,7 +219,9 @@
       <div class="modal-overlay" data-role="modal-overlay">
         <div class="modal" role="dialog" aria-modal="true" aria-labelledby="reelcalc-capacity-info-title">
           <h3 id="reelcalc-capacity-info-title">How ReelCalc Chooses Capacity</h3>
-          <p>ReelCalc uses the reel's mono capacity for mono and fluorocarbon, and its published braid capacity for braid when available. Braid does not always convert accurately from a mono capacity rating.</p>
+          <p>${hasPrintedBraidReference(reel)
+            ? "This spool lists braid diameters and lengths only. Other materials use the braid reference as a fallback. The way the line packs can change the final fill."
+            : "ReelCalc uses the reel's mono capacity for mono and fluorocarbon, and its published braid capacity for braid when available. Braid does not always convert accurately from a mono capacity rating."}</p>
           <button type="button" class="modal-close" data-action="modal-close">Close</button>
         </div>
       </div>`;
@@ -497,6 +503,9 @@
     }
 
     function basisExplanation(basis, mainLine, range) {
+      if (hasPrintedBraidReference(reel) && basis.type === "published-mono") {
+        return "No mono rating is published for this spool. This estimate uses the printed braid reference and your line diameter.";
+      }
       if (basis.type === "manufacturer-diameter") {
         return basis.label + ". ReelCalc scales that reference to your chosen line diameter; an exact diameter match is not required.";
       }
@@ -788,6 +797,8 @@
           : "";
         var capacityNote = braidRange
           ? "Start near the low end, wind the line under firm even tension, and watch the spool fill. Stop at the reel's recommended fill level rather than forcing on the upper amount."
+          : hasPrintedBraidReference(reel)
+          ? "Check the fill as you wind. Mono and braid can pack differently."
           : "This estimate uses the selected line's stored diameter and the reel's published mono capacity.";
         output.innerHTML = '<section class="result"><div class="result-head"><span class="result-kicker">' + (braidRange ? "Best full-spool estimate" : "Estimated full-spool capacity") + '</span><strong class="result-number">' + escapeHtml(capacityDisplay) + '</strong><p class="result-subtitle">of ' + escapeHtml(lineLabel(mainLine)) + '</p>' + capacityRangeSummary + '</div>' +
           '<div class="basis"><button type="button" class="info-button" data-action="capacity-info" aria-label="How ReelCalc chooses a capacity rating">i</button><span>' + escapeHtml(basisText) + '</span></div>' +
@@ -1066,10 +1077,10 @@
       return;
     }
     var reelsUrl = new URL(mount.dataset.reelsUrl || assetUrl("data/reels.json"), document.baseURI);
-    reelsUrl.searchParams.set("v", "reels-20261219");
+    reelsUrl.searchParams.set("v", "reels-ae50146");
     reelsUrl = reelsUrl.href;
     var linesUrl = mount.dataset.linesUrl ? new URL(mount.dataset.linesUrl, document.baseURI).href : assetUrl("data/lines.json?v=next-batch-20261210");
-    var affiliatesUrl = mount.dataset.affiliatesUrl ? new URL(mount.dataset.affiliatesUrl, document.baseURI).href : assetUrl("data/reel-affiliates.json?v=amazon-20261227-b2");
+    var affiliatesUrl = mount.dataset.affiliatesUrl ? new URL(mount.dataset.affiliatesUrl, document.baseURI).href : assetUrl("data/reel-affiliates.json?v=reels-ae50146");
 
     // Auto-start and the page loader can both call initialize before data is ready.
     mount.dataset.reelcalcLoading = "true";
@@ -1105,7 +1116,9 @@
       });
       var introduction = mount.previousElementSibling;
       if (introduction && introduction.tagName === "P") {
-        introduction.textContent = reel.main_line_restriction === "PE braid only"
+        introduction.textContent = hasPrintedBraidReference(reel)
+          ? "This reel lists braid capacity only. Choose a braid for a full spool or a shorter length over backing. For other materials, the calculator estimates from the braid rating."
+          : reel.main_line_restriction === "PE braid only"
           ? "Shimano specifies PE braid only. Choose your braid for a full fill or enter your working length and select the backing beneath it. Check the actual fill before setting the counter."
           : isConventional(reel)
           ? "Choose your main line to estimate a full spool, or enter the amount you want and select the backing beneath it. For a mono topshot over braid, choose mono as the main line and braid as the backing."

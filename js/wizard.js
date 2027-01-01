@@ -1,9 +1,9 @@
 const DATA_PATHS = {
-  reels: "data/reels.json?v=reels-20261219",
+  reels: "data/reels.json?v=reels-ae50146",
   conventional: "data/conventional-guide-reels.json?v=reels-20261219",
   lines: "data/lines.json?v=next-batch-20261210",
   quality: "data/data-quality-report.json?v=2",
-  reelAffiliates: "data/reel-affiliates.json?v=amazon-20261227-b2"
+  reelAffiliates: "data/reel-affiliates.json?v=reels-ae50146"
 };
 
 const {
@@ -1364,7 +1364,7 @@ function renderReelSummary() {
       var hasVerifiedRating = (reel.manufacturer_capacity_ratings || []).some(function(rating) { return rating.calculation_eligible; });
       html += "<div><span>" + (hasVerifiedRating ? "Fallback rating" : "Rating used") + "</span><strong>" + formatReelRating(reel) + "</strong></div>";
       var diameterLabel = reel.capacity_reference_type === "braid"
-        ? "Estimated braid diameter"
+          ? (reel.reference_from_printed_diameter === true ? "Printed braid diameter" : "Estimated braid diameter")
         : reel.id === "manual-reel" && reel.manual_reel_entry_mode !== "metric-diameter"
           ? "Estimated mono diameter"
           : reel.reference_diameter_provenance === "estimated" ? "Estimated mono diameter" : "Rated diameter";
@@ -2256,7 +2256,8 @@ function metricTile(label, value) {
 
 function formatReelRating(reel) {
   if (reel && ((reel.id === "manual-reel" && reel.manual_reel_entry_mode === "metric-diameter") || reel.reference_from_printed_diameter === true)) {
-    return formatLength(reel.capacity_yards, 0) + " / " + formatDiameterWithUnit(reel.rated_line_diameter_in);
+    return formatLength(reel.capacity_yards, 0) + " / " + formatDiameterWithUnit(reel.rated_line_diameter_in) +
+      (reel.reference_from_printed_diameter === true && reel.capacity_reference_type === "braid" ? " braid" : "");
   }
   var material = reel && reel.capacity_reference_type === "braid" ? " braid" : "";
   return formatLength(reel.capacity_yards, 0) + " / " + formatStrength(reel.rated_line_lb) + material;

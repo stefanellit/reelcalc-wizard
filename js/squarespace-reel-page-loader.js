@@ -722,7 +722,7 @@
 
     var slug = loaderScript.dataset.pageSlug ||
       decodeURIComponent(location.pathname.split("/").filter(Boolean).pop() || "");
-    fetch(assetUrl("data/reel-page-embeds.json?v=reels-20261219"), { credentials: "omit" })
+    fetch(assetUrl("data/reel-page-embeds.json?v=reels-ae50146"), { credentials: "omit" })
       .then(function(response) {
         if (!response.ok) throw new Error("Reel page mapping returned HTTP " + response.status + ".");
         return response.json();
@@ -744,8 +744,8 @@
         });
 
         return Promise.all([
-          loadScript("js/reel-page-calculator.js?v=spool-1", "ReelCalcReelPageCalculator"),
-          loadScript("js/reel-page-runtime.js?v=amazon-20261227-b2", "ReelCalcReelPageRuntime")
+          loadScript("js/reel-page-calculator.js?v=reels-ae50146", "ReelCalcReelPageCalculator"),
+          loadScript("js/reel-page-runtime.js?v=reels-ae50146", "ReelCalcReelPageRuntime")
         ]).then(function(services) {
           if (services[0] && services[0].initialize) services[0].initialize();
           if (services[1] && services[1].initialize) services[1].initialize();

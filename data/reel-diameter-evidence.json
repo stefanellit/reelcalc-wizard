@@ -55,21 +55,26 @@
       "key": "inventory-reels-2026-12-19",
       "file": "research/inventory-2026-12-19/reels-diameters.json",
       "sha256": "82aab46e08fad5fbae1053357b48f386893a58e7185485d148651af8bedb6ee3"
+    },
+    {
+      "key": "reels-39",
+      "file": "research/reels-39/anchors.json",
+      "sha256": "e3841a3b98c43e175ca8a02779f74bbf1d79882571c6d1b702413977c51d1197"
     }
   ],
   "summary": {
-    "date": "2026-12-19",
-    "total_reels": 1805,
-    "reels_with_stored_diameter_evidence": 690,
-    "reels_with_eligible_material_ratings": 605,
+    "date": "2027-01-01",
+    "total_reels": 1823,
+    "reels_with_stored_diameter_evidence": 697,
+    "reels_with_eligible_material_ratings": 612,
     "eligible_material_coverage": {
-      "both": 70,
-      "mono_only": 531,
-      "braid_only": 4,
-      "neither": 1200
+      "both": 74,
+      "mono_only": 533,
+      "braid_only": 5,
+      "neither": 1211
     },
-    "stored_evidence_rows": 2392,
-    "eligible_rows": 1994,
+    "stored_evidence_rows": 2420,
+    "eligible_rows": 2022,
     "held_rows": 398,
     "prior_research_preserved": true,
     "legacy_reel_fields_unchanged": true,
@@ -269645,6 +269650,1098 @@
         "exact_model_verified": true,
         "status": "verified_source",
         "confidence": "high"
+      }
+    },
+    "diam-03b649f9912c6dbaac909fe8": {
+      "reel_id": "abu-garcia-ambassadeur-voltiq-1700h-vtq-1659907",
+      "origin": {
+        "file": "research/reels-39/anchors.json",
+        "pointer": "/0"
+      },
+      "raw": {
+        "anchor_id": "diam-03b649f9912c6dbaac909fe8",
+        "reel_id": "abu-garcia-ambassadeur-voltiq-1700h-vtq-1659907",
+        "material": "mono",
+        "original": {
+          "diameter": {
+            "value": 0.235,
+            "unit": "mm"
+          },
+          "capacity": {
+            "value": 50,
+            "unit": "m"
+          }
+        },
+        "normalized": {
+          "diameter_mm": 0.235,
+          "capacity_meters": 50,
+          "diameter_in": 0.009251968503937008,
+          "capacity_yards": 54.68066491688539
+        },
+        "source_type": "manufacturer_product_specifications",
+        "source_url": "https://abugarcia.jp/products/ambassadeur-1700-3700-voltiq",
+        "source_market": "Japan",
+        "evidence_file": "research/reels-39/evidence.json",
+        "source_sha256": "101ed88f83440d4dd8e1f114c7cb6b4a9327b2413376fe375ffc3a679bc16b08",
+        "date_checked": "2027-01-01",
+        "source_model": "1659907",
+        "exact_model_verified": true,
+        "status": "verified_source",
+        "confidence": "high",
+        "notes": "Both SKU rows explicitly list 8 lb (0.235 mm) / 50 m and PE 1 / 100 m. Shared 1700 manual p.1 identifies nylon and 157 g on 1700H; the 1701H left-hand product links that manual. No PE diameter given."
+      }
+    },
+    "diam-ff2d6fb48afe97d612bd1110": {
+      "reel_id": "abu-garcia-ambassadeur-voltiq-1701h-vtq-1659908",
+      "origin": {
+        "file": "research/reels-39/anchors.json",
+        "pointer": "/1"
+      },
+      "raw": {
+        "anchor_id": "diam-ff2d6fb48afe97d612bd1110",
+        "reel_id": "abu-garcia-ambassadeur-voltiq-1701h-vtq-1659908",
+        "material": "mono",
+        "original": {
+          "diameter": {
+            "value": 0.235,
+            "unit": "mm"
+          },
+          "capacity": {
+            "value": 50,
+            "unit": "m"
+          }
+        },
+        "normalized": {
+          "diameter_mm": 0.235,
+          "capacity_meters": 50,
+          "diameter_in": 0.009251968503937008,
+          "capacity_yards": 54.68066491688539
+        },
+        "source_type": "manufacturer_product_specifications",
+        "source_url": "https://abugarcia.jp/products/ambassadeur-1700-3700-voltiq",
+        "source_market": "Japan",
+        "evidence_file": "research/reels-39/evidence.json",
+        "source_sha256": "101ed88f83440d4dd8e1f114c7cb6b4a9327b2413376fe375ffc3a679bc16b08",
+        "date_checked": "2027-01-01",
+        "source_model": "1659908",
+        "exact_model_verified": true,
+        "status": "verified_source",
+        "confidence": "high",
+        "notes": "Both SKU rows explicitly list 8 lb (0.235 mm) / 50 m and PE 1 / 100 m. Shared 1700 manual p.1 identifies nylon and 157 g on 1700H; the 1701H left-hand product links that manual. No PE diameter given."
+      }
+    },
+    "diam-262137d980ca04718f9d29dc": {
+      "reel_id": "daiwa-25-saltiga-dogfight-25000-h-df-4550133651779",
+      "origin": {
+        "file": "research/reels-39/anchors.json",
+        "pointer": "/2"
+      },
+      "raw": {
+        "anchor_id": "diam-262137d980ca04718f9d29dc",
+        "reel_id": "daiwa-25-saltiga-dogfight-25000-h-df-4550133651779",
+        "material": "braid",
+        "original": {
+          "diameter": {
+            "value": 0.51,
+            "unit": "mm"
+          },
+          "capacity": {
+            "value": 340,
+            "unit": "m"
+          }
+        },
+        "normalized": {
+          "diameter_mm": 0.51,
+          "capacity_meters": 340,
+          "diameter_in": 0.020078740157480318,
+          "capacity_yards": 371.82852143482063
+        },
+        "source_type": "manufacturer_spool_photo",
+        "source_url": "https://390386bd-1bf0-4900-aa10-cac1793c9a23-afd-dqdkdpcqgcc6hahm.z01.azurefd.net/-/media/Project/globeride/daiwa_com_jp/001_product_photo/reel/001/i25pggl_25SALTIGA_spining/sub/tsuika/05_SG25000DF_spool_back.jpg?rev=91dd8028f95244a8bd49972d28ed0f54",
+        "source_market": "Japan",
+        "evidence_file": "research/reels-39/evidence.json",
+        "source_sha256": "108589be92ecafe692d61f2d9cee8124ddf906c5810fa66b152181f32f075a4b",
+        "date_checked": "2027-01-01",
+        "source_model": "4550133651779",
+        "exact_model_verified": true,
+        "status": "verified_source",
+        "confidence": "high",
+        "notes": "25000-H DF spool photo: PE 10 (0.51 mm) / 340 m; PE 12 (0.56 mm) / 300 m. Japan 25 SALTIGA series, DF announced for February 2027. No nylon row."
+      }
+    },
+    "diam-f9221e72aa21a742a32c94af": {
+      "reel_id": "daiwa-25-saltiga-dogfight-25000-h-df-4550133651779",
+      "origin": {
+        "file": "research/reels-39/anchors.json",
+        "pointer": "/3"
+      },
+      "raw": {
+        "anchor_id": "diam-f9221e72aa21a742a32c94af",
+        "reel_id": "daiwa-25-saltiga-dogfight-25000-h-df-4550133651779",
+        "material": "braid",
+        "original": {
+          "diameter": {
+            "value": 0.56,
+            "unit": "mm"
+          },
+          "capacity": {
+            "value": 300,
+            "unit": "m"
+          }
+        },
+        "normalized": {
+          "diameter_mm": 0.56,
+          "capacity_meters": 300,
+          "diameter_in": 0.022047244094488192,
+          "capacity_yards": 328.0839895013123
+        },
+        "source_type": "manufacturer_spool_photo",
+        "source_url": "https://390386bd-1bf0-4900-aa10-cac1793c9a23-afd-dqdkdpcqgcc6hahm.z01.azurefd.net/-/media/Project/globeride/daiwa_com_jp/001_product_photo/reel/001/i25pggl_25SALTIGA_spining/sub/tsuika/05_SG25000DF_spool_back.jpg?rev=91dd8028f95244a8bd49972d28ed0f54",
+        "source_market": "Japan",
+        "evidence_file": "research/reels-39/evidence.json",
+        "source_sha256": "108589be92ecafe692d61f2d9cee8124ddf906c5810fa66b152181f32f075a4b",
+        "date_checked": "2027-01-01",
+        "source_model": "4550133651779",
+        "exact_model_verified": true,
+        "status": "verified_source",
+        "confidence": "high",
+        "notes": "25000-H DF spool photo: PE 10 (0.51 mm) / 340 m; PE 12 (0.56 mm) / 300 m. Japan 25 SALTIGA series, DF announced for February 2027. No nylon row."
+      }
+    },
+    "diam-d00c391a8b508b424ba415e3": {
+      "reel_id": "daiwa-2027-steez-bf-tw-powertune-100h-4550133344411",
+      "origin": {
+        "file": "research/reels-39/anchors.json",
+        "pointer": "/4"
+      },
+      "raw": {
+        "anchor_id": "diam-d00c391a8b508b424ba415e3",
+        "reel_id": "daiwa-2027-steez-bf-tw-powertune-100h-4550133344411",
+        "material": "mono",
+        "original": {
+          "diameter": {
+            "value": 0.235,
+            "unit": "mm"
+          },
+          "capacity": {
+            "value": 45,
+            "unit": "m"
+          }
+        },
+        "normalized": {
+          "diameter_mm": 0.235,
+          "capacity_meters": 45,
+          "diameter_in": 0.009251968503937008,
+          "capacity_yards": 49.21259842519685
+        },
+        "source_type": "manufacturer_manual",
+        "source_url": "https://390386bd-1bf0-4900-aa10-cac1793c9a23-afd-dqdkdpcqgcc6hahm.z01.azurefd.net/-/media/Project/globeride/daiwa_com_jp/006_product_manual/reel/002/STEEZ_BF_TW_POWERTUNE_26_02.pdf?rev=ad959d389828497ea946e316f59610c7",
+        "source_market": "Japan",
+        "evidence_file": "research/reels-39/evidence.json",
+        "source_sha256": "f00d44305ffb43c0baea659fad3af8408686ada4573b109b8a0e54fd150bc9ad",
+        "date_checked": "2027-01-01",
+        "source_model": "4550133344411",
+        "exact_model_verified": true,
+        "status": "verified_source",
+        "confidence": "high",
+        "notes": "POWERTUNE sheet p.1 section 1 explicitly names FLUORO/NYLON and PE/BRAID. Meter rows are primary; retain printed yard equivalents, not extra anchors. SKU-only 14 lb row is FC, not nylon. Mind fill mark, 6-16 lb nylon/FC and PE 0.6-1.5 guidance."
+      }
+    },
+    "diam-33892e3236a4431277bc32af": {
+      "reel_id": "daiwa-2027-steez-bf-tw-powertune-100h-4550133344411",
+      "origin": {
+        "file": "research/reels-39/anchors.json",
+        "pointer": "/5"
+      },
+      "raw": {
+        "anchor_id": "diam-33892e3236a4431277bc32af",
+        "reel_id": "daiwa-2027-steez-bf-tw-powertune-100h-4550133344411",
+        "material": "mono",
+        "original": {
+          "diameter": {
+            "value": 0.285,
+            "unit": "mm"
+          },
+          "capacity": {
+            "value": 30,
+            "unit": "m"
+          }
+        },
+        "normalized": {
+          "diameter_mm": 0.285,
+          "capacity_meters": 30,
+          "diameter_in": 0.011220472440944882,
+          "capacity_yards": 32.808398950131235
+        },
+        "source_type": "manufacturer_manual",
+        "source_url": "https://390386bd-1bf0-4900-aa10-cac1793c9a23-afd-dqdkdpcqgcc6hahm.z01.azurefd.net/-/media/Project/globeride/daiwa_com_jp/006_product_manual/reel/002/STEEZ_BF_TW_POWERTUNE_26_02.pdf?rev=ad959d389828497ea946e316f59610c7",
+        "source_market": "Japan",
+        "evidence_file": "research/reels-39/evidence.json",
+        "source_sha256": "f00d44305ffb43c0baea659fad3af8408686ada4573b109b8a0e54fd150bc9ad",
+        "date_checked": "2027-01-01",
+        "source_model": "4550133344411",
+        "exact_model_verified": true,
+        "status": "verified_source",
+        "confidence": "high",
+        "notes": "POWERTUNE sheet p.1 section 1 explicitly names FLUORO/NYLON and PE/BRAID. Meter rows are primary; retain printed yard equivalents, not extra anchors. SKU-only 14 lb row is FC, not nylon. Mind fill mark, 6-16 lb nylon/FC and PE 0.6-1.5 guidance."
+      }
+    },
+    "diam-6847dbfee11c35602857d2f1": {
+      "reel_id": "daiwa-2027-steez-bf-tw-powertune-100h-4550133344411",
+      "origin": {
+        "file": "research/reels-39/anchors.json",
+        "pointer": "/6"
+      },
+      "raw": {
+        "anchor_id": "diam-6847dbfee11c35602857d2f1",
+        "reel_id": "daiwa-2027-steez-bf-tw-powertune-100h-4550133344411",
+        "material": "mono",
+        "original": {
+          "diameter": {
+            "value": 0.33,
+            "unit": "mm"
+          },
+          "capacity": {
+            "value": 25,
+            "unit": "m"
+          }
+        },
+        "normalized": {
+          "diameter_mm": 0.33,
+          "capacity_meters": 25,
+          "diameter_in": 0.01299212598425197,
+          "capacity_yards": 27.340332458442695
+        },
+        "source_type": "manufacturer_manual",
+        "source_url": "https://390386bd-1bf0-4900-aa10-cac1793c9a23-afd-dqdkdpcqgcc6hahm.z01.azurefd.net/-/media/Project/globeride/daiwa_com_jp/006_product_manual/reel/002/STEEZ_BF_TW_POWERTUNE_26_02.pdf?rev=ad959d389828497ea946e316f59610c7",
+        "source_market": "Japan",
+        "evidence_file": "research/reels-39/evidence.json",
+        "source_sha256": "f00d44305ffb43c0baea659fad3af8408686ada4573b109b8a0e54fd150bc9ad",
+        "date_checked": "2027-01-01",
+        "source_model": "4550133344411",
+        "exact_model_verified": true,
+        "status": "verified_source",
+        "confidence": "high",
+        "notes": "POWERTUNE sheet p.1 section 1 explicitly names FLUORO/NYLON and PE/BRAID. Meter rows are primary; retain printed yard equivalents, not extra anchors. SKU-only 14 lb row is FC, not nylon. Mind fill mark, 6-16 lb nylon/FC and PE 0.6-1.5 guidance."
+      }
+    },
+    "diam-67c1043c3333c1692cda560e": {
+      "reel_id": "daiwa-2027-steez-bf-tw-powertune-100h-4550133344411",
+      "origin": {
+        "file": "research/reels-39/anchors.json",
+        "pointer": "/7"
+      },
+      "raw": {
+        "anchor_id": "diam-67c1043c3333c1692cda560e",
+        "reel_id": "daiwa-2027-steez-bf-tw-powertune-100h-4550133344411",
+        "material": "braid",
+        "original": {
+          "diameter": {
+            "value": 0.1,
+            "unit": "mm"
+          },
+          "capacity": {
+            "value": 80,
+            "unit": "m"
+          }
+        },
+        "normalized": {
+          "diameter_mm": 0.1,
+          "capacity_meters": 80,
+          "diameter_in": 0.003937007874015749,
+          "capacity_yards": 87.48906386701663
+        },
+        "source_type": "manufacturer_manual",
+        "source_url": "https://390386bd-1bf0-4900-aa10-cac1793c9a23-afd-dqdkdpcqgcc6hahm.z01.azurefd.net/-/media/Project/globeride/daiwa_com_jp/006_product_manual/reel/002/STEEZ_BF_TW_POWERTUNE_26_02.pdf?rev=ad959d389828497ea946e316f59610c7",
+        "source_market": "Japan",
+        "evidence_file": "research/reels-39/evidence.json",
+        "source_sha256": "f00d44305ffb43c0baea659fad3af8408686ada4573b109b8a0e54fd150bc9ad",
+        "date_checked": "2027-01-01",
+        "source_model": "4550133344411",
+        "exact_model_verified": true,
+        "status": "verified_source",
+        "confidence": "high",
+        "notes": "POWERTUNE sheet p.1 section 1 explicitly names FLUORO/NYLON and PE/BRAID. Meter rows are primary; retain printed yard equivalents, not extra anchors. SKU-only 14 lb row is FC, not nylon. Mind fill mark, 6-16 lb nylon/FC and PE 0.6-1.5 guidance."
+      }
+    },
+    "diam-78536bcf0c4859810512491d": {
+      "reel_id": "daiwa-2027-steez-bf-tw-powertune-100h-4550133344411",
+      "origin": {
+        "file": "research/reels-39/anchors.json",
+        "pointer": "/8"
+      },
+      "raw": {
+        "anchor_id": "diam-78536bcf0c4859810512491d",
+        "reel_id": "daiwa-2027-steez-bf-tw-powertune-100h-4550133344411",
+        "material": "braid",
+        "original": {
+          "diameter": {
+            "value": 0.13,
+            "unit": "mm"
+          },
+          "capacity": {
+            "value": 50,
+            "unit": "m"
+          }
+        },
+        "normalized": {
+          "diameter_mm": 0.13,
+          "capacity_meters": 50,
+          "diameter_in": 0.005118110236220473,
+          "capacity_yards": 54.68066491688539
+        },
+        "source_type": "manufacturer_manual",
+        "source_url": "https://390386bd-1bf0-4900-aa10-cac1793c9a23-afd-dqdkdpcqgcc6hahm.z01.azurefd.net/-/media/Project/globeride/daiwa_com_jp/006_product_manual/reel/002/STEEZ_BF_TW_POWERTUNE_26_02.pdf?rev=ad959d389828497ea946e316f59610c7",
+        "source_market": "Japan",
+        "evidence_file": "research/reels-39/evidence.json",
+        "source_sha256": "f00d44305ffb43c0baea659fad3af8408686ada4573b109b8a0e54fd150bc9ad",
+        "date_checked": "2027-01-01",
+        "source_model": "4550133344411",
+        "exact_model_verified": true,
+        "status": "verified_source",
+        "confidence": "high",
+        "notes": "POWERTUNE sheet p.1 section 1 explicitly names FLUORO/NYLON and PE/BRAID. Meter rows are primary; retain printed yard equivalents, not extra anchors. SKU-only 14 lb row is FC, not nylon. Mind fill mark, 6-16 lb nylon/FC and PE 0.6-1.5 guidance."
+      }
+    },
+    "diam-6b1f6fc9b3acdbb449b76343": {
+      "reel_id": "daiwa-2027-steez-bf-tw-powertune-100h-4550133344411",
+      "origin": {
+        "file": "research/reels-39/anchors.json",
+        "pointer": "/9"
+      },
+      "raw": {
+        "anchor_id": "diam-6b1f6fc9b3acdbb449b76343",
+        "reel_id": "daiwa-2027-steez-bf-tw-powertune-100h-4550133344411",
+        "material": "braid",
+        "original": {
+          "diameter": {
+            "value": 0.18,
+            "unit": "mm"
+          },
+          "capacity": {
+            "value": 30,
+            "unit": "m"
+          }
+        },
+        "normalized": {
+          "diameter_mm": 0.18,
+          "capacity_meters": 30,
+          "diameter_in": 0.007086614173228346,
+          "capacity_yards": 32.808398950131235
+        },
+        "source_type": "manufacturer_manual",
+        "source_url": "https://390386bd-1bf0-4900-aa10-cac1793c9a23-afd-dqdkdpcqgcc6hahm.z01.azurefd.net/-/media/Project/globeride/daiwa_com_jp/006_product_manual/reel/002/STEEZ_BF_TW_POWERTUNE_26_02.pdf?rev=ad959d389828497ea946e316f59610c7",
+        "source_market": "Japan",
+        "evidence_file": "research/reels-39/evidence.json",
+        "source_sha256": "f00d44305ffb43c0baea659fad3af8408686ada4573b109b8a0e54fd150bc9ad",
+        "date_checked": "2027-01-01",
+        "source_model": "4550133344411",
+        "exact_model_verified": true,
+        "status": "verified_source",
+        "confidence": "high",
+        "notes": "POWERTUNE sheet p.1 section 1 explicitly names FLUORO/NYLON and PE/BRAID. Meter rows are primary; retain printed yard equivalents, not extra anchors. SKU-only 14 lb row is FC, not nylon. Mind fill mark, 6-16 lb nylon/FC and PE 0.6-1.5 guidance."
+      }
+    },
+    "diam-28063e3e799653317a452503": {
+      "reel_id": "daiwa-2027-steez-bf-tw-powertune-100hl-4550133344428",
+      "origin": {
+        "file": "research/reels-39/anchors.json",
+        "pointer": "/10"
+      },
+      "raw": {
+        "anchor_id": "diam-28063e3e799653317a452503",
+        "reel_id": "daiwa-2027-steez-bf-tw-powertune-100hl-4550133344428",
+        "material": "mono",
+        "original": {
+          "diameter": {
+            "value": 0.235,
+            "unit": "mm"
+          },
+          "capacity": {
+            "value": 45,
+            "unit": "m"
+          }
+        },
+        "normalized": {
+          "diameter_mm": 0.235,
+          "capacity_meters": 45,
+          "diameter_in": 0.009251968503937008,
+          "capacity_yards": 49.21259842519685
+        },
+        "source_type": "manufacturer_manual",
+        "source_url": "https://390386bd-1bf0-4900-aa10-cac1793c9a23-afd-dqdkdpcqgcc6hahm.z01.azurefd.net/-/media/Project/globeride/daiwa_com_jp/006_product_manual/reel/002/STEEZ_BF_TW_POWERTUNE_26_02.pdf?rev=ad959d389828497ea946e316f59610c7",
+        "source_market": "Japan",
+        "evidence_file": "research/reels-39/evidence.json",
+        "source_sha256": "f00d44305ffb43c0baea659fad3af8408686ada4573b109b8a0e54fd150bc9ad",
+        "date_checked": "2027-01-01",
+        "source_model": "4550133344428",
+        "exact_model_verified": true,
+        "status": "verified_source",
+        "confidence": "high",
+        "notes": "POWERTUNE sheet p.1 section 1 explicitly names FLUORO/NYLON and PE/BRAID. Meter rows are primary; retain printed yard equivalents, not extra anchors. SKU-only 14 lb row is FC, not nylon. Mind fill mark, 6-16 lb nylon/FC and PE 0.6-1.5 guidance."
+      }
+    },
+    "diam-a00c08d8afc805d9d09f46f5": {
+      "reel_id": "daiwa-2027-steez-bf-tw-powertune-100hl-4550133344428",
+      "origin": {
+        "file": "research/reels-39/anchors.json",
+        "pointer": "/11"
+      },
+      "raw": {
+        "anchor_id": "diam-a00c08d8afc805d9d09f46f5",
+        "reel_id": "daiwa-2027-steez-bf-tw-powertune-100hl-4550133344428",
+        "material": "mono",
+        "original": {
+          "diameter": {
+            "value": 0.285,
+            "unit": "mm"
+          },
+          "capacity": {
+            "value": 30,
+            "unit": "m"
+          }
+        },
+        "normalized": {
+          "diameter_mm": 0.285,
+          "capacity_meters": 30,
+          "diameter_in": 0.011220472440944882,
+          "capacity_yards": 32.808398950131235
+        },
+        "source_type": "manufacturer_manual",
+        "source_url": "https://390386bd-1bf0-4900-aa10-cac1793c9a23-afd-dqdkdpcqgcc6hahm.z01.azurefd.net/-/media/Project/globeride/daiwa_com_jp/006_product_manual/reel/002/STEEZ_BF_TW_POWERTUNE_26_02.pdf?rev=ad959d389828497ea946e316f59610c7",
+        "source_market": "Japan",
+        "evidence_file": "research/reels-39/evidence.json",
+        "source_sha256": "f00d44305ffb43c0baea659fad3af8408686ada4573b109b8a0e54fd150bc9ad",
+        "date_checked": "2027-01-01",
+        "source_model": "4550133344428",
+        "exact_model_verified": true,
+        "status": "verified_source",
+        "confidence": "high",
+        "notes": "POWERTUNE sheet p.1 section 1 explicitly names FLUORO/NYLON and PE/BRAID. Meter rows are primary; retain printed yard equivalents, not extra anchors. SKU-only 14 lb row is FC, not nylon. Mind fill mark, 6-16 lb nylon/FC and PE 0.6-1.5 guidance."
+      }
+    },
+    "diam-b5752b19037604af46e57751": {
+      "reel_id": "daiwa-2027-steez-bf-tw-powertune-100hl-4550133344428",
+      "origin": {
+        "file": "research/reels-39/anchors.json",
+        "pointer": "/12"
+      },
+      "raw": {
+        "anchor_id": "diam-b5752b19037604af46e57751",
+        "reel_id": "daiwa-2027-steez-bf-tw-powertune-100hl-4550133344428",
+        "material": "mono",
+        "original": {
+          "diameter": {
+            "value": 0.33,
+            "unit": "mm"
+          },
+          "capacity": {
+            "value": 25,
+            "unit": "m"
+          }
+        },
+        "normalized": {
+          "diameter_mm": 0.33,
+          "capacity_meters": 25,
+          "diameter_in": 0.01299212598425197,
+          "capacity_yards": 27.340332458442695
+        },
+        "source_type": "manufacturer_manual",
+        "source_url": "https://390386bd-1bf0-4900-aa10-cac1793c9a23-afd-dqdkdpcqgcc6hahm.z01.azurefd.net/-/media/Project/globeride/daiwa_com_jp/006_product_manual/reel/002/STEEZ_BF_TW_POWERTUNE_26_02.pdf?rev=ad959d389828497ea946e316f59610c7",
+        "source_market": "Japan",
+        "evidence_file": "research/reels-39/evidence.json",
+        "source_sha256": "f00d44305ffb43c0baea659fad3af8408686ada4573b109b8a0e54fd150bc9ad",
+        "date_checked": "2027-01-01",
+        "source_model": "4550133344428",
+        "exact_model_verified": true,
+        "status": "verified_source",
+        "confidence": "high",
+        "notes": "POWERTUNE sheet p.1 section 1 explicitly names FLUORO/NYLON and PE/BRAID. Meter rows are primary; retain printed yard equivalents, not extra anchors. SKU-only 14 lb row is FC, not nylon. Mind fill mark, 6-16 lb nylon/FC and PE 0.6-1.5 guidance."
+      }
+    },
+    "diam-82af584592a63753908fdbc8": {
+      "reel_id": "daiwa-2027-steez-bf-tw-powertune-100hl-4550133344428",
+      "origin": {
+        "file": "research/reels-39/anchors.json",
+        "pointer": "/13"
+      },
+      "raw": {
+        "anchor_id": "diam-82af584592a63753908fdbc8",
+        "reel_id": "daiwa-2027-steez-bf-tw-powertune-100hl-4550133344428",
+        "material": "braid",
+        "original": {
+          "diameter": {
+            "value": 0.1,
+            "unit": "mm"
+          },
+          "capacity": {
+            "value": 80,
+            "unit": "m"
+          }
+        },
+        "normalized": {
+          "diameter_mm": 0.1,
+          "capacity_meters": 80,
+          "diameter_in": 0.003937007874015749,
+          "capacity_yards": 87.48906386701663
+        },
+        "source_type": "manufacturer_manual",
+        "source_url": "https://390386bd-1bf0-4900-aa10-cac1793c9a23-afd-dqdkdpcqgcc6hahm.z01.azurefd.net/-/media/Project/globeride/daiwa_com_jp/006_product_manual/reel/002/STEEZ_BF_TW_POWERTUNE_26_02.pdf?rev=ad959d389828497ea946e316f59610c7",
+        "source_market": "Japan",
+        "evidence_file": "research/reels-39/evidence.json",
+        "source_sha256": "f00d44305ffb43c0baea659fad3af8408686ada4573b109b8a0e54fd150bc9ad",
+        "date_checked": "2027-01-01",
+        "source_model": "4550133344428",
+        "exact_model_verified": true,
+        "status": "verified_source",
+        "confidence": "high",
+        "notes": "POWERTUNE sheet p.1 section 1 explicitly names FLUORO/NYLON and PE/BRAID. Meter rows are primary; retain printed yard equivalents, not extra anchors. SKU-only 14 lb row is FC, not nylon. Mind fill mark, 6-16 lb nylon/FC and PE 0.6-1.5 guidance."
+      }
+    },
+    "diam-c64477ee0a281fcd4d53ad54": {
+      "reel_id": "daiwa-2027-steez-bf-tw-powertune-100hl-4550133344428",
+      "origin": {
+        "file": "research/reels-39/anchors.json",
+        "pointer": "/14"
+      },
+      "raw": {
+        "anchor_id": "diam-c64477ee0a281fcd4d53ad54",
+        "reel_id": "daiwa-2027-steez-bf-tw-powertune-100hl-4550133344428",
+        "material": "braid",
+        "original": {
+          "diameter": {
+            "value": 0.13,
+            "unit": "mm"
+          },
+          "capacity": {
+            "value": 50,
+            "unit": "m"
+          }
+        },
+        "normalized": {
+          "diameter_mm": 0.13,
+          "capacity_meters": 50,
+          "diameter_in": 0.005118110236220473,
+          "capacity_yards": 54.68066491688539
+        },
+        "source_type": "manufacturer_manual",
+        "source_url": "https://390386bd-1bf0-4900-aa10-cac1793c9a23-afd-dqdkdpcqgcc6hahm.z01.azurefd.net/-/media/Project/globeride/daiwa_com_jp/006_product_manual/reel/002/STEEZ_BF_TW_POWERTUNE_26_02.pdf?rev=ad959d389828497ea946e316f59610c7",
+        "source_market": "Japan",
+        "evidence_file": "research/reels-39/evidence.json",
+        "source_sha256": "f00d44305ffb43c0baea659fad3af8408686ada4573b109b8a0e54fd150bc9ad",
+        "date_checked": "2027-01-01",
+        "source_model": "4550133344428",
+        "exact_model_verified": true,
+        "status": "verified_source",
+        "confidence": "high",
+        "notes": "POWERTUNE sheet p.1 section 1 explicitly names FLUORO/NYLON and PE/BRAID. Meter rows are primary; retain printed yard equivalents, not extra anchors. SKU-only 14 lb row is FC, not nylon. Mind fill mark, 6-16 lb nylon/FC and PE 0.6-1.5 guidance."
+      }
+    },
+    "diam-ff122dd48c0ab43f8dfa9e93": {
+      "reel_id": "daiwa-2027-steez-bf-tw-powertune-100hl-4550133344428",
+      "origin": {
+        "file": "research/reels-39/anchors.json",
+        "pointer": "/15"
+      },
+      "raw": {
+        "anchor_id": "diam-ff122dd48c0ab43f8dfa9e93",
+        "reel_id": "daiwa-2027-steez-bf-tw-powertune-100hl-4550133344428",
+        "material": "braid",
+        "original": {
+          "diameter": {
+            "value": 0.18,
+            "unit": "mm"
+          },
+          "capacity": {
+            "value": 30,
+            "unit": "m"
+          }
+        },
+        "normalized": {
+          "diameter_mm": 0.18,
+          "capacity_meters": 30,
+          "diameter_in": 0.007086614173228346,
+          "capacity_yards": 32.808398950131235
+        },
+        "source_type": "manufacturer_manual",
+        "source_url": "https://390386bd-1bf0-4900-aa10-cac1793c9a23-afd-dqdkdpcqgcc6hahm.z01.azurefd.net/-/media/Project/globeride/daiwa_com_jp/006_product_manual/reel/002/STEEZ_BF_TW_POWERTUNE_26_02.pdf?rev=ad959d389828497ea946e316f59610c7",
+        "source_market": "Japan",
+        "evidence_file": "research/reels-39/evidence.json",
+        "source_sha256": "f00d44305ffb43c0baea659fad3af8408686ada4573b109b8a0e54fd150bc9ad",
+        "date_checked": "2027-01-01",
+        "source_model": "4550133344428",
+        "exact_model_verified": true,
+        "status": "verified_source",
+        "confidence": "high",
+        "notes": "POWERTUNE sheet p.1 section 1 explicitly names FLUORO/NYLON and PE/BRAID. Meter rows are primary; retain printed yard equivalents, not extra anchors. SKU-only 14 lb row is FC, not nylon. Mind fill mark, 6-16 lb nylon/FC and PE 0.6-1.5 guidance."
+      }
+    },
+    "diam-f6e6d174aa85ce999a95bd49": {
+      "reel_id": "daiwa-2027-steez-bf-tw-powertune-100xxh-4550133344435",
+      "origin": {
+        "file": "research/reels-39/anchors.json",
+        "pointer": "/16"
+      },
+      "raw": {
+        "anchor_id": "diam-f6e6d174aa85ce999a95bd49",
+        "reel_id": "daiwa-2027-steez-bf-tw-powertune-100xxh-4550133344435",
+        "material": "mono",
+        "original": {
+          "diameter": {
+            "value": 0.235,
+            "unit": "mm"
+          },
+          "capacity": {
+            "value": 45,
+            "unit": "m"
+          }
+        },
+        "normalized": {
+          "diameter_mm": 0.235,
+          "capacity_meters": 45,
+          "diameter_in": 0.009251968503937008,
+          "capacity_yards": 49.21259842519685
+        },
+        "source_type": "manufacturer_manual",
+        "source_url": "https://390386bd-1bf0-4900-aa10-cac1793c9a23-afd-dqdkdpcqgcc6hahm.z01.azurefd.net/-/media/Project/globeride/daiwa_com_jp/006_product_manual/reel/002/STEEZ_BF_TW_POWERTUNE_26_02.pdf?rev=ad959d389828497ea946e316f59610c7",
+        "source_market": "Japan",
+        "evidence_file": "research/reels-39/evidence.json",
+        "source_sha256": "f00d44305ffb43c0baea659fad3af8408686ada4573b109b8a0e54fd150bc9ad",
+        "date_checked": "2027-01-01",
+        "source_model": "4550133344435",
+        "exact_model_verified": true,
+        "status": "verified_source",
+        "confidence": "high",
+        "notes": "POWERTUNE sheet p.1 section 1 explicitly names FLUORO/NYLON and PE/BRAID. Meter rows are primary; retain printed yard equivalents, not extra anchors. SKU-only 14 lb row is FC, not nylon. Mind fill mark, 6-16 lb nylon/FC and PE 0.6-1.5 guidance."
+      }
+    },
+    "diam-b97e88849c3234b518d4047e": {
+      "reel_id": "daiwa-2027-steez-bf-tw-powertune-100xxh-4550133344435",
+      "origin": {
+        "file": "research/reels-39/anchors.json",
+        "pointer": "/17"
+      },
+      "raw": {
+        "anchor_id": "diam-b97e88849c3234b518d4047e",
+        "reel_id": "daiwa-2027-steez-bf-tw-powertune-100xxh-4550133344435",
+        "material": "mono",
+        "original": {
+          "diameter": {
+            "value": 0.285,
+            "unit": "mm"
+          },
+          "capacity": {
+            "value": 30,
+            "unit": "m"
+          }
+        },
+        "normalized": {
+          "diameter_mm": 0.285,
+          "capacity_meters": 30,
+          "diameter_in": 0.011220472440944882,
+          "capacity_yards": 32.808398950131235
+        },
+        "source_type": "manufacturer_manual",
+        "source_url": "https://390386bd-1bf0-4900-aa10-cac1793c9a23-afd-dqdkdpcqgcc6hahm.z01.azurefd.net/-/media/Project/globeride/daiwa_com_jp/006_product_manual/reel/002/STEEZ_BF_TW_POWERTUNE_26_02.pdf?rev=ad959d389828497ea946e316f59610c7",
+        "source_market": "Japan",
+        "evidence_file": "research/reels-39/evidence.json",
+        "source_sha256": "f00d44305ffb43c0baea659fad3af8408686ada4573b109b8a0e54fd150bc9ad",
+        "date_checked": "2027-01-01",
+        "source_model": "4550133344435",
+        "exact_model_verified": true,
+        "status": "verified_source",
+        "confidence": "high",
+        "notes": "POWERTUNE sheet p.1 section 1 explicitly names FLUORO/NYLON and PE/BRAID. Meter rows are primary; retain printed yard equivalents, not extra anchors. SKU-only 14 lb row is FC, not nylon. Mind fill mark, 6-16 lb nylon/FC and PE 0.6-1.5 guidance."
+      }
+    },
+    "diam-ad1b89b927a4510fea022075": {
+      "reel_id": "daiwa-2027-steez-bf-tw-powertune-100xxh-4550133344435",
+      "origin": {
+        "file": "research/reels-39/anchors.json",
+        "pointer": "/18"
+      },
+      "raw": {
+        "anchor_id": "diam-ad1b89b927a4510fea022075",
+        "reel_id": "daiwa-2027-steez-bf-tw-powertune-100xxh-4550133344435",
+        "material": "mono",
+        "original": {
+          "diameter": {
+            "value": 0.33,
+            "unit": "mm"
+          },
+          "capacity": {
+            "value": 25,
+            "unit": "m"
+          }
+        },
+        "normalized": {
+          "diameter_mm": 0.33,
+          "capacity_meters": 25,
+          "diameter_in": 0.01299212598425197,
+          "capacity_yards": 27.340332458442695
+        },
+        "source_type": "manufacturer_manual",
+        "source_url": "https://390386bd-1bf0-4900-aa10-cac1793c9a23-afd-dqdkdpcqgcc6hahm.z01.azurefd.net/-/media/Project/globeride/daiwa_com_jp/006_product_manual/reel/002/STEEZ_BF_TW_POWERTUNE_26_02.pdf?rev=ad959d389828497ea946e316f59610c7",
+        "source_market": "Japan",
+        "evidence_file": "research/reels-39/evidence.json",
+        "source_sha256": "f00d44305ffb43c0baea659fad3af8408686ada4573b109b8a0e54fd150bc9ad",
+        "date_checked": "2027-01-01",
+        "source_model": "4550133344435",
+        "exact_model_verified": true,
+        "status": "verified_source",
+        "confidence": "high",
+        "notes": "POWERTUNE sheet p.1 section 1 explicitly names FLUORO/NYLON and PE/BRAID. Meter rows are primary; retain printed yard equivalents, not extra anchors. SKU-only 14 lb row is FC, not nylon. Mind fill mark, 6-16 lb nylon/FC and PE 0.6-1.5 guidance."
+      }
+    },
+    "diam-86c6ac186f4da6fa87618551": {
+      "reel_id": "daiwa-2027-steez-bf-tw-powertune-100xxh-4550133344435",
+      "origin": {
+        "file": "research/reels-39/anchors.json",
+        "pointer": "/19"
+      },
+      "raw": {
+        "anchor_id": "diam-86c6ac186f4da6fa87618551",
+        "reel_id": "daiwa-2027-steez-bf-tw-powertune-100xxh-4550133344435",
+        "material": "braid",
+        "original": {
+          "diameter": {
+            "value": 0.1,
+            "unit": "mm"
+          },
+          "capacity": {
+            "value": 80,
+            "unit": "m"
+          }
+        },
+        "normalized": {
+          "diameter_mm": 0.1,
+          "capacity_meters": 80,
+          "diameter_in": 0.003937007874015749,
+          "capacity_yards": 87.48906386701663
+        },
+        "source_type": "manufacturer_manual",
+        "source_url": "https://390386bd-1bf0-4900-aa10-cac1793c9a23-afd-dqdkdpcqgcc6hahm.z01.azurefd.net/-/media/Project/globeride/daiwa_com_jp/006_product_manual/reel/002/STEEZ_BF_TW_POWERTUNE_26_02.pdf?rev=ad959d389828497ea946e316f59610c7",
+        "source_market": "Japan",
+        "evidence_file": "research/reels-39/evidence.json",
+        "source_sha256": "f00d44305ffb43c0baea659fad3af8408686ada4573b109b8a0e54fd150bc9ad",
+        "date_checked": "2027-01-01",
+        "source_model": "4550133344435",
+        "exact_model_verified": true,
+        "status": "verified_source",
+        "confidence": "high",
+        "notes": "POWERTUNE sheet p.1 section 1 explicitly names FLUORO/NYLON and PE/BRAID. Meter rows are primary; retain printed yard equivalents, not extra anchors. SKU-only 14 lb row is FC, not nylon. Mind fill mark, 6-16 lb nylon/FC and PE 0.6-1.5 guidance."
+      }
+    },
+    "diam-0ff92194ba3647bef4b6c969": {
+      "reel_id": "daiwa-2027-steez-bf-tw-powertune-100xxh-4550133344435",
+      "origin": {
+        "file": "research/reels-39/anchors.json",
+        "pointer": "/20"
+      },
+      "raw": {
+        "anchor_id": "diam-0ff92194ba3647bef4b6c969",
+        "reel_id": "daiwa-2027-steez-bf-tw-powertune-100xxh-4550133344435",
+        "material": "braid",
+        "original": {
+          "diameter": {
+            "value": 0.13,
+            "unit": "mm"
+          },
+          "capacity": {
+            "value": 50,
+            "unit": "m"
+          }
+        },
+        "normalized": {
+          "diameter_mm": 0.13,
+          "capacity_meters": 50,
+          "diameter_in": 0.005118110236220473,
+          "capacity_yards": 54.68066491688539
+        },
+        "source_type": "manufacturer_manual",
+        "source_url": "https://390386bd-1bf0-4900-aa10-cac1793c9a23-afd-dqdkdpcqgcc6hahm.z01.azurefd.net/-/media/Project/globeride/daiwa_com_jp/006_product_manual/reel/002/STEEZ_BF_TW_POWERTUNE_26_02.pdf?rev=ad959d389828497ea946e316f59610c7",
+        "source_market": "Japan",
+        "evidence_file": "research/reels-39/evidence.json",
+        "source_sha256": "f00d44305ffb43c0baea659fad3af8408686ada4573b109b8a0e54fd150bc9ad",
+        "date_checked": "2027-01-01",
+        "source_model": "4550133344435",
+        "exact_model_verified": true,
+        "status": "verified_source",
+        "confidence": "high",
+        "notes": "POWERTUNE sheet p.1 section 1 explicitly names FLUORO/NYLON and PE/BRAID. Meter rows are primary; retain printed yard equivalents, not extra anchors. SKU-only 14 lb row is FC, not nylon. Mind fill mark, 6-16 lb nylon/FC and PE 0.6-1.5 guidance."
+      }
+    },
+    "diam-49780d0c08dcf52f69d1504d": {
+      "reel_id": "daiwa-2027-steez-bf-tw-powertune-100xxh-4550133344435",
+      "origin": {
+        "file": "research/reels-39/anchors.json",
+        "pointer": "/21"
+      },
+      "raw": {
+        "anchor_id": "diam-49780d0c08dcf52f69d1504d",
+        "reel_id": "daiwa-2027-steez-bf-tw-powertune-100xxh-4550133344435",
+        "material": "braid",
+        "original": {
+          "diameter": {
+            "value": 0.18,
+            "unit": "mm"
+          },
+          "capacity": {
+            "value": 30,
+            "unit": "m"
+          }
+        },
+        "normalized": {
+          "diameter_mm": 0.18,
+          "capacity_meters": 30,
+          "diameter_in": 0.007086614173228346,
+          "capacity_yards": 32.808398950131235
+        },
+        "source_type": "manufacturer_manual",
+        "source_url": "https://390386bd-1bf0-4900-aa10-cac1793c9a23-afd-dqdkdpcqgcc6hahm.z01.azurefd.net/-/media/Project/globeride/daiwa_com_jp/006_product_manual/reel/002/STEEZ_BF_TW_POWERTUNE_26_02.pdf?rev=ad959d389828497ea946e316f59610c7",
+        "source_market": "Japan",
+        "evidence_file": "research/reels-39/evidence.json",
+        "source_sha256": "f00d44305ffb43c0baea659fad3af8408686ada4573b109b8a0e54fd150bc9ad",
+        "date_checked": "2027-01-01",
+        "source_model": "4550133344435",
+        "exact_model_verified": true,
+        "status": "verified_source",
+        "confidence": "high",
+        "notes": "POWERTUNE sheet p.1 section 1 explicitly names FLUORO/NYLON and PE/BRAID. Meter rows are primary; retain printed yard equivalents, not extra anchors. SKU-only 14 lb row is FC, not nylon. Mind fill mark, 6-16 lb nylon/FC and PE 0.6-1.5 guidance."
+      }
+    },
+    "diam-2bb2127035664fde664fa9f9": {
+      "reel_id": "daiwa-2027-steez-bf-tw-powertune-100xxhl-4550133344442",
+      "origin": {
+        "file": "research/reels-39/anchors.json",
+        "pointer": "/22"
+      },
+      "raw": {
+        "anchor_id": "diam-2bb2127035664fde664fa9f9",
+        "reel_id": "daiwa-2027-steez-bf-tw-powertune-100xxhl-4550133344442",
+        "material": "mono",
+        "original": {
+          "diameter": {
+            "value": 0.235,
+            "unit": "mm"
+          },
+          "capacity": {
+            "value": 45,
+            "unit": "m"
+          }
+        },
+        "normalized": {
+          "diameter_mm": 0.235,
+          "capacity_meters": 45,
+          "diameter_in": 0.009251968503937008,
+          "capacity_yards": 49.21259842519685
+        },
+        "source_type": "manufacturer_manual",
+        "source_url": "https://390386bd-1bf0-4900-aa10-cac1793c9a23-afd-dqdkdpcqgcc6hahm.z01.azurefd.net/-/media/Project/globeride/daiwa_com_jp/006_product_manual/reel/002/STEEZ_BF_TW_POWERTUNE_26_02.pdf?rev=ad959d389828497ea946e316f59610c7",
+        "source_market": "Japan",
+        "evidence_file": "research/reels-39/evidence.json",
+        "source_sha256": "f00d44305ffb43c0baea659fad3af8408686ada4573b109b8a0e54fd150bc9ad",
+        "date_checked": "2027-01-01",
+        "source_model": "4550133344442",
+        "exact_model_verified": true,
+        "status": "verified_source",
+        "confidence": "high",
+        "notes": "POWERTUNE sheet p.1 section 1 explicitly names FLUORO/NYLON and PE/BRAID. Meter rows are primary; retain printed yard equivalents, not extra anchors. SKU-only 14 lb row is FC, not nylon. Mind fill mark, 6-16 lb nylon/FC and PE 0.6-1.5 guidance."
+      }
+    },
+    "diam-2db33283215c2c0c6509c496": {
+      "reel_id": "daiwa-2027-steez-bf-tw-powertune-100xxhl-4550133344442",
+      "origin": {
+        "file": "research/reels-39/anchors.json",
+        "pointer": "/23"
+      },
+      "raw": {
+        "anchor_id": "diam-2db33283215c2c0c6509c496",
+        "reel_id": "daiwa-2027-steez-bf-tw-powertune-100xxhl-4550133344442",
+        "material": "mono",
+        "original": {
+          "diameter": {
+            "value": 0.285,
+            "unit": "mm"
+          },
+          "capacity": {
+            "value": 30,
+            "unit": "m"
+          }
+        },
+        "normalized": {
+          "diameter_mm": 0.285,
+          "capacity_meters": 30,
+          "diameter_in": 0.011220472440944882,
+          "capacity_yards": 32.808398950131235
+        },
+        "source_type": "manufacturer_manual",
+        "source_url": "https://390386bd-1bf0-4900-aa10-cac1793c9a23-afd-dqdkdpcqgcc6hahm.z01.azurefd.net/-/media/Project/globeride/daiwa_com_jp/006_product_manual/reel/002/STEEZ_BF_TW_POWERTUNE_26_02.pdf?rev=ad959d389828497ea946e316f59610c7",
+        "source_market": "Japan",
+        "evidence_file": "research/reels-39/evidence.json",
+        "source_sha256": "f00d44305ffb43c0baea659fad3af8408686ada4573b109b8a0e54fd150bc9ad",
+        "date_checked": "2027-01-01",
+        "source_model": "4550133344442",
+        "exact_model_verified": true,
+        "status": "verified_source",
+        "confidence": "high",
+        "notes": "POWERTUNE sheet p.1 section 1 explicitly names FLUORO/NYLON and PE/BRAID. Meter rows are primary; retain printed yard equivalents, not extra anchors. SKU-only 14 lb row is FC, not nylon. Mind fill mark, 6-16 lb nylon/FC and PE 0.6-1.5 guidance."
+      }
+    },
+    "diam-8311ad1b26ac3684e5f96c15": {
+      "reel_id": "daiwa-2027-steez-bf-tw-powertune-100xxhl-4550133344442",
+      "origin": {
+        "file": "research/reels-39/anchors.json",
+        "pointer": "/24"
+      },
+      "raw": {
+        "anchor_id": "diam-8311ad1b26ac3684e5f96c15",
+        "reel_id": "daiwa-2027-steez-bf-tw-powertune-100xxhl-4550133344442",
+        "material": "mono",
+        "original": {
+          "diameter": {
+            "value": 0.33,
+            "unit": "mm"
+          },
+          "capacity": {
+            "value": 25,
+            "unit": "m"
+          }
+        },
+        "normalized": {
+          "diameter_mm": 0.33,
+          "capacity_meters": 25,
+          "diameter_in": 0.01299212598425197,
+          "capacity_yards": 27.340332458442695
+        },
+        "source_type": "manufacturer_manual",
+        "source_url": "https://390386bd-1bf0-4900-aa10-cac1793c9a23-afd-dqdkdpcqgcc6hahm.z01.azurefd.net/-/media/Project/globeride/daiwa_com_jp/006_product_manual/reel/002/STEEZ_BF_TW_POWERTUNE_26_02.pdf?rev=ad959d389828497ea946e316f59610c7",
+        "source_market": "Japan",
+        "evidence_file": "research/reels-39/evidence.json",
+        "source_sha256": "f00d44305ffb43c0baea659fad3af8408686ada4573b109b8a0e54fd150bc9ad",
+        "date_checked": "2027-01-01",
+        "source_model": "4550133344442",
+        "exact_model_verified": true,
+        "status": "verified_source",
+        "confidence": "high",
+        "notes": "POWERTUNE sheet p.1 section 1 explicitly names FLUORO/NYLON and PE/BRAID. Meter rows are primary; retain printed yard equivalents, not extra anchors. SKU-only 14 lb row is FC, not nylon. Mind fill mark, 6-16 lb nylon/FC and PE 0.6-1.5 guidance."
+      }
+    },
+    "diam-6f2aa5f57c07fcd00b2f4b8e": {
+      "reel_id": "daiwa-2027-steez-bf-tw-powertune-100xxhl-4550133344442",
+      "origin": {
+        "file": "research/reels-39/anchors.json",
+        "pointer": "/25"
+      },
+      "raw": {
+        "anchor_id": "diam-6f2aa5f57c07fcd00b2f4b8e",
+        "reel_id": "daiwa-2027-steez-bf-tw-powertune-100xxhl-4550133344442",
+        "material": "braid",
+        "original": {
+          "diameter": {
+            "value": 0.1,
+            "unit": "mm"
+          },
+          "capacity": {
+            "value": 80,
+            "unit": "m"
+          }
+        },
+        "normalized": {
+          "diameter_mm": 0.1,
+          "capacity_meters": 80,
+          "diameter_in": 0.003937007874015749,
+          "capacity_yards": 87.48906386701663
+        },
+        "source_type": "manufacturer_manual",
+        "source_url": "https://390386bd-1bf0-4900-aa10-cac1793c9a23-afd-dqdkdpcqgcc6hahm.z01.azurefd.net/-/media/Project/globeride/daiwa_com_jp/006_product_manual/reel/002/STEEZ_BF_TW_POWERTUNE_26_02.pdf?rev=ad959d389828497ea946e316f59610c7",
+        "source_market": "Japan",
+        "evidence_file": "research/reels-39/evidence.json",
+        "source_sha256": "f00d44305ffb43c0baea659fad3af8408686ada4573b109b8a0e54fd150bc9ad",
+        "date_checked": "2027-01-01",
+        "source_model": "4550133344442",
+        "exact_model_verified": true,
+        "status": "verified_source",
+        "confidence": "high",
+        "notes": "POWERTUNE sheet p.1 section 1 explicitly names FLUORO/NYLON and PE/BRAID. Meter rows are primary; retain printed yard equivalents, not extra anchors. SKU-only 14 lb row is FC, not nylon. Mind fill mark, 6-16 lb nylon/FC and PE 0.6-1.5 guidance."
+      }
+    },
+    "diam-1817f03e31059416065b7405": {
+      "reel_id": "daiwa-2027-steez-bf-tw-powertune-100xxhl-4550133344442",
+      "origin": {
+        "file": "research/reels-39/anchors.json",
+        "pointer": "/26"
+      },
+      "raw": {
+        "anchor_id": "diam-1817f03e31059416065b7405",
+        "reel_id": "daiwa-2027-steez-bf-tw-powertune-100xxhl-4550133344442",
+        "material": "braid",
+        "original": {
+          "diameter": {
+            "value": 0.13,
+            "unit": "mm"
+          },
+          "capacity": {
+            "value": 50,
+            "unit": "m"
+          }
+        },
+        "normalized": {
+          "diameter_mm": 0.13,
+          "capacity_meters": 50,
+          "diameter_in": 0.005118110236220473,
+          "capacity_yards": 54.68066491688539
+        },
+        "source_type": "manufacturer_manual",
+        "source_url": "https://390386bd-1bf0-4900-aa10-cac1793c9a23-afd-dqdkdpcqgcc6hahm.z01.azurefd.net/-/media/Project/globeride/daiwa_com_jp/006_product_manual/reel/002/STEEZ_BF_TW_POWERTUNE_26_02.pdf?rev=ad959d389828497ea946e316f59610c7",
+        "source_market": "Japan",
+        "evidence_file": "research/reels-39/evidence.json",
+        "source_sha256": "f00d44305ffb43c0baea659fad3af8408686ada4573b109b8a0e54fd150bc9ad",
+        "date_checked": "2027-01-01",
+        "source_model": "4550133344442",
+        "exact_model_verified": true,
+        "status": "verified_source",
+        "confidence": "high",
+        "notes": "POWERTUNE sheet p.1 section 1 explicitly names FLUORO/NYLON and PE/BRAID. Meter rows are primary; retain printed yard equivalents, not extra anchors. SKU-only 14 lb row is FC, not nylon. Mind fill mark, 6-16 lb nylon/FC and PE 0.6-1.5 guidance."
+      }
+    },
+    "diam-6e147e18af4342299bb83487": {
+      "reel_id": "daiwa-2027-steez-bf-tw-powertune-100xxhl-4550133344442",
+      "origin": {
+        "file": "research/reels-39/anchors.json",
+        "pointer": "/27"
+      },
+      "raw": {
+        "anchor_id": "diam-6e147e18af4342299bb83487",
+        "reel_id": "daiwa-2027-steez-bf-tw-powertune-100xxhl-4550133344442",
+        "material": "braid",
+        "original": {
+          "diameter": {
+            "value": 0.18,
+            "unit": "mm"
+          },
+          "capacity": {
+            "value": 30,
+            "unit": "m"
+          }
+        },
+        "normalized": {
+          "diameter_mm": 0.18,
+          "capacity_meters": 30,
+          "diameter_in": 0.007086614173228346,
+          "capacity_yards": 32.808398950131235
+        },
+        "source_type": "manufacturer_manual",
+        "source_url": "https://390386bd-1bf0-4900-aa10-cac1793c9a23-afd-dqdkdpcqgcc6hahm.z01.azurefd.net/-/media/Project/globeride/daiwa_com_jp/006_product_manual/reel/002/STEEZ_BF_TW_POWERTUNE_26_02.pdf?rev=ad959d389828497ea946e316f59610c7",
+        "source_market": "Japan",
+        "evidence_file": "research/reels-39/evidence.json",
+        "source_sha256": "f00d44305ffb43c0baea659fad3af8408686ada4573b109b8a0e54fd150bc9ad",
+        "date_checked": "2027-01-01",
+        "source_model": "4550133344442",
+        "exact_model_verified": true,
+        "status": "verified_source",
+        "confidence": "high",
+        "notes": "POWERTUNE sheet p.1 section 1 explicitly names FLUORO/NYLON and PE/BRAID. Meter rows are primary; retain printed yard equivalents, not extra anchors. SKU-only 14 lb row is FC, not nylon. Mind fill mark, 6-16 lb nylon/FC and PE 0.6-1.5 guidance."
       }
     }
   },
