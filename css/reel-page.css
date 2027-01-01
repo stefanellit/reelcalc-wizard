@@ -100,6 +100,26 @@
   width: 100%;
 }
 
+.reelcalc-reel-page a.reelcalc-photo-preview {
+  display: block;
+  width: fit-content;
+  max-width: 100%;
+  margin: 0 auto 24px;
+  color: var(--rc-page-muted);
+  font-size: 14px;
+  text-align: center;
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+
+.reelcalc-photo-preview .reelcalc-product-image {
+  width: 360px;
+  max-width: 100%;
+  height: auto;
+  aspect-ratio: 1;
+  margin-bottom: 8px;
+}
+
 .reelcalc-page-quick-answer {
   border-left: 4px solid var(--rc-page-accent);
   padding-left: 18px;

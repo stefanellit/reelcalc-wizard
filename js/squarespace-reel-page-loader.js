@@ -23,7 +23,7 @@
   }
 
   function loadStylesheet(conventional) {
-    var href = assetUrl(conventional ? "css/reel-page.css?v=conventional-pages-20261205" : "css/reel-page.css?v=4");
+    var href = assetUrl(conventional ? "css/reel-page.css?v=conventional-pages-20261205" : "css/reel-page.css?v=5");
     var existing = document.querySelector('link[data-reelcalc-reel-page-css]');
     if (existing) {
       if (conventional) existing.href = href;
@@ -371,6 +371,34 @@
     }
   }
 
+  // Keep the provider's oEmbed thumbnail and its original product link together.
+  function showPhotoPreview(image, preview, intro) {
+    var link = document.createElement("a");
+    link.className = "reelcalc-photo-preview";
+    link.href = preview.href;
+    link.target = "_blank";
+    link.rel = "noopener noreferrer nofollow";
+    image.replaceWith(link);
+
+    function showGalleryLink() {
+      link.textContent = preview.label;
+      if (intro) intro.appendChild(link);
+    }
+    if (!preview.thumbnail) {
+      showGalleryLink();
+      return;
+    }
+    var photo = document.createElement("img");
+    photo.className = "reelcalc-product-image";
+    photo.alt = preview.alt;
+    photo.decoding = "async";
+    photo.referrerPolicy = "no-referrer";
+    photo.addEventListener("error", showGalleryLink, { once: true });
+    link.appendChild(photo);
+    link.appendChild(document.createTextNode(preview.caption));
+    photo.src = preview.thumbnail;
+  }
+
   function decorateDescription(description, entry) {
     if (description.dataset.reelcalcEnhanced === "true") return;
     description.dataset.reelcalcEnhanced = "true";
@@ -455,8 +483,12 @@
     insertRealWorldTest(description, entry);
 
     var image = description.querySelector("img");
-    if (image) image.classList.add("reelcalc-product-image");
     var firstContent = description.querySelector('[data-section="introduction"] .reelcalc-page-content');
+    if (image && entry.photoPreview) {
+      showPhotoPreview(image, entry.photoPreview, firstContent);
+    } else if (image) {
+      image.classList.add("reelcalc-product-image");
+    }
     if (firstContent) {
       var paragraphs = firstContent.querySelectorAll("p");
       if (paragraphs[0]) paragraphs[0].classList.add("reelcalc-page-kicker");
@@ -722,7 +754,7 @@
 
     var slug = loaderScript.dataset.pageSlug ||
       decodeURIComponent(location.pathname.split("/").filter(Boolean).pop() || "");
-    fetch(assetUrl("data/reel-page-embeds.json?v=reels-ae50146"), { credentials: "omit" })
+    fetch(assetUrl("data/reel-page-embeds.json?v=22-photos-36"), { credentials: "omit" })
       .then(function(response) {
         if (!response.ok) throw new Error("Reel page mapping returned HTTP " + response.status + ".");
         return response.json();
